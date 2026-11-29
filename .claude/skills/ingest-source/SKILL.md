@@ -1,0 +1,49 @@
+---
+name: ingest-source
+description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions and finds where the speaker changes; naming speakers and writing claims come next.
+user_invocable: true
+---
+
+# Ingest a source
+
+Phase 2 of `docs/plans/question-catalog.md`. This skill will take a YouTube link (and later an
+allow-listed NotePlan note), cut it into passages, and write claims against the catalog's
+questions. **Built so far: the first step, fetching the captions that mark speaker changes.**
+
+## Why the raw caption track
+
+YouTube's automatic captions come in two English tracks. Only the raw one, `en-orig`, keeps the
+speaker-change marks: a word flagged `isSpeakerChange` whose text starts with `>>`. The `en` track
+drops them, and so does the shared `yt-transcript.sh` in the youtube repo, because it fetches `en`
+and turns it into SRT. So this skill fetches `en-orig` in json3 format with its own script, and
+leaves the shared script (which the social hub also uses) alone.
+
+A mark says the speaker changed. It never says who is speaking, and it misses turns: a four-person
+panel (`i8Qdq_GSAGc`, 14 min) has only 4. So the marks are a hint. To name who said a passage, use
+in order:
+
+1. the creator's own named transcript, when there is one;
+2. cues in the words ("I'm …", a host introducing a guest);
+3. the marks.
+
+Anything still unclear is "unattributed".
+
+## Rules
+
+- Raw captions are cached outside git (`~/Library/Caches/knowledge-agents/captions/`, or
+  `CAPTIONS_CACHE`) and never committed. `make vault-check` refuses raw transcript text in `vault/`.
+- A video with no `en-orig` track, or a failed fetch, stops with `ev=error` and the reason. It is
+  never counted as "0 marks".
+- Logs go to stderr and `build/logs/ingest.log` in the `ev=` shape.
+
+## Scripts — when to use each
+
+| Script | What it does | When to reach for it | Command |
+|---|---|---|---|
+| `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
+
+The reading of the track (words, turns, counts) is `src/knowledge_agents/catalog/captions.py`,
+tested in `tst/unit/catalog/test_captions.py` on made-up captions.
+
+yt-dlp comes from the youtube repo's `youtube` conda env (`YT_DLP` overrides the path). If YouTube
+asks to sign in, set cookies as that repo's `scripts/lib.sh` describes.

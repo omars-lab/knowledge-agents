@@ -820,6 +820,9 @@ research-fetch: ## Search the web for one public question (Q=<id>) or all (ALL=1
 research-merge: ## Turn the judged batch into vault/research/<id>.yaml (Q=<id> or ALL=1)
 	@PYTHONPATH=src python3 .claude/skills/research-questions/scripts/research.py merge $(if $(ALL),--all,--q "$(Q)")
 
+captions-fetch: ## Fetch a video's raw captions (URL=<url or id>, TURNS=1 to list turns) and count its speaker-change marks
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/fetch_captions.py "$(URL)" $(if $(TURNS),--turns)
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

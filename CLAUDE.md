@@ -73,6 +73,7 @@ make site-build             # Build the catalog site from public notes only (Qua
 make site-serve             # Build, then serve it with page comments on http://127.0.0.1:7140
 make research-fetch Q=<id>  # Search the web for a public question (or ALL=1); see /research-questions
 make research-merge Q=<id>  # After the judge labels the links, write vault/research/<id>.yaml
+make captions-fetch URL=<url|id> TURNS=1  # Raw YouTube captions (cached outside git); count speaker-change marks
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
@@ -123,6 +124,7 @@ make model-eval-report      # Generate comparison report from latest results
 - `/knowledge <query>` — Query notes, build graphs, visualize connections via the Claude Agent
 - `/deploy [local|status|verify|down|logs]` — Deploy the stack to Mac Studio or locally
 - `/research-questions <id|all>` — How much each public question is asked, discussed and answered on the web; feeds "At a glance" and the rank
+- `/ingest-source <youtube url>` — Read a video into the catalog; so far it fetches the raw captions and finds where the speaker changes
 
 ## Skill Conventions
 
