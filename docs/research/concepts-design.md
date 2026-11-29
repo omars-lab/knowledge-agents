@@ -11,8 +11,8 @@ and a small label. There is a glossary page, a page per type, and a hover card o
 side and gives the evidence for each verdict. "Check 2.1" below points at a row there.
 
 **Where the code is.** The vault, `docs/CATALOG.md`, `src/knowledge_agents/catalog/` and the
-`publish-hub` skill live on branch `phase1/vault`, not on `main`. Before starting, commit the
-catalog modules that branch is missing (check 4.1).
+`publish-hub` skill live on branch `phase1/vault`, not on `main`. (Check 4.1 said that branch was
+missing `dates.py` and `discussion.py`. It was read from an older copy: both are committed there.)
 
 ## The answer in short
 
@@ -345,7 +345,7 @@ It has three parts:
 ## 9. Build order (value for effort)
 
 1. **Concept notes and the checker.**
-   - **Steps:** commit the missing catalog modules on `phase1/vault`; add `concepts` to
+   - **Steps:** add `concepts` to
      `KIND_DIRS`; add the type list and the rules in section 4; add a `docs/CATALOG.md` section
      on concept notes; write unit tests on made-up concepts; write 10 to 20 hand-made
      `proposed` concepts from the existing questions.
@@ -406,4 +406,3 @@ claims only, not theme or source prose.
 | `term` stays under a fifth of concepts | judgement | Count after the first 50 concepts. |
 | TDMSci backs the `task` type | a snippet only | Open the paper's own page and read its label list; if it does not hold, `task` still stands on SciERC. |
 | Papers with Code, AIO and CSO could seed `method`/`benchmark` | snippets | Not needed. Only revisit if hand seeding is slow. |
-| `phase1/vault` is missing the `dates` and `discussion` modules that `derive.py` imports | a tree listing of that branch (check 4.1) | `git ls-tree -r phase1/vault src/knowledge_agents/catalog/`, then `python -c "import knowledge_agents.catalog.derive"` on that branch. |
