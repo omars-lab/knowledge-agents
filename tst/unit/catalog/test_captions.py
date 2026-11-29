@@ -2,7 +2,7 @@
 
 import pytest
 
-from knowledge_agents.catalog.captions import CaptionFormatError, summary, turns, words_from_json3
+from knowledge_agents.catalog.captions import CaptionFormatError, Word, passages, summary, turns, words_from_json3
 
 
 def track():
@@ -58,3 +58,35 @@ def test_a_track_with_no_marks_gives_one_unmarked_turn():
 def test_anything_but_a_json3_track_fails_loudly(bad):
     with pytest.raises(CaptionFormatError):
         words_from_json3(bad)
+
+
+def spoken(*items):
+    """Made-up words: (seconds, text, starts with a mark)."""
+    return [Word(int(s * 1000), t, m) for s, t, m in items]
+
+
+@pytest.mark.unit
+def test_passages_close_at_the_target_length_without_marks():
+    words = spoken((0, "a", False), (30, "b", False), (61, "c", False), (100, "d", False), (125, "e", False))
+    got = passages(words, end_ms=150_000)
+    assert [(p.start_seconds, p.end_seconds, p.text) for p in got] == [(0.0, 61.0, "a b"), (61.0, 125.0, "c d"), (125.0, 150.0, "e")]
+
+
+@pytest.mark.unit
+def test_a_short_tail_joins_the_passage_before_it():
+    words = spoken((0, "a", False), (61, "b", False), (62, "c", True))
+    got = passages(words, end_ms=70_000)
+    assert [(p.start_seconds, p.end_seconds, p.text, p.marks) for p in got] == [(0.0, 70.0, "a b c", 1)]
+
+
+@pytest.mark.unit
+def test_a_mark_starts_a_passage_only_after_the_minimum_length():
+    words = spoken((0, "a", False), (10, "b", True), (25, "c", True), (40, "d", False))
+    got = passages(words, end_ms=60_000)  # the last passage runs 35 s, long enough to stand alone
+    assert [(p.start_seconds, p.text, p.marks) for p in got] == [(0.0, "a b", 1), (25.0, "c d", 1)]
+
+
+@pytest.mark.unit
+def test_passages_reject_a_minimum_above_the_target():
+    with pytest.raises(ValueError):
+        passages(spoken((0, "a", False)), target_seconds=10, min_seconds=20)

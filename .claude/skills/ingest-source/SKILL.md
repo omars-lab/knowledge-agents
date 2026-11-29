@@ -49,7 +49,12 @@ Anything still unclear is "unattributed".
 |---|---|---|---|
 | `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
 
-The reading of the track (words, turns, counts) is `src/knowledge_agents/catalog/captions.py`,
+Each run also logs `ev=passages`: the video cut into passages of about 60 s, the unit the model
+will read. A speaker-change mark starts a new passage once the current one is 20 s long, so a
+passage tends to hold one speaker; a tail under 20 s joins the passage before it. On 4 cached
+videos every passage ran 20–69 s.
+
+The reading of the track (words, turns, passages, counts) is `src/knowledge_agents/catalog/captions.py`,
 tested in `tst/unit/catalog/test_captions.py` on made-up captions.
 
 yt-dlp comes from the youtube repo's `youtube` conda env (`YT_DLP` overrides the path). If YouTube
