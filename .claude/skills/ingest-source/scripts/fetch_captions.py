@@ -104,9 +104,12 @@ def report(target: str, refresh: bool, show_turns: bool) -> bool:
     track_turns = turns(words, end_ms)
     log("captions", video=vid, **{k: v for k, v in summary(words, track_turns).items() if v is not None})
     cut = passages(words, end_ms)
-    lengths = sorted(p.end_seconds - p.start_seconds for p in cut)
-    log("passages", video=vid, passages=len(cut), shortest_seconds=round(lengths[0], 1),
-        longest_seconds=round(lengths[-1], 1)) if cut else log("passages", video=vid, passages=0)
+    if cut:
+        lengths = sorted(p.end_seconds - p.start_seconds for p in cut)
+        log("passages", video=vid, passages=len(cut), shortest_seconds=round(lengths[0], 1),
+            longest_seconds=round(lengths[-1], 1))
+    else:
+        log("passages", video=vid, passages=0)
     if show_turns:
         for t in track_turns:
             first = " ".join(t.text.split()[:8])

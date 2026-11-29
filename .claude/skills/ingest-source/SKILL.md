@@ -1,6 +1,6 @@
 ---
 name: ingest-source
-description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions and finds where the speaker changes; naming speakers and writing claims come next.
+description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions; naming speakers and writing claims come next.
 user_invocable: true
 ---
 
@@ -48,8 +48,15 @@ Anything still unclear is "unattributed".
 | Script | What it does | When to reach for it | Command |
 |---|---|---|---|
 | `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
+| `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text and its 3 closest questions. No video title goes in, so a passage attaches by what is said. Question vectors are cached by model and text | Before the model reads a video (the "read" step comes next) | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
 
-Each run also logs `ev=passages`: the video cut into passages of about 60 s, the unit the model
+`prepare_batch.py` needs the embedding model loaded on the Mac Studio (`make lm-studio-status`;
+`make lm-studio-load-embeddings` if it is missing). If LM Studio does not answer it stops with
+`ev=error` and that command. First run, 2026-11-29, on `glttBBNorlQ`: the catalog cites this video
+for one question (the cost of intelligence), and that question was the best match for 9 of its 17
+passages, with the title left out. Best-match scores ran 0.47–0.67.
+
+Each run of `fetch_captions.py` also logs `ev=passages`: the video cut into passages of about 60 s, the unit the model
 will read. A speaker-change mark starts a new passage once the current one is 20 s long, so a
 passage tends to hold one speaker; a tail under 20 s joins the passage before it. On 4 cached
 videos every passage ran 20–69 s.

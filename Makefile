@@ -823,6 +823,9 @@ research-merge: ## Turn the judged batch into vault/research/<id>.yaml (Q=<id> o
 captions-fetch: ## Fetch a video's raw captions (URL=<url or id>, TURNS=1 to list turns) and count its speaker-change marks
 	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/fetch_captions.py "$(URL)" $(if $(TURNS),--turns)
 
+batch-prepare: ## Write the batch the model reads for a video (URL=<url or id>): passages with the closest public questions, no title
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/prepare_batch.py "$(URL)"
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

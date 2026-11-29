@@ -74,6 +74,7 @@ make site-serve             # Build, then serve it with page comments on http://
 make research-fetch Q=<id>  # Search the web for a public question (or ALL=1); see /research-questions
 make research-merge Q=<id>  # After the judge labels the links, write vault/research/<id>.yaml
 make captions-fetch URL=<url|id> TURNS=1  # Raw YouTube captions (cached outside git); count speaker-change marks
+make batch-prepare URL=<url|id>  # Passages + the 3 closest public questions each, for the model to read (needs the embedding model loaded)
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
