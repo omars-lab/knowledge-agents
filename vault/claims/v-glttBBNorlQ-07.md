@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-07
 statement: The prefill step, processing the prompt before generating output, is described as the core bottleneck in inference, serious enough that Nvidia announced a chip dedicated to it well ahead of release.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance

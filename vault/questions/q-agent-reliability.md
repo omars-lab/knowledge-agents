@@ -20,8 +20,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 12** (score 11): 2 questions depend on it; contested: 1 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 1st of 12** (score 15): 2 separate speakers answer it; 2 questions depend on it; contested: 1 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-businesscringe]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -35,14 +35,14 @@ Small error rates add up over many steps. How long can an agent work before it n
 
 ### Disagrees
 
-- [[v-0Iqqy3nCp54-02]] Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised. (unattributed)
-- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
-- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
+- [[v-0Iqqy3nCp54-02]] Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised. (sp-businesscringe)
+- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (sp-businesscringe)
+- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (sp-businesscringe)
 
 ### Adds nuance
 
 - [[v-glttBBNorlQ-10]] Agents today still need close supervision, much like an intern, though the speaker expects that within a year they will make sound choices even from vague instructions. (unattributed)
-- [[v-glttBBNorlQ-12]] Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review. (unattributed)
+- [[v-glttBBNorlQ-12]] Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review. (sp-val-bercovici)
 
 ## Depended on by
 

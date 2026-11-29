@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-05
 statement: Optimizing prompt caching is presented as the main practical lever developers have to lower their token bills.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance

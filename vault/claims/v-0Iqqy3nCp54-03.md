@@ -2,7 +2,7 @@
 id: v-0Iqqy3nCp54-03
 statement: Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day.
 source: v-0Iqqy3nCp54
-speaker: unattributed
+speaker: sp-businesscringe
 answers:
 - question: q-agent-reliability
   stance: disagrees

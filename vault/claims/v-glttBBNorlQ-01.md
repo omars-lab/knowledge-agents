@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-01
 statement: Surveys of enterprise AI projects disagree sharply, one reporting most fail and a larger one reporting most succeed, partly because many projects are still experiments rather than production systems.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-measure-real-work
   stance: nuance

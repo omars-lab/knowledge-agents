@@ -204,6 +204,8 @@ class _Checker:
             self.add(n.path, "field", "published is missing or not a date", "set published: YYYY-MM-DD")
         for sp in m.get("speakers") or []:
             self.ref(n, sp, {"speaker"}, "speakers")
+        for span in m.get("speaker_spans") or []:
+            self.ref(n, span.get("speaker") if isinstance(span, dict) else span, {"speaker"}, "speaker_spans")
 
     def concept(self, n: Note) -> None:
         for rule, message, fix in concepts.note_problems(n.meta):

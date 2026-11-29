@@ -148,7 +148,7 @@ concepts_skip: [c-context-window]          # never mark this concept on this not
 
 | Kind | Required fields |
 |---|---|
-| video | `title`, `channel`, `url` (`https://www.youtube.com/watch?v=<11 characters>`), `published` (YYYY-MM-DD); optional `speakers: [ids]` |
+| video | `title`, `channel`, `url` (`https://www.youtube.com/watch?v=<11 characters>`), `published` (YYYY-MM-DD); optional `speakers: [ids]` and `speaker_spans: [{start_seconds, end_seconds, speaker}]`, written by `name_speakers.py --merge`. The spans are the saved decision; each claim's `speaker` is worked out from them (the one speaker holding at least 75% of the claim's time, else `unattributed`) |
 | note | `title` |
 | speaker | `name` |
 | theme | `title` |

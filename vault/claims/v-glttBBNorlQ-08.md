@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-08
 statement: Even leading labs struggle to fund their ambitious plans month to month, and ordinary enterprises find it hard just to pay for consuming AI, let alone hosting it.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance

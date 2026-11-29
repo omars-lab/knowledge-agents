@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-03
 statement: The economics of AI inference hinge on an old high-performance computing trade-off between spending compute and storing results in scarce fast memory.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance

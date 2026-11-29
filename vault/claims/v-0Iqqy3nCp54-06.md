@@ -2,7 +2,7 @@
 id: v-0Iqqy3nCp54-06
 statement: A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved.
 source: v-0Iqqy3nCp54
-speaker: unattributed
+speaker: sp-businesscringe
 answers:
 - question: q-measure-real-work
   stance: nuance

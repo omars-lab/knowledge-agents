@@ -19,8 +19,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 12** (score 6.5): 1 question depends on it; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 4th of 12** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -30,13 +30,13 @@ may not be now.
 
 ### Adds nuance
 
-- [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (unattributed)
-- [[v-glttBBNorlQ-03]] The economics of AI inference hinge on an old high-performance computing trade-off between spending compute and storing results in scarce fast memory. (unattributed)
-- [[v-glttBBNorlQ-04]] Demand for tokens from heavy coding-agent users outstrips supply, with developers willing to pay far more for unlimited usage than is currently offered. (unattributed)
-- [[v-glttBBNorlQ-05]] Optimizing prompt caching is presented as the main practical lever developers have to lower their token bills. (unattributed)
+- [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (sp-val-bercovici)
+- [[v-glttBBNorlQ-03]] The economics of AI inference hinge on an old high-performance computing trade-off between spending compute and storing results in scarce fast memory. (sp-val-bercovici)
+- [[v-glttBBNorlQ-04]] Demand for tokens from heavy coding-agent users outstrips supply, with developers willing to pay far more for unlimited usage than is currently offered. (sp-val-bercovici)
+- [[v-glttBBNorlQ-05]] Optimizing prompt caching is presented as the main practical lever developers have to lower their token bills. (sp-val-bercovici)
 - [[v-glttBBNorlQ-06]] For a major model lab the binding constraint is not what it charges per token but access to GPUs and the energy to run them. (unattributed)
-- [[v-glttBBNorlQ-07]] The prefill step, processing the prompt before generating output, is described as the core bottleneck in inference, serious enough that Nvidia announced a chip dedicated to it well ahead of release. (unattributed)
-- [[v-glttBBNorlQ-08]] Even leading labs struggle to fund their ambitious plans month to month, and ordinary enterprises find it hard just to pay for consuming AI, let alone hosting it. (unattributed)
+- [[v-glttBBNorlQ-07]] The prefill step, processing the prompt before generating output, is described as the core bottleneck in inference, serious enough that Nvidia announced a chip dedicated to it well ahead of release. (sp-val-bercovici)
+- [[v-glttBBNorlQ-08]] Even leading labs struggle to fund their ambitious plans month to month, and ordinary enterprises find it hard just to pay for consuming AI, let alone hosting it. (sp-val-bercovici)
 
 ## Depended on by
 

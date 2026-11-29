@@ -11,6 +11,8 @@ Then it writes vault/sources/videos/v-<id>.md (title, channel and date from yt-d
 the captions) and vault/claims/v-<id>-NN.md, replacing this video's earlier claims, rebuilds the
 generated sections and runs the vault check. New questions the model proposed are not written as
 notes: they go to BATCHES/<id>.new-questions.json and the log, for Omar to accept or not.
+Speaker spans saved on the video note by name_speakers.py are kept, and each claim's speaker is
+worked out from them.
 
 Prints a what-is-new report as `ev=` lines.
 """
@@ -18,7 +20,6 @@ Prints a what-is-new report as `ev=` lines.
 from __future__ import annotations
 
 import json
-import subprocess
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -38,26 +39,18 @@ VAULT = fc.REPO / "vault"
 
 
 def metadata(vid: str) -> tuple[str, str, date]:
-    """Title, channel and upload date, cached next to the captions."""
-    cache = fc.CACHE / f"{vid}.meta.json"
-    if not cache.exists():
-        if not Path(fc.YT_DLP).exists():
-            raise fc.FetchError(f"yt-dlp not found at {fc.YT_DLP}; set YT_DLP")
-        cmd = [fc.YT_DLP, *fc.YT_FLAGS, "--skip-download", "--print",
-               "%(title)s\t%(channel)s\t%(upload_date)s", f"https://www.youtube.com/watch?v={vid}"]
-        fc.log("meta_start", video=vid)
-        try:
-            done = subprocess.run(cmd, capture_output=True, text=True, timeout=fc.TIMEOUT)
-        except subprocess.TimeoutExpired:
-            fc.log("meta_timeout", video=vid, seconds=fc.TIMEOUT)
-            raise fc.FetchError(f"yt-dlp took over {fc.TIMEOUT}s reading the video's details; try again")
-        fc.log("meta_end", video=vid, code=done.returncode)
-        parts = done.stdout.strip().split("\t")
-        if done.returncode != 0 or len(parts) != 3:
-            raise fc.FetchError(f"yt-dlp did not give title, channel and date: {done.stderr.strip()[-200:]}")
-        cache.write_text(json.dumps(dict(zip(("title", "channel", "upload_date"), parts))))
-    m = json.loads(cache.read_text())
+    """Title, channel and upload date (fetch_captions.info, cached next to the captions)."""
+    m = fc.info(vid)
     return m["title"], m["channel"], datetime.strptime(m["upload_date"], "%Y%m%d").date()
+
+
+def saved_spans(vid: str) -> list[dict]:
+    """The speaker spans name_speakers.py saved on the video note, so a re-merge keeps them."""
+    path = VAULT / "sources" / "videos" / f"{cl.video_id_note(vid)}.md"
+    if not path.exists():
+        return []
+    note = load_vault(VAULT).notes.get(cl.video_id_note(vid))
+    return list((note.meta.get("speaker_spans") if note else None) or [])
 
 
 def merge(target: str, dry_run: bool) -> bool:
@@ -82,7 +75,8 @@ def merge(target: str, dry_run: bool) -> bool:
 
     src = cl.video_id_note(vid)
     old = sorted((VAULT / "claims").glob(f"{src}-*.md"))
-    notes = cl.claim_notes(vid, batch, got.claims, date.today())
+    spans = saved_spans(vid)
+    notes = cl.claim_notes(vid, batch, got.claims, date.today(), spans)
     questions = sorted({a["question"] for c in got.claims for a in c["answers"]})
     repeats = [c for c in got.claims if c.get("same_as")]
     for c in repeats:
@@ -98,7 +92,7 @@ def merge(target: str, dry_run: bool) -> bool:
         p.unlink()
     (VAULT / "claims").mkdir(exist_ok=True)
     (VAULT / "sources" / "videos").mkdir(parents=True, exist_ok=True)
-    (VAULT / "sources" / "videos" / f"{src}.md").write_text(cl.video_note(vid, title, channel, published), encoding="utf-8")
+    (VAULT / "sources" / "videos" / f"{src}.md").write_text(cl.video_note(vid, title, channel, published, spans), encoding="utf-8")
     for cid, text in notes.items():
         (VAULT / "claims" / f"{cid}.md").write_text(text, encoding="utf-8")
     (pb.BATCHES / f"{vid}.new-questions.json").write_text(json.dumps(got.new_questions, indent=1))

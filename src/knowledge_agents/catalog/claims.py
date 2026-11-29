@@ -26,7 +26,7 @@ from typing import Any
 import yaml
 
 from knowledge_agents.catalog.derive import STANCES
-from knowledge_agents.catalog.rank import UNATTRIBUTED
+from knowledge_agents.catalog.speakers import speaker_for
 
 MAX_STATEMENT_WORDS = 40
 MAX_COPIED_WORDS = 9  # a run of 10+ words taken from the passage is a quote, not a paraphrase
@@ -111,9 +111,10 @@ def video_id_note(vid: str) -> str:
 
 
 def claim_notes(vid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
-                today: date) -> dict[str, str]:
+                today: date, video_spans: list[dict[str, Any]] | None = None) -> dict[str, str]:
     """Claim id -> note text. Ids are the video note id and a number in time order, so a rerun
-    on the same answers writes the same files."""
+    on the same answers writes the same files. Each claim's speaker is worked out from the
+    video's speaker spans (unattributed when there are none)."""
     passages = {p["n"]: p for p in batch["passages"]}
     src = video_id_note(vid)
     notes = {}
@@ -123,7 +124,7 @@ def claim_notes(vid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
             "id": cid,
             "statement": c["statement"].strip(),
             "source": src,
-            "speaker": UNATTRIBUTED,
+            "speaker": speaker_for(c["start_seconds"], c["end_seconds"], video_spans or []),
             "answers": [{"question": a["question"], "stance": a["stance"]} for a in c["answers"]],
             **({"same_as": c["same_as"]} if c.get("same_as") else {"new": True}),
             "start_seconds": c["start_seconds"],
@@ -138,10 +139,14 @@ def claim_notes(vid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
     return notes
 
 
-def video_note(vid: str, title: str, channel: str, published: date) -> str:
+def video_note(vid: str, title: str, channel: str, published: date,
+               video_spans: list[dict[str, Any]] | None = None) -> str:
     meta = {"id": video_id_note(vid), "title": title, "channel": channel,
             "url": f"https://www.youtube.com/watch?v={vid}", "published": published.isoformat(),
             "visibility": "public"}
+    if video_spans:
+        meta["speakers"] = sorted({s["speaker"] for s in video_spans})
+        meta["speaker_spans"] = video_spans
     return _note(meta, f"# {title}\n\n{channel}, {published.isoformat()}.\n")
 
 

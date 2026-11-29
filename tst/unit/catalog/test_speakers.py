@@ -1,0 +1,121 @@
+"""Tests for checking named speakers and working out claim speakers from spans (made-up data)."""
+
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from knowledge_agents.catalog import generate
+from knowledge_agents.catalog.check import check_vault
+from knowledge_agents.catalog.claims import claim_notes, video_note
+from knowledge_agents.catalog.rank import UNATTRIBUTED
+from knowledge_agents.catalog.speakers import check, speaker_for, speaker_id, speaker_note, spans
+from knowledge_agents.catalog.vault import load_vault
+
+pytestmark = pytest.mark.unit
+
+TURNS = [
+    {"n": 1, "start_seconds": 0.0, "end_seconds": 10.0, "text": "welcome we have ada from example labs"},
+    {"n": 2, "start_seconds": 10.0, "end_seconds": 50.0, "text": "thanks so the cost keeps falling"},
+    {"n": 3, "start_seconds": 50.0, "end_seconds": 52.0, "text": "right"},
+    {"n": 4, "start_seconds": 52.0, "end_seconds": 90.0, "text": "and our customers use more of it"},
+]
+BATCH = {"video": "AAAAAAAAAAA", "turns": TURNS,
+         "details": {"title": "A made-up talk", "channel": "Example Channel",
+                     "description": "Ada Lovelace-Smith, strategist at Example Labs, explains costs.",
+                     "chapters": [{"title": "Opening"}]},
+         "known_speakers": [{"id": "sp-bo-example", "name": "Bo Example"}]}
+
+
+def test_speaker_id_comes_from_the_name():
+    assert speaker_id("Ada Lovelace-Smith") == "sp-ada-lovelace-smith"
+    assert speaker_id("Zoë  Ng") == "sp-zoe-ng"
+
+
+def test_a_name_spelled_in_the_details_is_kept_and_its_turns_join_up():
+    got = check(BATCH, {"speakers": [{"key": "A", "name": "Ada Lovelace-Smith", "role": "strategist"}],
+                        "turns": [{"n": 2, "speaker": "A"}, {"n": 4, "speaker": "A"}]})
+    assert got.refused == []
+    assert got.speakers == {"sp-ada-lovelace-smith": {"name": "Ada Lovelace-Smith", "role": "strategist", "new": True}}
+    # turn 3 is unlabelled, so it ends the first span
+    assert got.spans == [{"start_seconds": 10, "end_seconds": 50, "speaker": "sp-ada-lovelace-smith"},
+                         {"start_seconds": 52, "end_seconds": 90, "speaker": "sp-ada-lovelace-smith"}]
+
+
+@pytest.mark.parametrize("speaker,why", [
+    ({"key": "A", "name": "Ada Lovelase"}, "not spelled"),  # a caption-style mishearing
+    ({"key": "A", "name": "Lovelace-Smith Ada"}, "not spelled"),
+    ({"key": "A", "name": "Ada Lovelace-Smith", "same_as": "sp-nobody"}, "known speakers"),
+    ({"key": "", "name": "Ada Lovelace-Smith"}, "key and a name"),
+])
+def test_unanchored_speakers_are_refused_and_their_turns_stay_unattributed(speaker, why):
+    got = check(BATCH, {"speakers": [speaker], "turns": [{"n": 2, "speaker": "A"}]})
+    assert why in got.refused[0] and got.spans == []
+    assert any("not a kept speaker" in r for r in got.refused)
+
+
+def test_same_as_reuses_the_known_id_and_name():
+    batch = {**BATCH, "details": {**BATCH["details"], "description": "With Bo Example."}}
+    got = check(batch, {"speakers": [{"key": "B", "name": "bo example", "same_as": "sp-bo-example"}],
+                        "turns": [{"n": 2, "speaker": "B"}]})
+    assert got.speakers["sp-bo-example"] == {"name": "Bo Example", "role": "", "new": False}
+
+
+def test_a_turn_not_in_the_batch_is_refused():
+    got = check(BATCH, {"speakers": [{"key": "A", "name": "Ada Lovelace-Smith"}], "turns": [{"n": 9, "speaker": "A"}]})
+    assert "not in the batch" in got.refused[0]
+
+
+def test_spans_only_join_neighbouring_turns():
+    assert spans(TURNS, {1: "sp-a", 2: "sp-a", 4: "sp-b"}) == [
+        {"start_seconds": 0, "end_seconds": 50, "speaker": "sp-a"},
+        {"start_seconds": 52, "end_seconds": 90, "speaker": "sp-b"}]
+
+
+@pytest.mark.parametrize("start,end,who", [
+    (12, 48, "sp-a"),          # wholly inside
+    (0, 20, UNATTRIBUTED),     # half before any span, half in one
+    (40, 60, "sp-a"),          # 18 of 20 s across two spans by the same speaker
+    (10, 90, "sp-a"),          # 78 of 80 s in sp-a's spans
+    (20, 20, "sp-a"),          # a single moment
+    (0, 9, UNATTRIBUTED),      # no span at all
+])
+def test_a_claim_gets_the_speaker_holding_most_of_its_time(start, end, who):
+    video_spans = [{"start_seconds": 10, "end_seconds": 50, "speaker": "sp-a"},
+                   {"start_seconds": 52, "end_seconds": 90, "speaker": "sp-a"}]
+    assert speaker_for(start, end, video_spans) == who
+
+
+def test_named_claims_and_speakers_pass_the_vault_check(tmp_path: Path):
+    vid = "AAAAAAAAAAA"
+    batch = {"video": vid, "passages": [{"n": 1, "start_seconds": 0, "end_seconds": 90, "text": "made up"}]}
+    claim = {"passage": 1, "statement": "Costs keep falling.", "start_seconds": 12, "end_seconds": 40,
+             "answers": [{"question": "q-cost", "stance": "agrees"}]}
+    video_spans = [{"start_seconds": 10, "end_seconds": 50, "speaker": "sp-ada-lovelace-smith"}]
+    files = {
+        "themes/t-cost.md": "---\nid: t-cost\ntitle: Cost\nvisibility: public\n---\n",
+        "questions/q-cost.md": ("---\nid: q-cost\nquestion: Is intelligence getting cheaper?\ntheme: t-cost\n"
+                                "status: open\nstate: proposed\nweight: 0\nvisibility: public\ndepends_on: []\n---\n"),
+        f"sources/videos/v-{vid}.md": video_note(vid, "A made-up talk", "Example Channel", date(2026, 10, 1), video_spans),
+        "speakers/sp-ada-lovelace-smith.md": speaker_note("sp-ada-lovelace-smith", "Ada Lovelace-Smith", "strategist"),
+    }
+    for cid, text in claim_notes(vid, batch, [claim], date(2026, 11, 29), video_spans).items():
+        files[f"claims/{cid}.md"] = text
+    for rel, text in files.items():
+        (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / rel).write_text(text, encoding="utf-8")
+    generate.write(load_vault(tmp_path))
+    vault = load_vault(tmp_path)
+    assert check_vault(vault).problems == []
+    assert vault.notes[f"v-{vid}-01"].meta["speaker"] == "sp-ada-lovelace-smith"
+    assert vault.notes[f"v-{vid}"].meta["speakers"] == ["sp-ada-lovelace-smith"]
+
+
+def test_a_span_naming_a_missing_speaker_fails_the_vault_check(tmp_path: Path):
+    vid = "AAAAAAAAAAA"
+    note = video_note(vid, "A made-up talk", "Example Channel", date(2026, 10, 1),
+                      [{"start_seconds": 0, "end_seconds": 5, "speaker": "sp-nobody"}])
+    (tmp_path / "sources/videos").mkdir(parents=True)
+    (tmp_path / f"sources/videos/v-{vid}.md").write_text(note, encoding="utf-8")
+    problems = check_vault(load_vault(tmp_path)).problems
+    assert any("sp-nobody" in str(p) for p in problems)

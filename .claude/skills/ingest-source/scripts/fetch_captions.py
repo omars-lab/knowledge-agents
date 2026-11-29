@@ -93,7 +93,38 @@ def fetch(vid: str, refresh: bool) -> tuple[Path, int | None]:
     return out, int(float(duration) * 1000) if duration else None
 
 
-def report(target: str, refresh: bool, show_turns: bool) -> bool:
+INFO_FIELDS = ("title", "channel", "upload_date", "description", "chapters")
+
+
+def info(vid: str) -> dict:
+    """Title, channel, upload date (YYYYMMDD), description and chapters, cached next to the captions."""
+    cache = CACHE / f"{vid}.info.json"
+    if cache.exists():
+        return json.loads(cache.read_text(encoding="utf-8"))
+    if not Path(YT_DLP).exists():
+        raise FetchError(f"yt-dlp not found at {YT_DLP}; set YT_DLP")
+    cmd = [YT_DLP, *YT_FLAGS, "--skip-download", "--print", "%(.{" + ",".join(INFO_FIELDS) + "})j",
+           f"https://www.youtube.com/watch?v={vid}"]
+    log("info_start", video=vid)
+    try:
+        done = subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT)
+    except subprocess.TimeoutExpired:
+        log("info_timeout", video=vid, seconds=TIMEOUT)
+        raise FetchError(f"yt-dlp took over {TIMEOUT}s reading the video's details; try again")
+    log("info_end", video=vid, code=done.returncode)
+    try:
+        got = json.loads(done.stdout.strip().splitlines()[-1])
+    except (IndexError, json.JSONDecodeError):
+        got = {}
+    if done.returncode != 0 or not got.get("title") or not got.get("upload_date"):
+        raise FetchError(f"yt-dlp did not give the video's details: {done.stderr.strip()[-200:] or 'no message'}")
+    got = {k: got.get(k) for k in INFO_FIELDS}
+    CACHE.mkdir(parents=True, exist_ok=True)
+    cache.write_text(json.dumps(got), encoding="utf-8")
+    return got
+
+
+def report(target: str, refresh: bool, show_turns: bool, show_info: bool = False) -> bool:
     try:
         vid = video_id(target)
         path, end_ms = fetch(vid, refresh)
@@ -110,6 +141,15 @@ def report(target: str, refresh: bool, show_turns: bool) -> bool:
             longest_seconds=round(lengths[-1], 1))
     else:
         log("passages", video=vid, passages=0)
+    if show_info:
+        try:
+            got = info(vid)
+        except FetchError as exc:
+            log("error", target=target, msg=str(exc))
+            return False
+        log("info", video=vid, channel=got["channel"], chapters=len(got.get("chapters") or []),
+            description_lines=len((got.get("description") or "").splitlines()))
+        print(json.dumps(got, indent=1))
     if show_turns:
         for t in track_turns:
             first = " ".join(t.text.split()[:8])
@@ -122,6 +162,7 @@ def parse(argv: list[str]) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("targets", nargs="+", help="YouTube watch URLs or 11-character ids")
     ap.add_argument("--turns", action="store_true", help="print each turn's start and first words")
+    ap.add_argument("--info", action="store_true", help="print the title, channel, date, description and chapters (cached)")
     ap.add_argument("--refresh", action="store_true", help="fetch again even when cached")
     # A video id can start with "-" (-pqzyvRp3Tc), which argparse would read as an option, so
     # bare ids go after "--". No option of this script is 11 characters long.
@@ -131,7 +172,7 @@ def parse(argv: list[str]) -> argparse.Namespace:
 
 def main() -> int:
     args = parse(sys.argv[1:])
-    ok = [report(t, args.refresh, args.turns) for t in args.targets]
+    ok = [report(t, args.refresh, args.turns, args.info) for t in args.targets]
     log("done", videos=len(ok), failed=ok.count(False))
     return 0 if all(ok) else 1
 

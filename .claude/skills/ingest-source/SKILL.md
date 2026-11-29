@@ -1,6 +1,6 @@
 ---
 name: ingest-source
-description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions, has a model write paraphrased claims from it, and merges the checked claims into vault/claims as unattributed; naming speakers comes next.
+description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions, has a model write paraphrased claims from it, merges the checked claims into vault/claims, and names who speaks from the video's own details and the cues in its words.
 user_invocable: true
 ---
 
@@ -8,8 +8,8 @@ user_invocable: true
 
 Phase 2 of `docs/plans/question-catalog.md`. This skill will take a YouTube link (and later an
 allow-listed NotePlan note), cut it into passages, and write claims against the catalog's
-questions. **Built so far: captions, passages, the batch, the model's read and the merge into
-`vault/claims`. Naming speakers is still to come, so every claim is unattributed.**
+questions. **Built so far: captions, passages, the batch, the model's read, the merge into
+`vault/claims`, and naming speakers.** NotePlan notes as a source are still to come.
 
 ## Why the raw caption track
 
@@ -51,11 +51,21 @@ Anything still unclear is "unattributed".
 | `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
 | `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text, its 3 closest questions, and its 3 closest claims already in the vault from other sources (`similar_claims`, so the reader can mark a repeat). No video title goes in, so a passage attaches by what is said. Question and claim vectors are cached by model and text | Before the model reads a video | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
 | `scripts/merge_claims.py` | Checks the claims the model wrote (`batches/<id>.answers.json`) against the batch: a real passage, a time inside it, an offered public question and stance, under 40 words, no run of 10+ words copied from the captions, and a `same_as` only to a claim the batch listed as similar. A repeat is written with `same_as` instead of `new: true` and logged as `ev=repeat`. Refused claims are logged with the reason. Writes `vault/sources/videos/v-<id>.md` (title, channel, date from yt-dlp) and `vault/claims/v-<id>-NN.md` as unattributed, replacing that video's earlier claims, then rebuilds and checks the vault. Proposed new questions go to `batches/<id>.new-questions.json`, not the vault | After the claim reader has written the answers file | `make claims-merge URL=<id> [DRY=1]` |
+| `scripts/name_speakers.py` | `--prepare` writes `batches/<id>.speakers.json`: the video's title, channel, description and chapters (`fetch_captions.info`, cached as `<id>.info.json`), its turns split at the speaker-change marks, and the speakers already in the vault. A separate batch, so the claim reader stays title-blind. `--merge` checks the speaker-namer's answers: a name must be spelled in the written details (captions mishear names), a `same_as` must be a listed speaker, and the id is made from the name by the script. It writes new `vault/speakers/sp-<name>.md`, saves `speaker_spans` on the video note, and re-runs the claim merge so each claim gets the speaker holding 75% of its time, else unattributed. The description never enters the vault | After the claims merge, once per video | `python .claude/skills/ingest-source/scripts/name_speakers.py --prepare <id>`, run the agent, then `--merge <id> [--dry-run]` |
 
 **The read step, between the two scripts.** Start one agent per batch that follows
 `.claude/agents/claim-reader.md` (in a session that wrote that file, a `general-purpose` agent told
 to read and follow it). It reads the batch and writes the answers file named in its
 `answers_file`. It never sees the title, the web or the vault.
+
+**Naming speakers.** After `name_speakers.py --prepare`, start one agent per video that follows
+`.claude/agents/speaker-namer.md` (same new-session note as above). It names only people the
+written details spell, and leaves out turns it can't place. `merge_claims.py` keeps the saved spans
+when it rewrites a video, so a re-merge never wipes the speakers. First run, 2026-11-29:
+`glttBBNorlQ`, an interview, named the guest on 21 of 51 turns (the host is never named) and on 8
+of its 12 claims. `0Iqqy3nCp54`, a satire channel, named the creator's own commentary on 12 of 57
+turns and left the acted characters out; all 6 claims fell inside those turns (at least 34 of 35 s
+each). No name was refused.
 
 `prepare_batch.py` needs the embedding model loaded on the Mac Studio (`make lm-studio-status`;
 `make lm-studio-load-embeddings` if it is missing). If LM Studio does not answer it stops with

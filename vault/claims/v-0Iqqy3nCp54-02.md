@@ -2,7 +2,7 @@
 id: v-0Iqqy3nCp54-02
 statement: Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised.
 source: v-0Iqqy3nCp54
-speaker: unattributed
+speaker: sp-businesscringe
 answers:
 - question: q-agent-reliability
   stance: disagrees

@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-12
 statement: Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-agent-reliability
   stance: nuance

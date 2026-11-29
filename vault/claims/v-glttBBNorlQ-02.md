@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-02
 statement: 'What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale.'
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance

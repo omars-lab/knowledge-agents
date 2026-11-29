@@ -2,7 +2,7 @@
 id: v-glttBBNorlQ-04
 statement: Demand for tokens from heavy coding-agent users outstrips supply, with developers willing to pay far more for unlimited usage than is currently offered.
 source: v-glttBBNorlQ
-speaker: unattributed
+speaker: sp-val-bercovici
 answers:
 - question: q-cost-of-intelligence
   stance: nuance
