@@ -89,7 +89,18 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Runner: `evals/model_config/runner.py` (config sweep, calls summarizer directly)
 - Scorer: `evals/model_config/scorer.py` (conciseness, non-empty, ROUGE-L, LLM grading)
 - Configs: `evals/model_config/configs.py` (5 configs: temperature sweep + thinking + model comparison)
-- Dataset: `evals/model_config/datasets/summarization.json` (10 real note sections from Neo4j)
+- Dataset: `evals/model_config/datasets/summarization.json` (made-up note sections; the real ones were removed because this repo is public)
 **Results**: Scores in Langfuse (180+ scores), JSON in `evals/model_config/results/`, markdown report
 **Outcome**: Qwen3.5-9B selected over 35B-A3B (0.71 vs 0.64 overall, 100% vs 90% non-empty)
 **Docs**: `docs/MODEL_DECISIONS.md`
+
+## UC-9: Question Catalog Vault (NEW)
+
+**What**: An Obsidian vault of the key questions in AI, each with the claims that answer it (who said it, agree / disagree / nuance, a link to the moment in the video), ranked and linked by "answer this one first" dependencies
+**Commands**: `make vault-check`, `make vault-build`
+**Code**:
+- Package: `src/knowledge_agents/catalog/` (vault reader, dependency graph, rank, generated sections, checker)
+- Vault: `vault/` (seed questions and themes, all `state: proposed`)
+- Commit hook: `scripts/hooks/pre-commit-public-check.sh`; CI: `.github/workflows/public-check.yml`
+**Tests**: `tst/unit/catalog/test_catalog.py` (made-up vault)
+**Docs**: `docs/CATALOG.md`, `docs/plans/question-catalog.md`

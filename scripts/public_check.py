@@ -16,29 +16,19 @@ Usage:
 from __future__ import annotations
 
 import json
-import re
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "src"))
 
-# A real user name: not "Shared", and not a "..." placeholder.
-HOME_RE = re.compile(r"/Users/(?!Shared\b)[A-Za-z0-9_-][A-Za-z0-9._-]*/")
-EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b")
-
-# Addresses that are safe to publish: placeholders and no-reply addresses.
-EMAIL_OK = re.compile(
-    r"@(example\.(com|org|net)|localhost(\.dev)?|local|[A-Za-z0-9.-]+\.test|company\.com|email\.com"
-    r"|users\.noreply\.github\.com)$"
-    r"|^noreply@anthropic\.com$"
-    r"|^git@github\.com$",
-    re.IGNORECASE,
-)
+# The patterns live in one place, shared with the catalog checker (`make vault-check`).
+from knowledge_agents.catalog.patterns import EMAIL_OK, EMAIL_RE, HOME_RE  # noqa: E402
 
 # Files whose job is to hold the patterns this check looks for.
-SKIP = {"scripts/public_check.py"}
+SKIP = {"scripts/public_check.py", "src/knowledge_agents/catalog/patterns.py"}
 
 
 def log(ev: str, **kv: str) -> None:

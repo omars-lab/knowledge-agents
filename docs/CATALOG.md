@@ -1,0 +1,158 @@
+# The question catalog
+
+The catalog is a set of markdown notes in `vault/`, indexed by the **key questions** the AI
+field is asking. A source (a YouTube video, or a NotePlan note cleared for sharing) is broken
+into **claims**. Each claim is attached to the questions it answers because of what is said, not
+because of the source's title. Questions are grouped into **themes**, ranked, and linked by
+"answer this one first" dependencies.
+
+The vault opens in Obsidian. The frontmatter of each note is the data; the body is for a reader.
+The plan behind it is [`plans/question-catalog.md`](plans/question-catalog.md).
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `make vault-check` | Checks every rule below. Exit 0 = clean, 1 = problems (each with the file and the fix), 2 = no vault folder. |
+| `make vault-build` | Rewrites the generated sections (answers, rank, reading order, index). Refuses while questions depend on each other in a loop. |
+| `make public-check` | The whole-repo check for home paths, personal emails and notebook outputs. Runs before `vault-check` in the commit hook and CI. |
+
+Both vault commands are `python -m knowledge_agents.catalog check|build --vault vault` and need
+only Python 3.11 and `pyyaml`. They log one line each to stderr, for example
+`ev=vault_check notes=16 problems=0 skipped=0`.
+
+The commit hook (`make install-hooks`) runs `vault-check` when a commit touches `vault/` or
+`src/knowledge_agents/catalog/`. It reads the vault as it is on disk. CI runs it on every PR.
+
+## Folders
+
+| Folder | Kind | One note per |
+|---|---|---|
+| `vault/questions/` | question | key question |
+| `vault/themes/` | theme | group of questions |
+| `vault/claims/` | claim | piece of knowledge from one source |
+| `vault/sources/videos/` | video | YouTube video |
+| `vault/sources/notes/` | note | NotePlan note cleared for sharing |
+| `vault/speakers/` | speaker | person speaking in a source |
+| `vault/private/` | any | not yet cleared; same layout; git-ignored and never published |
+
+`index.md`, `README.md` and `review.md` at the vault root are pages, not notes. A note's id is
+its file name without `.md`, and the `id` field must match it.
+
+## Note formats
+
+Every note has `visibility: public` or `visibility: private`, and it must match the folder:
+private notes live under `private/`, public ones outside it.
+
+### Question
+
+```yaml
+id: q-benchmarks-trusted
+question: Can public benchmark scores be trusted?   # a sentence ending in "?"
+theme: t-evals                                      # a theme id
+status: open          # open | partly-answered | contested | settled
+state: proposed       # proposed (a draft) | accepted (Omar has OK'd it)
+weight: 0             # Omar's own 0-3; adds 2 points per step to the rank
+depends_on:           # questions to answer first, each with a one-line reason
+  - {id: q-what-counts-as-eval, reason: you judge a benchmark against what a good eval is}
+asked_by: []          # where it was raised: - {source: <video or note id>, at: <seconds>}
+visibility: public
+```
+
+### Claim
+
+```yaml
+id: v-panel-01
+statement: Benchmarks stop telling models apart once most score above 90%.  # a paraphrase
+source: v-panel                 # a video or note id
+speaker: sp-ada                 # a speaker id, or "unattributed" when the transcript is not clear
+answers:
+  - {question: q-benchmarks-trusted, stance: disagrees}   # agrees | disagrees | nuance
+new: true                       # or same_as: <claim id> when it repeats one already there
+# from a video:
+start_seconds: 754
+end_seconds: 812
+link: https://www.youtube.com/watch?v=<id>&t=754s   # must match the video url and start
+verified_at: 2026-11-28         # written by the ingest merge step after checking the transcript
+passage_hash: <hash>            # same
+# from a note, instead of the four above:
+heading_path: [Evals, Benchmarks]
+quote: optional, one only, at most 14 words
+visibility: public
+```
+
+### Video, note, speaker, theme
+
+| Kind | Required fields |
+|---|---|
+| video | `title`, `channel`, `url` (`https://www.youtube.com/watch?v=<11 characters>`), `published` (YYYY-MM-DD); optional `speakers: [ids]` |
+| note | `title` |
+| speaker | `name` |
+| theme | `title` |
+
+## Generated sections
+
+Text between these two markers is written by `make vault-build` and overwritten each time:
+
+```
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+<!-- catalog:generated:end -->
+```
+
+- **Question:** its answers grouped as agrees / disagrees / adds nuance, the questions that
+  depend on it, and its rank with the reasons.
+- **Theme:** its questions in reading order (dependencies first, then by rank) and a mermaid
+  diagram of how they depend on each other.
+- **`index.md`:** the top 25 questions by rank.
+
+Everything generated is built from **public notes only**, so a private note never shows up in
+a public page.
+
+## Rank
+
+Computed in `catalog/rank.py`, never hand-edited, and always shown with its reasons:
+
+| Part | Points |
+|---|---|
+| each separate named speaker who answers it (not "unattributed") | 2 |
+| each question that depends on it | 1.5 |
+| how contested: the smaller of (agreeing answers, disagreeing answers) | 2 each |
+| at least one answer from a source published within 90 days of the newest source in the vault | 1 (once) |
+| Omar's `weight` | 2 per step |
+
+Ties break by id, so the order is stable.
+
+## Rules `vault-check` enforces
+
+| Rule | Fails when |
+|---|---|
+| `unreadable` | a file has no readable YAML frontmatter |
+| `duplicate-id` | two files share a name |
+| `id` | the `id` field differs from the file name |
+| `visibility` | visibility is missing or does not match the folder |
+| `field` | a required field is missing or has a value outside its list |
+| `unknown-id` / `wrong-kind` | a frontmatter id or `[[link]]` points at no note, or at the wrong kind |
+| `public-to-private` | a public note points at a private one |
+| `cycle` | questions depend on each other in a loop |
+| `orphan-claim` | a claim answers no question |
+| `position` | a video claim has no `start_seconds`/`end_seconds`, or a note claim has no `heading_path` |
+| `link` | a video claim's link is not the video url at its start second |
+| `unverified` | a video claim has no `verified_at` and `passage_hash` |
+| `quote` | more than one quote, or a quote over 14 words |
+| `private-text` | a public note holds a home folder path, an email address or a NotePlan file path |
+| `raw-transcript` | more than 4 lines look like pasted transcript (timestamps, caption timings, `>>` speaker marks), outside code blocks |
+| `generated-stale` | a generated section is not what `make vault-build` would write |
+
+**Rules it cannot run, it says so.** Whether a claim's timestamp really matches the transcript
+needs the cached transcript, which is outside git. The ingest merge step checks that on the Mac
+and writes `verified_at` and `passage_hash`; `vault-check` only checks they are present, and
+lists `transcript-timestamps` as skipped whenever a video claim exists. While there is a
+dependency loop it also skips `generated-current`, because the reading order cannot be built.
+
+## Code
+
+`src/knowledge_agents/catalog/`: `vault.py` (reads notes), `graph.py` (dependencies, loops,
+reading order), `rank.py`, `derive.py` (answers and edges from public notes), `generate.py`
+(generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
+`scripts/public_check.py`), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
+data only.

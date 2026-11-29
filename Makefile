@@ -808,6 +808,12 @@ check-ootb-secrets: ## Check that no OOTB/default credentials are in use
 public-check: ## Fail if a tracked file holds a home path, a personal email or notebook outputs (repo is public)
 	@python3 scripts/public_check.py
 
+vault-check: ## Check every catalog rule in vault/ (ids resolve, no loops, nothing private, sections current)
+	@PYTHONPATH=src python3 -m knowledge_agents.catalog check --vault vault
+
+vault-build: ## Rewrite the generated sections in vault/ (answers, rank, reading order, index)
+	@PYTHONPATH=src python3 -m knowledge_agents.catalog build --vault vault
+
 clean-notebooks: ## Clear saved outputs and home paths from every notebook
 	@python3 scripts/clean_notebooks.py notebooks/*.ipynb
 

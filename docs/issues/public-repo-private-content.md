@@ -48,8 +48,10 @@ or no-reply address, or a notebook with saved outputs, in any tracked file. It r
   hook already calls), on the staged files;
 - in CI (`.github/workflows/public-check.yml`), via `make public-check`, on every tracked file.
 
-Phase 1's `make vault-check` adds the catalog's own rules (no raw transcripts, quote length,
-nothing from `vault/private/`) on top.
+`make vault-check` (Phase 1) adds the catalog's own rules on top: no raw transcripts, one short
+quote at most, no public note pointing at `vault/private/`, generated sections current. It runs in
+the same hook when a commit touches `vault/` or the catalog code, and in the same CI job. The
+rules are listed in [`docs/CATALOG.md`](../CATALOG.md).
 
 ## Found on the way
 

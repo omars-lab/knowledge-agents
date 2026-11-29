@@ -66,6 +66,10 @@ make format                 # black + isort
 make lint                   # flake8
 make type-check             # mypy
 
+# Question catalog (vault/, see docs/CATALOG.md)
+make vault-check            # Check every catalog rule (ids, loops, private text, generated sections)
+make vault-build            # Rewrite the generated sections: answers, rank, reading order, index
+
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
 

@@ -12,6 +12,21 @@ An AI-powered personal knowledge management system that helps you query and unde
 - **Want to add a new model?** → See [Model Onboarding Guide](docs/MODEL_ONBOARDING.md)
 - **Want to verify Responses API usage?** → See [Verifying Responses API](docs/VERIFYING_RESPONSES_API.md)
 
+## Where this repo is heading
+
+The repo is becoming a **question-first catalog of AI knowledge**: the key questions the field is
+asking, each with who answers it and how, linked to the moment in the video where it is said. The
+catalog is an Obsidian vault in [`vault/`](vault/); open that folder in Obsidian. Formats and rules
+are in [docs/CATALOG.md](docs/CATALOG.md), the plan in
+[docs/plans/question-catalog.md](docs/plans/question-catalog.md).
+
+```bash
+make vault-check   # check every catalog rule
+make vault-build   # rewrite the generated sections (answers, rank, reading order, index)
+```
+
+The sections below describe the existing note-query stack, which the plan slims down later.
+
 ## Overview
 
 Knowledge-agents is a production-ready system for querying and managing personal notes using semantic search and OpenAI agents. Ask natural language questions about your notes, and the system intelligently finds relevant information and synthesizes comprehensive answers. Built with modern Python frameworks, Docker, and best practices for maintainability and scalability.

@@ -13,3 +13,13 @@ python3 "$repo/scripts/public_check.py" $files || {
   echo "pre-commit: public-check failed. Fix the lines above (this repo is public)." >&2
   exit 1
 }
+# The catalog's own rules, when the commit touches the vault or the code that checks it.
+# It reads the vault as it is on disk, not only what is staged.
+case "$files" in
+  *vault/*|*src/knowledge_agents/catalog/*)
+    PYTHONPATH="$repo/src" python3 -m knowledge_agents.catalog check --vault "$repo/vault" || {
+      echo "pre-commit: vault-check failed. Fix the notes above, or run 'make vault-build' if a generated section is stale." >&2
+      exit 1
+    }
+    ;;
+esac

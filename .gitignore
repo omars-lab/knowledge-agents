@@ -221,3 +221,8 @@ evals/model_config/results/*
 
 # Catalog notes that are not cleared for publishing (NotePlan claims start here)
 vault/private/
+# Obsidian's per-machine state (open tabs, caches, installed plugins); the shared settings stay tracked
+vault/.obsidian/workspace*.json
+vault/.obsidian/cache
+vault/.obsidian/plugins/
+vault/.trash/

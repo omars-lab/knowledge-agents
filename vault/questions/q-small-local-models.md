@@ -1,0 +1,30 @@
+---
+id: q-small-local-models
+question: When is a small model run on your own machine good enough?
+theme: t-capabilities
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}
+asked_by: []
+visibility: public
+---
+
+# When is a small model run on your own machine good enough?
+
+Local models are private and cheap to run, but smaller. For which jobs is that trade worth it?
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## Answers
+
+_No claims answer this yet._
+
+## Depended on by
+
+_Nothing depends on this yet._
+
+## Rank
+
+Score **0**: no answers, dependents or weight yet.
+<!-- catalog:generated:end -->
