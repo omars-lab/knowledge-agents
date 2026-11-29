@@ -25,6 +25,12 @@ runners:
     stop: make stop
     logs: { command: docker compose logs --no-color --tail 200 chat claude-agent agentic-api }   # the chat page and the two APIs it calls
 
+  - id: knowledge-agents-vault
+    port: 7140                    # the question catalog site, served by the page-comments server
+    health: port
+    start: make site-serve        # builds vault/ into build/site/public (public notes only), then serves it
+    comments: true                # the comment server is the page server (--root), see .page-comments/config.json
+
 hubs:
   - id: knowledge-agents-chat
     name: Knowledge-agents chat
@@ -37,3 +43,10 @@ hubs:
     # The Mac Studio runs this stack too (`make deploy`, hosts.yml); add a lan: copy once its address is checked.
     # On this Mac every port is published on 127.0.0.1 only; the Studio publishes on all addresses
     # (BIND_ADDRESS in the Makefile).
+
+  - id: knowledge-agents-vault
+    name: AI questions catalog
+    description: The draft key questions in AI, by theme, with rank and "answer this first" links. Press C on a page to comment.
+    visibility: private           # local only until Omar OKs the first publish
+    use: local
+    local: { runner: knowledge-agents-vault }

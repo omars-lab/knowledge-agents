@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from knowledge_agents.catalog import generate, graph
+from knowledge_agents.catalog import flow, generate, graph
 from knowledge_agents.catalog.__main__ import main
 from knowledge_agents.catalog.check import check_vault
 from knowledge_agents.catalog.rank import Answer, rank_question
@@ -242,3 +242,21 @@ def test_find_cycle_and_reading_order():
     assert graph.find_cycle({"a": ["b"], "b": [], "c": ["x"]}) is None
     order = graph.reading_order(["a", "b", "c"], {"a": ["b"], "b": [], "c": []}, {"c": 5, "b": 1, "a": 9})
     assert order == ["c", "b", "a"]
+
+
+def test_flow_rows_sort_by_dependents_and_drop_unknown_targets():
+    # base <- mid <- top, and base <- side; "hidden" is not in the set (e.g. private), so it is dropped
+    edges = {"q-base": [], "q-mid": ["q-base"], "q-top": ["q-mid", "q-hidden"], "q-side": ["q-base"]}
+    rows = flow.flow_rows(edges)
+    assert [r.id for r in rows] == ["q-base", "q-mid", "q-side", "q-top"]
+    base = rows[0]
+    assert base.helps == ["q-mid", "q-side"] and base.needs == [] and base.downstream == 3
+    top = next(r for r in rows if r.id == "q-top")
+    assert top.needs == ["q-mid"] and top.helps == []
+
+
+def test_flow_page_links_each_question_and_escapes_text():
+    page = flow.flow_page({"q-a": [], "q-b": ["q-a"]}, {"q-a": "Is <a> safe?", "q-b": "What next?"})
+    assert 'href="questions/q-a"' in page and 'href="questions/q-b"' in page
+    assert "Is &lt;a&gt; safe?" in page and "<a> safe" not in page
+    assert page.index('id="q-a"') < page.index('id="q-b"')  # q-a helps answer one, so it comes first

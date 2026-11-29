@@ -814,6 +814,12 @@ vault-check: ## Check every catalog rule in vault/ (ids resolve, no loops, nothi
 vault-build: ## Rewrite the generated sections in vault/ (answers, rank, reading order, index)
 	@PYTHONPATH=src python3 -m knowledge_agents.catalog build --vault vault
 
+site-build: ## Build the vault into a static site (public notes only) at build/site/public
+	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
+
+site-serve: site-build ## Build the site, then serve it with page comments on http://127.0.0.1:7140
+	@$(MAKE) comments
+
 clean-notebooks: ## Clear saved outputs and home paths from every notebook
 	@python3 scripts/clean_notebooks.py notebooks/*.ipynb
 
@@ -867,3 +873,9 @@ cross-network-check: ## Verify all services reachable from private-site network
 	@$(MAKE) langfuse-check
 	@$(MAKE) chat-check
 	@$(MAKE) claude-agent-check
+
+# page-comments:begin
+.PHONY: comments
+comments:  ## Serve the pages with the comment button (development-manager)
+	@.page-comments/run serve --root build/site/public --port 7140
+# page-comments:end
