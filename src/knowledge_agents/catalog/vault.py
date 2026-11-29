@@ -16,6 +16,7 @@ KIND_DIRS = {
     "sources/notes": "note",
     "speakers": "speaker",
     "themes": "theme",
+    "concepts": "concept",
 }
 PRIVATE_DIR = "private"
 # Written by the research-questions skill, one file per public question: <question id>.yaml.

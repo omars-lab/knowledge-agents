@@ -36,6 +36,7 @@ The commit hook (`make install-hooks`) runs `vault-check` when a commit touches 
 | `vault/sources/videos/` | video | YouTube video |
 | `vault/sources/notes/` | note | NotePlan note cleared for sharing |
 | `vault/speakers/` | speaker | person speaking in a source |
+| `vault/concepts/` | concept | key name or idea (a model, a method, a benchmark...) for the glossary |
 | `vault/research/` | research file (`<question id>.yaml`) | public question searched on the web |
 | `vault/private/` | any | not yet cleared; same layout; git-ignored and never published |
 
@@ -101,6 +102,28 @@ quote: optional, one only, at most 14 words
 visibility: public
 ```
 
+### Concept (`vault/concepts/c-<slug>.md`)
+
+A glossary entry, shaped after SKOS (the W3C standard for glossaries and vocabularies). The design
+and the reasons behind it are in `docs/research/concepts-design.md`.
+
+```yaml
+id: c-swe-bench
+name: SWE-bench                # the name shown; one per concept
+type: benchmark                # model | org | product | method | task | benchmark | metric | hardware | policy | term
+aliases: [SWE bench]           # other names, shown on its page and matched in text
+hidden_aliases: [SWEbench]     # misspellings: matched, never shown
+match_case: exact              # exact (default) | any; short or all-capitals names must stay exact
+ambiguous: []                  # names it shares with another concept; never marked without an override
+definition: A test of whether a model can fix real bugs taken from open-source projects.
+broader: []                    # parent concepts; no loops
+related: [c-coding-agent]      # sideways links; not one already above or below it through broader
+wikidata: null                 # a Q-number such as Q42, or null
+url: null
+state: proposed                # proposed | accepted; only accepted concepts go on the site
+visibility: public
+```
+
 ### Video, note, speaker, theme
 
 | Kind | Required fields |
@@ -161,7 +184,12 @@ Ties break by id, so the order is stable.
 | `field` | a required field is missing or has a value outside its list |
 | `unknown-id` / `wrong-kind` | a frontmatter id or `[[link]]` points at no note, or at the wrong kind |
 | `public-to-private` | a public note points at a private one |
-| `cycle` | questions depend on each other in a loop |
+| `cycle` | questions depend on each other in a loop, or concepts are broader than each other in a loop |
+| `label-clash` | one name is in two fields of a concept, or names two concepts or a concept and a speaker, unless one lists it under `ambiguous` |
+| `concept-stopword` | a concept name is an everyday word of the field (`agent`, `model`, `eval`...) |
+| `concept-short-name` | a name of 3 letters or fewer, or mostly capitals, has `match_case: any` |
+| `concept-related` | `related` names a concept already above or below it through `broader` |
+| `wikidata` | `wikidata` is not a Q-number |
 | `orphan-claim` | a claim answers no question |
 | `position` | a video claim has no `start_seconds`/`end_seconds`, or a note claim has no `heading_path` |
 | `link` | a video claim's link is not the video url at its start second |
@@ -182,7 +210,7 @@ dependency loop it also skips `generated-current`, because the reading order can
 ## Code
 
 `src/knowledge_agents/catalog/`: `vault.py` (reads notes and research files), `graph.py` (dependencies, loops,
-reading order), `rank.py`, `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
+reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept rules), `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
 `scripts/public_check.py`), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
 data only.

@@ -7,6 +7,7 @@ from datetime import date
 from pathlib import Path
 
 import pytest
+import yaml
 
 from knowledge_agents.catalog import flow, generate, graph, rank
 from knowledge_agents.catalog.__main__ import main
@@ -345,3 +346,65 @@ def test_flow_page_links_each_question_and_escapes_text():
     assert 'href="questions/q-a"' in page and 'href="questions/q-b"' in page
     assert "Is &lt;a&gt; safe?" in page and "<a> safe" not in page
     assert page.index('id="q-a"') < page.index('id="q-b"')  # q-a helps answer one, so it comes first
+
+
+def concept(cid: str, name: str, **fields) -> dict:
+    meta = {"id": cid, "name": name, "type": "term", "aliases": [], "hidden_aliases": [],
+            "match_case": "exact", "ambiguous": [], "definition": "A made-up idea.", "broader": [],
+            "related": [], "wikidata": None, "url": None, "state": "proposed", "visibility": "public"}
+    meta.update(fields)
+    return {f"concepts/{cid}.md": f"---\n{yaml.safe_dump(meta, sort_keys=False)}---\n\n# {name}\n"}
+
+
+def test_valid_concepts_pass(tmp_path):
+    extra = {**concept("c-widget", "widget scoring", aliases=["WS"], related=["c-gadget"]),
+             **concept("c-gadget", "gadget ranking", broader=["c-gizmo"], wikidata="Q42"),
+             **concept("c-gizmo", "gizmo method", type="method")}
+    assert rules(make_vault(tmp_path, extra)) == set()
+
+
+@pytest.mark.parametrize("fields, rule", [
+    ({"type": "person"}, "field"),
+    ({"definition": ""}, "field"),
+    ({"state": "done"}, "field"),
+    ({"match_case": "sometimes"}, "field"),
+    ({"aliases": "not a list"}, "field"),
+    ({"ambiguous": ["nowhere"]}, "field"),
+    ({"wikidata": "42"}, "wikidata"),
+    ({"aliases": ["Widget Scoring"]}, "label-clash"),
+    ({"aliases": ["agent"]}, "concept-stopword"),
+    ({"match_case": "any", "aliases": ["WS"]}, "concept-short-name"),
+    ({"broader": ["c-nothing"]}, "unknown-id"),
+    ({"broader": ["sp-ada"]}, "wrong-kind"),
+    ({"broader": ["c-widget"]}, "cycle"),
+])
+def test_bad_concept_fields_are_reported(tmp_path, fields, rule):
+    assert rule in rules(make_vault(tmp_path, concept("c-widget", "widget scoring", **fields)))
+
+
+def test_same_name_in_two_concepts_clashes_unless_marked_ambiguous(tmp_path):
+    a = concept("c-a", "alpha thing", aliases=["shared name"])
+    b = concept("c-b", "beta thing", aliases=["shared name"])
+    assert "label-clash" in rules(make_vault(tmp_path / "1", {**a, **b}))
+    b = concept("c-b", "beta thing", aliases=["shared name"], ambiguous=["shared name"])
+    assert "label-clash" not in rules(make_vault(tmp_path / "2", {**a, **b}))
+
+
+def test_concept_name_clashes_with_speaker_name(tmp_path):
+    assert "label-clash" in rules(make_vault(tmp_path, concept("c-ada", "Ada Example")))
+
+
+def test_broader_loop_is_reported(tmp_path):
+    extra = {**concept("c-a", "alpha thing", broader=["c-b"]), **concept("c-b", "beta thing", broader=["c-a"])}
+    assert "cycle" in rules(make_vault(tmp_path, extra))
+
+
+def test_related_that_is_already_broader_is_reported(tmp_path):
+    extra = {**concept("c-a", "alpha thing", broader=["c-b"], related=["c-b"]), **concept("c-b", "beta thing")}
+    assert "concept-related" in rules(make_vault(tmp_path, extra))
+
+
+def test_public_concept_cannot_point_at_private_one(tmp_path):
+    extra = {**concept("c-a", "alpha thing", related=["c-b"]), "private/concepts/c-b.md":
+             concept("c-b", "beta thing", visibility="private")["concepts/c-b.md"]}
+    assert "public-to-private" in rules(make_vault(tmp_path, extra))

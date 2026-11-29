@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Any
 
-from knowledge_agents.catalog import discussion, generate, graph
+from knowledge_agents.catalog import concepts, discussion, generate, graph
 from knowledge_agents.catalog.derive import STANCES, as_date, claim_answers
 from knowledge_agents.catalog.patterns import HOME_RE, NOTEPLAN_PATH_RE, TRANSCRIPT_LINE_RE, bad_emails
 from knowledge_agents.catalog.rank import UNATTRIBUTED
@@ -205,6 +205,16 @@ class _Checker:
         for sp in m.get("speakers") or []:
             self.ref(n, sp, {"speaker"}, "speakers")
 
+    def concept(self, n: Note) -> None:
+        for rule, message, fix in concepts.note_problems(n.meta):
+            self.add(n.path, rule, message, fix)
+        for key in ("broader", "related"):
+            for target in concepts.ids(n.meta, key):
+                if target == n.id:
+                    self.add(n.path, "cycle", f"{key} names the concept itself", f"remove {n.id} from {key}")
+                    continue
+                self.ref(n, target, {"concept"}, key)
+
     def simple(self, n: Note, key: str) -> None:
         if _need(n.meta, key):
             self.add(n.path, "field", f"{key} is missing", f"set {key}")
@@ -260,6 +270,7 @@ class _Checker:
             "note": lambda n: self.simple(n, "title"),
             "speaker": lambda n: self.simple(n, "name"),
             "theme": lambda n: self.simple(n, "title"),
+            "concept": self.concept,
         }
         for n in self.v.notes.values():
             self.visibility(n)
@@ -273,6 +284,8 @@ class _Checker:
             self.public_text(rel, text)
         for qid, data in self.v.research.items():
             self.research(qid, data)
+        for path, rule, message, fix in concepts.vault_problems(self.v.of_kind("concept"), self.v.of_kind("speaker")):
+            self.add(path, rule, message, fix)
 
         skipped = []
         if self.cycles():

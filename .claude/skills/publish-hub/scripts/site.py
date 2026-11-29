@@ -186,6 +186,8 @@ def copy_public(vault: Vault, content: Path) -> int:
     for note in vault.notes.values():
         if not note.public or note.in_private_dir:
             continue
+        if note.kind == "concept" and note.meta.get("state") != "accepted":
+            continue  # a proposed concept is half-reviewed: never on the site
         dest = content / note.path
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(site_text(note), encoding="utf-8")
