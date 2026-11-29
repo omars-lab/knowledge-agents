@@ -18,6 +18,8 @@ KIND_DIRS = {
     "themes": "theme",
 }
 PRIVATE_DIR = "private"
+# Written by the research-questions skill, one file per public question: <question id>.yaml.
+RESEARCH_DIR = "research"
 # Files at the vault root that are pages, not catalog notes.
 ROOT_PAGES = {"index.md", "README.md", "review.md"}
 
@@ -55,6 +57,8 @@ class Vault:
     pages: dict[str, str] = field(default_factory=dict)  # root page path -> text
     duplicates: list[tuple[str, str, str]] = field(default_factory=list)  # (id, first, second)
     unread: list[tuple[str, str]] = field(default_factory=list)  # (path, why)
+    research: dict[str, dict[str, Any]] = field(default_factory=dict)  # question id -> research file
+    research_text: dict[str, str] = field(default_factory=dict)  # question id -> the file as on disk
 
     def of_kind(self, kind: str, public_only: bool = False) -> list[Note]:
         notes = [n for n in self.notes.values() if n.kind == kind]
@@ -113,4 +117,20 @@ def load_vault(root: Path) -> Vault:
             vault.duplicates.append((note.id, vault.notes[note.id].path, rel))
             continue
         vault.notes[note.id] = note
+    for path in sorted((root / RESEARCH_DIR).glob("*")):
+        rel = path.relative_to(root).as_posix()
+        if path.suffix != ".yaml":
+            vault.unread.append((rel, "only <question id>.yaml files belong in research/"))
+            continue
+        text = path.read_text(encoding="utf-8")
+        try:
+            data = yaml.safe_load(text)
+        except yaml.YAMLError as exc:
+            vault.unread.append((rel, f"not valid YAML: {exc}"))
+            continue
+        if not isinstance(data, dict):
+            vault.unread.append((rel, "must be a mapping of field: value"))
+            continue
+        vault.research[path.stem] = data
+        vault.research_text[path.stem] = text
     return vault

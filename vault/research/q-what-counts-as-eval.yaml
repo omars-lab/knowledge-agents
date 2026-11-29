@@ -1,0 +1,326 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-what-counts-as-eval
+researched_at: '2026-11-28'
+search_terms:
+- llm evals
+- llm evaluation
+- evaluating ai models
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 1427
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1028
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42366481
+  title: Task-specific LLM evals that do and don't work
+  where: Hacker News
+  date: '2024-12-09'
+  role: answers
+  engagement: 182
+  comments: 46
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40968222
+  title: eBook on building LLM system evals
+  where: Hacker News
+  date: '2024-07-15'
+  role: answers
+  engagement: 17
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41905357
+  title: 'Show HN: We wrote a book on LLM system evals with a bear and fox'
+  where: Hacker News
+  date: '2024-10-21'
+  role: answers
+  engagement: 11
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45658227
+  title: Bolt – How Mura Wrote an In-House LLM Eval Framework
+  where: Hacker News
+  date: '2025-10-21'
+  role: discusses
+  engagement: 7
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49626606
+  title: My LLM eval cried wolf. Here's what I measured
+  where: Hacker News
+  date: '2026-09-09'
+  role: discusses
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40919892
+  title: Zine on Building LLM Evals with Forest Animals and Shoggoths
+  where: Hacker News
+  date: '2024-07-09'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41770107
+  title: Generated Checklists Improve LLM Evaluation and Generation
+  where: Hacker News
+  date: '2024-10-07'
+  role: answers
+  engagement: 22
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41564798
+  title: We're approaching LLM prompt evaluation at QA.tech
+  where: Hacker News
+  date: '2024-09-17'
+  role: discusses
+  engagement: 12
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39115896
+  title: Everything I know about LLM evaluation metrics
+  where: Hacker News
+  date: '2024-01-24'
+  role: answers
+  engagement: 7
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45482523
+  title: 'LLM Evaluation from Scratch: Multiple Choice, Verifiers, Leaderboards, LLM Judge'
+  where: Hacker News
+  date: '2025-10-05'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45069847
+  title: 'LLM Evaluation: Practical Tips at Booking.com'
+  where: Hacker News
+  date: '2025-08-29'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41346129
+  title: Evaluating your AI models in the wild
+  where: Hacker News
+  date: '2024-08-25'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41381417
+  title: Evaluating your AI models in the wild
+  where: Hacker News
+  date: '2024-08-28'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44402117
+  title: 'Evaluating AI Systems: From Criteria to Pipelines'
+  where: Hacker News
+  date: '2025-06-28'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2512.21326v3
+  title: Measuring all the noises of LLM Evals
+  where: arXiv cs.LG
+  date: '2025-12-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.28769v1
+  title: 'Spark-LLM-Eval: A Distributed Framework for Statistically Rigorous Large Language Model Evaluation'
+  where: arXiv cs.DC
+  date: '2026-01-18'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.05152v1
+  title: A Single Character can Make or Break Your LLM Evals
+  where: arXiv cs.CL
+  date: '2025-10-02'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2503.01747v3
+  title: 'Position: Don''t Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints'
+  where: arXiv cs.AI
+  date: '2025-03-03'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.18646v3
+  title: 'Beyond Benchmarks: LLM Evaluation with an Anthropomorphic and Lifecycle-oriented Roadmap'
+  where: arXiv cs.AI
+  date: '2025-08-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2606.30219v5
+  title: 'EvalSafetyGap: A Hybrid Survey and Conceptual Framework for LLM Evaluation-Safety Failures'
+  where: arXiv cs.AI
+  date: '2026-06-29'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2411.05049v3
+  title: 'ProverbEval: Exploring LLM Evaluation Challenges for Low-resource Language Understanding'
+  where: arXiv cs.CL
+  date: '2024-11-07'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2607.07481v1
+  title: The Poisoned Chalice of LLM Evaluation Report
+  where: arXiv cs.SE
+  date: '2026-07-08'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2601.13885v2
+  title: 'Confident Rankings with Fewer Items: Adaptive LLM Evaluation with Continuous Scores'
+  where: arXiv cs.CL
+  date: '2026-01-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2404.09135v1
+  title: 'Unveiling LLM Evaluation Focused on Metrics: Challenges and Solutions'
+  where: arXiv cs.CL
+  date: '2024-04-14'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2309.04369v1
+  title: 'Beyond Static Datasets: A Deep Interaction Approach to LLM Evaluation'
+  where: arXiv cs.CL
+  date: '2023-09-08'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.08931v1
+  title: 'RADAR: Mechanistic Pathways for Detecting Data Contamination in LLM Evaluation'
+  where: arXiv cs.AI
+  date: '2025-10-10'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.20309v1
+  title: 'EAIRA: Establishing a Methodology for Evaluating AI Models as Scientific Research Assistants'
+  where: arXiv cs.AI
+  date: '2025-02-27'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=8fNP4N46RRo
+  title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 236240
+- site: youtube
+  url: https://www.youtube.com/watch?v=a3SMraZWNNs
+  title: How to Systematically Setup LLM Evals (Metrics, Unit Tests, LLM-as-a-Judge)
+  where: Dave Ebbelaar
+  date: null
+  role: answers
+  engagement: 140946
+- site: youtube
+  url: https://www.youtube.com/watch?v=trfUBIDeI1Y
+  title: 'LLM as a Judge: Scaling AI Evaluation Strategies'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 66329
+- site: youtube
+  url: https://www.youtube.com/watch?v=FdqrP7jvZEo
+  title: What are LLM Evals ?
+  where: New Machina
+  date: null
+  role: answers
+  engagement: 14238
+- site: youtube
+  url: https://www.youtube.com/watch?v=BsWxPI9UM4c
+  title: Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar
+  where: Lenny's Podcast
+  date: null
+  role: answers
+  engagement: 180173
+- site: youtube
+  url: https://www.youtube.com/watch?v=gv4w23xYj-0
+  title: How to Write Your First AI Eval - SallyAnn DeLucia, Arize AI
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 40966
+- site: youtube
+  url: https://www.youtube.com/watch?v=nbZzSC5A6hs
+  title: 'Lessons from the Trenches: Building LLM Evals That Work IRL: Aparna Dhinkaran'
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 15645
+- site: youtube
+  url: https://www.youtube.com/watch?v=uoSynlTDyMs
+  title: Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 45617
+- site: youtube
+  url: https://www.youtube.com/watch?v=qZj7sqmidqA
+  title: 'From Vibes to Production: Evaluating and Shipping AI Agents That Work 101 — Laurie Voss, Arize AI'
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 25694
+- site: youtube
+  url: https://www.youtube.com/watch?v=IsZVCnViwhk
+  title: A Deep Dive on LLM Evaluation
+  where: Hamel Husain
+  date: null
+  role: answers
+  engagement: 8939
+- site: youtube
+  url: https://www.youtube.com/watch?v=J61-q-mk9y0
+  title: 'LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 9884
+- site: youtube
+  url: https://www.youtube.com/watch?v=MltkRz94SWA
+  title: 'The Most Important Skill for AI Engineers: Evals Explained'
+  where: Aish Reganti
+  date: null
+  role: answers
+  engagement: 227230
+- site: youtube
+  url: https://www.youtube.com/watch?v=TL527yTpxlk
+  title: Complete Beginner's Course on AI Evaluations in 50 Minutes (2025) | Aman Khan
+  where: Peter Yang
+  date: null
+  role: answers
+  engagement: 75566
+- site: youtube
+  url: https://www.youtube.com/watch?v=_Er8Hao_gmQ
+  title: AI Evals Explained | How to evaluate AI Agents?
+  where: Aishwarya Srinivasan
+  date: null
+  role: answers
+  engagement: 72649

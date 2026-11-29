@@ -15,6 +15,8 @@ The plan behind it is [`plans/question-catalog.md`](plans/question-catalog.md).
 |---|---|
 | `make vault-check` | Checks every rule below. Exit 0 = clean, 1 = problems (each with the file and the fix), 2 = no vault folder. |
 | `make vault-build` | Rewrites the generated sections (answers, rank, reading order, index). Refuses while questions depend on each other in a loop. |
+| `make research-fetch Q=<id>` / `ALL=1` | Searches Hacker News, arXiv, YouTube and Reddit for a public question's `search_terms`; writes a batch of candidate links to the cache. See `/research-questions`. |
+| `make research-merge Q=<id>` / `ALL=1` | After the judge agent has labelled the batch, writes `vault/research/<id>.yaml`. |
 | `make public-check` | The whole-repo check for home paths, personal emails and notebook outputs. Runs before `vault-check` in the commit hook and CI. |
 
 Both vault commands are `python -m knowledge_agents.catalog check|build --vault vault` and need
@@ -34,6 +36,7 @@ The commit hook (`make install-hooks`) runs `vault-check` when a commit touches 
 | `vault/sources/videos/` | video | YouTube video |
 | `vault/sources/notes/` | note | NotePlan note cleared for sharing |
 | `vault/speakers/` | speaker | person speaking in a source |
+| `vault/research/` | research file (`<question id>.yaml`) | public question searched on the web |
 | `vault/private/` | any | not yet cleared; same layout; git-ignored and never published |
 
 `index.md`, `README.md` and `review.md` at the vault root are pages, not notes. A note's id is
@@ -56,7 +59,24 @@ weight: 0             # Omar's own 0-3; adds 2 points per step to the rank
 depends_on:           # questions to answer first, each with a one-line reason
   - {id: q-what-counts-as-eval, reason: you judge a benchmark against what a good eval is}
 asked_by: []          # where it was raised: - {source: <video or note id>, at: <seconds>}
+search_terms: [llm evals, benchmark contamination]  # optional; 2-4 phrases people type; public questions only
 visibility: public
+```
+
+### Research file (`vault/research/<question id>.yaml`)
+
+Written by `make research-merge`, never by hand. Only public questions may have one.
+
+```yaml
+question: q-what-counts-as-eval
+researched_at: 2026-11-28
+search_terms: [llm evals, llm evaluation]
+sites:
+  hackernews: {status: ok, searched: 2, found: 1432}   # found: the site's total matches, a rough size
+  reddit: {status: couldnt_check, reason: HTTP 403 from reddit}   # never stored as 0
+links:   # only links the judge kept; titles at most 140 characters
+  - {site: hackernews, url: https://news.ycombinator.com/item?id=1, title: ..., where: Hacker News,
+     date: 2026-03-02, role: asks, engagement: 120}   # role: asks | discusses | answers
 ```
 
 ### Claim
@@ -99,8 +119,11 @@ Text between these two markers is written by `make vault-build` and overwritten 
 <!-- catalog:generated:end -->
 ```
 
-- **Question:** its answers grouped as agrees / disagrees / adds nuance, the questions that
-  depend on it, and its rank with the reasons.
+- **Question:** "At a glance" (rank and why, who answers it here, how much it comes up on the
+  web, where, and which sites couldn't be checked), its answers grouped as agrees / disagrees /
+  adds nuance, the questions that depend on it, and "Where it's discussed on the web" (the kept
+  links grouped as asked / discussed / answered, most engagement first). On the site, "At a
+  glance" is moved to the top of the page.
 - **Theme:** its questions in reading order (dependencies first, then by rank) and a mermaid
   diagram of how they depend on each other.
 - **`index.md`:** the top 25 questions by rank.
@@ -119,6 +142,11 @@ Computed in `catalog/rank.py`, never hand-edited, and always shown with its reas
 | how contested: the smaller of (agreeing answers, disagreeing answers) | 2 each |
 | at least one answer from a source published within 90 days of the newest source in the vault | 1 (once) |
 | Omar's `weight` | 2 per step |
+| relevant web links in its research file | log2(1 + links), at most 4 |
+| a relevant web link dated within 365 days before `researched_at` | 1 (once) |
+
+The web parts are measured from the research date, not today, so rebuilding never moves a rank
+by itself; only a new research run does.
 
 Ties break by id, so the order is stable.
 
@@ -142,6 +170,8 @@ Ties break by id, so the order is stable.
 | `private-text` | a public note holds a home folder path, an email address or a NotePlan file path |
 | `raw-transcript` | more than 4 lines look like pasted transcript (timestamps, caption timings, `>>` speaker marks), outside code blocks |
 | `generated-stale` | a generated section is not what `make vault-build` would write |
+| `research` | a research file's question, date, sites or links are malformed (unknown site, http link, bad role, a link from a site marked couldn't check, a couldn't-check site with no reason) |
+| `private-search` | a private question has `search_terms` or a research file |
 
 **Rules it cannot run, it says so.** Whether a claim's timestamp really matches the transcript
 needs the cached transcript, which is outside git. The ingest merge step checks that on the Mac
@@ -151,8 +181,8 @@ dependency loop it also skips `generated-current`, because the reading order can
 
 ## Code
 
-`src/knowledge_agents/catalog/`: `vault.py` (reads notes), `graph.py` (dependencies, loops,
-reading order), `rank.py`, `derive.py` (answers and edges from public notes), `generate.py`
+`src/knowledge_agents/catalog/`: `vault.py` (reads notes and research files), `graph.py` (dependencies, loops,
+reading order), `rank.py`, `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
 `scripts/public_check.py`), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
 data only.

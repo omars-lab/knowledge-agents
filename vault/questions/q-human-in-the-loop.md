@@ -16,6 +16,12 @@ visibility: public
 Approving every step makes an agent slow; approving none makes it risky. Where is the line?
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 9th of 12** (score 0): no answers, dependents or weight yet.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web:** not researched yet. Run `/research-questions q-human-in-the-loop`.
+
 ## Answers
 
 _No claims answer this yet._
@@ -23,8 +29,4 @@ _No claims answer this yet._
 ## Depended on by
 
 _Nothing depends on this yet._
-
-## Rank
-
-Score **0**: no answers, dependents or weight yet.
 <!-- catalog:generated:end -->

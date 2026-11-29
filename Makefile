@@ -814,6 +814,12 @@ vault-check: ## Check every catalog rule in vault/ (ids resolve, no loops, nothi
 vault-build: ## Rewrite the generated sections in vault/ (answers, rank, reading order, index)
 	@PYTHONPATH=src python3 -m knowledge_agents.catalog build --vault vault
 
+research-fetch: ## Search the web for one public question (Q=<id>) or all (ALL=1); writes a batch to the cache
+	@PYTHONPATH=src python3 .claude/skills/research-questions/scripts/research.py fetch $(if $(ALL),--all,--q "$(Q)")
+
+research-merge: ## Turn the judged batch into vault/research/<id>.yaml (Q=<id> or ALL=1)
+	@PYTHONPATH=src python3 .claude/skills/research-questions/scripts/research.py merge $(if $(ALL),--all,--q "$(Q)")
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

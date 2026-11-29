@@ -76,14 +76,15 @@ def bands(n: int, height: int, side: str) -> str:
             f'height="{height}" aria-hidden="true">' + "".join(paths) + "</svg>")
 
 
-def box(qid: str, labels: Mapping[str, str], href_prefix: str, cls: str = "") -> str:
+def box(qid: str, labels: Mapping[str, str], href_prefix: str, comment_id: str, cls: str = "") -> str:
+    """One question box. `comment_id` gives page comments a stable anchor on this exact box."""
     label = escape(labels.get(qid, qid))
-    return (f'<a class="qf-box {cls}" href="{href_prefix}{escape(qid)}" title="{escape(qid)}">'
-            f"{label}</a>")
+    return (f'<a class="qf-box {cls}" href="{href_prefix}{escape(qid)}" title="{escape(qid)}" '
+            f'data-comment-id="{escape(comment_id)}">{label}</a>')
 
 
-def column(ids: Sequence[str], labels, href_prefix, height: int, empty: str, heading: str) -> str:
-    inner = "".join(box(q, labels, href_prefix) for q in ids) or f'<span class="qf-empty">{empty}</span>'
+def column(ids: Sequence[str], labels, href_prefix, height: int, empty: str, heading: str, prefix: str) -> str:
+    inner = "".join(box(q, labels, href_prefix, f"{prefix}-{q}") for q in ids) or f'<span class="qf-empty">{empty}</span>'
     return (f'<div class="qf-col" style="min-height:{height}px">'
             f'<span class="qf-mobile-label">{heading}</span>{inner}</div>')
 
@@ -93,16 +94,19 @@ def row_html(row: Row, labels: Mapping[str, str], href_prefix: str) -> str:
     more = row.downstream - len(row.helps)
     count = f"helps answer {len(row.helps)}" + (f" ({row.downstream} counting further on)" if more else "")
     middle = (f'<div class="qf-mid" style="height:{height}px">'
-              f'<a class="qf-box qf-focus" href="{href_prefix}{escape(row.id)}" title="{escape(row.id)}">'
+              f'<a class="qf-box qf-focus" href="{href_prefix}{escape(row.id)}" title="{escape(row.id)}" '
+              f'data-comment-id="flow-{escape(row.id)}">'
               f"<span>{escape(labels.get(row.id, row.id))}</span>"
               f'<span class="qf-count">{count} · needs {len(row.needs)} first</span></a></div>')
     return (
-        f'<section class="qf-row" id="{escape(row.id)}">'
-        + column(row.helps, labels, href_prefix, height, "Nothing depends on it yet", "Helps answer")
+        f'<section class="qf-row" id="{escape(row.id)}" data-comment-id="flow-row-{escape(row.id)}">'
+        + column(row.helps, labels, href_prefix, height, "Nothing depends on it yet", "Helps answer",
+                 f"flow-{row.id}-helps")
         + f'<div class="qf-band">{bands(len(row.helps), height, "left")}</div>'
         + middle
         + f'<div class="qf-band">{bands(len(row.needs), height, "right")}</div>'
-        + column(row.needs, labels, href_prefix, height, "Nothing to answer first", "Answer these first")
+        + column(row.needs, labels, href_prefix, height, "Nothing to answer first", "Answer these first",
+                 f"flow-{row.id}-needs")
         + "</section>"
     )
 

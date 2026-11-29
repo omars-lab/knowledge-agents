@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Any
 
-from knowledge_agents.catalog import generate, graph
+from knowledge_agents.catalog import discussion, generate, graph
 from knowledge_agents.catalog.derive import STANCES, as_date, claim_answers
 from knowledge_agents.catalog.patterns import HOME_RE, NOTEPLAN_PATH_RE, TRANSCRIPT_LINE_RE, bad_emails
 from knowledge_agents.catalog.rank import UNATTRIBUTED
@@ -110,6 +110,26 @@ class _Checker:
                 self.add(n.path, "field", f"asked_by entry {item!r} needs a source", "write - {source: <source id>, at: <seconds>}")
                 continue
             self.ref(n, src, {"video", "note"}, "asked_by")
+        terms = m.get("search_terms")
+        if terms is not None and (not isinstance(terms, list) or not terms
+                                  or not all(isinstance(t, str) and t.strip() for t in terms)):
+            self.add(n.path, "field", f"search_terms is {terms!r}", "write a list of short phrases, e.g. [llm evals, eval design]")
+        if terms and not n.public:
+            self.add(n.path, "private-search", "a private question has search_terms", "remove them: private questions are never searched on outside sites")
+
+    def research(self, qid: str, data: dict[str, Any]) -> None:
+        path = f"research/{qid}.yaml"
+        q = self.v.notes.get(qid)
+        if q is None or q.kind != "question":
+            self.add(path, "unknown-id", f"no question has id '{qid}'", "rename the file to <question id>.yaml, or delete it")
+            return
+        if not q.public or q.in_private_dir:
+            self.add(path, "private-search", f"'{qid}' is a private question, so it must never be searched or stored here",
+                     "delete this file")
+            return
+        for message, fix in discussion.problems(qid, data):
+            self.add(path, "research", message, fix)
+        self.public_text(path, self.v.research_text.get(qid, ""))
 
     def claim(self, n: Note) -> None:
         m = n.meta
@@ -228,7 +248,9 @@ class _Checker:
 
     def run(self) -> Report:
         for rel, why in self.v.unread:
-            self.add(rel, "unreadable", why, "fix the file so it starts with a YAML frontmatter block")
+            fix = ("fix the YAML, or re-run the research merge step" if rel.startswith("research/")
+                   else "fix the file so it starts with a YAML frontmatter block")
+            self.add(rel, "unreadable", why, fix)
         for nid, first, second in self.v.duplicates:
             self.add(second, "duplicate-id", f"id '{nid}' is also used by {first}", "rename one of the files")
         per_kind = {
@@ -249,6 +271,8 @@ class _Checker:
         for rel, text in self.v.pages.items():
             self.wikilinks(rel, text, True)
             self.public_text(rel, text)
+        for qid, data in self.v.research.items():
+            self.research(qid, data)
 
         skipped = []
         if self.cycles():

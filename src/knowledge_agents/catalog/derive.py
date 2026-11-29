@@ -2,12 +2,17 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
-from datetime import date, datetime
+from dataclasses import dataclass, field
+from datetime import date
 
 from knowledge_agents.catalog import graph
-from knowledge_agents.catalog.rank import Answer, Rank, rank_question
+from knowledge_agents.catalog.dates import as_date
+from knowledge_agents.catalog.discussion import SITES as SITE_LABELS
+from knowledge_agents.catalog.discussion import Discussion, parse
+from knowledge_agents.catalog.rank import Answer, Rank, WebDiscussion, rank_question
 from knowledge_agents.catalog.vault import Vault
+
+__all__ = ["as_date", "derive", "Derived", "ClaimAnswer", "STANCES"]
 
 STANCES = ("agrees", "disagrees", "nuance")
 
@@ -27,19 +32,15 @@ class Derived:
     edges: dict[str, list[str]]  # question id -> public questions it depends on
     dependents: dict[str, list[str]]
     ranks: dict[str, Rank]
+    discussions: dict[str, Discussion] = field(default_factory=dict)  # public question id -> research
 
 
-def as_date(value) -> date | None:
-    if isinstance(value, datetime):
-        return value.date()
-    if isinstance(value, date):
-        return value
-    if isinstance(value, str):
-        try:
-            return date.fromisoformat(value[:10])
-        except ValueError:
-            return None
-    return None
+def web_summary(d: Discussion) -> WebDiscussion:
+    return WebDiscussion(
+        by_site={SITE_LABELS.get(s, s): n for s, n in d.by_site().items()},
+        newest=d.seen()[1],
+        researched_at=d.researched_at,
+    )
 
 
 def claim_answers(meta) -> list[tuple[str, str]]:
@@ -79,6 +80,8 @@ def derive(vault: Vault) -> Derived:
     deps = graph.dependents(edges)
     dates = [a.source_date for lst in answers.values() for a in lst if a.source_date]
     newest = max(dates) if dates else None
+    # Research files only count for public questions; one for a private question is a checker error.
+    discussions = {qid: parse(qid, data) for qid, data in vault.research.items() if qid in questions}
     ranks = {}
     for qid, q in questions.items():
         weight = q.meta.get("weight") or 0
@@ -87,5 +90,6 @@ def derive(vault: Vault) -> Derived:
             dependents=len(deps.get(qid, [])),
             weight=weight if isinstance(weight, int) else 0,
             newest_source=newest,
+            web=web_summary(discussions[qid]) if qid in discussions else None,
         )
-    return Derived(answers=answers, edges=edges, dependents=deps, ranks=ranks)
+    return Derived(answers=answers, edges=edges, dependents=deps, ranks=ranks, discussions=discussions)

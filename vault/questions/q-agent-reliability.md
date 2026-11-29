@@ -17,6 +17,12 @@ visibility: public
 Small error rates add up over many steps. How long can an agent work before it needs a person?
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 2nd of 12** (score 3): 2 questions depend on it.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web:** not researched yet. Run `/research-questions q-agent-reliability`.
+
 ## Answers
 
 _No claims answer this yet._
@@ -25,8 +31,4 @@ _No claims answer this yet._
 
 - [[q-ai-changes-software-work]]
 - [[q-human-in-the-loop]]
-
-## Rank
-
-Score **3**: 2 questions depend on it.
 <!-- catalog:generated:end -->

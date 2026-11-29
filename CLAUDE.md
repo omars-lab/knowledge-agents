@@ -71,6 +71,8 @@ make vault-check            # Check every catalog rule (ids, loops, private text
 make vault-build            # Rewrite the generated sections: answers, rank, reading order, index
 make site-build             # Build the catalog site from public notes only (Quartz), fail on any private leak
 make site-serve             # Build, then serve it with page comments on http://127.0.0.1:7140
+make research-fetch Q=<id>  # Search the web for a public question (or ALL=1); see /research-questions
+make research-merge Q=<id>  # After the judge labels the links, write vault/research/<id>.yaml
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
@@ -120,6 +122,7 @@ make model-eval-report      # Generate comparison report from latest results
 ### Claude Code Skills
 - `/knowledge <query>` — Query notes, build graphs, visualize connections via the Claude Agent
 - `/deploy [local|status|verify|down|logs]` — Deploy the stack to Mac Studio or locally
+- `/research-questions <id|all>` — How much each public question is asked, discussed and answered on the web; feeds "At a glance" and the rank
 
 ## Skill Conventions
 
@@ -218,6 +221,10 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 19. **Ports are published on `BIND_ADDRESS`: 127.0.0.1 on a laptop, 0.0.0.0 on the Mac Studio.** The Makefile picks it from `hosts.yml` (`role: prod` → 0.0.0.0) and exports it to `docker compose`. So on the MacBook nothing in the stack is reachable from the network. A bare `docker compose up` on the Studio, without make, falls back to 127.0.0.1; set `BIND_ADDRESS=0.0.0.0` in the Studio's `.env` if that ever matters. Containers still reach published ports through `host.docker.internal`, and the Loki log driver still reaches `localhost:3100` (both checked on Docker Desktop, 2026-10-16).
 
 20. **Quartz skips git-ignored files, so the catalog site's content folder sits outside the repo.** `make site-build` copies public notes to `~/Library/Caches/knowledge-agents/site-content`; pointed at a folder under `build/` Quartz finds no notes. Quartz also writes links without `.html`, which the page-comments server only serves from development-manager 1.36.2 on. See `.claude/skills/publish-hub/SKILL.md`.
+
+21. **A new agent type in `.claude/agents/` loads only in a new session.** In the session that wrote it, `subagent_type: discussion-judge` fails with "agent type not found". Start a `general-purpose` agent and tell it to read and follow `.claude/agents/<name>.md` instead.
+
+22. **Quartz's sidebar graph is a canvas, so page comments can't pin to one dot in it.** Comment on the matching box on `/flow`; each row and box there carries a `data-comment-id` (`flow-row-<id>`, `flow-<id>`, `flow-<id>-helps-<other>`).
 
 ## Testing Rules
 

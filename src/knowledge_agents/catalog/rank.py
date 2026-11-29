@@ -7,16 +7,24 @@ The formula is one function so it can be read, tested and tuned in one place:
           + 2 x min(agreeing claims, disagreeing claims)    (how contested it is)
           + 1 if a source answering it is within RECENT_DAYS of the newest source in the catalog
           + 2 x Omar's weight (0-3)
+          + log2(1 + relevant web links), capped at WEB_CAP           (how much it is discussed)
+          + 1 if one of those links is within WEB_RECENT_DAYS of the day it was researched
+
+The web factor counts only links a research run stored, and "recent" is measured from that run's
+date, never today's, so the same files always give the same rank.
 """
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 from datetime import date
-from typing import Iterable
+from typing import Iterable, Mapping
 
 RECENT_DAYS = 90
 UNATTRIBUTED = "unattributed"
+WEB_CAP = 4.0  # 15 relevant links reach the cap; more links can't outweigh the catalog's own signals
+WEB_RECENT_DAYS = 365
 
 
 @dataclass(frozen=True)
@@ -34,8 +42,34 @@ class Rank:
     reasons: list[str] = field(default_factory=list)
 
 
+@dataclass(frozen=True)
+class WebDiscussion:
+    """What a research run found, reduced to what the rank needs."""
+
+    by_site: Mapping[str, int]  # site label -> relevant links
+    newest: date | None  # newest relevant link
+    researched_at: date | None
+
+    @property
+    def links(self) -> int:
+        return sum(self.by_site.values())
+
+
+def web_points(web: WebDiscussion | None) -> tuple[float, list[str]]:
+    if web is None or not web.links:
+        return 0.0, []
+    points = round(min(WEB_CAP, math.log2(1 + web.links)), 1)
+    sites = ", ".join(f"{site} {n}" for site, n in sorted(web.by_site.items(), key=lambda kv: (-kv[1], kv[0])))
+    reasons = [f"discussed in {web.links} web link{'s' if web.links != 1 else ''} ({sites})"]
+    if web.newest and web.researched_at and (web.researched_at - web.newest).days <= WEB_RECENT_DAYS:
+        points += 1
+        reasons.append("discussed on the web in the year before it was researched")
+    return points, reasons
+
+
 def rank_question(
-    answers: Iterable[Answer], dependents: int, weight: int, newest_source: date | None
+    answers: Iterable[Answer], dependents: int, weight: int, newest_source: date | None,
+    web: WebDiscussion | None = None,
 ) -> Rank:
     answers = list(answers)
     reasons: list[str] = []
@@ -65,6 +99,10 @@ def rank_question(
     if weight:
         score += 2 * weight
         reasons.append(f"Omar's weight {weight}")
+
+    points, web_reasons = web_points(web)
+    score += points
+    reasons.extend(web_reasons)
 
     if not reasons:
         reasons.append("no answers, dependents or weight yet")

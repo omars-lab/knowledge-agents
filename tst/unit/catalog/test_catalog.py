@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from knowledge_agents.catalog import flow, generate, graph
+from knowledge_agents.catalog import flow, generate, graph, rank
 from knowledge_agents.catalog.__main__ import main
 from knowledge_agents.catalog.check import check_vault
 from knowledge_agents.catalog.rank import Answer, rank_question
@@ -253,6 +253,91 @@ def test_flow_rows_sort_by_dependents_and_drop_unknown_targets():
     assert base.helps == ["q-mid", "q-side"] and base.needs == [] and base.downstream == 3
     top = next(r for r in rows if r.id == "q-top")
     assert top.needs == ["q-mid"] and top.helps == []
+
+
+# --- web discussion research ------------------------------------------------------------------
+
+RESEARCH = (
+    "question: q-what-is-eval\nresearched_at: 2026-11-01\nsearch_terms: [made up term]\n"
+    "sites:\n"
+    "  hackernews: {status: ok, searched: 1, found: 40}\n"
+    "  arxiv: {status: ok, searched: 1, found: 9}\n"
+    "  reddit: {status: couldnt_check, reason: HTTP 403 from reddit}\n"
+    "links:\n"
+    "  - {site: hackernews, url: 'https://example.org/hn/1', title: Ask about evals, where: Hacker News,"
+    " date: 2026-09-01, role: asks, engagement: 120}\n"
+    "  - {site: hackernews, url: 'https://example.org/hn/2', title: A debate on evals, where: Hacker News,"
+    " date: 2024-01-01, role: discusses, engagement: 30}\n"
+    "  - {site: arxiv, url: 'https://example.org/arxiv/3', title: An eval method, where: arXiv cs.CL,"
+    " date: 2025-05-01, role: answers, engagement: null}\n"
+)
+
+
+def test_web_points_scale_cap_and_recency_from_research_date():
+    web = rank.WebDiscussion({"Hacker News": 3}, newest=date(2026, 10, 1), researched_at=date(2026, 11, 1))
+    points, reasons = rank.web_points(web)
+    assert points == 2 + 1  # log2(1+3) = 2, plus 1 for a link in the year before research
+    assert "Hacker News 3" in reasons[0]
+    old = rank.WebDiscussion({"Hacker News": 3}, newest=date(2020, 1, 1), researched_at=date(2026, 11, 1))
+    assert rank.web_points(old)[0] == 2
+    many = rank.WebDiscussion({"Hacker News": 500}, newest=None, researched_at=date(2026, 11, 1))
+    assert rank.web_points(many)[0] == rank.WEB_CAP
+    assert rank.web_points(None) == (0.0, [])
+
+
+def test_unresearched_question_says_so(tmp_path):
+    root = make_vault(tmp_path)
+    text = (root / "questions/q-what-is-eval.md").read_text()
+    assert "## At a glance" in text and "not researched yet" in text
+    assert "## Where it's discussed on the web" not in text
+
+
+def test_research_file_feeds_glance_web_section_and_rank(tmp_path):
+    before = make_vault(tmp_path / "a")
+    after = make_vault(tmp_path / "b", {"research/q-what-is-eval.yaml": RESEARCH})
+    assert check_vault(load_vault(after)).problems == []
+    text = (after / "questions/q-what-is-eval.md").read_text()
+    assert "3 relevant links: Hacker News 2, arXiv 1" in text
+    assert "Reddit (HTTP 403 from reddit)" in text and "X (" in text  # couldn't check, never 0
+    assert "1 ask it, 1 discuss it, 1 answer it" in text
+    assert "### Asked" in text and "[Ask about evals](https://example.org/hn/1)" in text and "120 points" in text
+    score = lambda root: generate.derive(load_vault(root)).ranks["q-what-is-eval"].score  # noqa: E731
+    assert score(after) == score(before) + 2 + 1  # log2(1+3) = 2, plus 1 for the Sep 2026 link
+
+
+@pytest.mark.parametrize("change, rule", [
+    (("question: q-what-is-eval", "question: q-evals-trusted"), "research"),
+    (("https://example.org/hn/1", "http://example.org/hn/1"), "research"),
+    (("role: asks", "role: shouts"), "research"),
+    (("reason: HTTP 403 from reddit", "note: nothing"), "research"),
+    (("site: arxiv", "site: reddit"), "research"),  # a link from a site we couldn't check
+    (("Ask about evals", "write to someone" + "@" + "realmail.org"), "private-text"),  # split so public-check passes
+])
+def test_bad_research_files_are_reported(tmp_path, change, rule):
+    root = make_vault(tmp_path, {"research/q-what-is-eval.yaml": RESEARCH.replace(*change)})
+    assert rule in rules(root)
+
+
+def test_research_on_unknown_or_private_question_is_refused(tmp_path):
+    root = make_vault(tmp_path, {"research/q-nope.yaml": RESEARCH.replace("q-what-is-eval", "q-nope")})
+    assert "unknown-id" in rules(root)
+    private_q = FILES["questions/q-what-is-eval.md"].replace("visibility: public", "visibility: private")
+    root = make_vault(tmp_path / "p", {"private/questions/q-what-is-eval.md": private_q,
+                                       "research/q-what-is-eval.yaml": RESEARCH},
+                      drop=("questions/q-what-is-eval.md",))
+    assert "private-search" in rules(root)
+
+
+def test_search_terms_must_be_phrases(tmp_path):
+    bad = FILES["questions/q-what-is-eval.md"].replace("depends_on: []", "depends_on: []\nsearch_terms: evals")
+    assert "field" in rules(make_vault(tmp_path, {"questions/q-what-is-eval.md": bad}))
+    good = bad.replace("search_terms: evals", "search_terms: [llm evals, eval design]")
+    assert check_vault(load_vault(make_vault(tmp_path / "g", {"questions/q-what-is-eval.md": good}))).problems == []
+
+
+def test_unreadable_research_file_is_reported(tmp_path):
+    root = make_vault(tmp_path, {"research/q-what-is-eval.yaml": "question: [unclosed\n"})
+    assert "unreadable" in rules(root)
 
 
 def test_flow_page_links_each_question_and_escapes_text():

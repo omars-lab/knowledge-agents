@@ -137,6 +137,21 @@ def unwrap(body: str) -> str:
     return "\n".join(out)
 
 
+GLANCE = "## At a glance"
+
+
+def glance_first(body: str) -> str:
+    """The generated block sits after the hand-written text, but on the site the "At a glance"
+    box is the first thing a reader sees."""
+    at = body.find(GLANCE)
+    if at < 0:
+        return body
+    end = body.find("\n## ", at + len(GLANCE))
+    end = len(body) if end < 0 else end + 1
+    section = body[at:end].rstrip() + "\n\n"
+    return section + (body[:at] + body[end:]).lstrip("\n")
+
+
 def site_text(note) -> str:
     """The note as the site shows it. Quartz titles a page by `title`, else the file name (an id
     like q-benchmarks-trusted), so the question or name becomes the title. `depends_on` reads as
@@ -148,6 +163,8 @@ def site_text(note) -> str:
     first = body.lstrip("\n").split("\n", 1)
     if first[0].strip() == f"# {meta['title']}".strip():  # Quartz already prints the title
         body = first[1] if len(first) > 1 else ""
+    body = glance_first(body)
+    meta.pop("search_terms", None)  # shown in "Where it's discussed on the web" instead
     deps = meta.pop("depends_on", None) or []
     if deps:
         lines = ["## Answer these first", ""]
