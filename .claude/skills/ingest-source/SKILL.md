@@ -49,8 +49,8 @@ Anything still unclear is "unattributed".
 | Script | What it does | When to reach for it | Command |
 |---|---|---|---|
 | `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
-| `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text and its 3 closest questions. No video title goes in, so a passage attaches by what is said. Question vectors are cached by model and text | Before the model reads a video | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
-| `scripts/merge_claims.py` | Checks the claims the model wrote (`batches/<id>.answers.json`) against the batch: a real passage, a time inside it, an offered public question and stance, under 40 words, no run of 10+ words copied from the captions. Refused claims are logged with the reason. Writes `vault/sources/videos/v-<id>.md` (title, channel, date from yt-dlp) and `vault/claims/v-<id>-NN.md` as unattributed, replacing that video's earlier claims, then rebuilds and checks the vault. Proposed new questions go to `batches/<id>.new-questions.json`, not the vault | After the claim reader has written the answers file | `make claims-merge URL=<id> [DRY=1]` |
+| `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text, its 3 closest questions, and its 3 closest claims already in the vault from other sources (`similar_claims`, so the reader can mark a repeat). No video title goes in, so a passage attaches by what is said. Question and claim vectors are cached by model and text | Before the model reads a video | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
+| `scripts/merge_claims.py` | Checks the claims the model wrote (`batches/<id>.answers.json`) against the batch: a real passage, a time inside it, an offered public question and stance, under 40 words, no run of 10+ words copied from the captions, and a `same_as` only to a claim the batch listed as similar. A repeat is written with `same_as` instead of `new: true` and logged as `ev=repeat`. Refused claims are logged with the reason. Writes `vault/sources/videos/v-<id>.md` (title, channel, date from yt-dlp) and `vault/claims/v-<id>-NN.md` as unattributed, replacing that video's earlier claims, then rebuilds and checks the vault. Proposed new questions go to `batches/<id>.new-questions.json`, not the vault | After the claim reader has written the answers file | `make claims-merge URL=<id> [DRY=1]` |
 
 **The read step, between the two scripts.** Start one agent per batch that follows
 `.claude/agents/claim-reader.md` (in a session that wrote that file, a `general-purpose` agent told
@@ -61,7 +61,10 @@ to read and follow it). It reads the batch and writes the answers file named in 
 `make lm-studio-load-embeddings` if it is missing). If LM Studio does not answer it stops with
 `ev=error` and that command. First run, 2026-11-29, on `glttBBNorlQ`: the catalog cites this video
 for one question (the cost of intelligence), and that question was the best match for 9 of its 17
-passages, with the title left out. Best-match scores ran 0.47–0.67.
+passages, with the title left out. Best-match scores ran 0.47–0.67. The reader wrote 12 claims
+over 10 passages, none refused. Second video, `0Iqqy3nCp54`: 6 claims over 5 passages, and no repeats.
+Its closest claims from the first video scored 0.44–0.58 and were on the same topic, not the same
+point. So a score near 0.5 is not a repeat. A real repeat has so far only been tested on made-up data.
 
 Each run of `fetch_captions.py` also logs `ev=passages`: the video cut into passages of about 60 s, the unit the model
 will read. A speaker-change mark starts a new passage once the current one is 20 s long, so a

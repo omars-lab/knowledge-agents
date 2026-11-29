@@ -22,7 +22,7 @@ visibility: public
 
 _Proposed: these are the notes it would mark once accepted._
 
-_No public note mentions it yet._
+- [[v-0Iqqy3nCp54-02]] (claim, as "AI agents")
 
 ## Narrower
 

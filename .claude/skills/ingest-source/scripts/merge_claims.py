@@ -84,7 +84,11 @@ def merge(target: str, dry_run: bool) -> bool:
     old = sorted((VAULT / "claims").glob(f"{src}-*.md"))
     notes = cl.claim_notes(vid, batch, got.claims, date.today())
     questions = sorted({a["question"] for c in got.claims for a in c["answers"]})
-    fc.log("merge", video=vid, claims=len(notes), refused=len(got.refused), replaced=len(old),
+    repeats = [c for c in got.claims if c.get("same_as")]
+    for c in repeats:
+        fc.log("repeat", video=vid, passage=c["passage"], same_as=c["same_as"])
+    fc.log("merge", video=vid, claims=len(notes), new_claims=len(notes) - len(repeats),
+           repeats=len(repeats), refused=len(got.refused), replaced=len(old),
            new_questions=len(got.new_questions), questions=",".join(questions) or "none",
            dry_run=dry_run)
     if dry_run:

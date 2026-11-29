@@ -3,11 +3,13 @@
 The read step hands back an answers file:
 
     {"claims": [{"passage": 3, "statement": "...", "start_seconds": 130, "end_seconds": 170,
-                 "answers": [{"question": "q-x", "stance": "agrees"}]}],
+                 "answers": [{"question": "q-x", "stance": "agrees"}],
+                 "same_as": "v-abc-03"}],          # optional: it repeats that claim
      "new_questions": [{"passage": 5, "question": "...?", "why": "..."}]}
 
 Every rule here is checked against the batch itself, so a claim can only point at a passage that
-exists, a time inside that passage, and a public question that was offered. A statement that
+exists, a time inside that passage, a public question that was offered, and (for a repeat) a
+claim from another source that the batch listed as similar. A statement that
 copies a long run of the passage's words is refused: claims are paraphrases.
 
 Pure functions; the skill's merge script does the file and network work.
@@ -98,6 +100,9 @@ def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_ques
             return f"question {a.get('question') if isinstance(a, dict) else a!r} is not a public catalog question"
         if a.get("stance") not in STANCES:
             return f"stance {a.get('stance')!r}; use one of {list(STANCES)}"
+    same = c.get("same_as")
+    if same is not None and same not in {s["id"] for s in p.get("similar_claims") or []}:
+        return f"same_as {same!r} was not one of passage {p['n']}'s similar claims"
     return None
 
 
@@ -120,7 +125,7 @@ def claim_notes(vid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
             "source": src,
             "speaker": UNATTRIBUTED,
             "answers": [{"question": a["question"], "stance": a["stance"]} for a in c["answers"]],
-            "new": True,
+            **({"same_as": c["same_as"]} if c.get("same_as") else {"new": True}),
             "start_seconds": c["start_seconds"],
             "end_seconds": c["end_seconds"],
             "link": f"https://www.youtube.com/watch?v={vid}&t={c['start_seconds']}s",

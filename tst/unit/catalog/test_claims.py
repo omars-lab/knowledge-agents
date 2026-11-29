@@ -16,7 +16,8 @@ VID = "AAAAAAAAAAA"
 PASSAGE = "so the price per token keeps falling every year but the total bill still goes up because people use far more of it"
 BATCH = {"video": VID, "passages": [
     {"n": 1, "start_seconds": 0.5, "end_seconds": 61.2, "marks": 0, "text": "an opening about nothing much"},
-    {"n": 2, "start_seconds": 61.2, "end_seconds": 120.0, "marks": 1, "text": PASSAGE},
+    {"n": 2, "start_seconds": 61.2, "end_seconds": 120.0, "marks": 1, "text": PASSAGE,
+     "similar_claims": [{"id": "v-BBBBBBBBBBB-01", "statement": "Lower prices raise total use.", "score": 0.8}]},
 ]}
 QUESTIONS = {"q-cost"}
 
@@ -47,10 +48,20 @@ def test_a_good_claim_passes():
     ({"answers": []}, "new_questions"),
     ({"answers": [{"question": "q-private", "stance": "agrees"}]}, "not a public"),
     ({"answers": [{"question": "q-cost", "stance": "maybe"}]}, "stance"),
+    ({"same_as": "v-CCCCCCCCCCC-02"}, "similar claims"),
+    ({"passage": 1, "start_seconds": 5, "end_seconds": 9, "statement": "An opening.",
+      "same_as": "v-BBBBBBBBBBB-01"}, "similar claims"),
 ])
 def test_bad_claims_are_refused_with_the_reason(over, why):
     got = check(BATCH, {"claims": [claim(**over)]}, QUESTIONS)
     assert got.claims == [] and why in got.refused[0][1]
+
+
+def test_a_repeat_is_written_as_same_as_not_new():
+    got = check(BATCH, {"claims": [claim(same_as="v-BBBBBBBBBBB-01")]}, QUESTIONS)
+    assert got.refused == []
+    text = next(iter(claim_notes(VID, BATCH, got.claims, date(2026, 11, 29)).values()))
+    assert "same_as: v-BBBBBBBBBBB-01" in text and "new:" not in text
 
 
 def test_new_questions_need_a_real_passage_and_a_question_mark():

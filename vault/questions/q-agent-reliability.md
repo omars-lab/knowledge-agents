@@ -20,7 +20,7 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 12** (score 9): 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 1st of 12** (score 11): 2 questions depend on it; contested: 1 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
@@ -32,6 +32,12 @@ Small error rates add up over many steps. How long can an agent work before it n
 ### Agrees
 
 - [[v-glttBBNorlQ-09]] Coding agents went from hype to genuinely working within roughly ten months. (unattributed)
+
+### Disagrees
+
+- [[v-0Iqqy3nCp54-02]] Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised. (unattributed)
+- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
+- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
 
 ### Adds nuance
 

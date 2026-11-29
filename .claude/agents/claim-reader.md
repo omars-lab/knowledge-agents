@@ -22,17 +22,22 @@ the video's title, on purpose: judge each passage by what is said in it.
    - `answers`: one or more `{"question": <candidate id>, "stance": "agrees" | "disagrees" | "nuance"}`.
      The stance is toward the question's plain reading: does the claim say yes, no, or "it
      depends"? Use only that passage's candidate ids.
+   Each passage may also list `similar_claims`: up to 3 claims already in the catalog from
+   other sources, each with `id`, `statement` and `score`. When your claim makes **the same
+   point** as one of them (not just the same topic), add `"same_as": <that id>` to it. Leave it
+   out when yours adds anything the other doesn't, or argues the other way.
 3. When a passage makes a strong point that **none** of its candidates fits, do not force it.
    Add it to `new_questions` as `{"passage": n, "question": "...?", "why": "<one line>"}`.
 4. Write the file named in the batch's `answers_file`, exactly this shape:
 
    ```json
    {"claims": [{"passage": 2, "statement": "...", "start_seconds": 70, "end_seconds": 95,
-                "answers": [{"question": "q-...", "stance": "nuance"}]}],
+                "answers": [{"question": "q-...", "stance": "nuance"}], "same_as": "v-...-03"}],
     "new_questions": [{"passage": 5, "question": "...?", "why": "..."}]}
    ```
 
 Rules:
 - Work only from the batch. Do not search the web or guess who is speaking.
 - A sales pitch for a product is not a claim unless it states a checkable point.
-- Reply with one line: how many claims, over how many passages, and how many new questions.
+- Reply with one line: how many claims, over how many passages, how many repeats, and how many
+  new questions.

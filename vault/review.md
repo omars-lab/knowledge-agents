@@ -29,7 +29,7 @@ Set `state: accepted` on a concept to mark it on question pages and put it in th
 
 ### Term
 
-- [[c-ai-agent]] **AI agent**: A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Would mark 0 notes.
+- [[c-ai-agent]] **AI agent**: A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Would mark 1 note.
 - [[c-benchmark-contamination]] **benchmark contamination**: When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Would mark 0 notes.
 - [[c-coding-agent]] **coding agent**: An AI agent that reads, writes and runs code in a project to finish a programming task. Would mark 0 notes.
 - [[c-context-window]] **context window**: How much text a model can read at once, counted in tokens. Would mark 1 note.

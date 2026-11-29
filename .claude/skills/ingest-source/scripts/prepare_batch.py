@@ -66,25 +66,42 @@ def embed(texts: list[str]) -> list[list[float]]:
     return out
 
 
-def question_vectors() -> dict[str, tuple[str, list[float]]]:
-    """Every public question with its vector; vectors are cached by model and text."""
-    vault = load_vault(fc.REPO / "vault")
-    questions = {n.id: str(n.meta["question"]) for n in vault.of_kind("question", public_only=True)}
+Vectors = dict[str, tuple[str, list[float]]]
+
+
+def cached_vectors(texts: dict[str, str], what: str) -> Vectors:
+    """Each id with its text and vector; vectors are cached by model and text."""
     cache = json.loads(VECTORS.read_text()) if VECTORS.exists() else {}
-    key = {qid: hashlib.sha256(f"{EMBED_MODEL}\n{q}".encode()).hexdigest() for qid, q in questions.items()}
-    missing = [qid for qid in questions if key[qid] not in cache]
+    key = {i: hashlib.sha256(f"{EMBED_MODEL}\n{t}".encode()).hexdigest() for i, t in texts.items()}
+    missing = [i for i in texts if key[i] not in cache]
     if missing:
-        for qid, vec in zip(missing, embed([questions[q] for q in missing])):
-            cache[key[qid]] = vec
+        for i, vec in zip(missing, embed([texts[i] for i in missing])):
+            cache[key[i]] = vec
         VECTORS.parent.mkdir(parents=True, exist_ok=True)
         VECTORS.write_text(json.dumps(cache))
-    fc.log("questions", public=len(questions), embedded_now=len(missing))
-    return {qid: (q, cache[key[qid]]) for qid, q in questions.items()}
+    fc.log(what, public=len(texts), embedded_now=len(missing))
+    return {i: (t, cache[key[i]]) for i, t in texts.items()}
 
 
-def prepare(target: str, qvecs: dict[str, tuple[str, list[float]]], refresh: bool) -> bool:
+def question_vectors() -> Vectors:
+    vault = load_vault(fc.REPO / "vault")
+    return cached_vectors({n.id: str(n.meta["question"]) for n in vault.of_kind("question", public_only=True)},
+                          "questions")
+
+
+def claim_vectors() -> tuple[Vectors, dict[str, str]]:
+    """Every public claim that is itself new (a repeat points at its first), and each one's source."""
+    vault = load_vault(fc.REPO / "vault")
+    claims = [n for n in vault.of_kind("claim", public_only=True) if n.meta.get("new") is True]
+    return (cached_vectors({n.id: str(n.meta["statement"]) for n in claims}, "claims"),
+            {n.id: str(n.meta.get("source")) for n in claims})
+
+
+def prepare(target: str, qvecs: Vectors, cvecs: tuple[Vectors, dict[str, str]], refresh: bool) -> bool:
     try:
         vid = fc.video_id(target)
+        # a video's own earlier claims are not repeats of it; a rerun replaces them
+        others = {i: v for i, v in cvecs[0].items() if cvecs[1][i] != f"v-{vid}"}
         path, end_ms = fc.fetch(vid, refresh)
         cut = passages(words_from_json3(json.loads(path.read_text(encoding="utf-8"))), end_ms)
         vecs = embed([p.text for p in cut])
@@ -101,6 +118,8 @@ def prepare(target: str, qvecs: dict[str, tuple[str, list[float]]], refresh: boo
             "link": f"https://www.youtube.com/watch?v={vid}&t={int(p.start_seconds)}s",
             "text": p.text,
             "candidates": [c.__dict__ for c in closest(vec, qvecs, TOP_K)],
+            "similar_claims": [{"id": c.id, "statement": c.question, "score": c.score}
+                               for c in closest(vec, others, TOP_K)] if others else [],
         })
     BATCHES.mkdir(parents=True, exist_ok=True)
     out = BATCHES / f"{vid}.json"
@@ -116,11 +135,11 @@ def prepare(target: str, qvecs: dict[str, tuple[str, list[float]]], refresh: boo
 def main() -> int:
     args = fc.parse(sys.argv[1:])
     try:
-        qvecs = question_vectors()
+        qvecs, cvecs = question_vectors(), claim_vectors()
     except fc.FetchError as exc:
-        fc.log("error", target="questions", msg=str(exc))
+        fc.log("error", target="vectors", msg=str(exc))
         return 1
-    ok = [prepare(t, qvecs, args.refresh) for t in args.targets]
+    ok = [prepare(t, qvecs, cvecs, args.refresh) for t in args.targets]
     fc.log("done", videos=len(ok), failed=ok.count(False))
     return 0 if all(ok) else 1
 
