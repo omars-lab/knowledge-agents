@@ -16,3 +16,15 @@ visibility: public
 ---
 
 # context window
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## Mentioned in
+
+_Proposed: these are the notes it would mark once accepted._
+
+- [[q-long-context-vs-retrieval]] (question, as "context window")
+
+## Narrower
+
+_None._
+<!-- catalog:generated:end -->

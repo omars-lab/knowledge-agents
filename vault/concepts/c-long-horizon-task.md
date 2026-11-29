@@ -16,3 +16,15 @@ visibility: public
 ---
 
 # long-horizon task
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## Mentioned in
+
+_Proposed: these are the notes it would mark once accepted._
+
+- [[q-agent-reliability]] (question, as "many-step tasks")
+
+## Narrower
+
+_None._
+<!-- catalog:generated:end -->

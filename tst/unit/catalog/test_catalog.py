@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 import yaml
 
-from knowledge_agents.catalog import flow, generate, graph, rank
+from knowledge_agents.catalog import concepts, flow, generate, graph, rank
 from knowledge_agents.catalog.__main__ import main
 from knowledge_agents.catalog.check import check_vault
 from knowledge_agents.catalog.rank import Answer, rank_question
-from knowledge_agents.catalog.vault import load_vault
+from knowledge_agents.catalog.vault import Note, load_vault
 
 pytestmark = pytest.mark.unit
 
@@ -408,3 +408,95 @@ def test_public_concept_cannot_point_at_private_one(tmp_path):
     extra = {**concept("c-a", "alpha thing", related=["c-b"]), "private/concepts/c-b.md":
              concept("c-b", "beta thing", visibility="private")["concepts/c-b.md"]}
     assert "public-to-private" in rules(make_vault(tmp_path, extra))
+
+
+PAGES = {"glossary.md": "# Glossary\n", "review.md": "# Review\n"}
+
+
+def block(root: Path, rel: str) -> str:
+    text = (root / rel).read_text(encoding="utf-8")
+    return text[text.find(generate.START):] if generate.START in text else ""
+
+
+@pytest.mark.parametrize("name, text, found", [
+    ("GPT-4", "We tried GPT-4.", True),
+    ("GPT-4", "We tried GPT-4o today.", False),
+    ("GPT-4", "We tried GPT-4.5 today.", False),
+    ("pass@k", "Scored by pass@k here.", True),
+    ("pass@k", "Scored by pass@kx here.", False),
+    ("training data", "leaks into training\n  data quickly", True),
+    ("widget", "a widgets list", False),
+])
+def test_name_pattern_keeps_names_whole(name, text, found):
+    assert bool(concepts.name_pattern(name).search(text)) is found
+
+
+def test_longest_name_takes_the_words():
+    notes = [Note(id="q-x", kind="question", path="questions/q-x.md", meta={"question": "Is training data enough?"},
+                  body="", text="")]
+    fake = [Note(id="c-long", kind="concept", path="", meta={"name": "training data"}, body="", text=""),
+            Note(id="c-short", kind="concept", path="", meta={"name": "training"}, body="", text="")]
+    assert concepts.mentions(notes, fake) == {"q-x": {"c-long": "training data"}}
+
+
+def test_proposed_concept_shows_only_on_its_own_page_and_review(tmp_path):
+    root = make_vault(tmp_path, {**PAGES, **concept("c-data", "training data")})
+    assert "[[v-panel-01]] (claim, as \"training data\")" in block(root, "concepts/c-data.md")
+    assert "Proposed" in block(root, "concepts/c-data.md")
+    assert "Concepts:" not in block(root, "claims/v-panel-01.md")
+    assert "c-data" not in block(root, "glossary.md")
+    assert "[[c-data]] **training data**" in block(root, "review.md")
+    assert rules(root) == set()
+
+
+def test_accepted_concept_marks_notes_and_joins_the_glossary(tmp_path):
+    root = make_vault(tmp_path, {**PAGES, **concept("c-data", "training data", state="accepted")})
+    assert "**Concepts:** [[c-data|training data]] (term)" in block(root, "claims/v-panel-01.md")
+    assert "Mentioned in 1 note." in block(root, "glossary.md")
+    assert "c-data" not in block(root, "review.md")
+    assert rules(root) == set()
+
+
+def test_private_note_never_listed_as_a_mention(tmp_path):
+    private = ("---\nid: q-secret\nquestion: Is training data private?\ntheme: t-evals\nstatus: open\n"
+               "state: proposed\nweight: 0\nvisibility: private\ndepends_on: []\n---\n")
+    root = make_vault(tmp_path, {**concept("c-data", "training data", state="accepted"),
+                                 "private/questions/q-secret.md": private})
+    assert "q-secret" not in block(root, "concepts/c-data.md")
+
+
+def test_private_concept_never_marks_a_public_note(tmp_path):
+    secret = concept("c-data", "training data", state="accepted", visibility="private")["concepts/c-data.md"]
+    claim = FILES["claims/v-panel-01.md"].replace(
+        "visibility: public", "concepts_add:\n  - {id: c-data, text: training data}\nvisibility: public")
+    root = make_vault(tmp_path, {**PAGES, "private/concepts/c-data.md": secret, "claims/v-panel-01.md": claim})
+    assert "c-data" not in block(root, "claims/v-panel-01.md")
+    assert "c-data" not in block(root, "glossary.md") + block(root, "review.md")
+    assert "public-to-private" in rules(root)
+
+
+def test_concepts_add_and_skip(tmp_path):
+    extra = {**concept("c-data", "training data", state="accepted"),
+             **concept("c-leak", "leak detection", state="accepted")}
+    claim = FILES["claims/v-panel-01.md"].replace(
+        "visibility: public",
+        "concepts_add:\n  - {id: c-leak, text: leak into}\nconcepts_skip: [c-data]\nvisibility: public")
+    root = make_vault(tmp_path, {**extra, "claims/v-panel-01.md": claim})
+    line = block(root, "claims/v-panel-01.md")
+    assert "[[c-leak|leak into]]" in line and "c-data" not in line
+    assert rules(root) == set()
+
+
+def test_concepts_add_with_words_not_in_the_note_is_reported(tmp_path):
+    claim = FILES["claims/v-panel-01.md"].replace(
+        "visibility: public", "concepts_add:\n  - {id: c-data, text: nowhere words}\nvisibility: public")
+    root = make_vault(tmp_path, {**concept("c-data", "training data"), "claims/v-panel-01.md": claim})
+    assert "concept-text" in rules(root)
+
+
+def test_build_reports_a_concept_no_note_names(tmp_path, capsys):
+    root = make_vault(tmp_path, concept("c-none", "gizmo method"))
+    assert main(["build", "--vault", str(root)]) == 0
+    out = capsys.readouterr()
+    assert "concept c-none is found in no public note" in out.out
+    assert "ev=concept_hits" in out.err and "unmatched=1" in out.err

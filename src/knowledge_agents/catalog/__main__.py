@@ -48,6 +48,13 @@ def main(argv: list[str] | None = None) -> int:
         changed = generate.write(vault)
         for rel in changed:
             print(f"vault-build: updated {rel}")
+        counts = generate.concept_counts(vault)
+        for cid, n in counts.items():
+            if n == 0:
+                print(f"vault-build: concept {cid} is found in no public note; add the words notes use "
+                      "to its aliases or hidden_aliases, or drop it")
+        log("concept_hits", concepts=len(counts), unmatched=sum(1 for n in counts.values() if n == 0),
+            **{cid.removeprefix("c-"): n for cid, n in counts.items()})
         log("vault_build", notes=len(vault.notes), changed=len(changed))
         return 0
 

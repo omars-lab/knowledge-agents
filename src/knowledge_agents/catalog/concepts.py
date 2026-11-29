@@ -87,8 +87,9 @@ def note_problems(meta: dict[str, Any]) -> list[tuple[str, str, str]]:
     for text, key in labels(meta):
         fold = text.casefold()
         if fold in seen:
-            out.append(("label-clash", f"'{text}' is in both {seen[fold]} and {key}",
-                        "keep each name in one field only (SKOS S13)"))
+            where = f"twice in {key}" if seen[fold] == key else f"in both {seen[fold]} and {key}"
+            out.append(("label-clash", f"'{text}' is {where} (names count as one whatever their case)",
+                        "keep each name once, in one field only (SKOS S13)"))
         seen.setdefault(fold, key)
         if fold in STOPWORDS:
             out.append(("concept-stopword", f"'{text}' is an everyday word of the field",
@@ -100,6 +101,114 @@ def note_problems(meta: dict[str, Any]) -> list[tuple[str, str, str]]:
         if text.casefold() not in seen:
             out.append(("field", f"ambiguous name '{text}' is not one of the concept's names",
                         "add it to aliases, or drop it from ambiguous"))
+    return out
+
+
+# --- Finding mentions -------------------------------------------------------------------------
+
+GENERATED_RE = re.compile(r"<!-- catalog:generated:start.*?<!-- catalog:generated:end -->", re.S)
+# Inline spans never searched: code, wikilinks, markdown links and bare urls.
+SKIP_SPAN_RE = re.compile(r"`[^`]*`|\[\[[^\]]*\]\]|\[[^\]]*\]\([^)]*\)|https?://\S+")
+TEXT_FIELDS = ("question", "statement", "title", "definition")
+
+
+def prose(note: Any) -> str:
+    """The text of a note a reader reads as prose: its sentence fields and its body, without the
+    generated block, headings, tables, code blocks, links and code spans."""
+    parts = [str(note.meta[k]) for k in TEXT_FIELDS if isinstance(note.meta.get(k), str)]
+    fenced = False
+    for line in GENERATED_RE.sub("", note.body).splitlines():
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+            continue
+        if fenced or line.lstrip().startswith(("#", "|")):
+            continue
+        parts.append(line)
+    return SKIP_SPAN_RE.sub(" ", "\n".join(parts))
+
+
+def name_pattern(text: str, flags: int = 0) -> re.Pattern[str]:
+    """Whole words only. `-`, `.` and `@` count as part of a name, so "GPT-4" and "pass@k" stay
+    whole, but a full stop ending a sentence does not. A space in a name matches any run of
+    spaces or a line break, so a name wrapped across two lines is still found."""
+    words = r"\s+".join(re.escape(w) for w in text.split())
+    return re.compile(r"(?<![\w.@-])" + words + r"(?![\w@-]|\.\w)", flags)
+
+
+def matchers(concepts: Iterable[Any]) -> list[tuple[re.Pattern[str], str]]:
+    """(pattern, concept id) for every name that may be matched, longest name first. A name
+    listed under ambiguous is left out: it is only marked through concepts_add on a note."""
+    out: list[tuple[int, str, re.Pattern[str], str]] = []
+    for c in concepts:
+        skip = {a.casefold() for a in ids(c.meta, "ambiguous")}
+        flags = re.IGNORECASE if c.meta.get("match_case") == "any" else 0
+        for text, _ in labels(c.meta):
+            if text.casefold() in skip:
+                continue
+            out.append((len(text), text, name_pattern(text, flags), c.id))
+    out.sort(key=lambda m: (-m[0], m[1]))
+    return [(p, cid) for _, _, p, cid in out]
+
+
+def find(text: str, found: list[tuple[re.Pattern[str], str]]) -> dict[str, str]:
+    """concept id -> the first words that named it. A longer name wins over a shorter one
+    inside it ("small language model" over "language model")."""
+    taken: list[tuple[int, int]] = []
+    hits: dict[str, tuple[int, str]] = {}
+    for pattern, cid in found:
+        for m in pattern.finditer(text):
+            if any(m.start() < e and s < m.end() for s, e in taken):
+                continue
+            taken.append((m.start(), m.end()))
+            if cid not in hits or m.start() < hits[cid][0]:
+                hits[cid] = (m.start(), m.group(0))
+    return {cid: words for cid, (_, words) in sorted(hits.items(), key=lambda h: h[1][0])}
+
+
+def overrides(meta: dict[str, Any]) -> tuple[list[dict[str, Any]], list[str]]:
+    add = meta.get("concepts_add") or []
+    return (add if isinstance(add, list) else []), ids(meta, "concepts_skip")
+
+
+def mentions(notes: Iterable[Any], concepts: Iterable[Any]) -> dict[str, dict[str, str]]:
+    """note id -> {concept id: words that named it}, for every note but the concepts themselves.
+    Only the concepts passed in can appear, so a caller that passes public accepted concepts can
+    never get a private or proposed one back, even through concepts_add."""
+    concepts = list(concepts)
+    known = {c.id for c in concepts}
+    found = matchers(concepts)
+    out: dict[str, dict[str, str]] = {}
+    for note in notes:
+        if note.kind == "concept":
+            continue
+        hits = find(prose(note), found)
+        add, skip = overrides(note.meta)
+        for entry in add:
+            if isinstance(entry, dict) and str(entry.get("id")) in known and entry.get("text"):
+                hits.setdefault(str(entry["id"]), str(entry["text"]))
+        for cid in skip:
+            hits.pop(cid, None)
+        if hits:
+            out[note.id] = hits
+    return out
+
+
+def override_problems(note: Any) -> list[tuple[str, str, str]]:
+    """concepts_add must be a list of {id, text} whose text is really in the note."""
+    out: list[tuple[str, str, str]] = []
+    add = note.meta.get("concepts_add")
+    if add is not None and not isinstance(add, list):
+        return [("field", f"concepts_add is {add!r}", "write concepts_add as a list of {id, text}")]
+    text = prose(note)
+    for entry in add or []:
+        if not isinstance(entry, dict) or not entry.get("id") or not entry.get("text"):
+            out.append(("field", f"concepts_add entry {entry!r} needs id and text", "write it as {id: c-..., text: ...}"))
+        elif not name_pattern(str(entry["text"])).search(text):
+            out.append(("concept-text", f"concepts_add text '{entry['text']}' is not in the note's prose",
+                        "copy the words exactly as they appear in the note"))
+    skip = note.meta.get("concepts_skip")
+    if skip is not None and not isinstance(skip, list):
+        out.append(("field", f"concepts_skip is {skip!r}", "write concepts_skip as a list of concept ids"))
     return out
 
 

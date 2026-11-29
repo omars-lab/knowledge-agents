@@ -124,6 +124,26 @@ state: proposed                # proposed | accepted; only accepted concepts go 
 visibility: public
 ```
 
+**How a concept is found in notes.** `make vault-build` looks for every name of every public
+concept (`name`, `aliases`, `hidden_aliases`, but not names under `ambiguous`) in the text of each
+public question, claim, theme, video, note and speaker: the `question`, `statement`, `title` and
+`definition` fields and the body. It skips the generated section, code, headings, tables, links
+and `[[links]]`. A name matches as whole words only: `-`, `.` and `@` count as part of a name,
+so `GPT-4` does not match inside `GPT-4o`, and a space in a name also matches a line break. When
+two names overlap, the longer one wins. Questions are written in plain words, so a concept is
+usually found through a plain-word `hidden_aliases` entry ("thinks longer" for test-time compute).
+
+The build prints each concept that no public note names, and logs `ev=concept_hits` with the
+count for each one. A concept with no hits needs the words notes really use, or dropping.
+
+**Fixing a wrong or missing match by hand**, in the note's frontmatter:
+
+```yaml
+concepts_add:                  # mark a concept the matcher missed
+  - {id: c-rag, text: search-then-answer}   # text must appear in the note's text
+concepts_skip: [c-context-window]          # never mark this concept on this note
+```
+
 ### Video, note, speaker, theme
 
 | Kind | Required fields |
@@ -150,9 +170,19 @@ Text between these two markers is written by `make vault-build` and overwritten 
 - **Theme:** its questions in reading order (dependencies first, then by rank) and a mermaid
   diagram of how they depend on each other.
 - **`index.md`:** the top 25 questions by rank.
+- **Question and claim, "Concepts" line:** the accepted concepts the note names, each linked to
+  its page, above "Answers" on a question. Left out when there are none.
+- **Concept:** "Mentioned in" (the public notes that name it, questions first, with the words
+  that named it) and "Narrower" (concepts that list it under `broader`). A proposed concept lists
+  the notes it *would* mark, so it can be judged before it is accepted.
+- **`glossary.md`:** accepted concepts grouped by type, with their other names, definition and
+  how many notes mention them.
+- **`review.md`:** proposed concepts grouped by type, with how many notes each would mark. This
+  page stays in the vault and is never copied to the site.
 
 Everything generated is built from **public notes only**, so a private note never shows up in
-a public page.
+a public page. A concept marks notes and joins the glossary only once it is `state: accepted`
+and public; a private concept never marks a public note, even through `concepts_add`.
 
 ## Rank
 
@@ -190,6 +220,7 @@ Ties break by id, so the order is stable.
 | `concept-short-name` | a name of 3 letters or fewer, or mostly capitals, has `match_case: any` |
 | `concept-related` | `related` names a concept already above or below it through `broader` |
 | `wikidata` | `wikidata` is not a Q-number |
+| `concept-text` | a `concepts_add` entry's `text` is not in the note's text (a wrong shape of `concepts_add` or `concepts_skip` is a `field` problem) |
 | `orphan-claim` | a claim answers no question |
 | `position` | a video claim has no `start_seconds`/`end_seconds`, or a note claim has no `heading_path` |
 | `link` | a video claim's link is not the video url at its start second |
@@ -210,7 +241,7 @@ dependency loop it also skips `generated-current`, because the reading order can
 ## Code
 
 `src/knowledge_agents/catalog/`: `vault.py` (reads notes and research files), `graph.py` (dependencies, loops,
-reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept rules), `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
+reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept rules, finding concepts in note text), `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
 `scripts/public_check.py`), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
 data only.

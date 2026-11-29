@@ -22,7 +22,7 @@ PRIVATE_DIR = "private"
 # Written by the research-questions skill, one file per public question: <question id>.yaml.
 RESEARCH_DIR = "research"
 # Files at the vault root that are pages, not catalog notes.
-ROOT_PAGES = {"index.md", "README.md", "review.md"}
+ROOT_PAGES = {"index.md", "README.md", "review.md", "glossary.md"}
 
 
 class VaultError(Exception):

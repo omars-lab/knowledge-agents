@@ -215,6 +215,16 @@ class _Checker:
                     continue
                 self.ref(n, target, {"concept"}, key)
 
+    def concept_overrides(self, n: Note) -> None:
+        for rule, message, fix in concepts.override_problems(n):
+            self.add(n.path, rule, message, fix)
+        add, skip = concepts.overrides(n.meta)
+        for entry in add:
+            if isinstance(entry, dict) and entry.get("id"):
+                self.ref(n, entry["id"], {"concept"}, "concepts_add")
+        for cid in skip:
+            self.ref(n, cid, {"concept"}, "concepts_skip")
+
     def simple(self, n: Note, key: str) -> None:
         if _need(n.meta, key):
             self.add(n.path, "field", f"{key} is missing", f"set {key}")
@@ -276,6 +286,7 @@ class _Checker:
             self.visibility(n)
             self.id_matches(n)
             per_kind[n.kind](n)
+            self.concept_overrides(n)
             self.wikilinks(n.path, n.body, n.public)
             if n.public:
                 self.public_text(n.path, n.text)
