@@ -1,0 +1,229 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-what-makes-an-agent
+researched_at: '2026-11-28'
+search_terms:
+- what is an ai agent
+- agents vs chatbots
+- agentic ai definition
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 2640
+  arxiv:
+    status: ok
+    searched: 3
+    found: 3
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43560849
+  title: What, exactly, is an 'AI Agent'? Here's a litmus test
+  where: Hacker News
+  date: '2025-04-02'
+  role: answers
+  engagement: 94
+  comments: 41
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43825858
+  title: What Is an AI Agent?
+  where: Hacker News
+  date: '2025-04-28'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42452210
+  title: What Is an AI Agent
+  where: Hacker News
+  date: '2024-12-18'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44188146
+  title: What Is an AI Agent, Really
+  where: Hacker News
+  date: '2025-06-05'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42602326
+  title: What Is an AI Agent? A Computer Scientist Explains the Next Wave of AI Tools
+  where: Hacker News
+  date: '2025-01-05'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42347012
+  title: AI Chatbot vs. Agent vs. Chatbot
+  where: Hacker News
+  date: '2024-12-07'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41432484
+  title: Chatbots vs. Actbots
+  where: Hacker News
+  date: '2024-09-03'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43523108
+  title: Four bad definitions of "Agentic AI"
+  where: Hacker News
+  date: '2025-03-30'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2506.01463v1
+  title: 'Agentic AI and Multiagentic: Are We Reinventing the Wheel?'
+  where: arXiv cs.MA
+  date: '2025-06-02'
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=HTNz4L2XM58
+  title: AI Agents Explained for Beginners (And How to Build One)
+  where: Roboverse
+  date: null
+  role: answers
+  engagement: 266180
+- site: youtube
+  url: https://www.youtube.com/watch?v=FwOTs4UxQS4
+  title: AI Agents, Clearly Explained
+  where: Jeff Su
+  date: null
+  role: answers
+  engagement: 5851222
+- site: youtube
+  url: https://www.youtube.com/watch?v=ZvDkJsKE80k
+  title: AI Agents Explained - What Is an AI Agent and how to build one? (Real Examples, Not Hype)
+  where: Tech With Tim
+  date: null
+  role: answers
+  engagement: 522980
+- site: youtube
+  url: https://www.youtube.com/watch?v=hLJTcVHW8_I
+  title: 'AI Agents Explained: A Comprehensive Guide for Beginners'
+  where: 'AI Alfie '
+  date: null
+  role: answers
+  engagement: 626877
+- site: youtube
+  url: https://www.youtube.com/watch?v=F8NKVhkZZWI
+  title: What are AI Agents?
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 1815470
+- site: youtube
+  url: https://www.youtube.com/watch?v=wazHMMaiDEA
+  title: AI Agents Explained Like You're 5 (Seriously, Easiest Explanation Ever!)
+  where: Vendasta
+  date: null
+  role: answers
+  engagement: 877316
+- site: youtube
+  url: https://www.youtube.com/watch?v=gfXqc_wOJVI
+  title: 'AI Agents vs AI Chatbots: What REALLY Makes Them Different'
+  where: Vlad Talks Tech
+  date: null
+  role: answers
+  engagement: 10117
+- site: youtube
+  url: https://www.youtube.com/watch?v=_sPS_LeoIF4
+  title: 'AI Agents vs Chatbots: Learn the Difference in 90 Seconds!'
+  where: DataStax
+  date: null
+  role: answers
+  engagement: 5300
+- site: youtube
+  url: https://www.youtube.com/watch?v=E-YDF7OuESw
+  title: 'AI Agents vs AI Chatbots: What’s the difference - AI Agents Explained UNDER 2 Minutes'
+  where: MaxonShire
+  date: null
+  role: answers
+  engagement: 5874
+- site: youtube
+  url: https://www.youtube.com/watch?v=O2gerCxEXvc
+  title: Generative AI vs AI agents vs Agentic AI
+  where: codebasics
+  date: null
+  role: answers
+  engagement: 747398
+- site: youtube
+  url: https://www.youtube.com/watch?v=DbEaGrygLtU
+  title: Chatbot vs AI Agent vs Harnessed AI Agent Explained in 5 Minutes | What's the Difference & Use Cases
+  where: Learn with Whiteboard
+  date: null
+  role: answers
+  engagement: 3729
+- site: youtube
+  url: https://www.youtube.com/watch?v=yWW7ZqnRWpo
+  title: 'AI Agent vs. ChatBot vs. LLM : What''s the difference ? | Simply Explained'
+  where: Apna College
+  date: null
+  role: answers
+  engagement: 230053
+- site: youtube
+  url: https://www.youtube.com/watch?v=EDb37y_MhRw
+  title: 'Generative vs Agentic AI: Shaping the Future of AI Collaboration'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=mnbERkIp6Wo
+  title: What Is Agentic AI ? All You Need to Know in Under 5 Minutes
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=15_pppse4fY
+  title: What is Agentic AI and How Does it Work?
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=-pqzyvRp3Tc
+  title: What is Agentic AI? An Easy Explanation For Everyone
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=vbKKQATMZ-0
+  title: 'Agentic AI Explained: The Complete 2026 Guide'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=GScUjc-A4yE
+  title: AI Agent Fundamentals
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=_R_d3ibfttY
+  title: Generative AI vs AI Agents vs Agentic AI Explained | Complete Beginner's Guide (2026)
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null

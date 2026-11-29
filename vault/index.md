@@ -13,12 +13,12 @@ These seed questions are drafts (`state: proposed`) until Omar accepts them.
 | 2 | [[q-agent-reliability]] How reliable are agents on long, many-step tasks today? | 8 | 2 questions depend on it; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched |
 | 3 | [[q-cost-of-intelligence]] How fast is the cost of AI falling, and what does that make possible? | 6.5 | 1 question depends on it; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched |
 | 4 | [[q-measure-real-work]] How do you measure whether AI helps with real work? | 6.5 | 1 question depends on it; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched |
-| 5 | [[q-ai-changes-software-work]] How is AI changing the work of software engineers? | 5 | discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched |
-| 6 | [[q-benchmarks-trusted]] Can public benchmark scores be trusted? | 5 | discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched |
-| 7 | [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts? | 5 | discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched |
-| 8 | [[q-long-context-vs-retrieval]] When does a long context window replace searching for the right documents? | 5 | discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched |
-| 9 | [[q-scaling-continues]] Is making models bigger still the main way they get better? | 1.5 | 1 question depends on it |
-| 10 | [[q-what-makes-an-agent]] What makes a system an agent rather than a chatbot? | 1.5 | 1 question depends on it |
-| 11 | [[q-reasoning-models]] What changes when a model thinks longer before it answers? | 0 | no answers, dependents or weight yet |
-| 12 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 0 | no answers, dependents or weight yet |
+| 5 | [[q-scaling-continues]] Is making models bigger still the main way they get better? | 6.5 | 1 question depends on it; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched |
+| 6 | [[q-what-makes-an-agent]] What makes a system an agent rather than a chatbot? | 5.5 | 1 question depends on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1) |
+| 7 | [[q-ai-changes-software-work]] How is AI changing the work of software engineers? | 5 | discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched |
+| 8 | [[q-benchmarks-trusted]] Can public benchmark scores be trusted? | 5 | discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched |
+| 9 | [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts? | 5 | discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched |
+| 10 | [[q-long-context-vs-retrieval]] When does a long context window replace searching for the right documents? | 5 | discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched |
+| 11 | [[q-reasoning-models]] What changes when a model thinks longer before it answers? | 5 | discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched |
+| 12 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
 <!-- catalog:generated:end -->
