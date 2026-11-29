@@ -1,0 +1,336 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-changes-software-work
+researched_at: '2026-11-28'
+search_terms:
+- ai software engineering jobs
+- ai coding productivity
+- future of software engineers ai
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 180
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=37280060
+  title: Will AI Take Software Engineering Jobs?
+  where: Hacker News
+  date: '2023-08-27'
+  role: discusses
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48315687
+  title: AI is changing this job so fast the interview process can't keep up
+  where: Hacker News
+  date: '2026-05-28'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46712764
+  title: Impact of AI on the 2025 Software Engineering Job Market (2025)
+  where: Hacker News
+  date: '2026-01-21'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=34096851
+  title: I wrote a short story about losing your software engineering job to an AI
+  where: Hacker News
+  date: '2022-12-22'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48833358
+  title: AI is rewriting the hiring playbook for coders
+  where: Hacker News
+  date: '2026-07-08'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39912589
+  title: 'Ask HN: What is the future of the entry-level software engineering job?'
+  where: Hacker News
+  date: '2024-04-03'
+  role: asks
+  engagement: 26
+  comments: 38
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47694303
+  title: The demise of software engineering jobs has been greatly exaggerated
+  where: Hacker News
+  date: '2026-04-08'
+  role: discusses
+  engagement: 19
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46377142
+  title: 'Productivity and AI: it''s the tool, not the model'
+  where: Hacker News
+  date: '2025-12-24'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43195586
+  title: 'Salesforce: No new engineer hires this year as AI coding tools lift productivity'
+  where: Hacker News
+  date: '2025-02-27'
+  role: discusses
+  engagement: 3
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45539965
+  title: 'Ask HN: Do AI coding tools boost productivity in your company/team?'
+  where: Hacker News
+  date: '2025-10-10'
+  role: asks
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45614155
+  title: AI coding tools made developers 19% slower (METR study)
+  where: Hacker News
+  date: '2025-10-17'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44526912
+  title: AI coding tools can reduce productivity
+  where: Hacker News
+  date: '2025-07-10'
+  role: answers
+  engagement: 279
+  comments: 274
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44347313
+  title: AI hasn't (yet) transformed coding productivity
+  where: Hacker News
+  date: '2025-06-22'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43559125
+  title: Anecdotal evidence of code productivity boost with AI
+  where: Hacker News
+  date: '2025-04-02'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47077676
+  title: Productivity gains from AI coding assistants haven’t budged past 10% – survey
+  where: Hacker News
+  date: '2026-02-19'
+  role: answers
+  engagement: 76
+  comments: 92
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45224742
+  title: The productivity paradox of AI coding assistants
+  where: Hacker News
+  date: '2025-09-12'
+  role: discusses
+  engagement: 10
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36145383
+  title: Westpac sees 46 percent productivity gain from AI coding experiment
+  where: Hacker News
+  date: '2023-05-31'
+  role: answers
+  engagement: 7
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48672041
+  title: 'Writing code versus shipping code: Productivity effects of AI coding tools'
+  where: Hacker News
+  date: '2026-06-25'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46794980
+  title: The Productivity Ceiling of AI Coding Tools
+  where: Hacker News
+  date: '2026-01-28'
+  role: discusses
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45953674
+  title: How AI Is Rewriting the Future of Software Engineers
+  where: Hacker News
+  date: '2025-11-17'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43713911
+  title: 'Ask HN: What is the future of tech roles?'
+  where: Hacker News
+  date: '2025-04-17'
+  role: asks
+  engagement: 9
+  comments: 13
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41940176
+  title: Context, not code, is the future of software development
+  where: Hacker News
+  date: '2024-10-24'
+  role: discusses
+  engagement: 3
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46537469
+  title: 'Ask HN: Identity crisis as a software engineer because of AI'
+  where: Hacker News
+  date: '2026-01-08'
+  role: asks
+  engagement: 12
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39401690
+  title: 'Ask HN: Has AI/LLMs turned you off of tech?'
+  where: Hacker News
+  date: '2024-02-16'
+  role: discusses
+  engagement: 30
+  comments: 33
+- site: youtube
+  url: https://www.youtube.com/watch?v=gNPH2axWjF8
+  title: I was wrong about AI. Here are my updated thoughts
+  where: SuperSimpleDev
+  date: null
+  role: discusses
+  engagement: 159741
+- site: youtube
+  url: https://www.youtube.com/watch?v=1kZBa6HEQnU
+  title: Is AI Killing Developer Jobs? The Reality.
+  where: Stefan Mischook
+  date: null
+  role: discusses
+  engagement: 23461
+- site: youtube
+  url: https://www.youtube.com/watch?v=CkA1zF6QB-s
+  title: 'AI Industry Expert: Why Now Is the BEST Time to Become a Software Engineer'
+  where: Sajjaad Khader
+  date: null
+  role: discusses
+  engagement: 75941
+- site: youtube
+  url: https://www.youtube.com/watch?v=KrlaBpyWH_k
+  title: 'The #1 Skill You Need to Survive the AI Era | OpenAI Engineer'
+  where: Amigoscode
+  date: null
+  role: discusses
+  engagement: 176088
+- site: youtube
+  url: https://www.youtube.com/watch?v=Di9OciIUe7w
+  title: Why AI Replacing Software Engineers Has Completely Backfired
+  where: Aman Manazir and Zen van Riel
+  date: null
+  role: discusses
+  engagement: 88970
+- site: youtube
+  url: https://www.youtube.com/watch?v=feWTs8VyIac
+  title: 'AI Isn''t Replacing Software Engineers: The Truth Is Much Worse'
+  where: RobertElderSoftware
+  date: null
+  role: discusses
+  engagement: 200376
+- site: youtube
+  url: https://www.youtube.com/watch?v=v5FYtD1hy6w
+  title: The New Job of a Software Engineer (It's Not Writing Code)
+  where: Tech With Tim
+  date: null
+  role: discusses
+  engagement: 216615
+- site: youtube
+  url: https://www.youtube.com/watch?v=MLSs8Asmthk
+  title: Busting the AI coding productivity myth
+  where: Jo Van Eyck
+  date: null
+  role: discusses
+  engagement: 10709
+- site: youtube
+  url: https://www.youtube.com/watch?v=4kXxgpZo7lE
+  title: 'AI Coding Tools: The Productivity Trap Most Companies Miss'
+  where: MIT Sloan Management Review
+  date: null
+  role: discusses
+  engagement: 2405
+- site: youtube
+  url: https://www.youtube.com/watch?v=E_xN-uC-lT0
+  title: The Dumbest New Trend in Coding Productivity Setting Money on Fire
+  where: Internet of Bugs
+  date: null
+  role: discusses
+  engagement: 61311
+- site: youtube
+  url: https://www.youtube.com/watch?v=91B_v-wOaws
+  title: I Have Spent 500+ Hours Programming With AI. This Is what I learned
+  where: The Coding Sloth
+  date: null
+  role: discusses
+  engagement: 821096
+- site: youtube
+  url: https://www.youtube.com/watch?v=h0hdaHPKDdI
+  title: What 6 months of AI coding did to my dev team
+  where: Axel Molist
+  date: null
+  role: discusses
+  engagement: 656988
+- site: youtube
+  url: https://www.youtube.com/watch?v=Oq8TUJuButM
+  title: Will AI Replace Software Engineers?
+  where: SuperSimpleDev
+  date: null
+  role: discusses
+  engagement: 191583
+- site: youtube
+  url: https://www.youtube.com/watch?v=ENK50B9R550
+  title: Writing Code by Hand Has Officially Ended
+  where: Amigoscode
+  date: null
+  role: discusses
+  engagement: 67224
+- site: youtube
+  url: https://www.youtube.com/watch?v=F91uY7QiZUs
+  title: AI Coding Is Starting to Collapse
+  where: The Infographics Show
+  date: null
+  role: discusses
+  engagement: 2025870
+- site: youtube
+  url: https://www.youtube.com/watch?v=LcLqC6M-cmo
+  title: The AI Takeover Has Completely Backfired
+  where: Sajjaad Khader
+  date: null
+  role: discusses
+  engagement: 298134
+- site: youtube
+  url: https://www.youtube.com/watch?v=1PdgNyOy20w
+  title: Is Software Engineering Dying in 2026? (What the Data Actually Says)
+  where: Tech With Tim
+  date: null
+  role: discusses
+  engagement: 256233

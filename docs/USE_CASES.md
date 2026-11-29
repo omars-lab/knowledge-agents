@@ -104,3 +104,15 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Commit hook: `scripts/hooks/pre-commit-public-check.sh`; CI: `.github/workflows/public-check.yml`
 **Tests**: `tst/unit/catalog/test_catalog.py` (made-up vault)
 **Docs**: `docs/CATALOG.md`, `docs/plans/question-catalog.md`
+
+## UC-10: How Much a Question Is Discussed on the Web (NEW)
+
+**What**: For each public question, search Hacker News, arXiv and YouTube; a judge agent labels each result as asking, discussing or answering it; the question page shows an "At a glance" box (rank and why, link counts by site, first and last seen, sites that couldn't be checked) and the links, and the rank gains up to 5 points from them
+**Commands**: `/research-questions <id|all>`, `make research-fetch Q=<id>` (or `ALL=1`), `make research-merge Q=<id>`
+**Code**:
+- Fetch and merge: `.claude/skills/research-questions/scripts/research.py`
+- Judge: `.claude/agents/discussion-judge.md`
+- Research file shape and rules: `src/knowledge_agents/catalog/discussion.py`; rank: `catalog/rank.py`; page sections: `catalog/generate.py`
+- Stored results: `vault/research/<question id>.yaml`
+**Tests**: `tst/unit/catalog/test_catalog.py` (research tests, made-up links)
+**Docs**: `docs/CATALOG.md` ("Research file", "Rank"), `.claude/goals/question-pages.md`

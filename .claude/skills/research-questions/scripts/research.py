@@ -24,6 +24,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -48,6 +49,9 @@ YT_TIMEOUT = 90  # seconds per yt-dlp search
 YT_DLP = os.environ.get("YT_DLP", "/usr/local/bin/miniconda3/envs/py3/bin/yt-dlp")
 PER_TERM = {"hackernews": 15, "arxiv": 10, "youtube": 8, "reddit": 10}
 LABELS = set(ROLES) | {"unrelated"}
+# arXiv's API terms ask for one request every 3 seconds; faster gets HTTP 429.
+MIN_GAP = {"arxiv": 3.5}
+_last_call: dict[str, float] = {}
 
 
 class ResearchError(Exception):
@@ -65,6 +69,11 @@ def log(ev: str, **kv) -> None:
 
 
 def get(url: str, site: str) -> bytes:
+    wait = MIN_GAP.get(site, 0) - (time.monotonic() - _last_call.get(site, -1e9))
+    if wait > 0:
+        log("http_pace", site=site, seconds=round(wait, 1))
+        time.sleep(wait)
+    _last_call[site] = time.monotonic()
     log("http_start", site=site, url=url)
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
@@ -272,6 +281,7 @@ def merge_one(vault: Vault, note: Note) -> Path:
         if c.get("comments") is not None:
             link["comments"] = c["comments"]
         links.append(link)
+    links, repeats = drop_repeats(links)
     data = {"question": note.id, "researched_at": batch["researched_at"], "search_terms": batch["search_terms"],
             "sites": batch["sites"], "links": links}
     found = problems(note.id, data)
@@ -283,8 +293,24 @@ def merge_one(vault: Vault, note: Note) -> Path:
             f"# Edit search_terms on the question and re-run; hand edits here are overwritten.\n")
     path.write_text(head + yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
     kept = len(links)
-    log("merged", q=note.id, candidates=len(by_id), kept=kept, unrelated=len(by_id) - kept, path=str(path))
+    log("merged", q=note.id, candidates=len(by_id), kept=kept, repeats=repeats,
+        unrelated=len(by_id) - kept - repeats, path=str(path))
     return path
+
+
+def drop_repeats(links: list[dict]) -> tuple[list[dict], int]:
+    """The same post submitted again (same site, same title) counts once: keep the copy with the
+    most points, in the place of the first copy."""
+    best: dict[tuple[str, str], int] = {}
+    for i, link in enumerate(links):
+        key = (link["site"], " ".join(link["title"].lower().split()))
+        j = best.get(key)
+        if j is None:
+            best[key] = i
+        elif (link.get("engagement") or 0) > (links[j].get("engagement") or 0):
+            links[j], best[key] = link, j
+    keep = sorted(set(best.values()))
+    return [links[i] for i in keep], len(links) - len(keep)
 
 
 def main(argv: list[str] | None = None) -> int:

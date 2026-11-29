@@ -1,0 +1,372 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-measure-real-work
+researched_at: '2026-11-28'
+search_terms:
+- ai productivity study
+- measuring ai productivity
+- ai real world tasks evaluation
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 84
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44571564
+  title: My Participation in the METR AI Productivity Study
+  where: Hacker News
+  date: '2025-07-15'
+  role: discusses
+  engagement: 13
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44529163
+  title: METR's AI productivity study is good
+  where: Hacker News
+  date: '2025-07-11'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49449269
+  title: 90% of executives say AI hasn't boosted productivity
+  where: Hacker News
+  date: '2026-08-26'
+  role: discusses
+  engagement: 8
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47055979
+  title: AI adoption and Solow's productivity paradox
+  where: Hacker News
+  date: '2026-02-18'
+  role: discusses
+  engagement: 792
+  comments: 752
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48777257
+  title: AI saves about 3% of your hours, and almost none of it reaches the money
+  where: Hacker News
+  date: '2026-07-03'
+  role: answers
+  engagement: 77
+  comments: 94
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48632913
+  title: A 10-person team cut median cycle time from 72 to 27 hours in 30 days
+  where: Hacker News
+  date: '2026-06-22'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47827985
+  title: CEOs admit AI had no impact on employment or productivity
+  where: Hacker News
+  date: '2026-04-19'
+  role: discusses
+  engagement: 92
+  comments: 82
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47336239
+  title: '''AI brain fry'' is real – and it''s making workers more exhausted'
+  where: Hacker News
+  date: '2026-03-11'
+  role: discusses
+  engagement: 12
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41102107
+  title: Gen AI Increases Workloads and Decreases Productivity, Upwork Study Finds
+  where: Hacker News
+  date: '2024-07-29'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41076400
+  title: Study shock AI hinders productivity and makes working worse
+  where: Hacker News
+  date: '2024-07-26'
+  role: discusses
+  engagement: 2
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44775761
+  title: Does AI Boost Developer Productivity? (100k Devs Study)- Stanford Study [video]
+  where: Hacker News
+  date: '2025-08-03'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44809804
+  title: Does AI Boost Developer Productivity? (100k Devs Study) [video]
+  where: Hacker News
+  date: '2025-08-06'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38436065
+  title: Generative AI Boosts Worker Productivity 14% in First Real-World Study
+  where: Hacker News
+  date: '2023-11-27'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48599704
+  title: Measuring AI productivity yourself with gh, jq, and Git
+  where: Hacker News
+  date: '2026-06-19'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46361951
+  title: Measuring the impact of AI on developer productivity at Meta
+  where: Hacker News
+  date: '2025-12-23'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36152510
+  title: Measuring the productivity impact of generative AI
+  where: Hacker News
+  date: '2023-06-01'
+  role: answers
+  engagement: 92
+  comments: 101
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44567159
+  title: Measuring the Impact of AI on Experienced OSS Developer Productivity [pdf]
+  where: Hacker News
+  date: '2025-07-15'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44522772
+  title: Measuring the impact of AI on experienced open-source developer productivity
+  where: Hacker News
+  date: '2025-07-10'
+  role: answers
+  engagement: 775
+  comments: 485
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44524109
+  title: Measuring the Impact of AI on Experienced Open-Source Developer Productivity [pdf]
+  where: Hacker News
+  date: '2025-07-10'
+  role: answers
+  engagement: 18
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45661775
+  title: Measuring the Impact of Early-2025 AI on Experienced Developer Productivity
+  where: Hacker News
+  date: '2025-10-21'
+  role: answers
+  engagement: 4
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44559283
+  title: Measuring Impact of 2025 AI on Experienced Open-Source Developer Productivity [pdf]
+  where: Hacker News
+  date: '2025-07-14'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44541346
+  title: Measuring the Impact of Early-2025 AI on Experienced OpenSource Dev Productivity [pdf]
+  where: Hacker News
+  date: '2025-07-12'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46254932
+  title: Measuring Impact of Early-2025 AI on Experienced Open-Source Dev Productivity
+  where: Hacker News
+  date: '2025-12-13'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48130558
+  title: Measuring the Self-Reported Impact of Early-2026 AI on Tech Worker Productivity
+  where: Hacker News
+  date: '2026-05-14'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50496844
+  title: Engineering Fought Productivity Metrics. AI Ended the Fight
+  where: Hacker News
+  date: '2026-11-14'
+  role: discusses
+  engagement: 2
+  comments: 3
+- site: arxiv
+  url: https://arxiv.org/abs/2602.03593v1
+  title: 'Beyond the Commit: Developer Perspectives on Productivity with AI Coding Assistants'
+  where: arXiv cs.SE
+  date: '2026-02-03'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=idTBm06d6hQ
+  title: Bombshell Harvard Study Debunks The AI Productivity Narrative
+  where: Wall Street Millennial
+  date: null
+  role: discusses
+  engagement: 262192
+- site: youtube
+  url: https://www.youtube.com/watch?v=xWk9MP4ed-4
+  title: Harvard Just Discovered AI Isn’t Actually Working
+  where: Dylan John
+  date: null
+  role: discusses
+  engagement: 2394945
+- site: youtube
+  url: https://www.youtube.com/watch?v=tbDDYKRFjhk
+  title: Does AI Actually Boost Developer Productivity? (100k Devs Study) - Yegor Denisov-Blanch, Stanford
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 313775
+- site: youtube
+  url: https://www.youtube.com/watch?v=l6xqWJIZ_y4
+  title: Harvard Just Exposed the Biggest Lie About AI Productivity
+  where: 'Brendan Dell '
+  date: null
+  role: discusses
+  engagement: 116733
+- site: youtube
+  url: https://www.youtube.com/watch?v=kTbQAALjvgc
+  title: AI is causing productivity declines | Brian Merchant
+  where: The Tech Report
+  date: null
+  role: discusses
+  engagement: 353785
+- site: youtube
+  url: https://www.youtube.com/watch?v=Oe9ipmsKNQA
+  title: Harvard Just Measured the AI Productivity Paradox
+  where: Sarthak Vinayaka
+  date: null
+  role: discusses
+  engagement: 21988
+- site: youtube
+  url: https://www.youtube.com/watch?v=s1O4_BBUFpc
+  title: The AI productivity problem
+  where: The Neuro Futurist with Prof Joel Pearson
+  date: null
+  role: discusses
+  engagement: 17598
+- site: youtube
+  url: https://www.youtube.com/watch?v=vclKFMHfH4Y
+  title: An AI productivity crisis is coming for employers | Natasha Bernal
+  where: The Tech Report
+  date: null
+  role: discusses
+  engagement: 214261
+- site: youtube
+  url: https://www.youtube.com/watch?v=xHHlhoRC8W4
+  title: Measuring the impact of AI on software engineering – with Laura Tacho
+  where: The Pragmatic Engineer
+  date: null
+  role: answers
+  engagement: 324509
+- site: youtube
+  url: https://www.youtube.com/watch?v=XVqg_luNJhY
+  title: How Engineering Leaders Measure AI Productivity (ChaosMonkey Demo)
+  where: Matthieu McClintock
+  date: null
+  role: answers
+  engagement: 333
+- site: youtube
+  url: https://www.youtube.com/watch?v=UJFbqvDsb3g
+  title: 'Stop Wasting Money on AI: How to Measure Real Developer Productivity'
+  where: Apetech Tech Tutorials
+  date: null
+  role: answers
+  engagement: 333
+- site: youtube
+  url: https://www.youtube.com/watch?v=Bj6ef5e2RAw
+  title: How to Measure AI's Impact on Business Productivity
+  where: ActivTrak
+  date: null
+  role: answers
+  engagement: 295
+- site: youtube
+  url: https://www.youtube.com/watch?v=xCd_ENgn8yk
+  title: How to Measure AI Impact on Business Productivity
+  where: ActivTrak
+  date: null
+  role: answers
+  engagement: 298
+- site: youtube
+  url: https://www.youtube.com/watch?v=P_j8wG8bN6c
+  title: How to Measure AI Productivity in Agentic Systems | Arcus Partners - White Paper 2
+  where: Arcus Partners
+  date: null
+  role: answers
+  engagement: 69
+- site: youtube
+  url: https://www.youtube.com/watch?v=Pm9tIK1leF8
+  title: can you actually measure developer productivity? (ft GPT 5.2)
+  where: Tyler Dane
+  date: null
+  role: discusses
+  engagement: 57
+- site: youtube
+  url: https://www.youtube.com/watch?v=hGd-aC8VB2g
+  title: 'Team ''25 Europe | Highlight: From code to culture: Measuring dev productivity in the AI era'
+  where: Atlassian
+  date: null
+  role: answers
+  engagement: 178
+- site: youtube
+  url: https://www.youtube.com/watch?v=ubodW5oEoKY
+  title: '2510.04374 - GDPval: Evaluating AI Model Performance on Real World Economically Valuable Tasks'
+  where: AI Paper Cast
+  date: null
+  role: answers
+  engagement: 88
+- site: youtube
+  url: https://www.youtube.com/watch?v=EQj7CP33C88
+  title: 'OccuBench: Evaluating AI Agents on Real-World Professional Tasks via Language Environment Simulation'
+  where: Aaron McClendon
+  date: null
+  role: answers
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=mlh84Wrvo9g
+  title: 'GDPval : Evaluating AI Model Performance on Real-World Economically Valuable Tasks by OpenAI (2025)'
+  where: librebel
+  date: null
+  role: answers
+  engagement: 30
+- site: youtube
+  url: https://www.youtube.com/watch?v=gUpyynE7D9Y
+  title: 'GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks'
+  where: Emergent Mind
+  date: null
+  role: answers
+  engagement: 55

@@ -8,6 +8,7 @@ weight: 0
 depends_on:
   - {id: q-scaling-continues, reason: thinking longer is one answer to where gains come from now}
 asked_by: []
+search_terms: [reasoning models, test time compute, chain of thought reasoning llm]
 visibility: public
 ---
 

@@ -8,6 +8,7 @@ weight: 0
 depends_on:
   - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}
 asked_by: []
+search_terms: [local llm, small language models, running llms locally]
 visibility: public
 ---
 

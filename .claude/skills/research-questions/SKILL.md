@@ -54,6 +54,11 @@ asks, discusses, answers or unrelated. Numbers never come from a model.
 ## Gotchas
 
 - arXiv answers only over https and redirects; the script uses `https://export.arxiv.org`.
+- arXiv puts the machine on a cooldown after a burst: new searches get HTTP 429 while searches
+  it already answered still return 200. The script waits 3.5 s between arXiv calls so a run never
+  starts one, but waiting cannot end a cooldown already running. Judge what came back whole, fetch
+  the refused questions again once a new search returns 200, and judge those again (a fetch
+  renumbers the candidates). See `docs/issues/arxiv-cooldown.md`.
 - YouTube search through `yt-dlp --flat-playlist` gives views and channel but no upload date, so
   YouTube links have no date and don't count toward "first seen" and "last seen".
 - Hacker News counts are stories only (`tags=story`); `found` is Algolia's total match count for

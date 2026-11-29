@@ -9,6 +9,7 @@ depends_on:
   - {id: q-what-makes-an-agent, reason: you need to agree on what an agent is before judging one}
   - {id: q-what-counts-as-eval, reason: reliability claims rest on how it was measured}
 asked_by: []
+search_terms: [ai agent reliability, long horizon agent tasks, agent failure rate]
 visibility: public
 ---
 
@@ -19,9 +20,12 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 12** (score 3): 2 questions depend on it.
+- **Rank 2nd of 12** (score 8): 2 questions depend on it; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-agent-reliability`.
+- **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
+- **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -31,4 +35,36 @@ _No claims answer this yet._
 
 - [[q-ai-changes-software-work]]
 - [[q-human-in-the-loop]]
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "ai agent reliability", "long horizon agent tasks", "agent failure rate".
+
+### Asked
+
+- [Ask HN: What breaks when you run AI agents unsupervised?](https://news.ycombinator.com/item?id=47112543) (Hacker News, Feb 2026, 13 points)
+
+### Discussed
+
+- [Context Engineering Our Way to Long-Horizon Agents: LangChain’s Harrison Chase](https://www.youtube.com/watch?v=vtugjs2chdA) (YouTube, Sequoia Capital, 119,023 views)
+- [AI Agents are Distributed Systems and Need Reliability](https://www.youtube.com/watch?v=3Ox9Wqjn1Hk) (YouTube, Temporal, 33,972 views)
+- [How to Build Autonomous, Long-Horizon AI Agents | Basis](https://www.youtube.com/watch?v=54pwkcp48Lg) (YouTube, The MAD Podcast with Matt Turck, 8,286 views)
+- [Rethinking Environments for Long-Horizon Work — Rayan Garg, Theta Software](https://www.youtube.com/watch?v=2aS7aKoXn64) (YouTube, AI Engineer, 3,869 views)
+- [The 70% Failure Rate: Why Enterprise AI Agents Crash (And The Vessel Architecture)](https://www.youtube.com/watch?v=8OKWVwRXgcQ) (YouTube, Belén Idrovo | The Exponential Thinker, 1,431 views)
+- [AI Agents Have a 64% Failure Point (The Math Explains Why)](https://www.youtube.com/watch?v=AJMRqBai5MY) (YouTube, No Static, 795 views)
+- [Show HN: Terminal-Bench-RL: Training long-horizon terminal agents with RL](https://news.ycombinator.com/item?id=44721791) (Hacker News, Jul 2025, 125 points)
+- [5 Year AI Agent Engineer Interview When Evals Lie, Agents Fail Quietly](https://www.youtube.com/watch?v=fRKBfTvkJ1o) (YouTube, KRITYAAILABS, 79 views)
+- and 10 more in `vault/research/q-agent-reliability.yaml`
+
+### Answered
+
+- [Stanford CS329A Self-Improving AI Agents | Part 8 | Agentic Evaluations and Long Horizon Tasks](https://www.youtube.com/watch?v=8JAqLnTaZu4) (YouTube, Stanford Online, 16,108 views)
+- [Plan and Act: Enabling Agents to Solve Long Horizon Tasks](https://www.youtube.com/watch?v=_GdoyYufuw8) (YouTube, Arize AI, 587 views)
+- [KLong: Training LLM Agent for Extremely Long-horizon Tasks](https://www.youtube.com/watch?v=tMlUJYi4FLI) (YouTube, Emergent Mind, 143 views)
+- [Towards a Science of AI Agent Reliability](https://www.youtube.com/watch?v=Pivz8ax-oPU) (YouTube, Knut Jägersberg, 106 views)
+- [Stephan Rabanser: Towards a Science of AI Agent Reliability](https://www.youtube.com/watch?v=KwPmSYI8OZo) (YouTube, UMN CSE Data Science Initiative, 93 views)
+- [Towards a Science of AI Agent Reliability (Feb 2026)](https://www.youtube.com/watch?v=pYtC6OX8t-A) (YouTube, AI Paper Slop, 30 views)
+- [MiMo Code: Scaling coding agents to long-horizon tasks](https://news.ycombinator.com/item?id=48488156) (Hacker News, Jun 2026, 6 points)
+- [SlopCodeBench: Benchmarking How Coding Agents Degrade over Long-Horizon Tasks](https://news.ycombinator.com/item?id=50497649) (Hacker News, Nov 2026, 3 points)
+- and 16 more in `vault/research/q-agent-reliability.yaml`
 <!-- catalog:generated:end -->

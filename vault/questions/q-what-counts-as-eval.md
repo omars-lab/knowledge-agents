@@ -19,11 +19,11 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 12** (score 11): 4 questions depend on it; discussed in 41 web links (Hacker News 14, YouTube 14, arXiv 13); discussed on the web in the year before it was researched.
+- **Rank 1st of 12** (score 11): 4 questions depend on it; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 14, arXiv 13, YouTube 14. First seen Sep 2023, last seen Sep 2026.
-- **Where it comes up most:** Hacker News (14), arXiv cs.CL (5), arXiv cs.AI (5), Stanford Online (3).
-- **What the links do:** 0 ask it, 10 discuss it, 31 answer it.
+- **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
+- **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
+- **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
@@ -43,25 +43,21 @@ Searched 2026-11-28 for: "llm evals", "llm evaluation", "evaluating ai models".
 
 ### Discussed
 
-- [From Vibes to Production: Evaluating and Shipping AI Agents That Work 101 — Laurie Voss, Arize AI](https://www.youtube.com/watch?v=qZj7sqmidqA) (YouTube, AI Engineer, 25,694 views)
-- [We're approaching LLM prompt evaluation at QA.tech](https://news.ycombinator.com/item?id=41564798) (Hacker News, Sep 2024, 12 points)
-- [Bolt – How Mura Wrote an In-House LLM Eval Framework](https://news.ycombinator.com/item?id=45658227) (Hacker News, Oct 2025, 7 points)
-- [My LLM eval cried wolf. Here's what I measured](https://news.ycombinator.com/item?id=49626606) (Hacker News, Sep 2026, 6 points)
-- [Evaluating your AI models in the wild](https://news.ycombinator.com/item?id=41346129) (Hacker News, Aug 2024, 4 points)
-- [Evaluating your AI models in the wild](https://news.ycombinator.com/item?id=41381417) (Hacker News, Aug 2024, 1 points)
-- [ProverbEval: Exploring LLM Evaluation Challenges for Low-resource Language Understanding](https://arxiv.org/abs/2411.05049v3) (arXiv, arXiv cs.CL, Nov 2024)
-- [RADAR: Mechanistic Pathways for Detecting Data Contamination in LLM Evaluation](https://arxiv.org/abs/2510.08931v1) (arXiv, arXiv cs.AI, Oct 2025)
-- and 2 more in `vault/research/q-what-counts-as-eval.yaml`
+- [Evaluating AI Models in 2026](https://www.youtube.com/watch?v=5jToIbP07VU) (YouTube, The Enterprise AI Show, 111 views)
+- [Agents, LLM Evals, OpenTelemetry – Lessons from Building Arize Phoenix in 2024](https://news.ycombinator.com/item?id=42550934) (Hacker News, Dec 2024, 15 points)
+- [LLM Evaluation at Scale with NeurIPS Large Language Model Efficiency Challenge](https://news.ycombinator.com/item?id=39460543) (Hacker News, Feb 2024, 4 points)
+- [Evaluating LLM Models at Scale](https://news.ycombinator.com/item?id=39637751) (Hacker News, Mar 2024, 2 points)
+- [Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar](https://www.youtube.com/watch?v=BsWxPI9UM4c) (YouTube)
 
 ### Answered
 
-- [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo) (YouTube, Stanford Online, 236,240 views)
-- [The Most Important Skill for AI Engineers: Evals Explained](https://www.youtube.com/watch?v=MltkRz94SWA) (YouTube, Aish Reganti, 227,230 views)
-- [Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar](https://www.youtube.com/watch?v=BsWxPI9UM4c) (YouTube, Lenny's Podcast, 180,173 views)
-- [How to Systematically Setup LLM Evals (Metrics, Unit Tests, LLM-as-a-Judge)](https://www.youtube.com/watch?v=a3SMraZWNNs) (YouTube, Dave Ebbelaar, 140,946 views)
-- [Complete Beginner's Course on AI Evaluations in 50 Minutes (2025) | Aman Khan](https://www.youtube.com/watch?v=TL527yTpxlk) (YouTube, Peter Yang, 75,566 views)
-- [AI Evals Explained | How to evaluate AI Agents?](https://www.youtube.com/watch?v=_Er8Hao_gmQ) (YouTube, Aishwarya Srinivasan, 72,649 views)
-- [LLM as a Judge: Scaling AI Evaluation Strategies](https://www.youtube.com/watch?v=trfUBIDeI1Y) (YouTube, IBM Technology, 66,329 views)
-- [Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation](https://www.youtube.com/watch?v=uoSynlTDyMs) (YouTube, Stanford Online, 45,617 views)
-- and 23 more in `vault/research/q-what-counts-as-eval.yaml`
+- [The Most Important Skill for AI Engineers: Evals Explained](https://www.youtube.com/watch?v=MltkRz94SWA) (YouTube, Aish Reganti, 227,237 views)
+- [How to evaluate ML models | Evaluation metrics for machine learning](https://www.youtube.com/watch?v=LbX4X71-TFI) (YouTube, AssemblyAI, 144,754 views)
+- [Complete Beginner's Course on AI Evaluations in 50 Minutes (2025) | Aman Khan](https://www.youtube.com/watch?v=TL527yTpxlk) (YouTube, Peter Yang, 75,568 views)
+- [AI Evals Explained | How to evaluate AI Agents?](https://www.youtube.com/watch?v=_Er8Hao_gmQ) (YouTube, Aishwarya Srinivasan, 72,647 views)
+- [Strategies for LLM Evals (GuideLLM, lm-eval-harness, OpenAI Evals Workshop) — Taylor Jordan Smith](https://www.youtube.com/watch?v=89NuzmKokIk) (YouTube, AI Engineer, 19,260 views)
+- [AI Model Evaluation: Metrics for Classification, Regression & Generative AI! 🚀](https://www.youtube.com/watch?v=iQOgCcbfXsI) (YouTube, CodeLucky, 1,237 views)
+- [Task-specific LLM evals that do and don't work](https://news.ycombinator.com/item?id=42366481) (Hacker News, Dec 2024, 182 points)
+- [Generated Checklists Improve LLM Evaluation and Generation](https://news.ycombinator.com/item?id=41770107) (Hacker News, Oct 2024, 22 points)
+- and 35 more in `vault/research/q-what-counts-as-eval.yaml`
 <!-- catalog:generated:end -->
