@@ -111,12 +111,19 @@ def report(target: str, refresh: bool, show_turns: bool) -> bool:
     return True
 
 
-def main() -> int:
+def parse(argv: list[str]) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("targets", nargs="+", help="YouTube watch URLs or 11-character ids")
     ap.add_argument("--turns", action="store_true", help="print each turn's start and first words")
     ap.add_argument("--refresh", action="store_true", help="fetch again even when cached")
-    args = ap.parse_args()
+    # A video id can start with "-" (-pqzyvRp3Tc), which argparse would read as an option, so
+    # bare ids go after "--". No option of this script is 11 characters long.
+    ids = [a for a in argv if re.fullmatch(r"[A-Za-z0-9_-]{11}", a)]
+    return ap.parse_args([a for a in argv if a not in ids] + ["--", *ids])
+
+
+def main() -> int:
+    args = parse(sys.argv[1:])
     ok = [report(t, args.refresh, args.turns) for t in args.targets]
     log("done", videos=len(ok), failed=ok.count(False))
     return 0 if all(ok) else 1

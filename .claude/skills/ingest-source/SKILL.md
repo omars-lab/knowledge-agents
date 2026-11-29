@@ -28,6 +28,13 @@ in order:
 
 Anything still unclear is "unattributed".
 
+**First sweep, 2026-11-29: 10 videos the catalog already cites.**
+- 9 had an `en-orig` track. One (`cTWRgnBm384`) had none and stopped with `ev=error`, as it should.
+- 2 had marks: `glttBBNorlQ` (50 marks, median turn 7 s) and `0Iqqy3nCp54` (56 marks, median 3 s).
+  Short turns like these look like back-and-forth talk, not a talk with a few long answers.
+- 7 had no marks at all. This sweep can't tell a talk by one person from a conversation whose
+  marks YouTube left out. Only watching them settles that (open check 2).
+
 ## Rules
 
 - Raw captions are cached outside git (`~/Library/Caches/knowledge-agents/captions/`, or
