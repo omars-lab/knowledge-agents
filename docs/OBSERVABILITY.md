@@ -51,13 +51,13 @@
 ## Accessing Grafana
 
 - **URL:** http://localhost:3001
-- **Credentials:** admin / knowledge123 (or anonymous access enabled)
+- **Credentials:** admin, password GRAFANA_ADMIN_PASSWORD in .env (or anonymous access enabled)
 - **Datasources:** Prometheus and Loki are auto-provisioned on first start
 
 ## Accessing Langfuse (LLM Tracing)
 
 - **URL:** http://localhost:3210
-- **Credentials:** admin@localhost.dev / knowledge123
+- **Credentials:** admin@localhost.dev, password LANGFUSE_ADMIN_PASSWORD in .env
 - **API Keys:** `pk-lf-knowledge` (public) / `sk-lf-knowledge` (secret)
 - **Project:** Knowledge Agents (auto-created on first start)
 

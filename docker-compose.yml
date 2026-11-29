@@ -163,6 +163,7 @@ services:
       - LM_STUDIO_PORT=${LM_STUDIO_PORT:-1234}
       - LITELLM_PORT=4000
       - LITELLM_HOST=0.0.0.0
+      - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
     secrets:
       - openai_api_key
       - admin_api_key

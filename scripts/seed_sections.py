@@ -30,6 +30,7 @@ from openai import OpenAI
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, PointStruct, VectorParams
 
+from knowledge_agents.config.secrets_config import require_env
 from knowledge_agents.notes.parser import read_noteplan_file
 from knowledge_agents.notes.traversal import get_files_from_last_month
 from knowledge_agents.types.section import PipelineStats, SectionData
@@ -51,7 +52,6 @@ SECTIONS_COLLECTION = "sections_collection"
 EMBEDDING_DIMS = 4096
 NEO4J_URI = "bolt://localhost:7687"
 NEO4J_USER = "neo4j"
-NEO4J_PASS = "knowledge123"
 NEO4J_DB = "neo4j"
 LITELLM_URL = "http://localhost:4000/v1"
 LITELLM_KEY = "sk-1234"
@@ -288,7 +288,7 @@ async def seed_sections(
 
     # ── Init clients ──
     qdrant = QdrantClient(host=QDRANT_HOST, port=QDRANT_PORT)
-    neo4j_driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASS))
+    neo4j_driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, require_env("NEO4J_PASSWORD", "seed_sections.py")))
 
     # Graphiti (optional — graceful degradation if unavailable)
     graphiti = None

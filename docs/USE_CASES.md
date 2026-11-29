@@ -73,7 +73,7 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 ## UC-7: LLM Observability via Langfuse (NEW)
 
 **What**: Trace every LLM call with input/output/cost/tools, visualize multi-turn agent sessions, track quality over time
-**URL**: http://localhost:3210 (admin@localhost.dev / knowledge123)
+**URL**: http://localhost:3210 (admin@localhost.dev, password LANGFUSE_ADMIN_PASSWORD in .env)
 **Code**:
 - Tracing utility: `src/knowledge_agents/utils/langfuse_trace.py`
 - Agent instrumentation: `src/knowledge_agents/claude_agent/agent.py`

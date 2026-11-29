@@ -21,10 +21,10 @@ from neo4j import GraphDatabase
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 from knowledge_agents.claude_agent.link_resolver import get_color, resolve_link
+from knowledge_agents.config.secrets_config import require_env
 
 NEO4J_URI = "bolt://localhost:7687"
 NEO4J_USER = "neo4j"
-NEO4J_PASS = "knowledge123"
 
 
 def query_temporal_graph(driver, start_dt, end_dt, limit=60):
@@ -159,7 +159,7 @@ def main():
     start_dt = datetime.fromisoformat(args.start).replace(tzinfo=timezone.utc)
     end_dt = datetime.fromisoformat(args.end).replace(hour=23, minute=59, second=59, tzinfo=timezone.utc)
 
-    driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASS))
+    driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, require_env("NEO4J_PASSWORD", "render_temporal_graph.py")))
     records = query_temporal_graph(driver, start_dt, end_dt, args.limit)
     driver.close()
 

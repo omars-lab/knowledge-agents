@@ -8,6 +8,8 @@ import os
 
 import pytest
 
+from knowledge_agents.config.secrets_config import require_env
+
 TESTS_ENABLED = os.getenv("CLAUDE_AGENT_TESTS_ENABLED", "false").lower() == "true"
 
 pytestmark = [
@@ -75,7 +77,7 @@ class TestBuildKnowledgeGraphIntegration:
             litellm_proxy_host="localhost",
             litellm_proxy_port=4000,
             neo4j_uri="bolt://localhost:7687",
-            neo4j_password="knowledge123",
+            neo4j_password=require_env("NEO4J_PASSWORD", "the Claude agent tool tests"),
         )
         init_tool_clients(settings)
         yield

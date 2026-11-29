@@ -71,6 +71,12 @@ With collection fixed, 9 older failures show up. They fail the same way on a cle
 
 - **Old git history still holds the private text.** Removing it means rewriting public history
   (force-push, every clone breaks), which cannot be undone. Waiting on Omar's call.
-- The out-of-the-box password `knowledge123` is still the fallback in a few scripts, docs and the
-  integration fixtures. `make check-ootb-secrets` verifies running services reject it; moving
-  those to `.env` too is a follow-up.
+
+## Done later: the old default password
+
+The out-of-the-box password `knowledge123` was the fallback in four scripts, the LiteLLM config,
+two integration fixtures, the Makefile's login hints and four docs. Each now reads its password
+from `.env` (`NEO4J_PASSWORD`, `DATABASE_URL` built from `POSTGRES_PASSWORD`), through
+`secrets_config.require_env`, which stops with `ev=config_missing` and names the fix when it is
+not set. The docs name the `.env` variable instead of a password. Only
+`scripts/check-ootb-secrets.sh` still holds it, on purpose: it checks running services reject it.

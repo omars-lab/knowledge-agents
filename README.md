@@ -101,7 +101,7 @@ See [Claude Agent Architecture](docs/CLAUDE_AGENT_ARCHITECTURE.md) for full deta
 
 ```bash
 make langfuse-up    # Start Langfuse (traces agent chats automatically)
-make langfuse-open  # Open UI (admin@localhost.dev / knowledge123)
+make langfuse-open  # Open UI (admin@localhost.dev, password LANGFUSE_ADMIN_PASSWORD in .env)
 ```
 
 ## Setup Instructions

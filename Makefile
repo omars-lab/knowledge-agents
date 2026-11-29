@@ -665,7 +665,7 @@ observability-up: ## Start Grafana + Loki observability stack
 	@for i in 1 2 3 4 5 6 7 8 9 10; do \
 		curl -sf http://localhost:3100/ready >/dev/null 2>&1 && echo "✅ Loki ready" && break || sleep 2; \
 	done
-	@echo "✅ Grafana: http://localhost:3001 (admin/knowledge123)"
+	@echo "✅ Grafana: http://localhost:3001 (admin, password GRAFANA_ADMIN_PASSWORD in .env)"
 
 observability-down: ## Stop observability stack
 	@echo "🛑 Stopping observability stack..."
@@ -689,7 +689,7 @@ langfuse-up: ## Start Langfuse v3 LLM observability (ClickHouse + Redis + Minio 
 	@docker compose up -d langfuse-clickhouse langfuse-redis langfuse-minio langfuse-create-bucket langfuse-worker langfuse
 	@echo "⏳ Waiting for Langfuse to be healthy (may take 60-90s on first start)..."
 	@for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18; do \
-		curl -sf http://localhost:3210/api/public/health >/dev/null 2>&1 && echo "✅ Langfuse: http://localhost:3210 (admin@local / knowledge123)" && break || sleep 5; \
+		curl -sf http://localhost:3210/api/public/health >/dev/null 2>&1 && echo "✅ Langfuse: http://localhost:3210 (admin, password LANGFUSE_ADMIN_PASSWORD in .env)" && break || sleep 5; \
 	done
 
 langfuse-down: ## Stop Langfuse stack
