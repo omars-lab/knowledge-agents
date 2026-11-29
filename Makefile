@@ -826,6 +826,9 @@ captions-fetch: ## Fetch a video's raw captions (URL=<url or id>, TURNS=1 to lis
 batch-prepare: ## Write the batch the model reads for a video (URL=<url or id>): passages with the closest public questions, no title
 	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/prepare_batch.py "$(URL)"
 
+claims-merge: ## Check the claims the model wrote for a video (URL=<url or id>, DRY=1 to only report) and write them into vault/
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/merge_claims.py "$(URL)" $(if $(DRY),--dry-run)
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

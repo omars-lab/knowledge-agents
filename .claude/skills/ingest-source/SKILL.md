@@ -1,6 +1,6 @@
 ---
 name: ingest-source
-description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions; naming speakers and writing claims come next.
+description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions, has a model write paraphrased claims from it, and merges the checked claims into vault/claims as unattributed; naming speakers comes next.
 user_invocable: true
 ---
 
@@ -8,7 +8,8 @@ user_invocable: true
 
 Phase 2 of `docs/plans/question-catalog.md`. This skill will take a YouTube link (and later an
 allow-listed NotePlan note), cut it into passages, and write claims against the catalog's
-questions. **Built so far: the first step, fetching the captions that mark speaker changes.**
+questions. **Built so far: captions, passages, the batch, the model's read and the merge into
+`vault/claims`. Naming speakers is still to come, so every claim is unattributed.**
 
 ## Why the raw caption track
 
@@ -48,7 +49,13 @@ Anything still unclear is "unattributed".
 | Script | What it does | When to reach for it | Command |
 |---|---|---|---|
 | `scripts/fetch_captions.py` | Fetches the `en-orig` json3 track with yt-dlp (cached), then logs words, marks, turns and turn lengths per video. `--turns` lists each turn's start and first words | Before reading a video, and for open check 2: on about 10 videos, compare the listed turns with the video to count the turns the marks miss | `make captions-fetch URL=<url or id> TURNS=1`, or `python .claude/skills/ingest-source/scripts/fetch_captions.py <id> [<id> ...] [--turns] [--refresh]` |
-| `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text and its 3 closest questions. No video title goes in, so a passage attaches by what is said. Question vectors are cached by model and text | Before the model reads a video (the "read" step comes next) | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
+| `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text and its 3 closest questions. No video title goes in, so a passage attaches by what is said. Question vectors are cached by model and text | Before the model reads a video | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
+| `scripts/merge_claims.py` | Checks the claims the model wrote (`batches/<id>.answers.json`) against the batch: a real passage, a time inside it, an offered public question and stance, under 40 words, no run of 10+ words copied from the captions. Refused claims are logged with the reason. Writes `vault/sources/videos/v-<id>.md` (title, channel, date from yt-dlp) and `vault/claims/v-<id>-NN.md` as unattributed, replacing that video's earlier claims, then rebuilds and checks the vault. Proposed new questions go to `batches/<id>.new-questions.json`, not the vault | After the claim reader has written the answers file | `make claims-merge URL=<id> [DRY=1]` |
+
+**The read step, between the two scripts.** Start one agent per batch that follows
+`.claude/agents/claim-reader.md` (in a session that wrote that file, a `general-purpose` agent told
+to read and follow it). It reads the batch and writes the answers file named in its
+`answers_file`. It never sees the title, the web or the vault.
 
 `prepare_batch.py` needs the embedding model loaded on the Mac Studio (`make lm-studio-status`;
 `make lm-studio-load-embeddings` if it is missing). If LM Studio does not answer it stops with

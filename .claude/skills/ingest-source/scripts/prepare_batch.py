@@ -104,7 +104,9 @@ def prepare(target: str, qvecs: dict[str, tuple[str, list[float]]], refresh: boo
         })
     BATCHES.mkdir(parents=True, exist_ok=True)
     out = BATCHES / f"{vid}.json"
-    out.write_text(json.dumps({"video": vid, "embed_model": EMBED_MODEL, "passages": rows}, indent=1))
+    out.write_text(json.dumps({"video": vid, "embed_model": EMBED_MODEL,
+                               "answers_file": str(BATCHES / f"{vid}.answers.json"),
+                               "passages": rows}, indent=1))
     best = sorted(r["candidates"][0]["score"] for r in rows) if rows else [0]
     fc.log("batch", video=vid, passages=len(rows), path=out,
            best_score_min=best[0], best_score_max=best[-1])

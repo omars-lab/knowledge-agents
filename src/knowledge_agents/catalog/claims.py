@@ -1,0 +1,149 @@
+"""Check the claims a model wrote from one batch, and turn the good ones into vault notes.
+
+The read step hands back an answers file:
+
+    {"claims": [{"passage": 3, "statement": "...", "start_seconds": 130, "end_seconds": 170,
+                 "answers": [{"question": "q-x", "stance": "agrees"}]}],
+     "new_questions": [{"passage": 5, "question": "...?", "why": "..."}]}
+
+Every rule here is checked against the batch itself, so a claim can only point at a passage that
+exists, a time inside that passage, and a public question that was offered. A statement that
+copies a long run of the passage's words is refused: claims are paraphrases.
+
+Pure functions; the skill's merge script does the file and network work.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import re
+from dataclasses import dataclass, field
+from datetime import date
+from typing import Any
+
+import yaml
+
+from knowledge_agents.catalog.derive import STANCES
+from knowledge_agents.catalog.rank import UNATTRIBUTED
+
+MAX_STATEMENT_WORDS = 40
+MAX_COPIED_WORDS = 9  # a run of 10+ words taken from the passage is a quote, not a paraphrase
+WORD_RE = re.compile(r"[a-z0-9']+")
+
+
+@dataclass
+class Checked:
+    claims: list[dict[str, Any]] = field(default_factory=list)  # ready to write
+    refused: list[tuple[int, str]] = field(default_factory=list)  # (claim index, why)
+    new_questions: list[dict[str, Any]] = field(default_factory=list)
+
+
+def longest_copied_run(statement: str, passage: str) -> int:
+    """The longest run of words the statement shares, in order, with the passage."""
+    a, b = WORD_RE.findall(statement.lower()), WORD_RE.findall(passage.lower())
+    best, prev = 0, [0] * (len(b) + 1)
+    for x in a:
+        cur = [0] * (len(b) + 1)
+        for j, y in enumerate(b, start=1):
+            if x == y:
+                cur[j] = prev[j - 1] + 1
+                best = max(best, cur[j])
+        prev = cur
+    return best
+
+
+def passage_hash(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
+def check(batch: dict[str, Any], answers: dict[str, Any], public_questions: set[str]) -> Checked:
+    passages = {p["n"]: p for p in batch.get("passages", [])}
+    out = Checked()
+    for i, c in enumerate(answers.get("claims") or []):
+        why = _problem(c, passages, public_questions)
+        if why:
+            out.refused.append((i, why))
+        else:
+            out.claims.append(c)
+    for q in answers.get("new_questions") or []:
+        text = str(q.get("question", "")).strip()
+        if q.get("passage") in passages and text.endswith("?"):
+            out.new_questions.append({"passage": q["passage"], "question": text, "why": str(q.get("why", "")).strip()})
+    return out
+
+
+def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_questions: set[str]) -> str | None:
+    p = passages.get(c.get("passage"))
+    if p is None:
+        return f"passage {c.get('passage')!r} is not in the batch"
+    statement = str(c.get("statement", "")).strip()
+    if not statement:
+        return "statement is empty"
+    if len(statement.split()) > MAX_STATEMENT_WORDS:
+        return f"statement has {len(statement.split())} words; keep it under {MAX_STATEMENT_WORDS}"
+    run = longest_copied_run(statement, p["text"])
+    if run > MAX_COPIED_WORDS:
+        return f"statement copies {run} words in a row from the passage; paraphrase it"
+    start, end = c.get("start_seconds"), c.get("end_seconds")
+    if not all(isinstance(t, int) and not isinstance(t, bool) for t in (start, end)):
+        return "start_seconds and end_seconds must be whole seconds"
+    lo, hi = int(p["start_seconds"]), int(p["end_seconds"]) + 1
+    if not lo <= start <= end <= hi:
+        return f"{start}-{end}s is outside passage {p['n']} ({lo}-{hi}s)"
+    pairs = c.get("answers") or []
+    if not pairs:
+        return "answers no question; propose it under new_questions instead"
+    for a in pairs:
+        if not isinstance(a, dict) or a.get("question") not in public_questions:
+            return f"question {a.get('question') if isinstance(a, dict) else a!r} is not a public catalog question"
+        if a.get("stance") not in STANCES:
+            return f"stance {a.get('stance')!r}; use one of {list(STANCES)}"
+    return None
+
+
+def video_id_note(vid: str) -> str:
+    return f"v-{vid}"
+
+
+def claim_notes(vid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
+                today: date) -> dict[str, str]:
+    """Claim id -> note text. Ids are the video note id and a number in time order, so a rerun
+    on the same answers writes the same files."""
+    passages = {p["n"]: p for p in batch["passages"]}
+    src = video_id_note(vid)
+    notes = {}
+    for k, c in enumerate(sorted(claims, key=lambda c: (c["start_seconds"], c["passage"])), start=1):
+        cid = f"{src}-{k:02d}"
+        meta = {
+            "id": cid,
+            "statement": c["statement"].strip(),
+            "source": src,
+            "speaker": UNATTRIBUTED,
+            "answers": [{"question": a["question"], "stance": a["stance"]} for a in c["answers"]],
+            "new": True,
+            "start_seconds": c["start_seconds"],
+            "end_seconds": c["end_seconds"],
+            "link": f"https://www.youtube.com/watch?v={vid}&t={c['start_seconds']}s",
+            "verified_at": today.isoformat(),
+            "passage_hash": passage_hash(passages[c["passage"]]["text"]),
+            "visibility": "public",
+        }
+        body = f"# {meta['statement']}\n\n[At {_clock(c['start_seconds'])} in the video]({meta['link']})\n"
+        notes[cid] = _note(meta, body)
+    return notes
+
+
+def video_note(vid: str, title: str, channel: str, published: date) -> str:
+    meta = {"id": video_id_note(vid), "title": title, "channel": channel,
+            "url": f"https://www.youtube.com/watch?v={vid}", "published": published.isoformat(),
+            "visibility": "public"}
+    return _note(meta, f"# {title}\n\n{channel}, {published.isoformat()}.\n")
+
+
+def _clock(seconds: int) -> str:
+    return f"{seconds // 60}:{seconds % 60:02d}"
+
+
+def _note(meta: dict[str, Any], body: str) -> str:
+    front = yaml.safe_dump(meta, sort_keys=False, allow_unicode=True, width=1000)
+    return f"---\n{front}---\n\n{body}"

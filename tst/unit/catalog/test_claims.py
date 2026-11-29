@@ -1,0 +1,80 @@
+"""Tests for checking a model's claims against its batch and writing them as notes (made-up data)."""
+
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from knowledge_agents.catalog import generate
+from knowledge_agents.catalog.check import check_vault
+from knowledge_agents.catalog.claims import check, claim_notes, longest_copied_run, video_note
+from knowledge_agents.catalog.vault import load_vault
+
+pytestmark = pytest.mark.unit
+
+VID = "AAAAAAAAAAA"
+PASSAGE = "so the price per token keeps falling every year but the total bill still goes up because people use far more of it"
+BATCH = {"video": VID, "passages": [
+    {"n": 1, "start_seconds": 0.5, "end_seconds": 61.2, "marks": 0, "text": "an opening about nothing much"},
+    {"n": 2, "start_seconds": 61.2, "end_seconds": 120.0, "marks": 1, "text": PASSAGE},
+]}
+QUESTIONS = {"q-cost"}
+
+
+def claim(**over):
+    c = {"passage": 2, "statement": "Cheaper tokens lead to more use, so total spend rises.",
+         "start_seconds": 70, "end_seconds": 95, "answers": [{"question": "q-cost", "stance": "nuance"}]}
+    return {**c, **over}
+
+
+def test_longest_copied_run_counts_words_in_order():
+    assert longest_copied_run("the total bill still goes up", PASSAGE) == 6
+    assert longest_copied_run("Spend rises anyway.", PASSAGE) == 0
+
+
+def test_a_good_claim_passes():
+    got = check(BATCH, {"claims": [claim()]}, QUESTIONS)
+    assert got.refused == [] and len(got.claims) == 1
+
+
+@pytest.mark.parametrize("over,why", [
+    ({"passage": 9}, "not in the batch"),
+    ({"statement": ""}, "empty"),
+    ({"statement": "the price per token keeps falling every year but the total bill"}, "copies"),
+    ({"start_seconds": 10}, "outside passage"),
+    ({"end_seconds": 200}, "outside passage"),
+    ({"start_seconds": 70.5}, "whole seconds"),
+    ({"answers": []}, "new_questions"),
+    ({"answers": [{"question": "q-private", "stance": "agrees"}]}, "not a public"),
+    ({"answers": [{"question": "q-cost", "stance": "maybe"}]}, "stance"),
+])
+def test_bad_claims_are_refused_with_the_reason(over, why):
+    got = check(BATCH, {"claims": [claim(**over)]}, QUESTIONS)
+    assert got.claims == [] and why in got.refused[0][1]
+
+
+def test_new_questions_need_a_real_passage_and_a_question_mark():
+    got = check(BATCH, {"new_questions": [{"passage": 2, "question": "Why does spend rise?"},
+                                          {"passage": 2, "question": "no mark"},
+                                          {"passage": 7, "question": "Lost?"}]}, QUESTIONS)
+    assert [q["question"] for q in got.new_questions] == ["Why does spend rise?"]
+
+
+def test_written_notes_pass_the_vault_check(tmp_path: Path):
+    root = tmp_path / "vault"
+    files = {
+        "themes/t-cost.md": "---\nid: t-cost\ntitle: Cost\nvisibility: public\n---\n",
+        "questions/q-cost.md": ("---\nid: q-cost\nquestion: Is intelligence getting cheaper?\ntheme: t-cost\n"
+                                "status: open\nstate: proposed\nweight: 0\nvisibility: public\ndepends_on: []\n---\n"),
+        f"sources/videos/v-{VID}.md": video_note(VID, "A made-up talk", "Example Channel", date(2026, 10, 1)),
+    }
+    two = [claim(start_seconds=100, end_seconds=110), claim()]
+    for cid, text in claim_notes(VID, BATCH, two, date(2026, 11, 29)).items():
+        files[f"claims/{cid}.md"] = text
+    for rel, text in files.items():
+        (root / rel).parent.mkdir(parents=True, exist_ok=True)
+        (root / rel).write_text(text, encoding="utf-8")
+    generate.write(load_vault(root))
+    vault = load_vault(root)
+    assert check_vault(vault).problems == []
+    assert vault.notes[f"v-{VID}-01"].meta["start_seconds"] == 70  # numbered in time order

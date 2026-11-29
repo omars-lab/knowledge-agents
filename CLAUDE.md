@@ -75,6 +75,7 @@ make research-fetch Q=<id>  # Search the web for a public question (or ALL=1); s
 make research-merge Q=<id>  # After the judge labels the links, write vault/research/<id>.yaml
 make captions-fetch URL=<url|id> TURNS=1  # Raw YouTube captions (cached outside git); count speaker-change marks
 make batch-prepare URL=<url|id>  # Passages + the 3 closest public questions each, for the model to read (needs the embedding model loaded)
+make claims-merge URL=<id> [DRY=1]  # After the claim-reader agent: check its claims and write them into vault/claims
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
