@@ -79,7 +79,7 @@ services:
       - PYTHONPATH=/app/src
     volumes:
       # Mount NotePlan directory for x-callback-url generation
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     ports:
       - "${BIND_ADDRESS:-127.0.0.1}:8003:8000"  # HTTP API port
     command: ["python", "-m", "uvicorn", "tidy_mcp.http_server:app", "--host", "0.0.0.0", "--port", "8000"]
@@ -233,7 +233,7 @@ services:
       - ./src:/app/src
       - ./scripts:/app/scripts
       # Mount NotePlan directory for seeding scripts
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     depends_on:
       postgres:
         condition: service_healthy
@@ -300,7 +300,7 @@ services:
       # Source code (dev hot-reload)
       - ./src:/app/src
       # NotePlan notes directory (READ-ONLY)
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
       # Build artifacts (logs + session workspaces)
       - ./build/logs:/app/build/logs
       - ./build/sessions:/app/build/sessions
@@ -342,7 +342,7 @@ services:
       - ./src:/app/src
       - ./scripts:/app/scripts
       # Mount NotePlan directory for graph building
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     depends_on:
       llm-proxy:
         condition: service_healthy

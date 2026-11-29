@@ -12,7 +12,7 @@ where = ["src"]
 name = "omars-knowledge-agents"
 version = "0.1.0"
 description = "AI-driven workflow analysis API service"
-authors = [{name = "Omar's Lab", email = "12354639+omars-lab@users.noreply.github.com"}]
+authors = [{name = "Omar's Lab", email = "omars-lab@users.noreply.github.com"}]
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}

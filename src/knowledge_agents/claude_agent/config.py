@@ -20,7 +20,9 @@ class ClaudeAgentSettings(BaseSettings):
     # Neo4j
     neo4j_uri: str = "bolt://neo4j:7687"
     neo4j_username: str = "neo4j"
-    neo4j_password: str = "knowledge123"
+    # No default: this repo is public. Set CLAUDE_AGENT_NEO4J_PASSWORD (compose passes NEO4J_PASSWORD
+    # from .env). init_tool_clients refuses to start while it is empty.
+    neo4j_password: str = ""
     neo4j_database: str = "neo4j"
 
     # NotePlan (read-only mount)

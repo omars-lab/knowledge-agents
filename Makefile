@@ -617,7 +617,7 @@ claude-agent-graph: ## Render knowledge graph as SVG (usage: make claude-agent-g
 	@echo "📊 Opening graph..."
 	@open build/graphs/latest.svg 2>/dev/null || echo "  Open: build/graphs/latest.svg"
 
-NOTEPLAN_DIR ?= ~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3
+NOTEPLAN_DIR ?= $(HOME)/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3
 
 seed-sections: ## Index NotePlan sections into Qdrant + Neo4j (delta — only changed files)
 	@conda run -n $(conda-env-name) python scripts/seed_sections.py \
@@ -804,6 +804,22 @@ verify: ## Verify deployment — health checks for all services (runs on target 
 
 check-ootb-secrets: ## Check that no OOTB/default credentials are in use
 	@bash scripts/check-ootb-secrets.sh
+
+public-check: ## Fail if a tracked file holds a home path, a personal email or notebook outputs (repo is public)
+	@python3 scripts/public_check.py
+
+clean-notebooks: ## Clear saved outputs and home paths from every notebook
+	@python3 scripts/clean_notebooks.py notebooks/*.ipynb
+
+install-hooks: ## Run public-check before every commit (adds .git/hooks/pre-commit.local)
+	@chmod +x scripts/hooks/pre-commit-public-check.sh
+	@if [ -e .git/hooks/pre-commit.local ] && [ ! -L .git/hooks/pre-commit.local ]; then \
+		echo "❌ .git/hooks/pre-commit.local already exists and is not ours; merge it by hand"; exit 1; fi
+	@ln -sf ../../scripts/hooks/pre-commit-public-check.sh .git/hooks/pre-commit.local
+	@if ! grep -q "pre-commit.local" .git/hooks/pre-commit 2>/dev/null; then \
+		echo "⚠️  .git/hooks/pre-commit does not call pre-commit.local; linking it as pre-commit"; \
+		ln -sf ../../scripts/hooks/pre-commit-public-check.sh .git/hooks/pre-commit; fi
+	@echo "✅ public-check runs before each commit"
 
 # =============================================================================
 # CROSS-STACK NETWORKING (private-site integration)

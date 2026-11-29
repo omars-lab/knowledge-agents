@@ -72,6 +72,11 @@ def init_tool_clients(settings: ClaudeAgentSettings) -> None:
     #     _embedding_client = OpenAI()
 
     # Neo4j
+    if not settings.neo4j_password:
+        raise RuntimeError(
+            "ev=config_missing key=CLAUDE_AGENT_NEO4J_PASSWORD msg=\"The agent needs the Neo4j password. "
+            "Set NEO4J_PASSWORD in .env (see .env.example); docker-compose passes it to the agent.\""
+        )
     logger.info("Connecting to Neo4j at %s...", settings.neo4j_uri)
     _neo4j_driver = GraphDatabase.driver(
         settings.neo4j_uri,

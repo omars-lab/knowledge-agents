@@ -56,6 +56,11 @@ make unit-test-one TEST="path"  # Run single unit test
 make integration-tests      # Run integration tests in Docker
 make test                   # Run all tests in Docker
 
+# Public-repo safety (this repo is public on GitHub)
+make public-check           # Fail on home paths, personal emails, notebook outputs in tracked files
+make clean-notebooks        # Clear notebook outputs and home paths
+make install-hooks          # Run public-check before every commit (once per clone)
+
 # Code quality
 make format                 # black + isort
 make lint                   # flake8

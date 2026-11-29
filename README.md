@@ -339,6 +339,21 @@ graph TB
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for detailed development instructions, architecture patterns, and best practices.
 
+### This repo is public
+
+Nothing personal goes in a tracked file: no real note text, no home folder paths, no personal
+email, no saved notebook outputs, no passwords (they live in the git-ignored `.env`).
+
+```bash
+make install-hooks     # once per clone: run the check below before every commit
+make public-check      # scan every tracked file (CI runs the same target)
+make clean-notebooks   # clear saved outputs and home paths from the notebooks
+```
+
+The NotePlan folder is read from `NOTEPLAN_DIR` (default: NotePlan's folder under `$HOME`).
+The claude-agent refuses to start without `CLAUDE_AGENT_NEO4J_PASSWORD`. Why and how this was
+cleaned up: [docs/issues/public-repo-private-content.md](docs/issues/public-repo-private-content.md).
+
 ## Documentation
 
 - **Development Guide**: [DEVELOPMENT.md](DEVELOPMENT.md)

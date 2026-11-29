@@ -345,7 +345,7 @@ class TestToolClientInitialization:
         from knowledge_agents.claude_agent.config import ClaudeAgentSettings
         from knowledge_agents.claude_agent.tools import init_tool_clients
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(neo4j_password="synthetic-test-password")
         init_tool_clients(settings)
 
         mock_qdrant.assert_called_once_with(host="qdrant", port=6333)
@@ -363,13 +363,30 @@ class TestToolClientInitialization:
         from knowledge_agents.claude_agent.config import ClaudeAgentSettings
         from knowledge_agents.claude_agent.tools import init_tool_clients
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(neo4j_password="synthetic-test-password")
         init_tool_clients(settings)
 
         mock_graph_db.driver.assert_called_once_with(
             settings.neo4j_uri,
-            auth=(settings.neo4j_username, settings.neo4j_password),
+            auth=(settings.neo4j_username, "synthetic-test-password"),
         )
+
+    @patch("knowledge_agents.claude_agent.tools.QdrantClient")
+    @patch("knowledge_agents.claude_agent.tools.OpenAI")
+    @patch("knowledge_agents.claude_agent.tools.GraphDatabase")
+    def test_init_tool_clients_refuses_without_neo4j_password(
+        self, mock_graph_db, mock_openai, mock_qdrant, monkeypatch
+    ):
+        """With no Neo4j password set, start-up stops with an error that names the fix."""
+        from knowledge_agents.claude_agent.config import ClaudeAgentSettings
+        from knowledge_agents.claude_agent.tools import init_tool_clients
+
+        monkeypatch.delenv("CLAUDE_AGENT_NEO4J_PASSWORD", raising=False)
+        settings = ClaudeAgentSettings()
+
+        with pytest.raises(RuntimeError, match="NEO4J_PASSWORD"):
+            init_tool_clients(settings)
+        mock_graph_db.driver.assert_not_called()
 
 
 @pytest.mark.unit
