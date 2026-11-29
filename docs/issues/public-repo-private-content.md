@@ -61,11 +61,20 @@ stopped at collection. The test now defines a small made-up model of that name, 
 the handler's fallback for non-note response types; every assertion is unchanged.
 
 With collection fixed, 9 older failures show up. They fail the same way on a clean `main`
-(checked 2026-11-28), so this branch did not cause them. They are left for a follow-up:
+(checked 2026-11-28), so this branch did not cause them. All 9 were fixed in the code on
+2026-11-29, with no test changed:
 
-- `test_cache_utils.py::TestCheckDataFileCache::test_checks_sections_embeddings_cache`
-- `test_file_logging.py`: 5 tests where the log file comes back empty
-- `test_text_splitters.py::TestChunking`: 3 chunking tests
+- `test_text_splitters.py::TestChunking` (3): the splitter imported its token counter inside
+  each function, against the repo's no-nested-imports rule, so the tests had nothing to patch.
+  The import is now at the top of the module.
+- `test_file_logging.py` (5): the log handlers and the print redirect each opened the same file
+  with `'w'`, so one emptied what the other wrote, and the root logger's WARNING level dropped
+  INFO lines before they reached the file. The files are now emptied once and appended to, the
+  root level is lowered while the context is open, and the handlers go on every existing logger
+  with a filter that writes each record once.
+- `test_cache_utils.py::test_checks_sections_embeddings_cache` (1): asking only for the sections
+  cache still required the nodes file, because `check_nodes_edges` defaulted to True. It now
+  defaults to checking the nodes file unless only the sections cache was asked for.
 
 ## Open
 

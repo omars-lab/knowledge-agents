@@ -11,6 +11,21 @@ import sys
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Iterator, List, Optional
+from weakref import WeakSet
+
+
+class _OncePerRecord(logging.Filter):
+    """Let a handler write each log record once, however many loggers it is attached to."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._seen: "WeakSet[logging.LogRecord]" = WeakSet()
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        if record in self._seen:
+            return False
+        self._seen.add(record)
+        return True
 
 
 class FileLoggingContext:
@@ -39,74 +54,67 @@ class FileLoggingContext:
         self.stderr_file = stderr_file
         self.log_level = log_level
         self.handlers: List[logging.Handler] = []
-        self.original_handlers: dict[str, List[logging.Handler]] = {}
-        
+        self.loggers: List[logging.Logger] = []
+        self.original_root_level: int = logging.root.level
+
     def __enter__(self) -> "FileLoggingContext":
         """Set up file handlers."""
-        # Create file handlers
-        stdout_handler = logging.FileHandler(self.stdout_file, mode='w', encoding='utf-8')
+        # Empty both files once. The log handlers and the print redirect then both open them
+        # in append mode, so neither writes over what the other wrote.
+        for path in (self.stdout_file, self.stderr_file):
+            open(path, 'w', encoding='utf-8').close()
+
+        formatter = logging.Formatter('%(asctime)s [%(levelname)s] %(name)s:%(lineno)d: %(message)s')
+        stdout_handler = logging.FileHandler(self.stdout_file, mode='a', encoding='utf-8')
         stdout_handler.setLevel(self.log_level)
-        stdout_handler.setFormatter(
-            logging.Formatter('%(asctime)s [%(levelname)s] %(name)s:%(lineno)d: %(message)s')
-        )
-        
-        stderr_handler = logging.FileHandler(self.stderr_file, mode='w', encoding='utf-8')
+        stdout_handler.setFormatter(formatter)
+
+        stderr_handler = logging.FileHandler(self.stderr_file, mode='a', encoding='utf-8')
         stderr_handler.setLevel(logging.WARNING)  # Only warnings and errors to stderr
-        stderr_handler.setFormatter(
-            logging.Formatter('%(asctime)s [%(levelname)s] %(name)s:%(lineno)d: %(message)s')
-        )
-        
-        # Get relevant loggers
-        loggers_to_configure = [
-            logging.getLogger('knowledge_agents'),
-            logging.getLogger('knowledge_agents.agents'),
-            logging.getLogger('knowledge_agents.utils'),
-            logging.getLogger('knowledge_agents.utils.graph_utils'),
-            logging.getLogger('knowledge_agents.utils.data_persistence'),
-            logging.getLogger('knowledge_agents.agents.graph_builder_agent'),
-            logging.root,  # Root logger catches everything
+        stderr_handler.setFormatter(formatter)
+
+        # Attach to the root and to every logger that exists now, so a logger that does not
+        # propagate is still written. A line passes up through a logger and its parents, so the
+        # same handler can see one record several times; the filter writes it once.
+        # Lower the root's level while the context is open, or INFO and DEBUG lines never
+        # reach the handlers.
+        self.original_root_level = logging.root.level
+        if logging.root.level > self.log_level or logging.root.level == logging.NOTSET:
+            logging.root.setLevel(self.log_level)
+        self.handlers = [stdout_handler, stderr_handler]
+        for handler in self.handlers:
+            handler.addFilter(_OncePerRecord())
+        self.loggers = [logging.root] + [
+            logger
+            for logger in logging.Logger.manager.loggerDict.values()
+            if isinstance(logger, logging.Logger)
         ]
-        
-        # Store original handlers and add file handlers
-        for logger in loggers_to_configure:
-            if logger not in self.original_handlers:
-                self.original_handlers[logger.name] = logger.handlers[:]
-            
-            # Add stdout handler (for INFO and above)
-            logger.addHandler(stdout_handler)
-            # Add stderr handler (for WARNING and above)
-            logger.addHandler(stderr_handler)
-            
-            self.handlers.append(stdout_handler)
-            self.handlers.append(stderr_handler)
-        
+        for logger in self.loggers:
+            for handler in self.handlers:
+                logger.addHandler(handler)
+
         # Also redirect print statements and actual stdout/stderr
         self._setup_stdout_stderr_redirect()
-        
+
         return self
-    
+
     def __exit__(self, exc_type, exc_val, exc_tb):
-        """Clean up file handlers."""
-        # Remove file handlers from loggers
-        for logger_name, original_handlers in self.original_handlers.items():
-            logger = logging.getLogger(logger_name)
-            # Remove all handlers we added
+        """Remove the file handlers, restore the root level and the streams."""
+        for logger in self.loggers:
             for handler in self.handlers:
-                if handler in logger.handlers:
-                    logger.removeHandler(handler)
-            # Restore original handlers if needed
-            # (Usually not needed as we're just adding, not replacing)
-        
-        # Clean up stdout/stderr redirects
+                logger.removeHandler(handler)
+        for handler in self.handlers:
+            handler.close()
+        logging.root.setLevel(self.original_root_level)
+
         self._cleanup_stdout_stderr_redirect()
-        
+
         return False  # Don't suppress exceptions
-    
+
     def _setup_stdout_stderr_redirect(self):
         """Set up redirection of actual stdout/stderr streams."""
-        # Open files for writing
-        self.stdout_file_obj = open(self.stdout_file, 'w', encoding='utf-8')
-        self.stderr_file_obj = open(self.stderr_file, 'w', encoding='utf-8')
+        self.stdout_file_obj = open(self.stdout_file, 'a', encoding='utf-8')
+        self.stderr_file_obj = open(self.stderr_file, 'a', encoding='utf-8')
         
         # Store original streams
         self.original_stdout = sys.stdout

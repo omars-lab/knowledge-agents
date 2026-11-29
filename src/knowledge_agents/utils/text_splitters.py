@@ -11,6 +11,8 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from .vector_store_utils import estimate_tokens
+
 logger = logging.getLogger(__name__)
 
 
@@ -43,7 +45,6 @@ def split_content_into_sections(
             - heading_level: Optional[int] (heading level 1-6 if applicable)
             - heading_path: str (hierarchical path like "H1 > H2 > H3")
     """
-    from .vector_store_utils import estimate_tokens
     
     # Detect if this is a markdown file
     is_markdown = False
@@ -175,7 +176,6 @@ def _split_markdown_by_headings_fallback(
     Returns:
         List of section dicts
     """
-    from .vector_store_utils import estimate_tokens
     
     # Pattern to match markdown headings: # Heading, ## Heading, etc.
     heading_pattern = re.compile(r'^(#{1,6})\s+(.+)$', re.MULTILINE)
@@ -289,7 +289,6 @@ def _chunk_large_section(
     Returns:
         List of chunked content strings
     """
-    from .vector_store_utils import estimate_tokens
     
     chunks = []
     

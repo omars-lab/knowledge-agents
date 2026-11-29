@@ -211,7 +211,7 @@ def invalidate_cache(cache_file_path: Path) -> bool:
 def check_data_file_cache(
     data_dir: Path,
     relative_path: str,
-    check_nodes_edges: bool = True,
+    check_nodes_edges: Optional[bool] = None,
     check_sections_embeddings: bool = False,
     source_file_path: Optional[Path] = None,
     check_content_hash: bool = True,
@@ -224,7 +224,8 @@ def check_data_file_cache(
     Args:
         data_dir: Base data directory
         relative_path: Relative path from NotePlan root
-        check_nodes_edges: If True, check for nodes_edges.json
+        check_nodes_edges: If True, check for nodes_edges.json. Left as None, it is checked
+            unless the caller asked only for the sections cache (check_sections_embeddings=True)
         check_sections_embeddings: If True, check for sections_embeddings.json
         source_file_path: Path to source NotePlan file (for content hash checking)
         check_content_hash: If True, check if source file content hash matches cached hash
@@ -244,7 +245,10 @@ def check_data_file_cache(
     nodes_edges_path = None
     sections_embeddings_path = None
     metadata = None
-    
+
+    if check_nodes_edges is None:
+        check_nodes_edges = not check_sections_embeddings
+
     if check_nodes_edges:
         nodes_edges_path = file_data_dir / f"{base_name}_nodes_edges.json"
         if nodes_edges_path.exists():
