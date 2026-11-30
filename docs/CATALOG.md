@@ -296,7 +296,8 @@ finds anything, nothing is written.
     "start_seconds": 15, "end_seconds": 55,
     "link": "https://www.youtube.com/watch?v=...&t=15s",
     "same_as": null,
-    "cards": {"1080x1350": "build/cards/<claim id>/1080x1350.png", "1200x1200": "...", "1600x900": "..."}
+    "cards": {"1080x1350": "build/cards/<claim id>/1080x1350.png", "1200x1200": "...", "1600x900": "..."},
+    "card_alt": "Card. Question: ... (the alt text to post with the picture)"
   }]
 }
 ```
@@ -308,7 +309,8 @@ finds anything, nothing is written.
 - **A claim** is listed when it answers at least one public question; its `answers` name only
   those. `speaker`, `source` and `same_as` are `null` when the note they point at is missing or
   private, so a private name never travels.
-- **`cards`** are paths from the repo root, from `build/cards/manifest.json`. They are `{}` when
+- **`cards`** are paths from the repo root, from `build/cards/manifest.json`, and `card_alt` is the
+  card's alt text from the same file. They are `{}` and `""` when
   `make cards` has not run, and the command says so; run `make cards` first to include them.
 - It logs `ev=catalog_export out=... questions=N claims=N claims_with_cards=N format=1`, or
   `ev=catalog_export result=refused why=vault_check|private_text`.

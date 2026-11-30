@@ -34,11 +34,12 @@ def _depends_on(meta: dict, public_ids: set[str]) -> list[dict[str, str]]:
     return out
 
 
-def _card_files(manifest: dict | None, cards_dir: str) -> dict[str, dict[str, str]]:
-    """claim id -> {size: path relative to the repo}, from build/cards/manifest.json."""
-    out: dict[str, dict[str, str]] = {}
+def _card_files(manifest: dict | None, cards_dir: str) -> dict[str, dict[str, Any]]:
+    """claim id -> {"files": {size: path relative to the repo}, "alt": text}, from build/cards/manifest.json."""
+    out: dict[str, dict[str, Any]] = {}
     for row in (manifest or {}).get("cards", []):
-        out[row["id"]] = {size: f"{cards_dir}/{row['id']}/{name}" for size, name in row.get("files", {}).items()}
+        files = {size: f"{cards_dir}/{row['id']}/{name}" for size, name in row.get("files", {}).items()}
+        out[row["id"]] = {"files": files, "alt": str(row.get("alt", ""))}
     return out
 
 
@@ -69,7 +70,8 @@ def build_export(vault: Vault, manifest: dict | None = None, cards_dir: str = "b
             "dependents": sorted(d.dependents.get(qid, [])),
             "answers": {s: sorted(ids) for s, ids in sorted(by_stance.items())},
         })
-    q_rows.sort(key=lambda r: (-r["rank"]["score"], r["id"]))
+    # Sort on the unrounded score, as index.md does; the rounded one is only for reading.
+    q_rows.sort(key=lambda r: (-d.ranks[r["id"]].score, r["id"]))
 
     c_rows = []
     for claim in vault.of_kind("claim", public_only=True):
@@ -93,7 +95,8 @@ def build_export(vault: Vault, manifest: dict | None = None, cards_dir: str = "b
             "end_seconds": claim.meta.get("end_seconds"),
             "link": str(claim.meta.get("link", "")),
             "same_as": same_as.id if same_as else None,
-            "cards": cards.get(claim.id, {}),
+            "cards": cards.get(claim.id, {}).get("files", {}),
+            "card_alt": cards.get(claim.id, {}).get("alt", ""),
         })
 
     return {

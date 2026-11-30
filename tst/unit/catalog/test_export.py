@@ -48,7 +48,8 @@ def vault(tmp_path: Path):
     return load_vault(tmp_path / "vault")
 
 
-MANIFEST = {"cards": [{"id": "v-made-01", "files": {"1200x1200": "1200x1200.png", "1080x1350": "1080x1350.png"}}]}
+MANIFEST = {"cards": [{"id": "v-made-01", "alt": "Card. Question: Are widgets worth it?",
+                       "files": {"1200x1200": "1200x1200.png", "1080x1350": "1080x1350.png"}}]}
 
 
 def test_questions_are_public_and_in_rank_order(vault):
@@ -78,7 +79,8 @@ def test_claims_carry_links_and_hide_private_people(vault):
 def test_card_paths_come_from_the_manifest(vault):
     claims = {c["id"]: c for c in build_export(vault, MANIFEST)["claims"]}
     assert claims["v-made-01"]["cards"]["1200x1200"] == "build/cards/v-made-01/1200x1200.png"
-    assert claims["v-made-02"]["cards"] == {}
+    assert claims["v-made-01"]["card_alt"] == "Card. Question: Are widgets worth it?"
+    assert claims["v-made-02"]["cards"] == {} and claims["v-made-02"]["card_alt"] == ""
 
 
 def test_nothing_private_in_the_written_file(vault, tmp_path):
