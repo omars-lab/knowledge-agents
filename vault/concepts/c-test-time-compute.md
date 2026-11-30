@@ -23,6 +23,8 @@ visibility: public
 _Proposed: these are the notes it would mark once accepted._
 
 - [[q-reasoning-models]] (question, as "thinks longer")
+- [[v-xCRvOUykOX0-03]] (claim, as "compute at answer time")
+- [[v-xCRvOUykOX0-13]] (claim, as "compute at answer time")
 - [[t-capabilities]] (theme, as "reasoning at answer time")
 
 ## Narrower

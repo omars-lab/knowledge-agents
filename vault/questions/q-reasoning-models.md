@@ -19,8 +19,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 12** (score 5): discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 6th of 12** (score 7): 1 separate speaker answers it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
 - **What the links do:** 0 ask it, 6 discuss it, 47 answer it.
@@ -28,7 +28,24 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-04]] Prompting a model to write out intermediate steps before its final answer, as in the original chain-of-thought work, makes a correct answer more likely on reasoning problems. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-05]] Chain of thought helps because each token comes from one forward pass; answering at once forces the whole problem into a single pass, while writing steps spreads the work over many passes. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-07]] A stronger way to use extra samples is to have a separate verifier or reward model score each candidate answer and return the best-scoring one rather than the most frequent. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-08]] Ranking many sampled answers does not explain very long reasoning traces; those come from reinforcement learning in post-training that teaches the model to produce long chains of thought. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-09]] Supervised fine-tuning on worked solutions can teach reasoning, but reinforcement learning is what truly unlocked the jump in model thinking and reasoning ability. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-10]] Reasoning is trained by having the model attempt problems with objectively checkable answers, such as math or logic, where a verifiable reward gives clear, unambiguous feedback. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-11]] During reinforcement learning the model's reasoning chains grow longer on their own, without extra labeled data, and the longer chains tend to go with better performance. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-13]] Earlier scaling laws imply that letting a model think longer, meaning more compute at answer time, should improve its correctness on complex tasks. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-14]] Thinking models differ in design and the field is still early, but they share one core idea: getting the model to use answer-time compute more effectively. (sp-nikita-namjoshi)
+
+### Adds nuance
+
+- [[v-xCRvOUykOX0-06]] Sampling many answers and returning the most common one buys accuracy only sometimes; on subtle tasks the gains plateau because the same reasoning mistakes recur across samples. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-12]] In practice both are combined: supervised fine-tuning bootstraps consistent formats and instruction following, while reinforcement learning makes reasoning generalize to new, unseen variants of a task. (sp-nikita-namjoshi)
 
 ## Depended on by
 

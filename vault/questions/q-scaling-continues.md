@@ -18,8 +18,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 12** (score 6.5): 1 question depends on it; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 5th of 12** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -27,7 +27,14 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-xCRvOUykOX0-02]] For transformers, scaling laws have held so far: adding training compute, data and parameters has kept producing more fluent, more capable models. (sp-nikita-namjoshi)
+
+### Adds nuance
+
+- [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
+- [[v-xCRvOUykOX0-13]] Earlier scaling laws imply that letting a model think longer, meaning more compute at answer time, should improve its correctness on complex tasks. (sp-nikita-namjoshi)
 
 ## Depended on by
 

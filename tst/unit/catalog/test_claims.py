@@ -57,6 +57,21 @@ def test_bad_claims_are_refused_with_the_reason(over, why):
     assert got.claims == [] and why in got.refused[0][1]
 
 
+@pytest.mark.parametrize("start,end,want", [
+    (100, 130, (100, 121)),  # runs 9 s past the end: trimmed to the passage's end
+    (55, 80, (61, 80)),      # starts 6 s early: trimmed to the passage's start
+])
+def test_a_claim_mostly_inside_its_passage_is_trimmed_and_reported(start, end, want):
+    got = check(BATCH, {"claims": [claim(start_seconds=start, end_seconds=end)]}, QUESTIONS)
+    assert got.refused == [] and len(got.trimmed) == 1 and "trimmed" in got.trimmed[0][1]
+    assert (got.claims[0]["start_seconds"], got.claims[0]["end_seconds"]) == want
+
+
+def test_a_claim_inside_its_passage_is_not_trimmed():
+    got = check(BATCH, {"claims": [claim()]}, QUESTIONS)
+    assert got.trimmed == []
+
+
 def test_a_repeat_is_written_as_same_as_not_new():
     got = check(BATCH, {"claims": [claim(same_as="v-BBBBBBBBBBB-01")]}, QUESTIONS)
     assert got.refused == []

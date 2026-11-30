@@ -22,7 +22,8 @@ visibility: public
 
 _Proposed: these are the notes it would mark once accepted._
 
-_No public note mentions it yet._
+- [[v-xCRvOUykOX0-02]] (claim, as "scaling laws")
+- [[v-xCRvOUykOX0-13]] (claim, as "scaling laws")
 
 ## Narrower
 

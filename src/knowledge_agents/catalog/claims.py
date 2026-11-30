@@ -38,6 +38,7 @@ class Checked:
     claims: list[dict[str, Any]] = field(default_factory=list)  # ready to write
     refused: list[tuple[int, str]] = field(default_factory=list)  # (claim index, why)
     new_questions: list[dict[str, Any]] = field(default_factory=list)
+    trimmed: list[tuple[int, str]] = field(default_factory=list)  # (claim index, what was trimmed)
 
 
 def longest_copied_run(statement: str, passage: str) -> int:
@@ -62,6 +63,9 @@ def check(batch: dict[str, Any], answers: dict[str, Any], public_questions: set[
     passages = {p["n"]: p for p in batch.get("passages", [])}
     out = Checked()
     for i, c in enumerate(answers.get("claims") or []):
+        c, note = _trim_to_passage(c, passages)
+        if note:
+            out.trimmed.append((i, note))
         why = _problem(c, passages, public_questions)
         if why:
             out.refused.append((i, why))
@@ -72,6 +76,27 @@ def check(batch: dict[str, Any], answers: dict[str, Any], public_questions: set[
         if q.get("passage") in passages and text.endswith("?"):
             out.new_questions.append({"passage": q["passage"], "question": text, "why": str(q.get("why", "")).strip()})
     return out
+
+
+MIN_INSIDE = 0.5  # share of a claim's time that must lie inside its passage for it to be trimmed
+
+
+def _trim_to_passage(c: dict[str, Any], passages: dict[int, dict[str, Any]]) -> tuple[dict[str, Any], str | None]:
+    """A claim whose times run past its passage, with at least MIN_INSIDE of them inside, is
+    trimmed to the passage: the model guesses where a point ends, and the link still lands on
+    the passage that says it. Anything further out is left for _problem to refuse."""
+    p = passages.get(c.get("passage"))
+    start, end = c.get("start_seconds"), c.get("end_seconds")
+    if p is None or not all(isinstance(t, int) and not isinstance(t, bool) for t in (start, end)) or start > end:
+        return c, None
+    lo, hi = int(p["start_seconds"]), int(p["end_seconds"]) + 1
+    if lo <= start and end <= hi:
+        return c, None
+    inside = min(end, hi) - max(start, lo)
+    if inside < MIN_INSIDE * max(end - start, 1):
+        return c, None
+    new = {**c, "start_seconds": max(start, lo), "end_seconds": min(end, hi)}
+    return new, f"{start}-{end}s trimmed to {new['start_seconds']}-{new['end_seconds']}s (passage {p['n']})"
 
 
 def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_questions: set[str]) -> str | None:

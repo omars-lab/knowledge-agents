@@ -36,6 +36,21 @@ conversation can have none. Without marks the whole video is one turn.
   the turn out and every claim stays `unattributed`. That is the safe outcome: claims still answer
   questions, and a wrong name on a public page is worse than none.
 
+## Count on 16 more videos (2026-11-30)
+
+The other videos the web research found for `q-reasoning-models`, fetched with
+`fetch_captions.py` (`ev=captions` lines):
+
+| Marks | Videos |
+|---|---|
+| 0 | 11: `xP1kjDOisVw`, `ToKHfaNHzPA`, `UjCgsF_oaSw`, `6l1WdYBpmhw`, `L88fk0qPWWA`, `dkt9KW7ECCQ`, `enLbj0igyx4`, `ut5kp56wW_4`, `pi7LF-OpO6k`, `AfAmwIP2ntY`, `C4mcQ3gAUNg` |
+| 1–5 | 4: `k5Fh-UgTuCo` (1 in 13,834 words), `6hQL9dbnNqA` (2), `SxkzFmn4Ww8` (3), `c-kFj1avb5Y` (5) |
+| 50 | 1: `gAwCSHujtGo` (median turn 15 s, so back-and-forth talk) |
+
+So 11 of 16 have none, and only 1 has enough marks to split a conversation into turns. Counting
+the first sweep too, 3 of 25 videos have many marks. A count can't tell a one-voice talk from a
+conversation with no marks; that still takes watching them (open check 2 in the skill).
+
 ## What this leaves open
 
 Naming speakers in a conversation without marks needs the audio: speaker diarization, which

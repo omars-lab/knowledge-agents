@@ -68,6 +68,8 @@ def merge(target: str, dry_run: bool) -> bool:
         got = cl.check(batch, answers, public_q)
         for i, why in got.refused:
             fc.log("claim_refused", video=vid, claim=i, msg=why)
+        for i, what in got.trimmed:
+            fc.log("claim_time_trimmed", video=vid, claim=i, msg=what)
         title, channel, published = metadata(vid)
     except (fc.FetchError, json.JSONDecodeError, KeyError, ValueError) as exc:
         fc.log("error", target=target, msg=str(exc))
@@ -84,7 +86,7 @@ def merge(target: str, dry_run: bool) -> bool:
     earlier = [n.meta for n in vault.of_kind("claim") if n.meta.get("source") == src]
     again = [c for c in got.claims if not c.get("same_as") and cl.seen_before(c, earlier)]
     fc.log("merge", video=vid, claims=len(notes), new_claims=len(notes) - len(repeats) - len(again),
-           already_had=len(again), repeats=len(repeats), refused=len(got.refused), replaced=len(old),
+           already_had=len(again), repeats=len(repeats), refused=len(got.refused), trimmed=len(got.trimmed), replaced=len(old),
            new_questions=len(got.new_questions), questions=",".join(questions) or "none",
            dry_run=dry_run)
     if dry_run:

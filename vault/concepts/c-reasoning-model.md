@@ -22,7 +22,8 @@ visibility: public
 
 _Proposed: these are the notes it would mark once accepted._
 
-_No public note mentions it yet._
+- [[v-xCRvOUykOX0-01]] (claim, as "reasoning models")
+- [[v-xCRvOUykOX0]] (video, as "reasoning models")
 
 ## Narrower
 
