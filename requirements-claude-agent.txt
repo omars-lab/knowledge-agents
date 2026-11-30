@@ -20,6 +20,9 @@ openai>=1.107.1
 # Graph database
 neo4j>=5.15.0
 
+# Question catalog (vault/ notes have YAML frontmatter)
+pyyaml>=6.0
+
 # NotePlan parsing
 markdown>=3.5.0
 beautifulsoup4>=4.12.0

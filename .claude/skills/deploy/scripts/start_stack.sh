@@ -111,12 +111,12 @@ for s in $PLAN; do
     status="${1:-unknown}" health="${2:-none}" code="${3:-}"
     if [ "$status" = "running" ] && { [ "$health" = "healthy" ] || [ "$health" = "none" ]; }; then break; fi
     if [ "$status" = "exited" ] && [ "$code" = "0" ] && [ "$oneshot" = "no" ]; then break; fi
-    if [ "$status" = "exited" ] || [ "$status" = "dead" ]; then
-      log "ev=service_exited service=$s code=$code msg=\"$s stopped. See: docker compose logs $s\""
+    if [ "$status" = "exited" ] || [ "$status" = "dead" ] || [ "$status" = "restarting" ]; then
+      log "ev=service_crashed service=$s status=$status code=$code msg=\"$s stopped or is crash-looping. Read why: .claude/skills/deploy/scripts/service_logs.sh $s\""
       exit 4
     fi
     if [ $(( $(date +%s) - t0 )) -ge "$READY_TIMEOUT" ]; then
-      log "ev=ready_timeout service=$s status=$status health=$health secs=$READY_TIMEOUT msg=\"$s did not get ready. See: docker compose logs $s\""
+      log "ev=ready_timeout service=$s status=$status health=$health secs=$READY_TIMEOUT msg=\"$s did not get ready. Read why: .claude/skills/deploy/scripts/service_logs.sh $s\""
       exit 4
     fi
     sleep 3
