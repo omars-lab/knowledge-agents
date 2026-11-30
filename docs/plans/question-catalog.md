@@ -230,6 +230,13 @@ Check: render three cards, read the PNGs, confirm size limits and that no privat
   compare scores; one chat through the page with each runner.
 - Docs: `docs/CLAUDE_AGENT_ARCHITECTURE.md` (its tool table is stale), `docs/TECH_DESIGN.md`,
   `CLAUDE.md` gotchas, the `extend-agent` and `knowledge` skills, pin `claude-agent-sdk`.
+- **Status (2026-11-29):** built, documented and traced; 76 unit tests pass. The catalog question
+  "What are the open questions about AI agents, and who answers them?" was asked through each
+  runner on a laptop: both made the same 4 tool calls in 5 turns and gave the same shape of
+  answer (cli 19 s, $0.094; sdk 20 s, $0.123). **Waiting:** the scored eval for both runners
+  (`make claude-agent-eval RUNNER=sdk` / `cli`) and the chat-page check. Both need the stack
+  running on the Mac Studio, which was down (checked with `make deploy-status`). That means
+  deploying this unpushed branch there. The default stays `inprocess` until both are scored.
 
 **Phase 7 — feed the social presence hub.**
 `make catalog-export` writes one generated file (questions with rank, claims with links, card
