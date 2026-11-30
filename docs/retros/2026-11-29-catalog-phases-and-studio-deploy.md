@@ -17,6 +17,10 @@ folded: no
   while every laptop run passed (conda has it). `docker compose logs` showed nothing because the
   service logs to Loki. Fixed, plus `tst/unit/claude_agent/test_image_requirements.py` and
   `.claude/skills/deploy/scripts/service_logs.sh` so neither is silent again.
+- The graph builder had the same gap (`markdown`, `beautifulsoup4` missing from
+  `requirements-graph-builder.txt`), older than this branch. The image test now takes one row per
+  image in `IMAGES`; a new image with its own requirements file should get a row.
+- `scripts/verify.sh` checked Grafana on 3001 (it is on 3002) and printed `000000` for a failure.
 - The Edit tool often refused edits in the Phase 8 worktree; small python exact-replace scripts
   that print `ev=edited` or raise `ev=edit_miss` worked every time.
 
