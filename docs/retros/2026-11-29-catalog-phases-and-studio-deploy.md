@@ -13,6 +13,10 @@ folded: no
   Correction 2026-11-30: starting Loki first did not help. After a Docker Desktop restart the
   daemon wedged again on the all-at-once `up`, and even a plain `alpine` on the `local` driver
   hung, so the cause is still unknown. Start services one at a time to name it.
+- `requirements-claude-agent.txt` lacked PyYAML, so the agent container crash-looped in Docker
+  while every laptop run passed (conda has it). `docker compose logs` showed nothing because the
+  service logs to Loki. Fixed, plus `tst/unit/claude_agent/test_image_requirements.py` and
+  `.claude/skills/deploy/scripts/service_logs.sh` so neither is silent again.
 - The Edit tool often refused edits in the Phase 8 worktree; small python exact-replace scripts
   that print `ev=edited` or raise `ev=edit_miss` worked every time.
 
@@ -20,4 +24,6 @@ folded: no
 - When the Studio stack was stuck, running the agent server on the laptop (CLAUDE.md gotcha 25,
   any non-empty Neo4j password) let `make claude-agent-eval-catalog` run on all three runners
   anyway: 5 of 5 each, $0.93 in all. Do the half that does not need the blocked machine.
+- The staged start (`make stack-up`) got past the Docker freeze on the first try after the
+  restart and stopped at the first broken service with its name, instead of hanging.
 - Phase 8 on its own branch and worktree kept the deletions out of PR #4 until the eval passes.
