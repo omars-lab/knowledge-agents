@@ -7,7 +7,7 @@ import pytest
 
 from knowledge_agents.catalog import generate
 from knowledge_agents.catalog.check import check_vault
-from knowledge_agents.catalog.claims import check, claim_notes, longest_copied_run, video_note
+from knowledge_agents.catalog.claims import check, claim_notes, longest_copied_run, seen_before, video_note
 from knowledge_agents.catalog.vault import load_vault
 
 pytestmark = pytest.mark.unit
@@ -89,3 +89,18 @@ def test_written_notes_pass_the_vault_check(tmp_path: Path):
     vault = load_vault(root)
     assert check_vault(vault).problems == []
     assert vault.notes[f"v-{VID}-01"].meta["start_seconds"] == 70  # numbered in time order
+
+
+EARLIER = [{"start_seconds": 30, "end_seconds": 60, "answers": [{"question": "q-cost", "stance": "agrees"}]}]
+
+
+@pytest.mark.parametrize("start,end,question,had", [
+    (35, 70, "q-cost", True),     # 25 s shared, over half the shorter claim
+    (50, 90, "q-cost", False),    # 10 s shared of 30: a different point nearby
+    (35, 55, "q-other", False),   # same moment, a different question
+    (45, 45, "q-cost", True),     # a single moment inside it
+    (61, 80, "q-cost", False),    # just after it
+])
+def test_a_rerun_claim_counts_as_had_before_only_on_the_same_time_and_question(start, end, question, had):
+    claim = {"start_seconds": start, "end_seconds": end, "answers": [{"question": question, "stance": "agrees"}]}
+    assert seen_before(claim, EARLIER) is had

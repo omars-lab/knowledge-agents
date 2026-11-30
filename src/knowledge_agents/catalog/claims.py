@@ -106,6 +106,24 @@ def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_ques
     return None
 
 
+SEEN_OVERLAP = 0.5  # share of the shorter claim's time two claims must share to be the same point
+
+
+def seen_before(claim: dict[str, Any], earlier: list[dict[str, Any]]) -> bool:
+    """Whether a rerun's claim restates one of the same video's earlier claims: their times
+    overlap by at least SEEN_OVERLAP of the shorter one, and they answer a question in common.
+    A rerun replaces the video's own claims (the batch never offers them as same_as targets),
+    so this is how its report tells a point it already had from one it adds."""
+    asked = {a["question"] for a in claim["answers"]}
+    s, e = claim["start_seconds"], max(claim["end_seconds"], claim["start_seconds"] + 1)
+    for old in earlier:
+        os_, oe = old["start_seconds"], max(old["end_seconds"], old["start_seconds"] + 1)
+        shared = min(e, oe) - max(s, os_)
+        if shared >= SEEN_OVERLAP * min(e - s, oe - os_) and asked & {a["question"] for a in old["answers"]}:
+            return True
+    return False
+
+
 def video_id_note(vid: str) -> str:
     return f"v-{vid}"
 

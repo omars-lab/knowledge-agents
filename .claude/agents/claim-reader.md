@@ -37,6 +37,8 @@ the video's title, on purpose: judge each passage by what is said in it.
    ```
 
 Rules:
+- Read only the batch file. If the answers file already exists, overwrite it; never read it or
+  keep anything from it. A rerun must be a fresh read, or it cannot show what a second read finds.
 - Work only from the batch. Do not search the web or guess who is speaking.
 - A sales pitch for a product is not a claim unless it states a checkable point.
 - Reply with one line: how many claims, over how many passages, how many repeats, and how many

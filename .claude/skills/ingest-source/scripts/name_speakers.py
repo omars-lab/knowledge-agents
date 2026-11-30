@@ -51,6 +51,9 @@ def prepare(target: str) -> bool:
     known = [{"id": n.id, "name": n.meta.get("name")} for n in vault.of_kind("speaker", public_only=True)]
     rows = [{"n": i, "start_seconds": round(t.start_seconds, 1), "end_seconds": round(t.end_seconds, 1),
              "text": t.text} for i, t in enumerate(turns(words, end_ms), start=1)]
+    if len(rows) == 1:
+        fc.log("speaker_marks_none", video=vid,
+               msg="no speaker-change marks; only a one-voice video can be named (docs/issues/caption-speaker-marks-missing.md)")
     out = batch_path(vid)
     pb.BATCHES.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"video": vid, "details": details, "known_speakers": known, "turns": rows,

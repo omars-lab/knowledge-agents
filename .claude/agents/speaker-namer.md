@@ -34,6 +34,8 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
    ```
 
 Rules:
+- Read only the batch file. If the answers file already exists, overwrite it; never read it or
+  keep anything from it. A rerun must be a fresh read, or it cannot show what a second read finds.
 - Work only from the batch. Do not search the web or guess from what a name sounds like.
 - A satirical or acted character is not a speaker. A creator voicing their own commentary is,
   named as the channel when the channel is their name for themselves.
