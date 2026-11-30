@@ -561,7 +561,9 @@ claude-agent-integration-test: ## Run Claude Agent integration tests (requires r
 	docker compose run --rm -v $(PWD)/build:/app/build -v $(PWD)/tst:/app/tst -v $(PWD)/src:/app/src test pytest tst/integration/claude_agent/ -v -m "claude_agent" --log-cli-level=INFO
 	@echo "✅ Claude Agent integration tests completed"
 
-EVAL_DOCKER = docker compose run --rm \
+# --no-deps: the eval only calls the agent over HTTP; the test service's own depends_on
+# (tidy-mcp, agentic-api, llm-proxy) would block it when one of those is down.
+EVAL_DOCKER = docker compose run --rm --no-deps \
 	-e AGENT_BASE_URL=http://claude-agent:8000 \
 	-e PYTHONPATH=/app \
 	test
