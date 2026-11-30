@@ -135,7 +135,10 @@ See `/refresh-auth` for full auth management details.
 Exit codes: 2 Docker is not answering or cannot start any container (restart Docker Desktop, and
 check its screen for a dialog first); 3 starting a service hung or failed (the log names it; the
 daemon is probably wedged, so restart and rerun with `SKIP=<it>`); 4 a service stopped or never got
-healthy (`docker compose logs <it>`).
+healthy (`.claude/skills/deploy/scripts/service_logs.sh <it>`; `docker compose logs` is empty for
+services on the loki log driver). A service marked unhealthy while its own log looks fine usually
+has a broken health check: read `docker inspect -f '{{json .State.Health.Log}}' <container>`
+(Langfuse's image dropped `curl` in 2026-11 and its check failed with "curl: not found").
 
 Why one at a time: a single `docker compose up -d` for the whole stack froze the Studio's Docker
 daemon on 2026-11-29 and 2026-11-30, with containers stuck at "Created" and no error.
