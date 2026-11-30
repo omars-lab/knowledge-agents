@@ -333,9 +333,10 @@ class Settings(BaseSettings):
                 f"Using provided OpenAI API key override (first 10 chars: {openai_api_key_override[:10]}...)"
             )
         else:
-            required = self.environment == "production"
+            # Optional in every environment: only the retired OpenAI-agent path needed it
+            # (docs/issues/retire-openai-agent-path.md).
             self.openai_api_key = get_openai_api_key(
-                required=required,
+                required=False,
                 allow_test_key=True,
                 environment=self.environment,
             )
@@ -350,13 +351,6 @@ class Settings(BaseSettings):
             f"Settings initialized for {detected_runtime} runtime "
             f"(Neo4j: {self.neo4j_uri}, LiteLLM: {self.litellm_proxy_host})"
         )
-
-    def validate_required(self) -> None:
-        """Validate required configuration."""
-        if not self.openai_api_key and self.environment == "production":
-            raise ValueError(
-                "API key is required - must be provided via Docker secret at /run/secrets/openai_api_key or secrets/openai_api_key.txt"
-            )
 
     # Mapping of embedding model names to their vector dimensions
     # This allows us to dynamically determine embedding size based on the model being used

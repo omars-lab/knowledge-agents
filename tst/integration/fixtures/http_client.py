@@ -1,11 +1,19 @@
 """
-Integration HTTP client and service-wait fixtures.
+Integration event-loop and service-wait fixtures.
 """
 import asyncio
+import logging
 import os
+import time
 
-import httpx
 import pytest
+import requests
+from sqlalchemy import text
+from sqlalchemy.ext.asyncio import create_async_engine
+
+from knowledge_agents.config.secrets_config import require_env
+
+logger = logging.getLogger(__name__)
 
 
 @pytest.fixture(scope="session")
@@ -21,65 +29,39 @@ def event_loop():
         loop.close()
 
 
-@pytest.fixture
-@pytest.mark.fixtures_integration
-def api_client(litellm_api_key):
-    """
-    FastAPI async test client for integration tests with API token in headers.
-    
-    Uses 'agentic-api' service hostname and includes Authorization header.
-    """
-    base_url = os.getenv("API_BASE_URL", "http://agentic-api:8000")
-    # Include Authorization header with API token
-    headers = {"Authorization": f"Bearer {litellm_api_key}"}
-    return httpx.AsyncClient(base_url=base_url, timeout=60.0, headers=headers)
-
-
 @pytest.fixture(scope="session")
 @pytest.mark.fixtures_integration
 async def wait_for_services():
     """
-    Wait for all services to be healthy before running tests.
-    
-    This fixture ensures:
-    1. API service is running and healthy
-    2. All dependent services (postgres, qdrant, llm-proxy, tidy-mcp) are ready
-    3. Proper error messages if services fail to start
-    """
-    import time
-    import logging
+    Wait for Postgres to accept connections before running tests.
 
-    logger = logging.getLogger(__name__)
-    
-    # Use agentic-api service hostname
-    base_url = os.getenv("API_BASE_URL", "http://agentic-api:8000")
-    
-    # Wait for services to be ready
+    This used to wait on the old agentic-api's /health, which is retired
+    (docs/issues/retire-openai-agent-path.md). The database tests need Postgres; the Claude
+    Agent tests check their own server and skip unless CLAUDE_AGENT_TESTS_ENABLED is on.
+    """
+    db_url = require_env("DATABASE_URL", "the integration tests")
+    if db_url.startswith("postgresql://"):
+        db_url = db_url.replace("postgresql://", "postgresql+asyncpg://", 1)
+
     max_wait = 180  # seconds
     start_time = time.time()
     last_error = None
-
     while time.time() - start_time < max_wait:
+        engine = create_async_engine(db_url)
         try:
-            async with httpx.AsyncClient(base_url=base_url, timeout=5.0) as client:
-                response = await client.get("/health")
-                if response.status_code == 200:
-                    logger.info(f"✅ Services are healthy (connected via {base_url})")
-                    return
-        except httpx.ConnectError as e:
-            last_error = f"Connection error to {base_url}: {e}"
-        except httpx.TimeoutException as e:
-            last_error = f"Timeout connecting to {base_url}: {e}"
-        except Exception as e:
-            last_error = f"Unexpected error connecting to {base_url}: {e}"
-
+            async with engine.connect() as conn:
+                await conn.execute(text("SELECT 1"))
+            logger.info("ev=services_ready service=postgres")
+            return
+        except Exception as e:  # refused, DNS not ready yet, server still starting
+            last_error = f"{type(e).__name__}: {e}"
+        finally:
+            await engine.dispose()
         await asyncio.sleep(2)
-    
-    # If we get here, services didn't become healthy
+
     error_msg = (
-        f"Services did not become healthy within {max_wait}s timeout. "
-        f"Last error: {last_error}. "
-        f"Make sure to run 'make test-note-query-prepare' first."
+        f"ev=services_timeout service=postgres wait={max_wait}s last_error={last_error!r} "
+        f'msg="Postgres did not accept connections. Start it with: docker compose up -d postgres"'
     )
     logger.error(error_msg)
     pytest.fail(error_msg)
@@ -96,8 +78,6 @@ def tidy_mcp_url():
 @pytest.mark.fixtures_integration
 def tidy_mcp_available(tidy_mcp_url):
     """Check if tidy-mcp service is available and healthy"""
-    import requests
-    
     try:
         response = requests.get(f"{tidy_mcp_url}/health", timeout=5)
         return response.status_code == 200

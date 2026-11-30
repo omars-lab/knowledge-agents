@@ -8,11 +8,14 @@ SCOPE: Read NotePlan files from /noteplan, filter by date, generate embeddings, 
 This script:
 - Iterates through files in /noteplan directory
 - Filters files from the last month
-- Generates embeddings using LiteLLM proxy
+- Generates embeddings with LM Studio's embedding model, called directly (the LiteLLM proxy is
+  retired; see docs/issues/retire-openai-agent-path.md). LM_STUDIO_URL overrides the address.
 - Stores embeddings in Qdrant vector database for semantic search
 """
 
+import hashlib
 import logging
+import traceback
 import os
 import sys
 from pathlib import Path
@@ -31,6 +34,7 @@ from knowledge_agents.utils.vector_store_utils import generate_embeddings
 from knowledge_agents.notes.filter import should_skip_file
 from knowledge_agents.notes.parser import read_noteplan_file
 from knowledge_agents.notes.traversal import get_files_from_last_month
+from knowledge_agents.services.summarizer import DEFAULT_LM_STUDIO_KEY, DEFAULT_LM_STUDIO_URL
 
 # Configure logging using centralized config
 setup_logging()
@@ -38,6 +42,10 @@ logger = logging.getLogger(__name__)
 
 # NotePlan directory path in container
 NOTEPLAN_DIR = Path("/noteplan")
+
+LM_STUDIO_URL = os.getenv("LM_STUDIO_URL", DEFAULT_LM_STUDIO_URL)
+# LM Studio's own model id, without the proxy's "lm_studio/" prefix.
+EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 
 
 def seed_vector_store_from_noteplan() -> None:
@@ -59,14 +67,11 @@ def seed_vector_store_from_noteplan() -> None:
             )
             return
 
-        # Get clients from dependencies
-        openai_client = dependencies.proxy_client_manager.get_client()
+        openai_client = OpenAI(base_url=LM_STUDIO_URL, api_key=DEFAULT_LM_STUDIO_KEY)
         qdrant_client = dependencies.vector_store_client_manager.get_client()
+        logger.info("ev=embed_client url=%s model=%s", LM_STUDIO_URL, EMBED_MODEL)
 
-        # Get embedding size from settings
-        embedding_size = settings.get_embedding_size(
-            settings.litellm_proxy_embedding_model
-        )
+        embedding_size = settings.get_embedding_size(EMBED_MODEL)
 
         # Ensure collection exists (using dependencies)
         dependencies.vector_store_client_manager.ensure_collection(
@@ -125,13 +130,13 @@ def seed_vector_store_from_noteplan() -> None:
         try:
             embeddings = generate_embeddings(
                 texts=file_contents,
-                dependencies=dependencies,
+                openai_client=openai_client,
+                settings=settings,
                 batch_size=10,  # Process in batches
-                embedding_model=settings.litellm_proxy_embedding_model,
+                embedding_model=EMBED_MODEL,
             )
             logger.info(f"Generated {len(embeddings)} embeddings")
         except Exception as e:
-            import traceback
             logger.error(f"Error generating embeddings: {e}")
             logger.error(f"Full traceback:\n{traceback.format_exc()}")
             raise
@@ -140,8 +145,6 @@ def seed_vector_store_from_noteplan() -> None:
         points = []
         for idx, (embedding, metadata) in enumerate(zip(embeddings, file_metadata)):
             # Use file path as ID (hash it for uniqueness)
-            import hashlib
-
             point_id = hashlib.md5(metadata["file_path"].encode()).hexdigest()
 
             points.append(

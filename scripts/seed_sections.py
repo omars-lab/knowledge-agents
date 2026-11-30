@@ -30,9 +30,15 @@ from openai import OpenAI
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, PointStruct, VectorParams
 
+from knowledge_agents.claude_agent.graphiti_client import derive_reference_time, get_graphiti
 from knowledge_agents.config.secrets_config import require_env
 from knowledge_agents.notes.parser import read_noteplan_file
 from knowledge_agents.notes.traversal import get_files_from_last_month
+from knowledge_agents.services.summarizer import (
+    DEFAULT_LM_STUDIO_KEY,
+    DEFAULT_LM_STUDIO_URL,
+    summarize_sections_batch,
+)
 from knowledge_agents.types.section import PipelineStats, SectionData
 from knowledge_agents.utils.delta_tracker import compute_delta, get_indexed_hashes
 from knowledge_agents.utils.graph_utils import (
@@ -53,9 +59,12 @@ EMBEDDING_DIMS = 4096
 NEO4J_URI = "bolt://localhost:7687"
 NEO4J_USER = "neo4j"
 NEO4J_DB = "neo4j"
-LITELLM_URL = "http://localhost:4000/v1"
-LITELLM_KEY = "sk-1234"
-EMBED_MODEL = "lm_studio/text-embedding-qwen3-embedding-8b"
+# Embeddings and summaries go straight to LM Studio (the LiteLLM proxy is retired; see
+# docs/issues/retire-openai-agent-path.md). The model id is LM Studio's own, without the
+# proxy's "lm_studio/" prefix.
+LM_STUDIO_URL = DEFAULT_LM_STUDIO_URL
+LM_STUDIO_KEY = DEFAULT_LM_STUDIO_KEY
+EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 
 
 def _content_hash(content: str) -> str:
@@ -119,13 +128,11 @@ async def phase_summarize(
     delay: float = 0.5,
 ) -> list[SectionData]:
     """Summarize all sections via LLM."""
-    from knowledge_agents.services.summarizer import summarize_sections_batch
-
     result = await summarize_sections_batch(
         sections,
         model=model,
-        proxy_url=LITELLM_URL,
-        proxy_key=LITELLM_KEY,
+        proxy_url=LM_STUDIO_URL,
+        proxy_key=LM_STUDIO_KEY,
         concurrency=concurrency,
         min_tokens=min_tokens,
         delay_between_batches=delay,
@@ -145,7 +152,7 @@ def phase_embed(
     delay: float = 0.5,
 ) -> list[SectionData]:
     """Generate embeddings for all sections."""
-    client = OpenAI(base_url=LITELLM_URL, api_key=LITELLM_KEY)
+    client = OpenAI(base_url=LM_STUDIO_URL, api_key=LM_STUDIO_KEY)
 
     for i in range(0, len(sections), batch_size):
         batch = sections[i : i + batch_size]
@@ -222,7 +229,6 @@ async def phase_store(
 
         # ── Graphiti: ingest sections as episodes (automatic entity extraction) ──
         if graphiti:
-            from knowledge_agents.claude_agent.graphiti_client import derive_reference_time
             for s in file_sections:
                 try:
                     ref_time = derive_reference_time(s.file_path, Path(noteplan_dir) if 'noteplan_dir' in dir() else None)
@@ -258,17 +264,24 @@ async def phase_store(
             except Exception as e:
                 stats.errors.append(f"Neo4j sections {file_path}: {e}")
 
-        # ── Update Note.content_hash ──
+        # ── Record Note.content_hash, so the next run skips this file if unchanged ──
+        # MERGE, not MATCH: on the Graphiti path nothing else creates the Note node (the old
+        # neo4j-graph-builder used to), and delta_tracker reads its content_hash.
         if file_sections:
             try:
                 with neo4j_driver.session(database=NEO4J_DB) as session:
                     session.run(
-                        "MATCH (n:Note {file_path: $fp}) SET n.content_hash = $hash",
+                        "MERGE (n:Note {file_path: $fp}) SET n.content_hash = $hash",
                         fp=file_path,
                         hash=file_sections[0].content_hash,
                     )
-            except Exception:
-                pass  # non-critical
+            except Exception as e:
+                stats.errors.append(f"Neo4j content_hash {file_path}: {e}")
+                logger.warning(
+                    "ev=content_hash_failed file=%s msg=\"next run re-reads this file\" err=%s",
+                    file_path,
+                    e,
+                )
 
 
 # ── Main ────────────────────────────────────────────────────────────────
@@ -293,7 +306,6 @@ async def seed_sections(
     # Graphiti (optional — graceful degradation if unavailable)
     graphiti = None
     try:
-        from knowledge_agents.claude_agent.graphiti_client import get_graphiti
         graphiti = await get_graphiti()
         if graphiti:
             print("🔗 Graphiti connected — episodes will get automatic entity extraction")

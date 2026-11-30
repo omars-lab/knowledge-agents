@@ -9,77 +9,79 @@ This script:
 - Performs vector search to find relevant notes
 - Uses graph patterns to find related entities and relationships
 - Uses LLM to synthesize answers from graph context
+
+Embeddings and the answer both come from LM Studio, called directly (the LiteLLM proxy is
+retired; see docs/issues/retire-openai-agent-path.md). LM_STUDIO_URL overrides the address and
+QUERY_MODEL the answering model.
 """
 
+import argparse
 import asyncio
 import logging
 import os
 import sys
-from typing import List, Dict, Any, Optional
 
 # Add src to path for imports
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from knowledge_agents.config.api_config import Settings
 from knowledge_agents.config.logging_config import setup_logging
-from knowledge_agents.dependencies import Dependencies
 from knowledge_agents.clients.neo4j_client import Neo4jClientManager
+from knowledge_agents.services.summarizer import (
+    DEFAULT_LM_STUDIO_KEY,
+    DEFAULT_LM_STUDIO_URL,
+    DEFAULT_MODEL,
+)
 
 # Neo4j and LangChain imports
+from langchain_community.graphs import Neo4jGraph
+from langchain_community.vectorstores import Neo4jVector
+from langchain_core.prompts import PromptTemplate
 from langchain_openai import OpenAIEmbeddings
-from langchain.vectorstores.neo4j_vector import Neo4jVector
-from langchain.graphs import Neo4jGraph
-from langchain.prompts import PromptTemplate
-from langchain.schema import StrOutputParser
-from langchain.schema.runnable import RunnableLambda
 from openai import AsyncOpenAI
 
 # Configure logging
 setup_logging()
 logger = logging.getLogger(__name__)
 
-
-class ProxyEmbeddings(OpenAIEmbeddings):
-    """Custom embeddings class that uses LiteLLM proxy instead of direct OpenAI."""
-
-    def __init__(self, proxy_base_url: str, api_key: str, model: str, **kwargs):
-        api_url = f"{proxy_base_url}/v1"
-        super().__init__(
-            openai_api_base=api_url,
-            openai_api_key=api_key,
-            model=model,
-            **kwargs
-        )
+LM_STUDIO_URL = os.getenv("LM_STUDIO_URL", DEFAULT_LM_STUDIO_URL)
+# LM Studio's own model ids, without the proxy's "lm_studio/" prefix.
+EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
+QUERY_MODEL = os.getenv("QUERY_MODEL", DEFAULT_MODEL)
+# Qwen3.5 spends ~900 tokens reasoning even with thinking off (CLAUDE.md gotcha 11).
+QUERY_MAX_TOKENS = 3000
 
 
 async def query_neo4j_graph(
     question: str,
-    dependencies: Dependencies,
+    settings: Settings,
     max_results: int = 5,
 ) -> str:
     """
     Query Neo4j graph to answer a question about notes.
-    
+
     Args:
         question: User's question
-        dependencies: Dependencies container
+        settings: Settings (Neo4j address and index)
         max_results: Maximum number of results to return
-        
+
     Returns:
         Answer to the question
     """
-    settings = dependencies.settings
-    
     # Get Neo4j driver
     neo4j_manager = Neo4jClientManager(settings=settings)
     driver = neo4j_manager.get_driver()
-    
-    # Create embeddings using proxy
-    proxy_base_url = f"http://{settings.litellm_proxy_host}:{settings.litellm_proxy_port}"
-    embedding_model = ProxyEmbeddings(
-        proxy_base_url=proxy_base_url,
-        api_key=settings.openai_api_key or "",
-        model=settings.litellm_proxy_embedding_model,
+
+    logger.info(
+        "ev=lm_studio url=%s embed_model=%s query_model=%s",
+        LM_STUDIO_URL, EMBED_MODEL, QUERY_MODEL,
+    )
+    embedding_model = OpenAIEmbeddings(
+        openai_api_base=LM_STUDIO_URL,
+        openai_api_key=DEFAULT_LM_STUDIO_KEY,
+        model=EMBED_MODEL,
+        # LM Studio takes plain text; langchain otherwise sends token ids.
+        check_embedding_ctx_length=False,
     )
     
     # Create Neo4jVector for vector search
@@ -189,24 +191,30 @@ You are a helpful assistant that answers questions about the user's personal not
     )
     
     # Get LLM response
-    client = dependencies.openai_client_manager.get_client()
-    
+    client = AsyncOpenAI(base_url=LM_STUDIO_URL, api_key=DEFAULT_LM_STUDIO_KEY)
+
     response = await client.chat.completions.create(
-        model=settings.litellm_proxy_completion_model,
+        model=QUERY_MODEL,
         messages=[
             {"role": "system", "content": "You are a helpful assistant that answers questions about personal notes using knowledge graphs."},
             {"role": "user", "content": prompt}
         ],
         temperature=0.1,
-        max_tokens=1000,
+        max_tokens=QUERY_MAX_TOKENS,
+        extra_body={"chat_template_kwargs": {"enable_thinking": False}},
     )
-    
+
     answer = response.choices[0].message.content
-    
+    if not answer:
+        raise RuntimeError(
+            f"ev=empty_answer model={QUERY_MODEL} finish={response.choices[0].finish_reason} "
+            f'msg="The model returned no text. Raise QUERY_MAX_TOKENS or pick another QUERY_MODEL."'
+        )
+
     return answer
 
 
-async def interactive_query_loop(dependencies: Dependencies) -> None:
+async def interactive_query_loop(settings: Settings) -> None:
     """Interactive loop for querying the graph."""
     print("\n" + "="*60)
     print("Neo4j Graph Query Interface")
@@ -225,7 +233,7 @@ async def interactive_query_loop(dependencies: Dependencies) -> None:
                 continue
             
             print("\nThinking...")
-            answer = await query_neo4j_graph(question, dependencies)
+            answer = await query_neo4j_graph(question, settings)
             print(f"\nAnswer: {answer}\n")
             print("-"*60 + "\n")
             
@@ -239,8 +247,6 @@ async def interactive_query_loop(dependencies: Dependencies) -> None:
 
 def main():
     """Entry point for the script."""
-    import argparse
-    
     parser = argparse.ArgumentParser(description="Query Neo4j knowledge graph for note questions")
     parser.add_argument(
         "--question",
@@ -258,18 +264,17 @@ def main():
     
     try:
         settings = Settings()
-        dependencies = Dependencies(settings=settings)
-        
+
         if args.question:
             # Single question mode
             answer = asyncio.run(
-                query_neo4j_graph(args.question, dependencies, args.max_results)
+                query_neo4j_graph(args.question, settings, args.max_results)
             )
             print(f"\nQuestion: {args.question}")
             print(f"Answer: {answer}\n")
         else:
             # Interactive mode
-            asyncio.run(interactive_query_loop(dependencies))
+            asyncio.run(interactive_query_loop(settings))
         
         sys.exit(0)
     except Exception as e:
