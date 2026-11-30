@@ -4,6 +4,15 @@ Drafts that wait on a person before they show on the site. This page stays in th
 is never copied to the site.
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## Suggestions for the questions
+
+Say yes or no to each in the chat; Claude then runs `make organize-accept S=<id>` or `make organize-decline S=<id>`. A no is kept, so it is never suggested again.
+
+- `s-001` **Answer [[q-benchmarks-trusted]] before [[q-measure-real-work]]**: measuring real work matters most once you see where benchmark scores fall short
+- `s-002` **Add a question** to [[t-adoption]]: Do companies that replace staff with AI actually save money? (raised in a source; q-ai-changes-software-work covers how one job changes, not whether cutting staff pays off)
+- `s-003` **Add a question** to [[t-evals]]: What would count as artificial general intelligence? (raised in a source; no question defines the milestone many progress claims point at)
+- `s-004` **Add a question** to [[t-capabilities]]: Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning? (raised in a source; q-reasoning-models asks what thinking longer changes, not how a model is trained to reason)
+
 ## Concepts waiting for review
 
 Set `state: accepted` on a concept to mark it on question pages and put it in the glossary. Merge one into another by moving its names into the other's `aliases`.

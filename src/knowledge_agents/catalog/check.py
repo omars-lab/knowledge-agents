@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Any
 
-from knowledge_agents.catalog import concepts, discussion, generate, graph
+from knowledge_agents.catalog import concepts, discussion, generate, graph, suggestions
 from knowledge_agents.catalog.derive import STANCES, as_date, claim_answers
 from knowledge_agents.catalog.patterns import HOME_RE, NOTEPLAN_PATH_RE, TRANSCRIPT_LINE_RE, bad_emails
 from knowledge_agents.catalog.rank import UNATTRIBUTED
@@ -297,6 +297,10 @@ class _Checker:
             self.public_text(rel, text)
         for qid, data in self.v.research.items():
             self.research(qid, data)
+        for message, fix in suggestions.file_problems(self.v):
+            self.add(suggestions.FILE, "suggestion", message, fix)
+        if self.v.suggestions_text:
+            self.public_text(suggestions.FILE, self.v.suggestions_text)
         for path, rule, message, fix in concepts.vault_problems(self.v.of_kind("concept"), self.v.of_kind("speaker")):
             self.add(path, rule, message, fix)
 

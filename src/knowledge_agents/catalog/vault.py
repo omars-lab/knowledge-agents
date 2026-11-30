@@ -21,6 +21,8 @@ KIND_DIRS = {
 PRIVATE_DIR = "private"
 # Written by the research-questions skill, one file per public question: <question id>.yaml.
 RESEARCH_DIR = "research"
+# Written by the organize-questions skill: suggestions waiting for Omar's yes or no.
+SUGGESTIONS_FILE = "suggestions.yaml"
 # Files at the vault root that are pages, not catalog notes.
 ROOT_PAGES = {"index.md", "README.md", "review.md", "glossary.md"}
 
@@ -60,6 +62,8 @@ class Vault:
     unread: list[tuple[str, str]] = field(default_factory=list)  # (path, why)
     research: dict[str, dict[str, Any]] = field(default_factory=dict)  # question id -> research file
     research_text: dict[str, str] = field(default_factory=dict)  # question id -> the file as on disk
+    suggestions: dict[str, Any] | None = None  # suggestions.yaml, or None when there is none
+    suggestions_text: str = ""
 
     def of_kind(self, kind: str, public_only: bool = False) -> list[Note]:
         notes = [n for n in self.notes.values() if n.kind == kind]
@@ -134,4 +138,16 @@ def load_vault(root: Path) -> Vault:
             continue
         vault.research[path.stem] = data
         vault.research_text[path.stem] = text
+    sugg = root / SUGGESTIONS_FILE
+    if sugg.exists():
+        text = sugg.read_text(encoding="utf-8")
+        try:
+            data = yaml.safe_load(text) or {}
+        except yaml.YAMLError as exc:
+            vault.unread.append((SUGGESTIONS_FILE, f"not valid YAML: {exc}"))
+        else:
+            if isinstance(data, dict):
+                vault.suggestions, vault.suggestions_text = data, text
+            else:
+                vault.unread.append((SUGGESTIONS_FILE, "must be a mapping with a suggestions: list"))
     return vault

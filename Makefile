@@ -838,6 +838,21 @@ note-merge: ## Check the claims the model wrote for a note (ID=<note id>, DRY=1 
 vault-promote: ## Show what would go public for one note (NOTE=<note id>); GO=1 makes it public, only with Omar's OK
 	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/promote_note.py "$(NOTE)" $(if $(GO),--go)
 
+organize-prepare: ## Write the batch the question organiser reads: public questions, themes, questions sources raised
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py prepare
+
+organize-merge: ## Check the organiser's suggestions (DRY=1 to only report) and add them to vault/suggestions.yaml as open
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py merge $(if $(DRY),--dry)
+
+organize-list: ## List the suggestions still waiting for Omar's yes or no
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py list
+
+organize-accept: ## Make one suggestion (S=<id>), tried on a copy of the vault first; only after Omar says yes
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py accept "$(S)" $(if $(DRY),--dry)
+
+organize-decline: ## Record Omar's no to one suggestion (S=<id>), so it is never suggested again
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py decline "$(S)"
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

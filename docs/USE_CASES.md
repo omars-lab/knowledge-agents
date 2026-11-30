@@ -128,3 +128,14 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Read step: `.claude/agents/claim-reader.md`
 **Tests**: `tst/unit/catalog/test_note_source.py`, `tst/unit/catalog/test_promote.py`, note tests in `tst/unit/catalog/test_claims.py` (made-up notes)
 **Docs**: `.claude/skills/ingest-source/SKILL.md` ("A NotePlan note"), `docs/CATALOG.md`
+
+## UC-12: Organise the Questions (NEW)
+
+**What**: A model reads every public question and suggests new questions that sources raised, "answer this one first" links with a reason, theme moves, merges and splits. Each suggestion waits on `vault/review.md` for Omar's yes or no; a yes is applied after it passes every rule on a copy of the vault, a no is kept so it is never suggested again
+**Commands**: `make organize-prepare`, `make organize-merge [DRY=1]`, `make organize-list`, `make organize-accept S=<id>`, `make organize-decline S=<id>`
+**Code**:
+- Rules, merge, line-by-line edits, review section: `src/knowledge_agents/catalog/suggestions.py`
+- Try on a copy, then for real (shared with promote): `src/knowledge_agents/catalog/trial.py`
+- Script: `.claude/skills/organize-questions/scripts/organize.py`; agent: `.claude/agents/question-organizer.md`
+**Tests**: `tst/unit/catalog/test_suggestions.py` (made-up questions)
+**Docs**: `.claude/skills/organize-questions/SKILL.md`, `docs/CATALOG.md` ("Suggestions file")

@@ -9,7 +9,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-from knowledge_agents.catalog import concepts, graph
+from knowledge_agents.catalog import concepts, graph, suggestions
 from knowledge_agents.catalog.derive import STANCES, Derived, derive
 from knowledge_agents.catalog.discussion import ENGAGEMENT, NOT_SEARCHABLE, ROLE_TITLES, ROLES, SITES
 from knowledge_agents.catalog.vault import Note, Vault
@@ -279,7 +279,8 @@ def expected_texts(vault: Vault) -> dict[str, str]:
     if "glossary.md" in vault.pages:
         out["glossary.md"] = with_block(vault.pages["glossary.md"], glossary_block(m))
     if "review.md" in vault.pages:
-        out["review.md"] = with_block(vault.pages["review.md"], review_block(m))
+        out["review.md"] = with_block(vault.pages["review.md"],
+                                      suggestions.review_block(vault) + "\n\n" + review_block(m))
     return out
 
 

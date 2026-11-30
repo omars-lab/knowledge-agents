@@ -17,6 +17,8 @@ The plan behind it is [`plans/question-catalog.md`](plans/question-catalog.md).
 | `make vault-build` | Rewrites the generated sections (answers, rank, reading order, index). Refuses while questions depend on each other in a loop. |
 | `make research-fetch Q=<id>` / `ALL=1` | Searches Hacker News, arXiv, YouTube and Reddit for a public question's `search_terms`; writes a batch of candidate links to the cache. See `/research-questions`. |
 | `make research-merge Q=<id>` / `ALL=1` | After the judge agent has labelled the batch, writes `vault/research/<id>.yaml`. |
+| `make organize-prepare` / `organize-merge` | Suggest how to organise the questions; each suggestion lands in `vault/suggestions.yaml` as open. See `/organize-questions`. |
+| `make organize-accept S=<id>` / `organize-decline S=<id>` | Apply one suggestion after Omar's yes (tried on a copy of the vault first), or record his no. |
 | `make public-check` | The whole-repo check for home paths, personal emails and notebook outputs. Runs before `vault-check` in the commit hook and CI. |
 
 Both vault commands are `python -m knowledge_agents.catalog check|build --vault vault` and need
@@ -84,6 +86,24 @@ sites:
 links:   # only links the judge kept; titles at most 140 characters
   - {site: hackernews, url: https://news.ycombinator.com/item?id=1, title: ..., where: Hacker News,
      date: 2026-03-02, role: asks, engagement: 120}   # role: asks | discusses | answers
+```
+
+### Suggestions file (`vault/suggestions.yaml`)
+
+Written by `organize.py merge`, `accept` and `decline`, never by hand. It is public, so it holds
+only public ids and text written from public sources.
+
+```yaml
+suggestions:
+  - id: s-001
+    kind: depends-on        # new-question | depends-on | theme | merge | split
+    decision: open          # open | accepted | declined; a declined row stays, so it is never suggested again
+    suggested_at: 2026-11-29
+    question: q-benchmarks-trusted
+    on: q-what-counts-as-eval
+    reason: you judge a benchmark against what a good eval is
+  # new-question rows carry text, id_new, theme, why, blurb, search_terms, asked_by, depends_on;
+  # theme rows question, theme, reason; merge rows questions, into, reason; split rows question, into, reason
 ```
 
 ### Claim
@@ -183,8 +203,9 @@ Text between these two markers is written by `make vault-build` and overwritten 
   the notes it *would* mark, so it can be judged before it is accepted.
 - **`glossary.md`:** accepted concepts grouped by type, with their other names, definition and
   how many notes mention them.
-- **`review.md`:** proposed concepts grouped by type, with how many notes each would mark. This
-  page stays in the vault and is never copied to the site.
+- **`review.md`:** the open suggestions for the questions, one line each with its id, then
+  proposed concepts grouped by type, with how many notes each would mark. This page stays in the
+  vault and is never copied to the site.
 
 Everything generated is built from **public notes only**, so a private note never shows up in
 a public page. A concept marks notes and joins the glossary only once it is `state: accepted`
@@ -237,6 +258,7 @@ Ties break by id, so the order is stable.
 | `generated-stale` | a generated section is not what `make vault-build` would write |
 | `research` | a research file's question, date, sites or links are malformed (unknown site, http link, bad role, a link from a site marked couldn't check, a couldn't-check site with no reason) |
 | `private-search` | a private question has `search_terms` or a research file |
+| `suggestion` | a row in `suggestions.yaml` has a bad or repeated id, repeats another row, or (while open) names an id that is not a public question or theme, or lacks a reason |
 
 **Rules it cannot run, it says so.** Whether a claim's timestamp really matches the transcript
 needs the cached transcript, which is outside git. The ingest merge step checks that on the Mac
@@ -249,5 +271,6 @@ dependency loop it also skips `generated-current`, because the reading order can
 `src/knowledge_agents/catalog/`: `vault.py` (reads notes and research files), `graph.py` (dependencies, loops,
 reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept rules, finding concepts in note text), `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
-`scripts/public_check.py`), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
+`scripts/public_check.py`), `suggestions.py` (the suggestions file: rules, merge, applying one),
+`trial.py` (try a change on a copy of the vault first), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
 data only.
