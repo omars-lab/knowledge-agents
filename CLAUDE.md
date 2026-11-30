@@ -76,6 +76,9 @@ make research-merge Q=<id>  # After the judge labels the links, write vault/rese
 make captions-fetch URL=<url|id> TURNS=1  # Raw YouTube captions (cached outside git); count speaker-change marks
 make batch-prepare URL=<url|id>  # Passages + the 3 closest public questions each, for the model to read (needs the embedding model loaded)
 make claims-merge URL=<id> [DRY=1]  # After the claim-reader agent: check its claims and write them into vault/claims
+make note-prepare NOTE="<path>"     # A NotePlan note from an approved folder (config/noteplan_sources.yaml, empty until Omar adds one)
+make note-merge ID=<id> [DRY=1]     # After the claim-reader agent: write the note's claims into vault/private/ (git-ignored)
+make vault-promote NOTE=<id> [GO=1] # Show what would go public; GO=1 only after Omar has read it and said yes
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files

@@ -40,6 +40,12 @@ The commit hook (`make install-hooks`) runs `vault-check` when a commit touches 
 | `vault/research/` | research file (`<question id>.yaml`) | public question searched on the web |
 | `vault/private/` | any | not yet cleared; same layout; git-ignored and never published |
 
+A NotePlan note is read only from a folder on `config/noteplan_sources.yaml` (empty until Omar
+adds one). Its source note and claims land in `vault/private/sources/notes/` and
+`vault/private/claims/`; a note claim carries `heading_path` instead of times and `speaker:
+unattributed`. They move to the public folders only through `make vault-promote NOTE=<id> GO=1`,
+after Omar has read what the preview prints. See `.claude/skills/ingest-source/SKILL.md`.
+
 `index.md`, `README.md` and `review.md` at the vault root are pages, not notes. A note's id is
 its file name without `.md`, and the `id` field must match it.
 

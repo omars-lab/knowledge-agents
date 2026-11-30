@@ -1,15 +1,17 @@
 ---
 name: ingest-source
-description: Read a YouTube video into the question catalog. Today it fetches the video's raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions, has a model write paraphrased claims from it, merges the checked claims into vault/claims, and names who speaks from the video's own details and the cues in its words.
+description: Read a YouTube video, or a NotePlan note from an approved folder, into the question catalog. For a video it fetches the raw automatic captions, finds where the speaker changes, cuts them into passages and writes a batch file pairing each passage with its closest public questions, has a model write paraphrased claims from it, merges the checked claims into vault/claims, and names who speaks from the video's own details. For a note it cuts the note by heading, reads it the same way, writes the claims to the private vault, and makes them public only with Omar's OK.
 user_invocable: true
 ---
 
 # Ingest a source
 
-Phase 2 of `docs/plans/question-catalog.md`. This skill will take a YouTube link (and later an
-allow-listed NotePlan note), cut it into passages, and write claims against the catalog's
-questions. **Built so far: captions, passages, the batch, the model's read, the merge into
-`vault/claims`, and naming speakers.** NotePlan notes as a source are still to come.
+Phase 2 of `docs/plans/question-catalog.md`. This skill takes a YouTube link or a NotePlan note
+from an approved folder, cuts it into passages, and writes claims against the catalog's
+questions. **Built: captions, passages, the batch, the model's read, the merge into
+`vault/claims`, naming speakers, and NotePlan notes (see "A NotePlan note" below).** The note path
+has been run end to end on a made-up NotePlan folder and a copy of the vault only: no folder is
+approved yet, so no real note has been read.
 
 ## Why the raw caption track
 
@@ -54,6 +56,8 @@ Anything still unclear is "unattributed".
 | `scripts/prepare_batch.py` | Cuts the video into passages, embeds each passage and every public question with the local embedding model, and writes `~/Library/Caches/knowledge-agents/batches/<id>.json`: each passage's times, link, text, its 3 closest questions, and its 3 closest claims already in the vault from other sources (`similar_claims`, so the reader can mark a repeat). No video title goes in, so a passage attaches by what is said. Question and claim vectors are cached by model and text | Before the model reads a video | `make batch-prepare URL=<url or id>`, or `python .claude/skills/ingest-source/scripts/prepare_batch.py <id> [<id> ...]` |
 | `scripts/merge_claims.py` | Checks the claims the model wrote (`batches/<id>.answers.json`) against the batch: a real passage, a time inside it, an offered public question and stance, under 40 words, no run of 10+ words copied from the captions, and a `same_as` only to a claim the batch listed as similar. A repeat is written with `same_as` instead of `new: true` and logged as `ev=repeat`. Refused claims are logged with the reason. Writes `vault/sources/videos/v-<id>.md` (title, channel, date from yt-dlp) and `vault/claims/v-<id>-NN.md` as unattributed, replacing that video's earlier claims, then rebuilds and checks the vault. On a rerun the report's `already_had` counts the claims that restate one of the video's earlier claims (half their time shared and a question in common, `claims.seen_before`), so `new_claims` counts only points it did not have. A fresh second read of the WEKA interview (2026-11-29): 9 already had, 1 new (a point the first read skipped), 1 refused. A claim whose times run a little past its passage (at least half its time still inside) is trimmed to the passage and logged as `ev=claim_time_trimmed`, not refused: the model guesses where a point ends. The third video (`xCRvOUykOX0`, 2026-11-30) had 2 of 14 claims trimmed this way, and the link still lands on the words. Proposed new questions go to `batches/<id>.new-questions.json`, not the vault | After the claim reader has written the answers file | `make claims-merge URL=<id> [DRY=1]` |
 | `scripts/name_speakers.py` | `--prepare` writes `batches/<id>.speakers.json`: the video's title, channel, description and chapters (`fetch_captions.info`, cached as `<id>.info.json`), its turns split at the speaker-change marks, and the speakers already in the vault. A separate batch, so the claim reader stays title-blind. `--merge` checks the speaker-namer's answers: a name must be spelled in the written details (captions mishear names), a `same_as` must be a listed speaker, and the id is made from the name by the script. It writes new `vault/speakers/sp-<name>.md`, saves `speaker_spans` on the video note, and re-runs the claim merge so each claim gets the speaker holding 75% of its time, else unattributed. The description never enters the vault | After the claims merge, once per video | `python .claude/skills/ingest-source/scripts/name_speakers.py --prepare <id>`, run the agent, then `--merge <id> [--dry-run]` |
+| `scripts/ingest_note.py` | `--prepare <note path>` refuses any note outside the folders in `config/noteplan_sources.yaml` (or a list that is missing, empty or holds `..`), cuts the note by heading (a `#` inside a code block is not a heading), embeds each section, and writes `batches/n-<slug>.json` with `kind: note` and each section's heading path in place of times. `--merge <id>` checks the claim reader's answers (no times; same word-copy and question rules), writes `vault/private/sources/notes/<id>.md` (title only, never the path) and `vault/private/claims/<id>-NN.md`, all `visibility: private`, replacing that note's earlier claims, and stops with `ev=error` if any public file changed. On a rerun `already_had` counts claims under the same heading with a question in common. Proposed questions go to `batches/<id>.new-questions.json` marked private and never to research. `--vault`, `--notes-root` and `--config` let it run on a made-up folder and a copy of the vault | To read a note Omar's list allows | `make note-prepare NOTE="<path>"`, run the agent, then `make note-merge ID=<id> [DRY=1]` |
+| `scripts/promote_note.py` | Without `--go`, prints every file that would leave `vault/private/` for that note, with its text, and changes nothing. With `--go`, promotes it in a copy of the vault, rebuilds and checks the copy, and only if that is clean does the same in the real vault (`catalog.promote`) | Only after Omar has read the printed text and said yes in the chat. Never on your own | `make vault-promote NOTE=<id>` to preview, `make vault-promote NOTE=<id> GO=1` to do it |
 
 **The read step, between the two scripts.** Start one agent per batch that follows
 `.claude/agents/claim-reader.md` (in a session that wrote that file, a `general-purpose` agent told
@@ -68,6 +72,25 @@ when it rewrites a video, so a re-merge never wipes the speakers. First run, 202
 of its 12 claims. `0Iqqy3nCp54`, a satire channel, named the creator's own commentary on 12 of 57
 turns and left the acted characters out; all 6 claims fell inside those turns (at least 34 of 35 s
 each). No name was refused.
+
+## A NotePlan note
+
+NotePlan holds private and work notes, and this repo is public. So:
+
+- A note is read only from a folder on `config/noteplan_sources.yaml`. The list starts empty and
+  only Omar adds to it. The list is tracked in git, so every folder name on it is public.
+- What comes out of a note goes to `vault/private/` (git-ignored) and stays there. The note's file
+  path never enters the vault; its title and heading path stay in the private notes until promoted.
+- Leaving `vault/private/` takes `make vault-promote NOTE=<id>`, which first prints what would go
+  public, then `GO=1` after Omar has read it and said yes. Never promote on your own.
+- The read step is the same claim reader; its instructions cover a note batch (no times, the
+  note's author makes each point, a to-do list makes no claim).
+
+First run, 2026-11-30, on a made-up NotePlan folder and a copy of the vault: a note outside the
+list and the real empty list were both refused with `ev=error`; the note's 4 sections gave 4 claims
+over 2 of them (the intro and a to-do list gave none), the public files were unchanged, a second
+merge counted all 4 as already had, and promoting it in a copy put the claims on 4 question pages
+with the vault check clean.
 
 `prepare_batch.py` needs the embedding model loaded on the Mac Studio (`make lm-studio-status`;
 `make lm-studio-load-embeddings` if it is missing). If LM Studio does not answer it stops with

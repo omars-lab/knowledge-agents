@@ -1,6 +1,6 @@
 ---
 name: claim-reader
-description: Reads one batch file of video passages written by prepare_batch.py (each passage's times, text and its 3 closest public catalog questions) and writes the claims each passage makes, paraphrased, with the question each answers and its stance, plus any new question a passage raises, to the batch's answers file. Started by the ingest-source skill, one agent per video, given the batch file's path. Do NOT use to fetch captions, look up the video, name speakers, or write vault files; merge_claims.py checks the answers and writes the notes.
+description: Reads one batch file of video passages written by prepare_batch.py, or of NotePlan note sections written by ingest_note.py (each passage's times or heading path, text and its 3 closest public catalog questions), and writes the claims each passage makes, paraphrased, with the question each answers and its stance, plus any new question a passage raises, to the batch's answers file. Started by the ingest-source skill, one agent per video, given the batch file's path. Do NOT use to fetch captions, look up the video, name speakers, or write vault files; merge_claims.py checks the answers and writes the notes.
 tools: Read, Write
 ---
 
@@ -35,6 +35,12 @@ the video's title, on purpose: judge each passage by what is said in it.
                 "answers": [{"question": "q-...", "stance": "nuance"}], "same_as": "v-...-03"}],
     "new_questions": [{"passage": 5, "question": "...?", "why": "..."}]}
    ```
+
+**A note batch** (`"kind": "note"`, from `ingest_note.py`) is a NotePlan note cut by heading.
+Each passage has `heading_path` instead of times, and its text is written notes, not captions.
+Read it the same way, with two changes: leave out `start_seconds` and `end_seconds`, and treat
+the note's author as the one making each point. A list of links or a to-do with no point of its
+own makes no claim.
 
 Rules:
 - Read only the batch file. If the answers file already exists, overwrite it; never read it or

@@ -829,6 +829,15 @@ batch-prepare: ## Write the batch the model reads for a video (URL=<url or id>):
 claims-merge: ## Check the claims the model wrote for a video (URL=<url or id>, DRY=1 to only report) and write them into vault/
 	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/merge_claims.py "$(URL)" $(if $(DRY),--dry-run)
 
+note-prepare: ## Write the batch the model reads for one NotePlan note (NOTE=<path>); refuses a note outside config/noteplan_sources.yaml
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/ingest_note.py --prepare "$(NOTE)"
+
+note-merge: ## Check the claims the model wrote for a note (ID=<note id>, DRY=1 to only report) and write them into vault/private/
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/ingest_note.py --merge "$(ID)" $(if $(DRY),--dry-run)
+
+vault-promote: ## Show what would go public for one note (NOTE=<note id>); GO=1 makes it public, only with Omar's OK
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/promote_note.py "$(NOTE)" $(if $(GO),--go)
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

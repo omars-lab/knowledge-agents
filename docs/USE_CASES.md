@@ -116,3 +116,15 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Stored results: `vault/research/<question id>.yaml`
 **Tests**: `tst/unit/catalog/test_catalog.py` (research tests, made-up links)
 **Docs**: `docs/CATALOG.md` ("Research file", "Rank"), `.claude/goals/question-pages.md`
+
+## UC-11: NotePlan Notes as a Catalog Source (NEW)
+
+**What**: Read a NotePlan note from a folder Omar has approved, cut it by heading, have the claim reader write paraphrased claims against the public questions, and keep them in the git-ignored `vault/private/` until Omar reads the preview and says yes to making them public
+**Commands**: `make note-prepare NOTE="<path>"`, `make note-merge ID=<id> [DRY=1]`, `make vault-promote NOTE=<id> [GO=1]`
+**Code**:
+- Approved folders: `config/noteplan_sources.yaml` (empty until Omar adds one); reading and cutting: `src/knowledge_agents/catalog/note_source.py`
+- Prepare and merge: `.claude/skills/ingest-source/scripts/ingest_note.py`; claim checks: `catalog/claims.py`
+- Promote: `src/knowledge_agents/catalog/promote.py`, `.claude/skills/ingest-source/scripts/promote_note.py`
+- Read step: `.claude/agents/claim-reader.md`
+**Tests**: `tst/unit/catalog/test_note_source.py`, `tst/unit/catalog/test_promote.py`, note tests in `tst/unit/catalog/test_claims.py` (made-up notes)
+**Docs**: `.claude/skills/ingest-source/SKILL.md` ("A NotePlan note"), `docs/CATALOG.md`
