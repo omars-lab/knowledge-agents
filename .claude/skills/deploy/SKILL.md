@@ -133,6 +133,7 @@ See `/refresh-auth` for full auth management details.
 |---|---|---|---|
 | `scripts/start_stack.sh` | Checks Docker answers and can start a throwaway container, then starts each service on its own (`docker compose up -d --no-deps`) under a time limit and waits for it to be running or healthy. Logs `ev=` lines to `build/logs/start-stack.log`; stops at the first service that hangs or fails and names it | Always: `make start`, `make deploy` and `make local-deploy` use it through `make stack-up`. By hand to start a few services, or to skip one that hangs | `make stack-up`, `make stack-up ONLY="postgres neo4j qdrant claude-agent"`, `make stack-up SKIP="tidy-mcp"` |
 | `scripts/service_logs.sh` | Prints a service's recent log lines from Loki, falling back to `docker compose logs`. Services on the loki log driver show nothing in `docker compose logs`, so a crash there looks silent | When a service crashed or never got healthy, or the start script names one | `.claude/skills/deploy/scripts/service_logs.sh claude-agent [lines] [since]` |
+| `scripts/studio_host.sh` | Prints the address to reach the Studio at: `mac-studio.local` when it answers ssh within 1 s (at home), else the Studio's `tailscale_ip` from `hosts.yml` (away). `STUDIO_HOST` set in the environment or on the command line wins. One `ev=studio_host via=lan\|tailscale\|override` line to stderr; exits 1 with `ev=studio_host_failed` and the fix when neither answers | Never by hand in normal use: the Makefile's `STUDIO_HOST` (and `LMS_SSH_HOST`) calls it once, only for a target that reaches the Studio. By hand to see which way the laptop reaches the Studio right now | `.claude/skills/deploy/scripts/studio_host.sh` |
 
 Exit codes: 2 Docker is not answering or cannot start any container (restart Docker Desktop, and
 check its screen for a dialog first); 3 starting a service hung or failed (the log names it; the
@@ -169,7 +170,8 @@ Add these to the post-deploy checklist whenever the stack is redeployed.
 |-------|-----|
 | `Uncommitted changes` | Commit and push first |
 | `Branch not pushed` | `git push` |
-| `Cannot reach mac-studio` | Check SSH config and network |
+| `Cannot reach mac-studio`, or `ev=studio_host_failed` | Away from home, `mac-studio.local` does not resolve; the Makefile then uses `tailscale_ip` from `hosts.yml`. `reason=no_tailscale_ip`: add it under the `role: prod` host. `reason=unreachable`: `tailscale status` on both Macs. `STUDIO_HOST=<host> make …` forces an address |
+| Laptop scripts can't reach LM Studio (`:1234`) on the Studio | LM Studio listens only on the Studio's 127.0.0.1, so no address works from another machine, at home or away. Run the step on the Studio (`ssh` + `make`), or `make lm-studio-tunnel` in another terminal and run the script with `LM_STUDIO_URL=http://localhost:1234` |
 | `Docker not running` on Mac Studio | Start Docker Desktop on Mac Studio |
 | `LM Studio` check fails | `make lm-studio-status` and `make lm-studio-load-embeddings` |
 | Container unhealthy after deploy | `make deploy-logs` to check errors |

@@ -397,7 +397,7 @@ claude-agent-clean-sessions: ## Clean up old session workspaces
 	@rm -rf build/sessions/*
 	@echo "✅ Session workspaces cleaned"
 
-LMS_SSH_HOST ?= mac-studio
+LMS_SSH_HOST ?= $(STUDIO_HOST)
 
 lm-studio-status: ## Check LM Studio status (local or remote via LMS_SSH_HOST)
 	@./scripts/lm_studio_ctl.sh status --remote $(LMS_SSH_HOST)
@@ -413,6 +413,11 @@ lm-studio-test-embedding: ## Test embedding generation end-to-end
 
 lm-studio-ls: ## List all downloaded models
 	@./scripts/lm_studio_ctl.sh ls --remote $(LMS_SSH_HOST)
+
+LMS_TUNNEL_PORT ?= 1234
+lm-studio-tunnel: ## Forward localhost:LMS_TUNNEL_PORT to LM Studio on the Studio (it listens only on its own 127.0.0.1); Ctrl-C closes it
+	@echo "LM Studio at http://localhost:$(LMS_TUNNEL_PORT)/v1 via $(LMS_SSH_HOST); e.g. LM_STUDIO_URL=http://localhost:$(LMS_TUNNEL_PORT) make batch-prepare URL=…"
+	ssh -o ExitOnForwardFailure=yes -N -L $(LMS_TUNNEL_PORT):127.0.0.1:1234 $(LMS_SSH_HOST)
 
 claude-agent-graph: ## Render knowledge graph as SVG (usage: make claude-agent-graph QUERY="entity name" or CYPHER="match query")
 	@mkdir -p build/graphs
@@ -523,7 +528,12 @@ langfuse-open: ## Open Langfuse UI in browser
 #
 # On Mac Studio, LM_STUDIO_HOST is set to localhost (LM Studio runs there).
 
-STUDIO_HOST ?= mac-studio
+# Where to reach the Studio: mac-studio.local at home, its Tailscale address (hosts.yml) away.
+# Worked out once, only by a target that uses it; STUDIO_HOST=<host> on the command line or in
+# the environment skips the check. See .claude/skills/deploy/SKILL.md.
+ifeq ($(origin STUDIO_HOST),undefined)
+STUDIO_HOST = $(eval STUDIO_HOST := $(or $(shell .claude/skills/deploy/scripts/studio_host.sh),$(error could not reach the Mac Studio; see the ev=studio_host_failed line above)))$(STUDIO_HOST)
+endif
 STUDIO_PATH ?= ~/Workspace/git/knowledge-agents
 
 # ── Host detection ────────────────────────────────────────────────────────────
