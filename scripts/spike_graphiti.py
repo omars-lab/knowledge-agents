@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 # LM Studio config
 LM_STUDIO_URL = "http://mac-studio.local:1234/v1"
 LM_STUDIO_KEY = "lm-studio"
-LLM_MODEL = "qwen3.5-35b-a3b"  # 35B for structured output; 9B fails (routing bug)
+LLM_MODEL = "qwen3.6-35b-a3b-mtp"  # the Studio's kept chat model; 35B for structured output; 9B fails (routing bug)
 EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 
 # Neo4j
@@ -173,7 +173,7 @@ async def run_spike():
     embedder = OpenAIEmbedder(OpenAIEmbedderConfig(
         api_key=LM_STUDIO_KEY,
         base_url=LM_STUDIO_URL,
-        model=EMBED_MODEL,
+        embedding_model=EMBED_MODEL,  # model= is ignored; it falls back to text-embedding-3-small
     ))
 
     # Reranker also needs an LLM — point to LM Studio

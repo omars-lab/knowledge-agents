@@ -2,7 +2,7 @@
 Graphiti temporal knowledge graph client for the Claude Agent.
 
 Wraps graphiti-core with our LM Studio configuration:
-- Extraction LLM: Qwen3.5-35B-A3B (structured JSON output)
+- Extraction LLM: Qwen3.6-35B-A3B MTP (structured JSON output)
 - Embeddings: Qwen3-Embedding-8B (4096 dims)
 - Neo4j: shared instance with group_id="noteplan"
 
@@ -24,7 +24,10 @@ logger = logging.getLogger(__name__)
 # LM Studio config
 LM_STUDIO_URL = "http://mac-studio.local:1234/v1"
 LM_STUDIO_KEY = "lm-studio"
-EXTRACTION_MODEL = "qwen3.5-35b-a3b"  # 35B for structured JSON (9B fails)
+# Only the models the Studio keeps loaded (automation-hub scripts/lmstudio/models.conf). Any
+# other name makes LM Studio load that model on demand at full context beside the kept one,
+# which ran the Studio out of memory (2026-11-30).
+EXTRACTION_MODEL = "qwen3.6-35b-a3b-mtp"  # 35B for structured JSON (9B fails)
 EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 
 # Neo4j (same instance as existing, isolated by group_id)
@@ -195,7 +198,9 @@ async def get_graphiti():
         embedder = OpenAIEmbedder(OpenAIEmbedderConfig(
             api_key=LM_STUDIO_KEY,
             base_url=LM_STUDIO_URL,
-            model=EMBED_MODEL,
+            # embedding_model, not model: OpenAIEmbedderConfig ignores model= and falls back to
+            # OpenAI's "text-embedding-3-small", which LM Studio then got asked for.
+            embedding_model=EMBED_MODEL,
         ))
 
         reranker = OpenAIRerankerClient(LLMConfig(
