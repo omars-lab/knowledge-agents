@@ -150,3 +150,13 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Drawing with headless Chrome: `.claude/skills/make-cards/scripts/cards.py`; site copy: `copy_cards` in `.claude/skills/publish-hub/scripts/site.py`
 **Tests**: `tst/unit/catalog/test_cards.py` (made-up claims)
 **Docs**: `.claude/skills/make-cards/SKILL.md`, `docs/CATALOG.md`
+
+## UC-14: Export for the Social Presence Hub (NEW)
+
+**What**: One generated JSON file the social hub reads: the public questions in rank order with their reasons and dependencies, the claims that answer them with speaker, video, timestamped link and stance, and each claim's card pictures. Public notes only; the file is refused if `vault-check` finds a problem or the private-text scan finds anything in it
+**Commands**: `make cards` (for the card paths), then `make catalog-export` → `build/catalog/export.json`
+**Code**:
+- Building and writing the file: `src/knowledge_agents/catalog/export.py`
+- The command: `export` in `src/knowledge_agents/catalog/__main__.py`
+**Tests**: `tst/unit/catalog/test_export.py` (made-up vault)
+**Docs**: `docs/CATALOG.md` ("Export file")

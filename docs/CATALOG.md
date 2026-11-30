@@ -20,6 +20,7 @@ The plan behind it is [`plans/question-catalog.md`](plans/question-catalog.md).
 | `make organize-prepare` / `organize-merge` | Suggest how to organise the questions; each suggestion lands in `vault/suggestions.yaml` as open. See `/organize-questions`. |
 | `make organize-accept S=<id>` / `organize-decline S=<id>` | Apply one suggestion after Omar's yes (tried on a copy of the vault first), or record his no. |
 | `make cards` (`ONLY="<ids>"`) | Draws one card per public claim at 1080×1350, 1200×1200 and 1600×900 into `build/cards/` (not committed), with alt text; `make site-build` then adds a Cards page. Stops on private text or text that does not fit. See `/make-cards`. |
+| `make catalog-export` | Writes `build/catalog/export.json` (not committed) for the social presence hub: public questions by rank, the claims that answer them with their links, and each claim's card pictures. Refuses while `vault-check` finds a problem or the file would hold private text. Shape: "Export file" below. |
 | `make public-check` | The whole-repo check for home paths, personal emails and notebook outputs. Runs before `vault-check` in the commit hook and CI. |
 
 Both vault commands are `python -m knowledge_agents.catalog check|build --vault vault` and need
@@ -267,6 +268,51 @@ and writes `verified_at` and `passage_hash`; `vault-check` only checks they are 
 lists `transcript-timestamps` as skipped whenever a video claim exists. While there is a
 dependency loop it also skips `generated-current`, because the reading order cannot be built.
 
+## Export file
+
+`make catalog-export` writes `build/catalog/export.json`. It is worked out from the vault each
+time and never committed; the social presence hub reads it and keeps nothing it can work out
+again. It is built from public notes only (nothing under `vault/private/`), and the whole file goes
+through the same private-text scan as the cards and the site before it is written. When the scan
+finds anything, nothing is written.
+
+```json
+{
+  "format": 1,
+  "themes": [{"id": "t-agents", "title": "Agents in practice"}],
+  "questions": [{
+    "id": "q-...", "question": "...", "theme": "t-...",
+    "status": "open", "state": "proposed",
+    "rank": {"score": 15.0, "reasons": ["2 separate speakers answer it", "..."]},
+    "depends_on": [{"id": "q-...", "reason": "..."}],
+    "dependents": ["q-..."],
+    "answers": {"agrees": ["<claim id>"], "disagrees": [], "nuance": []}
+  }],
+  "claims": [{
+    "id": "v-<video id>-01", "statement": "... (a paraphrase)",
+    "answers": [{"question": "q-...", "stance": "disagrees"}],
+    "speaker": {"id": "sp-...", "name": "..."},
+    "source": {"id": "v-...", "kind": "video", "title": "...", "channel": "...", "url": "https://www.youtube.com/watch?v=..."},
+    "start_seconds": 15, "end_seconds": 55,
+    "link": "https://www.youtube.com/watch?v=...&t=15s",
+    "same_as": null,
+    "cards": {"1080x1350": "build/cards/<claim id>/1080x1350.png", "1200x1200": "...", "1600x900": "..."}
+  }]
+}
+```
+
+- **`format`** goes up when a field is renamed or removed. A reader should refuse a format it
+  does not know rather than guess. Adding a field does not change it.
+- **Questions** are in rank order, highest first, ties by id, the same order as `index.md`.
+  `answers` lists only stances that have a claim.
+- **A claim** is listed when it answers at least one public question; its `answers` name only
+  those. `speaker`, `source` and `same_as` are `null` when the note they point at is missing or
+  private, so a private name never travels.
+- **`cards`** are paths from the repo root, from `build/cards/manifest.json`. They are `{}` when
+  `make cards` has not run, and the command says so; run `make cards` first to include them.
+- It logs `ev=catalog_export out=... questions=N claims=N claims_with_cards=N format=1`, or
+  `ev=catalog_export result=refused why=vault_check|private_text`.
+
 ## Code
 
 `src/knowledge_agents/catalog/`: `vault.py` (reads notes and research files), `graph.py` (dependencies, loops,
@@ -274,6 +320,6 @@ reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
 `scripts/public_check.py`), `suggestions.py` (the suggestions file: rules, merge, applying one),
 `trial.py` (try a change on a copy of the vault first), `cards.py` (what each claim card says,
-its HTML and the site's Cards page), `leaks.py` (the private-text scan the cards and the site
-share), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
+its HTML and the site's Cards page), `leaks.py` (the private-text scan the cards, the site and
+the export share), `export.py` (the file for the social hub), `__main__.py` (the three commands). Tests: `tst/unit/catalog/`, made-up
 data only.
