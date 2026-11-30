@@ -42,9 +42,11 @@ class ClaudeAgentSettings(BaseSettings):
     claude_model: str | None = None
     max_turns: int = 50
 
-    # Which loop answers a chat: "inprocess" (tools inside the SDK's process, the default),
-    # "sdk" or "cli" (both start the stand-alone tool server, tool_server.py). See runners/.
-    runner: str = "inprocess"
+    # Which loop answers a chat: "cli" (claude -p, the default), "sdk", or "inprocess" (tools inside
+    # the SDK's process). cli and sdk start the stand-alone tool server, tool_server.py. See runners/.
+    # cli is the default since 2026-11-30: inprocess hung after tool calls on the Studio, and cli
+    # passed the full eval for less than half sdk's cost (docs/issues/inprocess-runner-hangs-after-tool-calls.md).
+    runner: str = "cli"
     claude_cli: str = "claude"  # the claude binary the cli runner starts
     tool_server_python: str = ""  # Python that runs the tool server; empty means this one
     vault_dir: str = "vault"  # the question catalog; relative to the folder the agent runs in

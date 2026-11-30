@@ -27,9 +27,17 @@ folded: no
   stopped for months on the Studio; it now says the private site is down.
 - `Dockerfile`: Claude Code was installed unpinned, so the Studio's build cache kept 2.1.197 while
   the laptop ran 2.1.332. On the old one the sdk and cli runners failed every case ("tool server
-  pending") and the inprocess runner hung for 5 minutes after tool calls. Pinned. My wrapper
-  around the eval logged `exit=0` with every case in error, because it took the exit code of a
-  pipe's last command; the eval itself exits 1. Use `set -o pipefail` in such wrappers.
+  pending"). Pinned, and both then passed 17 of 17. The inprocess runner's 5-minute hangs after
+  tool calls were blamed on the old version at first, wrongly: they happen on 2.1.332 too
+  (`docs/issues/inprocess-runner-hangs-after-tool-calls.md`), so `cli` is now the default runner.
+  My wrapper around the eval logged `exit=0` with every case in error, because it took the exit
+  code of a pipe's last command; the eval itself exits 1. Use `set -o pipefail` in such wrappers.
+- An eval run from the laptop over ssh died when the Studio rebooted mid-run. Long runs on the
+  Studio now go through `.claude/skills/run-eval/scripts/eval_runners.sh` under `nohup`, which
+  writes `ev=` lines to `build/logs/eval-runners.log`. After the reboot only some containers came
+  back; `make stack-up` brought the rest.
+- `scripts/build_neo4j_graph.py` exited after each pass, so Docker restarted it every minute and
+  `make verify` called it unhealthy. It now waits `GRAPH_BUILD_INTERVAL_SECONDS` between passes.
 - `.claude/skills/deploy/scripts/service_logs.sh` crashed with a traceback when Loki answered
   with something that was not JSON; it now prints `ev=loki_bad_reply` and falls back.
 - `scripts/verify.sh` checked Grafana on 3001 (it is on 3002) and printed `000000` for a failure.

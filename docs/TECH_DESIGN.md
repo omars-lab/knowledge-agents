@@ -120,15 +120,18 @@ The agent's loop is picked per request (`runner` on the chat request), else by `
 
 | Runner | Loop | Tools |
 |---|---|---|
-| `inprocess` | the SDK, today's default | registered inside the SDK's own process |
-| `sdk` | the SDK, with `cli_path` set to the installed `claude` when found | the stand-alone tool server `tool_server.py`, started over stdio |
-| `cli` | `claude -p --output-format stream-json` | the same stand-alone tool server, through `--mcp-config --strict-mcp-config` |
+| `cli` | `claude -p --output-format stream-json`; the default since 2026-11-30 | the stand-alone tool server `tool_server.py`, through `--mcp-config --strict-mcp-config` |
+| `sdk` | the SDK, with `cli_path` set to the installed `claude` when found | the same stand-alone tool server, started over stdio |
+| `inprocess` | the SDK; hangs after some tool calls (`docs/issues/inprocess-runner-hangs-after-tool-calls.md`) | registered inside the SDK's own process |
+
+Full eval on the Mac Studio, 2026-11-30, 17 cases: `cli` 17 passed, $0.80, 5.1 min; `sdk` 17 passed,
+$1.87, 5.6 min; `inprocess` stopped after its second case hung for 5 minutes.
 
 Both stand-alone runners translate the raw stream through one shared `runners/events.py`, so the
 chat page and the evals see the same events whichever loop ran. The tool server is a separate
 process, so it does its own startup (`init_tool_clients`) and must reach Neo4j and the vault on its
-own. Choosing the default waits on scoring both with `make claude-agent-eval RUNNER=sdk` and
-`RUNNER=cli`. `claude-agent-sdk` is pinned (`requirements-claude-agent.txt`); bump it on purpose.
+own. Score all three again with `.claude/skills/run-eval/scripts/eval_runners.sh` before changing
+the default. `claude-agent-sdk` is pinned (`requirements-claude-agent.txt`); bump it on purpose.
 
 The eval grader is `EVAL_GRADER_MODEL`, default `claude-haiku-5-5`.
 

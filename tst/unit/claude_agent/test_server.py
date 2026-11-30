@@ -110,10 +110,11 @@ class TestChatEndpoint:
 
         mock_agent.return_value = ("Response", {"session_id": "s", "tools_used": []})
         default = server.settings.runner
+        other = "sdk" if default == "cli" else "cli"
         with patch.object(server, "init_tool_clients"), patch.object(server, "close_tool_clients"):
             client = TestClient(server.app)
-            assert client.post("/api/v1/chat", json={"message": "q", "runner": "cli"}).status_code == 200
-            assert mock_agent.call_args.kwargs["settings"].runner == "cli"
+            assert client.post("/api/v1/chat", json={"message": "q", "runner": other}).status_code == 200
+            assert mock_agent.call_args.kwargs["settings"].runner == other
             assert server.settings.runner == default
             client.post("/api/v1/chat", json={"message": "q"})
             assert mock_agent.call_args.kwargs["settings"].runner == default
