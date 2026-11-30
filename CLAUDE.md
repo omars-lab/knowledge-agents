@@ -71,6 +71,7 @@ make vault-check            # Check every catalog rule (ids, loops, private text
 make vault-build            # Rewrite the generated sections: answers, rank, reading order, index
 make site-build             # Build the catalog site from public notes only (Quartz), fail on any private leak
 make site-serve             # Build, then serve it with page comments on http://127.0.0.1:7140
+make site-publish [NO_PUSH=1]  # Put the site online (gh-pages → https://blog.bytesofpurpose.com/knowledge-agents/); only with Omar's OK
 make research-fetch Q=<id>  # Search the web for a public question (or ALL=1); see /research-questions
 make research-merge Q=<id>  # After the judge labels the links, write vault/research/<id>.yaml
 make captions-fetch URL=<url|id> TURNS=1  # Raw YouTube captions (cached outside git); count speaker-change marks

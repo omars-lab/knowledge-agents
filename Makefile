@@ -868,6 +868,9 @@ catalog-export: ## Write build/catalog/export.json for the social hub: public qu
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 
+site-publish: ## Build for GitHub Pages and push to gh-pages (NO_PUSH=1 to commit only); needs Omar's OK
+	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py publish $(if $(NO_PUSH),--no-push,)
+
 site-serve: site-build ## Build the site, then serve it with page comments on http://127.0.0.1:7140
 	@$(MAKE) comments
 

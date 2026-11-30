@@ -47,6 +47,10 @@ hubs:
   - id: knowledge-agents-vault
     name: AI questions catalog
     description: The draft key questions in AI, by theme, with rank and "answer this first" links. Press C on a page to comment.
-    visibility: private           # local only until Omar OKs the first publish
+    visibility: public            # first published 2026-11-29, with Omar's OK
     use: local
     local: { runner: knowledge-agents-vault }
+    published:
+      url: https://blog.bytesofpurpose.com/knowledge-agents/
+      host: github-pages          # the gh-pages branch; served under the account's custom domain
+      deploy: make site-publish

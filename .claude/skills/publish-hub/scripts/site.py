@@ -48,6 +48,11 @@ SITE_PAGES = ("index.md",)  # vault-root pages that go on the site
 # git-ignored, so the clean copy of public notes must sit outside the repo.
 DEFAULT_CONTENT = Path.home() / "Library" / "Caches" / "knowledge-agents" / "site-content"
 CARDS_DIR = REPO / "build" / "cards"  # drawn by .claude/skills/make-cards/scripts/cards.py
+LOCAL_BASE_URL = "127.0.0.1:7140"  # what quartz.config.yaml says; `publish` swaps it
+# GitHub Pages for this public repo. The account's user site has a custom domain, so project
+# sites are served under it (`gh api repos/omars-lab/knowledge-agents/pages` shows html_url).
+PAGES_BASE_URL = "blog.bytesofpurpose.com/knowledge-agents"
+PAGES_BRANCH = "gh-pages"
 
 
 class SiteError(Exception):
@@ -241,7 +246,19 @@ def scan_output(public: Path, markers: dict[str, str]) -> list[str]:
     return hits
 
 
-def build(vault_dir: Path, out: Path, content: Path) -> int:
+def write_config(quartz: Path, base_url: str | None) -> None:
+    """Copy our Quartz settings into the checkout, swapping in the address the site is served at."""
+    text = (SKILL / "quartz.config.yaml").read_text()
+    if base_url:
+        line = f"  baseUrl: {LOCAL_BASE_URL}\n"
+        if line not in text:
+            raise SiteError(f"quartz.config.yaml has no '{line.strip()}' line to replace. Fix: put "
+                            "the local baseUrl back, or change LOCAL_BASE_URL in site.py to match")
+        text = text.replace(line, f"  baseUrl: {base_url}\n")
+    (quartz / "quartz.config.yaml").write_text(text)
+
+
+def build(vault_dir: Path, out: Path, content: Path, base_url: str | None = None) -> int:
     if content.is_relative_to(REPO):
         raise SiteError(f"--content {content} is inside the repo, where Quartz skips git-ignored "
                         f"files and may find none. Fix: use a folder outside it (default {DEFAULT_CONTENT})")
@@ -261,7 +278,7 @@ def build(vault_dir: Path, out: Path, content: Path) -> int:
 
     env = dict(os.environ, PATH=f"{node_bin_dir()}{os.pathsep}{os.environ.get('PATH', '')}")
     ensure_quartz(quartz, env)
-    shutil.copyfile(SKILL / "quartz.config.yaml", quartz / "quartz.config.yaml")
+    write_config(quartz, base_url)
     if public.exists():
         shutil.rmtree(public)
     run(["npx", "quartz", "build", "--directory", str(content), "--output", str(public)], cwd=quartz, env=env)
@@ -282,7 +299,55 @@ def build(vault_dir: Path, out: Path, content: Path) -> int:
         raise SiteError(f"{len(hits)} private strings reached the built site (listed above); the "
                         "output was deleted. Fix: find how they got into a public note or page")
     pages = sum(1 for _ in public.rglob("*.html"))
-    log("site_build", pages=pages, private_markers=len(markers), leaks=0, out=public)
+    log("site_build", pages=pages, private_markers=len(markers), leaks=0, out=public,
+        base_url=base_url or LOCAL_BASE_URL)
+    return 0
+
+
+def git(args: list[str], cwd: Path) -> str:
+    result = subprocess.run([git_bin(), *args], cwd=cwd, capture_output=True, text=True)
+    if result.returncode != 0:
+        raise SiteError(f"`git {' '.join(args)}` exited {result.returncode}: {result.stderr.strip()[:300]}")
+    return result.stdout.strip()
+
+
+def publish(vault_dir: Path, content: Path, scratch: Path, push: bool) -> int:
+    """Build for GitHub Pages, then commit the output to the gh-pages branch in a throwaway
+    worktree (the shared checkout is never switched) and push it."""
+    out = REPO / "build" / "site-publish"
+    build(vault_dir, out, content, base_url=PAGES_BASE_URL)
+    public = out / "public"
+
+    tree = scratch / "gh-pages"
+    if tree.exists():
+        git(["worktree", "remove", "--force", str(tree)], REPO)
+    if git(["ls-remote", "--heads", "origin", PAGES_BRANCH], REPO):
+        git(["fetch", "origin", PAGES_BRANCH], REPO)
+        git(["worktree", "add", "--detach", str(tree), "FETCH_HEAD"], REPO)
+    else:
+        git(["worktree", "add", "--detach", str(tree)], REPO)
+        git(["checkout", "--orphan", "pages-build"], tree)
+    try:
+        for item in tree.iterdir():
+            if item.name == ".git":
+                continue
+            shutil.rmtree(item) if item.is_dir() else item.unlink()
+        shutil.copytree(public, tree, dirs_exist_ok=True)
+        (tree / ".nojekyll").write_text("")  # Pages would otherwise drop folders starting with _
+        git(["add", "--all", "."], tree)  # a throwaway worktree that holds only the built site
+        if not git(["status", "--porcelain"], tree):
+            log("site_publish", changed=0, msg="the published site already matches this build")
+            return 0
+        source = git(["rev-parse", "--short", "HEAD"], REPO)
+        git(["commit", "-q", "-m", f"Site build from {source}"], tree)
+        commit = git(["rev-parse", "HEAD"], tree)
+        if push:
+            git(["push", "origin", f"HEAD:refs/heads/{PAGES_BRANCH}"], tree)
+        log("site_publish", changed=1, commit=commit[:12], pushed=int(push), url=f"https://{PAGES_BASE_URL}/")
+    finally:
+        git(["worktree", "remove", "--force", str(tree)], REPO)
+        if git(["branch", "--list", "pages-build"], REPO):
+            git(["branch", "-D", "pages-build"], REPO)
     return 0
 
 
@@ -294,8 +359,17 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--out", type=Path, default=REPO / "build" / "site")
     b.add_argument("--content", type=Path, default=DEFAULT_CONTENT,
                    help="where the clean copy of public notes goes; must be outside the repo")
+    p = sub.add_parser("publish", help="build for GitHub Pages and push it to the gh-pages branch")
+    p.add_argument("--vault", type=Path, default=REPO / "vault")
+    p.add_argument("--content", type=Path, default=DEFAULT_CONTENT)
+    p.add_argument("--scratch", type=Path, default=Path.home() / "Library" / "Caches" / "knowledge-agents",
+                   help="where the throwaway gh-pages worktree goes; outside the repo")
+    p.add_argument("--no-push", action="store_true", help="commit on the throwaway worktree, don't push")
     args = parser.parse_args(argv)
     try:
+        if args.command == "publish":
+            return publish(args.vault.resolve(), args.content.resolve(), args.scratch.resolve(),
+                           push=not args.no_push)
         return build(args.vault.resolve(), args.out.resolve(), args.content.resolve())
     except SiteError as exc:
         log("site_error", msg=str(exc)[:200])

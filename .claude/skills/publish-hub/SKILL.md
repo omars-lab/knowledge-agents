@@ -20,6 +20,7 @@ press C on any page and leave a comment. The launcher lists it as the hub "AI qu
 | `scripts/site.py build` | Checks the vault, copies public notes to a clean folder outside the repo, shapes them for the site (title from the question, wrapped lines joined, `depends_on` as a list of links), runs Quartz v5.3.1, then fails and deletes the output if any private note's id or title is in it | After editing the vault, before viewing or publishing | `make site-build` |
 | `catalog/flow.py` (called by `site.py`) | Writes the "How the questions connect" page (`/flow`): one row per public question, with the questions it helps answer on the left and the ones to answer first on the right, sorted by how many depend on it | Change that page's layout or sort order | edit `src/knowledge_agents/catalog/flow.py`, then `make site-build` |
 | `make site-serve` | Builds, then serves `build/site/public` with page comments on port 7140 | To look at the site or collect comments | `make site-serve` |
+| `scripts/site.py publish` | The same build (and the same leak check) with the Pages address as `baseUrl`, into `build/site-publish/public`; then commits it to the `gh-pages` branch in a throwaway worktree under `~/Library/Caches/knowledge-agents/` (the shared checkout is never switched) and pushes. Prints `changed=0` and pushes nothing when the site already matches | To put the current public catalog online at https://blog.bytesofpurpose.com/knowledge-agents/ | `make site-publish` (`NO_PUSH=1` to commit without pushing) |
 | `quartz.config.yaml` | Our Quartz settings, copied into `build/quartz` on every build | Change the look, plugins or which fields show in the properties box | edit this file, then `make site-build` |
 
 ## Steps
@@ -28,7 +29,10 @@ press C on any page and leave a comment. The launcher lists it as the hub "AI qu
 2. `make site-serve`, then open http://127.0.0.1:7140/.
 3. Check one question page and one theme page at 1280 and 390 px with Chrome DevTools: the
    title is the question, the theme's dependency diagram draws, the console has no errors.
-4. Publishing beyond this Mac waits for Omar's OK. Nothing here pushes or deploys.
+4. Publishing beyond this Mac waits for Omar's OK; `make site-build` and `make site-serve` never
+   push. Once he has said yes, `make site-publish` puts the site online (first publish:
+   2026-11-29). GitHub builds the page in about a minute:
+   `gh api repos/omars-lab/knowledge-agents/pages/builds/latest --jq .status` reads `built`.
 
 ## Gotchas
 
@@ -41,3 +45,7 @@ press C on any page and leave a comment. The launcher lists it as the hub "AI qu
 - Quartz turns every newline in a paragraph into a line break, so the build joins hard-wrapped
   prose lines. Lists, headings, tables, quotes and code are left alone.
 - The content folder is outside git, so pages have no git dates; Quartz shows the file date.
+- The account's user site has a custom domain, so GitHub serves this repo's Pages under
+  `blog.bytesofpurpose.com/knowledge-agents/`, not `omars-lab.github.io/...`. GitHub also turned
+  Pages on by itself when `gh-pages` was first pushed. The published site has no page comments;
+  those are added by the local server only.
