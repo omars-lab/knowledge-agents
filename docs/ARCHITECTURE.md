@@ -38,12 +38,8 @@ graph TB
             Postgres[(postgres<br/>:5432<br/>Metadata + Langfuse)]
         end
 
-        subgraph "LLM Layer"
-            LLMProxy[llm-proxy<br/>LiteLLM :4000]
-        end
-
         subgraph "Batch Jobs"
-            Seeder[seeder<br/>DB + Qdrant seeding]
+            Seeder[seed scripts<br/>make db-seed, seed-sections]
             GraphBuilder[neo4j-graph-builder<br/>Knowledge graph builder]
         end
 
@@ -59,8 +55,7 @@ graph TB
         end
 
         subgraph "Testing"
-            AgenticAPI[agentic-api<br/>FastAPI :8000<br/>Legacy API]
-            Test[test<br/>Test runner]
+            Test[test<br/>Integration test runner]
         end
     end
 
@@ -84,18 +79,15 @@ graph TB
     ClaudeAgent -.->|"Anthropic API"| ClaudeAPI
     ClaudeAgent -.->|"NotePlan notes"| NotePlan
 
-    %% LLM routing
-    LLMProxy -.-> LMStudio
-    AgenticAPI --> LLMProxy
-    AgenticAPI --> Postgres
-    AgenticAPI --> Qdrant
-    AgenticAPI --> TidyMCP
+    %% Local models (called directly at LM_STUDIO_URL, no proxy)
+    ClaudeAgent -.->|"embeddings"| LMStudio
 
     %% Batch jobs
     Seeder --> Postgres
     Seeder --> Qdrant
-    Seeder --> LLMProxy
-    GraphBuilder --> LLMProxy
+    Seeder -.-> LMStudio
+    GraphBuilder -.-> LMStudio
+    GraphBuilder --> Neo4j
 
     %% Observability internals
     Langfuse --> Postgres
@@ -108,8 +100,10 @@ graph TB
     LangfuseWorker --> Minio
     Grafana --> Loki
     Grafana --> Prometheus
-    Prometheus --> AgenticAPI
+    Prometheus --> ClaudeAgent
 ```
+
+The older `agentic-api` and its `llm-proxy` (LiteLLM) were removed in Phase 8; see `docs/issues/retire-openai-agent-path.md`.
 
 ## Hostname Routing
 
@@ -151,8 +145,6 @@ make cross-network-check     # Verify all reachable from Kong
 | postgres | 5432 | 5432 | Metadata DB + Langfuse DB |
 | qdrant | 6333, 6334 | 6333, 6334 | Vector search (HTTP, gRPC) |
 | neo4j | 7474, 7687 | 7474, 7687 | Graph DB (browser, Bolt) |
-| llm-proxy | 4000 | 4000 | LiteLLM proxy |
-| agentic-api | 8000 | 8001 | Legacy API |
 | tidy-mcp | 8000 | 8003 | NotePlan MCP tools |
 | claude-agent | 8000 | 8004 | Conversational agent |
 | chat | 80 | 7128 | Chat UI (nginx) |

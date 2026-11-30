@@ -245,3 +245,24 @@ DATABASE_URL=invalid_url_format
 
             finally:
                 os.chdir(original_cwd)
+
+
+class TestEmbeddingSize:
+    """The vector size comes from a known list; an unknown model is refused, never guessed."""
+
+    def test_default_model_size(self):
+        with patch.dict(os.environ, {}, clear=True):
+            settings = Settings()
+        assert settings.embedding_model == "text-embedding-qwen3-embedding-8b"
+        assert settings.get_embedding_size() == 4096
+
+    def test_named_model_size(self):
+        with patch.dict(os.environ, {}, clear=True):
+            settings = Settings()
+        assert settings.get_embedding_size("text-embedding-3-small") == 1536
+
+    def test_unknown_model_refused(self):
+        with patch.dict(os.environ, {}, clear=True):
+            settings = Settings()
+        with pytest.raises(ValueError, match="EMBEDDING_MODEL_SIZES"):
+            settings.get_embedding_size("made-up-embedder")

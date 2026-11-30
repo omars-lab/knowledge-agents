@@ -1,28 +1,15 @@
 # Graph Builder Dependencies
-# Dependencies for Neo4j graph building service
+# Dependencies for the Neo4j graph building service (scripts/build_neo4j_graph.py).
+# It calls LM Studio directly; the agents library, LiteLLM and sentence-transformers (torch)
+# went with the retired OpenAI-library path (docs/issues/retire-openai-agent-path.md).
 
 # Core dependencies
 python-dotenv>=1.0.0
 openai>=1.107.1
-tiktoken>=0.7.0
 
-# LangChain ecosystem (latest compatible versions)
-langchain>=0.1.0
-langchain-openai>=0.0.5
-langchain-community>=0.0.20
-
-# Sentence transformers for embeddings
-sentence-transformers>=2.2.0
-
-# Graph Data Science
-graphdatascience>=1.0.0
-
-# Visualization
-altair>=5.0.0
-vegafusion[embed]>=1.0.0
-
-# UI/Visualization
-gradio>=4.0.0
+# NotePlan parsing (notes/parser.py)
+markdown>=3.4.0
+beautifulsoup4>=4.12.0
 
 # Neo4j driver
 neo4j>=5.15.0
@@ -30,10 +17,6 @@ neo4j>=5.15.0
 # Qdrant (imported via clients/__init__.py)
 qdrant-client>=1.7.0
 
-# Agents framework (needed for graph builder agent)
-openai-agents==0.5.1
-openai-agents[litellm]==0.5.1
-litellm[proxy]==1.82.5  # Pinned: 1.82.7-1.82.8 are compromised (supply chain attack)
 
 # Pydantic for data validation
 pydantic>=2.10.0

@@ -28,12 +28,11 @@ class ClaudeAgentSettings(BaseSettings):
     # NotePlan (read-only mount)
     noteplan_dir: str = "/noteplan"
 
-    # Embeddings
-    embedding_provider: str = "proxy"  # "proxy" or "openai"
-    litellm_proxy_host: str = "llm-proxy"
-    litellm_proxy_port: int = 4000
-    litellm_proxy_api_key: str = "sk-1234"  # LiteLLM virtual key
-    litellm_proxy_embedding_model: str = "lm_studio/text-embedding-qwen3-embedding-8b"
+    # Embeddings: LM Studio's OpenAI-style API, called directly (the LiteLLM proxy is retired;
+    # docs/issues/retire-openai-agent-path.md). The model id is LM Studio's own, no prefix.
+    embedding_url: str = "http://mac-studio.local:1234/v1"
+    embedding_api_key: str = "lm-studio"
+    embedding_model: str = "text-embedding-qwen3-embedding-8b"
 
     # Tidy MCP
     tidy_mcp_url: str = "http://tidy-mcp:8000"

@@ -91,4 +91,41 @@ this phase.
 
 ## Tests deleted
 
-(filled in when the list is final)
+Deleting these was OK'd by Omar on 2026-11-29. Each one tested only code this phase removed.
+
+| Test file | What it tested (removed) |
+|---|---|
+| `tst/integration/agents/test_note_query_agent.py` | the OpenAI note-query agent (`agents/note_query_agent.py`) |
+| `tst/integration/api/test_api_base_endpoints.py` | the old FastAPI app's base routes (`main.py`, `routers/base.py`) |
+| `tst/integration/api/test_api_metric_endpoints.py` | its `/metrics` route (`metrics.py`) |
+| `tst/integration/api/test_note_query_api.py` | `/api/v1/notes/query` (`routers/note_query.py`) |
+| `tst/integration/database/test_vector_store.py` | the agents-library vector-store query (`database/queries/query_vector_store.py`) |
+| `tst/integration/tools/test_noteplan_tools.py` | the agents-library NotePlan tools (`tools/noteplan_tools.py`) |
+| `tst/integration/tools/test_tidy_mcp_tools.py` | the same tools' calls into tidy-mcp; tidy-mcp itself stays and keeps `make tidy-mcp-test` |
+| `tst/unit/test_dependencies.py` | the old `Dependencies` class (`dependencies.py`) |
+| `tst/unit/test_exception_handlers.py` | `utils/exception_handlers.py` |
+| `tst/unit/test_middleware.py` | `middleware.py` |
+| `tst/unit/test_openai_client_manager.py` | `clients/openai.py` |
+| `tst/unit/test_proxy_client_manager.py` | `clients/proxy_client.py` (the LiteLLM client) |
+| `tst/utils/test_assertion_utils.py` | assertion helpers for the old API's responses |
+
+Fixtures deleted with them: `tst/integration/fixtures/agents_client.py`, `litellm_api_key.py`,
+`vector_store.py`.
+
+## Everything else removed
+
+- **Code:** `agents/`, `guardrails/`, `routers/`, `tools/`, `main.py`, `startup.py`, `dependencies.py`,
+  `middleware.py`, `metrics.py`, `clients/openai.py`, `clients/proxy_client.py`,
+  `config/model_config.py`, the three old prompts, `types/request.py`, `types/response.py`,
+  `services/note_query_service.py`, and the `utils/` helpers only they used (agent output parsing,
+  usage extraction and patching, guardrail settings and metrics, response building, metadata, model
+  lookup). `config/secrets_config.py` keeps only `require_env`.
+- **Services and config:** the `agentic-api` and `llm-proxy` compose services, `config/litellm_config.yaml`,
+  `config/litellm/`, `requirements-litellm.txt`, the litellm container scripts, the OpenAI key example,
+  the Prometheus recording rules and saved queries, and the two `agentic-api` scrape jobs.
+- **Scripts:** `canary_monitor.py`, `call_litellm.sh`, `call_litellm_model.py`,
+  `generate_litellm_api_key.sh`, `generate_simple_dashboard.py`, `containers/test/test_note_query_api.sh`.
+- **Skills:** `agent-compare` (it compared the old API with the Claude agent).
+- **Docs moved to `docs/history/`:** the old `DEVELOPMENT.md` (now `DEVELOPMENT-old-api.md`; a new short
+  one replaces it), `TESTING_GUIDE.md` and `MODEL_ONBOARDING.md`. The older design docs in `docs/`
+  carry a one-line "Historical" banner instead of being rewritten.

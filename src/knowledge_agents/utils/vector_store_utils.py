@@ -7,13 +7,9 @@ import base64
 import logging
 import re
 import struct
-from typing import TYPE_CHECKING, List, Optional
+from typing import List
 
 from openai import OpenAI
-
-if TYPE_CHECKING:
-    from ..config.api_config import Settings
-    from ..dependencies import Dependencies
 
 logger = logging.getLogger(__name__)
 
@@ -87,77 +83,34 @@ def validate_token_limit(text: str, max_tokens: int = EMBEDDING_TOKEN_LIMIT) -> 
 
 def generate_embeddings(
     texts: List[str],
-    dependencies: Optional["Dependencies"] = None,
-    openai_client: Optional[OpenAI] = None,
-    settings: Optional["Settings"] = None,
+    openai_client: OpenAI,
+    embedding_model: str,
     batch_size: int = 100,
-    embedding_model: Optional[str] = None,
 ) -> List[List[float]]:
     """
-    Generate embeddings for texts in batches using LiteLLM proxy.
+    Generate embeddings for texts in batches, through LM Studio's OpenAI-style API.
 
     Args:
         texts: List of text strings to embed
-        dependencies: Dependencies container (optional, used if openai_client and settings not provided)
-        openai_client: OpenAI client instance (optional, will use proxy client from dependencies if not provided)
-        settings: Settings instance (optional, used if embedding_model not provided)
+        openai_client: A synchronous OpenAI client pointed at LM Studio
+        embedding_model: LM Studio's own model id, e.g. text-embedding-qwen3-embedding-8b
         batch_size: Number of texts to process per batch (default: 100)
-        embedding_model: Optional embedding model name. If None, uses proxy config default from settings.
 
     Returns:
         List of embedding vectors (each vector is a list of floats)
 
     Raises:
-        ValueError: If neither dependencies nor (openai_client and settings) are provided
+        ValueError: If the client or model is missing
         Exception: If embedding generation fails for any batch
     """
-    # Determine which client and settings to use
-    if dependencies:
-        # Use dependencies - get client and settings from there
-        if openai_client is None:
-            openai_client = dependencies.proxy_client_manager.get_client()
-            # Verify we got a sync client, not async
-            from openai import AsyncOpenAI
-            if isinstance(openai_client, AsyncOpenAI):
-                raise ValueError(
-                    "Expected synchronous OpenAI client, but got AsyncOpenAI. "
-                    "Use proxy_client_manager.get_client() not get_async_client()"
-                )
-        if settings is None:
-            settings = dependencies.settings
-    elif openai_client and settings:
-        # Use provided client and settings
-        pass
-    else:
+    if openai_client is None or not embedding_model:
         raise ValueError(
-            "Either 'dependencies' must be provided, or both 'openai_client' and 'settings' must be provided."
+            "generate_embeddings needs an LM Studio client and an embedding model id; "
+            "build one with OpenAI(base_url=DEFAULT_LM_STUDIO_URL, api_key=DEFAULT_LM_STUDIO_KEY) "
+            "from knowledge_agents.services.summarizer."
         )
-
-    # Verify client is using proxy base_url
-    if hasattr(openai_client, "base_url"):
-        logger.debug(f"Using client with base_url: {openai_client.base_url}")
-
-    # Determine if client is using proxy by checking base_url
-    is_proxy_client = False
-    if openai_client and hasattr(openai_client, "base_url") and openai_client.base_url:
-        base_url_str = str(openai_client.base_url)
-        # Check if base_url points to proxy (llm-proxy or port 4000)
-        if "llm-proxy" in base_url_str or ":4000" in base_url_str:
-            is_proxy_client = True
-            logger.debug(f"Detected proxy client: {base_url_str}")
-
-    # Use appropriate embedding model based on client type
-    if embedding_model:
-        # User explicitly specified a model, use it
-        model = embedding_model
-    elif is_proxy_client:
-        # Client is using proxy, use proxy embedding model from settings
-        model = settings.litellm_proxy_embedding_model
-        logger.info(f"Using proxy embedding model from settings: {model}")
-    else:
-        # Client is not using proxy, use OpenAI embedding model (backward compatibility)
-        model = settings.openai_embedding_model
-        logger.info(f"Using OpenAI embedding model: {model}")
+    model = embedding_model
+    logger.debug(f"Using client with base_url: {getattr(openai_client, 'base_url', None)}")
 
     all_embeddings = []
     total_batches = (len(texts) - 1) // batch_size + 1
@@ -171,16 +124,11 @@ def generate_embeddings(
         )
 
         try:
-            # For proxy clients (LM Studio), don't pass encoding_format parameter at all
-            # LM Studio doesn't support encoding_format parameter (neither 'base64' nor 'float')
+            # LM Studio doesn't support encoding_format, so it is never passed.
             embedding_kwargs = {
                 "input": batch,
                 "model": model,
             }
-            # Only add encoding_format for non-proxy clients (OpenAI API supports it)
-            if not is_proxy_client:
-                # OpenAI API supports encoding_format, default to 'float' if not specified
-                pass  # Let OpenAI SDK use its default
 
             logger.debug(f"Calling embeddings.create with {len(batch)} texts")
             result = openai_client.embeddings.create(**embedding_kwargs)

@@ -35,7 +35,7 @@ from .tools import close_tool_clients, create_notes_mcp_server, init_tool_client
 logger = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
-# Prometheus metrics (claude_agent_ namespace, separate from agentic-api)
+# Prometheus metrics (claude_agent_ namespace)
 # ---------------------------------------------------------------------------
 
 CHAT_REQUESTS = Counter(

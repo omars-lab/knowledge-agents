@@ -1,3 +1,6 @@
+> **Historical.** Written for the older OpenAI-library API and its LiteLLM proxy, retired in Phase 8
+> (`docs/issues/retire-openai-agent-path.md`). Kept as the record, not as current instructions.
+
 # Code Review Report
 **Date**: 2025-01-15  
 **Reviewer**: Principal Engineer Code Review  

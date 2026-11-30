@@ -16,7 +16,7 @@ When changing a model, update these locations:
 
 | Location | What to change | For |
 |----------|---------------|-----|
-| `config/litellm_config.yaml` | Add model route (`model_name` + `litellm_params`) | LiteLLM proxy routing |
+| LM Studio on the Mac Studio | Download and load the model (`lms get`, `lms load`; CLAUDE.md gotchas 13-14) | Every caller; they call LM Studio directly at `LM_STUDIO_URL` |
 | `src/knowledge_agents/services/summarizer.py` | `DEFAULT_MODEL` constant | Summarization pipeline default |
 | `scripts/seed_sections.py` | `--summarize-model` default in argparse | CLI default |
 | `docs/TECH_DESIGN.md` | Summarization/Embedding model section | Architecture docs |
@@ -25,8 +25,8 @@ When changing a model, update these locations:
 | `.claude/skills/model-select/SKILL.md` | "Current Model Inventory" table | Skill reference |
 
 **For embedding model changes** (affects Qdrant collection):
-- `config/litellm_config.yaml` — model route
-- `src/knowledge_agents/claude_agent/config.py` — `litellm_proxy_embedding_model`
+- Load it in LM Studio (`make lm-studio-load-embeddings` loads the current one)
+- `src/knowledge_agents/claude_agent/config.py` — `embedding_model`
 - All Qdrant collections must be re-indexed if dimensions change
 
 ## Decision Log
@@ -116,6 +116,6 @@ Key findings:
 
 ### Operational Notes
 
-- **Thinking mode:** Qwen3.5 models use internal reasoning by default (~900 tokens overhead). Disable via `extra_body={"chat_template_kwargs": {"enable_thinking": false}}` and set `max_tokens=2000+`. Summarizer calls LM Studio directly (bypass LiteLLM) because LiteLLM strips `chat_template_kwargs`.
+- **Thinking mode:** Qwen3.5 models use internal reasoning by default (~900 tokens overhead). Disable via `extra_body={"chat_template_kwargs": {"enable_thinking": false}}` and set `max_tokens=2000+`. Summarizer calls LM Studio directly, since a proxy in between (LiteLLM, retired in Phase 8) strips `chat_template_kwargs`.
 - **LM Studio CLI:** Use Staff Pick names for download: `lms get 'Qwen3.5-35B-A3B@q4_k_m' --yes`. Repo-style paths fail.
 - **Version requirement:** LM Studio 0.4.7+ required for `qwen35moe` architecture.

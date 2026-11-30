@@ -42,7 +42,7 @@ Debug workflow for Claude Agent issues.
    curl http://localhost:6333/readyz    # Qdrant
    curl http://localhost:7474           # Neo4j browser
    curl http://localhost:8003/health    # tidy-mcp
-   curl http://localhost:4000/health    # llm-proxy
+   curl http://mac-studio.local:1234/v1/models   # LM Studio (embeddings)
    ```
 
 6. **Check session workspace** for artifacts:

@@ -75,13 +75,8 @@ def init_tool_clients(settings: ClaudeAgentSettings, setup_schema: bool = True) 
     except Exception:
         logger.warning("Qdrant connection check failed — searches may fail", exc_info=True)
 
-    # Embedding client — disabled until embedding provider is configured (task #20)
-    # Uncomment when semantic_search is re-enabled with Voyage AI or another provider.
-    # if settings.embedding_provider == "proxy":
-    #     embed_url = f"http://{settings.litellm_proxy_host}:{settings.litellm_proxy_port}/v1"
-    #     _embedding_client = OpenAI(base_url=embed_url, api_key=settings.litellm_proxy_api_key)
-    # else:
-    #     _embedding_client = OpenAI()
+    # Embedding client — still off (task #20). To turn semantic_search back on:
+    #     _embedding_client = OpenAI(base_url=settings.embedding_url, api_key=settings.embedding_api_key)
 
     # Neo4j
     if not settings.neo4j_password:
@@ -118,7 +113,7 @@ def close_tool_clients() -> None:
 def _generate_embedding(text: str) -> list[float]:
     """Generate an embedding vector for the given text.
 
-    Uses the configured embedding provider (LiteLLM proxy or OpenAI).
+    Uses LM Studio at settings.embedding_url.
     Raises TimeoutError if the embedding service is unreachable.
     """
     def _timeout_handler(signum, frame):
@@ -129,7 +124,7 @@ def _generate_embedding(text: str) -> list[float]:
     try:
         result = _embedding_client.embeddings.create(
             input=[text],
-            model=_settings.litellm_proxy_embedding_model,
+            model=_settings.embedding_model,
         )
         return result.data[0].embedding
     finally:

@@ -536,7 +536,7 @@ def read_noteplan_files_with_metadata(
     )
     
     # Now generate embeddings
-    embeddings = generate_embeddings(texts=file_contents, dependencies=dependencies)
+    embeddings = generate_embeddings(texts=file_contents, openai_client=embed_client, embedding_model=EMBED_MODEL)
     ```
     
     **Args:**
@@ -635,7 +635,7 @@ def store_notes_with_embeddings(
     driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", "password"))
     
     # After generating embeddings
-    embeddings = generate_embeddings(texts=file_contents, dependencies=dependencies)
+    embeddings = generate_embeddings(texts=file_contents, openai_client=embed_client, embedding_model=EMBED_MODEL)
     
     # Store in Neo4j
     notes_stored = store_notes_with_embeddings(

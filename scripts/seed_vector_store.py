@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from knowledge_agents.config.api_config import Settings
 from knowledge_agents.config.logging_config import setup_logging
-from knowledge_agents.dependencies import Dependencies
+from knowledge_agents.clients.vector_store import VectorStoreClientManager
 from knowledge_agents.utils.vector_store_utils import generate_embeddings
 from knowledge_agents.notes.filter import should_skip_file
 from knowledge_agents.notes.parser import read_noteplan_file
@@ -53,9 +53,8 @@ def seed_vector_store_from_noteplan() -> None:
     logger.info("Starting vector store seeding process from NotePlan files")
 
     try:
-        # Initialize Settings and Dependencies (explicit dependency injection)
         settings = Settings()
-        dependencies = Dependencies(settings=settings)
+        qdrant_manager = VectorStoreClientManager(settings)
         collection_name = settings.qdrant_collection_name
 
         # Get files from last month
@@ -68,13 +67,12 @@ def seed_vector_store_from_noteplan() -> None:
             return
 
         openai_client = OpenAI(base_url=LM_STUDIO_URL, api_key=DEFAULT_LM_STUDIO_KEY)
-        qdrant_client = dependencies.vector_store_client_manager.get_client()
+        qdrant_client = qdrant_manager.get_client()
         logger.info("ev=embed_client url=%s model=%s", LM_STUDIO_URL, EMBED_MODEL)
 
         embedding_size = settings.get_embedding_size(EMBED_MODEL)
 
-        # Ensure collection exists (using dependencies)
-        dependencies.vector_store_client_manager.ensure_collection(
+        qdrant_manager.ensure_collection(
             collection_name=collection_name,
             vector_size=embedding_size,
             recreate=True,  # Recreate to ensure fresh data
@@ -126,12 +124,10 @@ def seed_vector_store_from_noteplan() -> None:
 
         logger.info(f"Generating embeddings for {len(file_contents)} files...")
 
-        # Generate embeddings using dependencies
         try:
             embeddings = generate_embeddings(
                 texts=file_contents,
                 openai_client=openai_client,
-                settings=settings,
                 batch_size=10,  # Process in batches
                 embedding_model=EMBED_MODEL,
             )

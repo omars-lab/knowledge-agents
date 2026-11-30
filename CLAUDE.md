@@ -2,41 +2,41 @@
 
 ## Project Overview
 
-**knowledge-agents** is an AI-powered personal knowledge management system built around NotePlan. It provides a FastAPI REST API that answers natural language questions about your notes using semantic search (Qdrant) and OpenAI agents (via LiteLLM proxy to local LM Studio models).
+**knowledge-agents** is two things built on the same notes and search index:
 
-### Core Pipeline
-1. User sends query to FastAPI API
-2. Input guardrail validates query is note-related
-3. Qdrant vector store performs semantic search for relevant notes
-4. OpenAI Agent synthesizes an answer from retrieved notes
-5. Output guardrail judges answer quality
-6. Response returned with answer, relevant files, and NotePlan x-callback-url links
+1. **A question catalog about AI** (`vault/`, an Obsidian vault): key questions, the claims from
+   videos and approved notes that answer them, ranked and linked by "answer this first", published
+   as a site. See `docs/CATALOG.md`.
+2. **A chat agent over NotePlan notes**, built on the Claude Agent SDK. It answers with semantic
+   search (Qdrant), a knowledge graph (Neo4j) and the catalog tools, and returns NotePlan
+   x-callback-url links. It runs three ways: `inprocess`, `sdk` and `cli` (`claude -p`).
+   See `docs/CLAUDE_AGENT_ARCHITECTURE.md`.
+
+The older OpenAI-library API (guardrails, the LiteLLM proxy, `agentic-api`) was retired in Phase 8;
+`docs/issues/retire-openai-agent-path.md` says why, and its old guide is in `docs/history/`.
 
 ### Tech Stack
 - **Language**: Python 3.11
-- **Framework**: FastAPI + OpenAI Agents SDK
-- **LLM**: LiteLLM proxy → LM Studio (local models)
+- **Agent**: Claude Agent SDK (FastAPI server `claude-agent` on :8004)
+- **Local models**: LM Studio on the Mac Studio, called directly at `LM_STUDIO_URL` (embeddings, section summaries, graph building)
 - **Vector Store**: Qdrant
 - **Database**: PostgreSQL + SQLAlchemy
 - **Graph DB**: Neo4j (knowledge graph features)
 - **Containerization**: Docker Compose
-- **Monitoring**: Prometheus
+- **Monitoring**: Prometheus (scrapes `claude-agent`), Loki + Grafana, Langfuse
 
 ## Package Structure
 
 ```
 src/knowledge_agents/       # Main package
-├── agents/                 # OpenAI agent orchestration
-├── claude_agent/           # Claude Agent SDK multi-turn agent (NEW)
-├── guardrails/             # Input/output validation
+├── catalog/                # Question catalog: note models, checker, rank, graph, site, cards, export
+├── claude_agent/           # Claude Agent SDK agent: server, runners, tool server, tools
 ├── services/               # Business logic layer
-├── routers/                # FastAPI route handlers
-├── clients/                # Client managers (Qdrant, Neo4j, OpenAI, LiteLLM)
+├── clients/                # Client managers (Qdrant, Neo4j)
 ├── config/                 # Settings, logging, model config, secrets
 ├── database/               # SQLAlchemy models + queries
 ├── notes/                  # NotePlan file parsing (parser, traversal, filter, generators)
-├── prompts/                # Agent/guardrail prompt strings
-├── tools/                  # MCP tool integrations (NotePlan x-callback-url)
+├── prompts/                # Prompt strings
 ├── types/                  # Pydantic type definitions
 └── utils/                  # Utilities (caching, persistence, text splitting, etc.)
 ```
@@ -172,11 +172,11 @@ user_invocable: true
 All imports must be at module level. Nested imports indicate circular dependencies or poor organization.
 
 If circular dependencies exist:
-1. Create a utility module (e.g., `utils/guardrail_settings.py`) with module-level imports
+1. Create a utility module (e.g., `utils/<name>_settings.py`) with module-level imports
 2. Import and use the utility function
 3. Use `TYPE_CHECKING` blocks for type-hint-only imports
 
-Reference: `src/knowledge_agents/utils/guardrail_settings.py`
+Reference: `docs/dependency-injection-pattern.md`
 
 ### Explicit Dependency Injection
 
@@ -213,17 +213,17 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 6. **OAuth tokens expire ~every 6 hours.** Container auth is stored in a named volume (`claude_agent_config`). Use `make claude-agent-auth-status` to check, `make claude-agent-auth-seed` to refresh from host keychain, `make claude-agent-login` for interactive re-auth.
 
-7. **LiteLLM healthcheck script takes 60s with `--location` flag + API key.** Use `/health/liveliness` endpoint instead of the complex healthcheck script for Docker healthchecks.
+7. **Retired with the LiteLLM proxy (Phase 8).** It was about the proxy's slow healthcheck. The number is kept so later gotchas keep theirs.
 
 8. **Claude API rate limiting causes silent waits, not errors.** The CLI auto-retries 429s with backoff. This manifests as 60-300s response times, not error messages. The SDK emits `RateLimitEvent` with `status` (allowed/allowed_warning/rejected) and `utilization` %. The agent logs these at INFO/WARNING level. The eval runner has `--delay` (seconds between cases, default 3) and `--timeout` (seconds per request, default 300) to manage pacing.
 
 9. **Docker compose env changes require `--force-recreate`, not just restart.** Changing `docker-compose.yml` environment variables (e.g., `LM_STUDIO_HOST`) then running `docker compose up -d` does NOT update running containers. You must use `docker compose up -d --force-recreate <service>` to pick up env var changes. Symptom: container still uses old values (check with `docker exec <container> env | grep VAR`).
 
-10. **LiteLLM proxy config references are resolved at container start, not at request time.** If the LM Studio IP changes (DHCP) or you switch from IP to hostname, the LiteLLM proxy must be recreated. The config file (`config/litellm_config.yaml`) may also cache the host — check both `docker-compose.yml` env vars AND the config file.
+10. **`LM_STUDIO_URL` is read when a container starts, not per request.** If the Studio's address changes (DHCP) or you switch from an IP to `mac-studio.local`, recreate the containers that call LM Studio (`claude-agent`, `neo4j-graph-builder`) with `--force-recreate` (gotcha 9).
 
 11. **Qwen3.5 thinking mode consumes all tokens if `max_tokens` is too low.** Even with `chat_template_kwargs: {"enable_thinking": false}`, Qwen3.5 models use ~800-1000 tokens for internal reasoning before producing content. With `max_tokens=200`, content is empty. Set `max_tokens=2000+` for summarization. The actual summary is ~50-100 tokens but reasoning overhead is ~900.
 
-12. **LiteLLM strips `chat_template_kwargs` — bypass for LM Studio direct calls.** The `chat_template_kwargs` parameter (needed to control Qwen3.5 thinking mode) is not a standard OpenAI parameter. LiteLLM drops it. For models that need template kwargs, call LM Studio directly at `mac-studio.local:1234` instead of going through the LiteLLM proxy. Use `extra_body={"chat_template_kwargs": {...}}` with the OpenAI Python SDK.
+12. **`chat_template_kwargs` must go in `extra_body`, and only reaches LM Studio when called directly.** The parameter (needed to control Qwen3.5 thinking mode) is not a standard OpenAI one; a proxy in between (LiteLLM, retired in Phase 8) drops it. Call LM Studio at `LM_STUDIO_URL` with `extra_body={"chat_template_kwargs": {...}}` in the OpenAI-compatible Python client.
 
 13. **`lms get` requires Staff Pick names, not repo paths.** Use `lms get 'Qwen3.5-35B-A3B@q4_k_m' --yes` (Staff Pick name + quantization). Do NOT use `lms get 'lmstudio-community/Qwen3.5-35B-A3B-GGUF'` — repo-style paths fail with "artifact does not exist". The `@quantization` suffix selects the variant (q4_k_m, q5_k_m, q8_0).
 
@@ -251,6 +251,8 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 25. **Under the `sdk` and `cli` runners, a tool server that fails at startup shows up only as "not connected".** The stand-alone tool server runs `init_tool_clients`, which refuses to start without `CLAUDE_AGENT_NEO4J_PASSWORD` (compose passes `NEO4J_PASSWORD` from `.env`). Its own error goes to the server's stderr; the runner sees only the `notes` server missing from `system/init` and fails the request. When that happens outside Docker, check the password env var first. For a catalog-only try on a laptop with no Neo4j, any non-empty value lets it start, since the driver connects lazily.
 
+26. **Every service logs through the Loki Docker driver, which is installed once per machine.** On a machine without it, `docker compose up` fails with "logging driver loki not found" before any container starts. Run `make observability-install` once (it fails loudly if the install does not take). Installed on the Mac Studio 2026-11-29.
+
 ## Testing Rules
 
 ### Never Remove or Skip Tests
@@ -275,7 +277,7 @@ Unit tests must never contain actual note content or personal data. Use syntheti
 ### Test Markers
 
 - `@pytest.mark.unit` — Unit tests (conda, no external services)
-- `@pytest.mark.integration` — Integration tests (Docker, needs DB/Qdrant/LiteLLM)
+- `@pytest.mark.integration` — Integration tests (Docker, needs DB/Qdrant/Neo4j)
 - `@pytest.mark.claude_agent` — Claude Agent integration tests (needs services + Claude credentials)
 - `@pytest.mark.slow` — Slow tests
 - `@pytest.mark.database` — Database-dependent tests

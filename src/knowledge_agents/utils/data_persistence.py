@@ -407,7 +407,6 @@ async def process_file_with_sections_and_embeddings(
                 embeddings_list = generate_embeddings(
                     texts=section_texts,
                     openai_client=embed_client,
-                    settings=settings,
                     batch_size=10,
                     embedding_model=embedding_model,
                 )

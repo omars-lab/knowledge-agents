@@ -24,7 +24,7 @@ class TestSemanticSearch:
         self.settings = MagicMock()
         self.settings.qdrant_collection_name = "test_collection"
         self.settings.semantic_search_limit = 5
-        self.settings.litellm_proxy_embedding_model = "test-model"
+        self.settings.embedding_model = "test-model"
 
         tools_mod._settings = self.settings
         tools_mod._qdrant_client = MagicMock()
@@ -450,7 +450,7 @@ class TestGenerateEmbedding:
 
         tools_mod._embedding_client = mock_client
         tools_mod._settings = MagicMock()
-        tools_mod._settings.litellm_proxy_embedding_model = "test-model"
+        tools_mod._settings.embedding_model = "test-model"
 
         result = tools_mod._generate_embedding("test text")
 

@@ -93,7 +93,6 @@ def seed_neo4j_vector_store_from_noteplan() -> None:
             embeddings = generate_embeddings(
                 texts=file_contents,
                 openai_client=openai_client,
-                settings=settings,
                 batch_size=10,
                 embedding_model=EMBED_MODEL,
             )

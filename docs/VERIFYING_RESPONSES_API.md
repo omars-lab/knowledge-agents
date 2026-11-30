@@ -1,3 +1,6 @@
+> **Historical.** Written for the older OpenAI-library API and its LiteLLM proxy, retired in Phase 8
+> (`docs/issues/retire-openai-agent-path.md`). Kept as the record, not as current instructions.
+
 # Verifying Responses API Usage
 
 This guide explains how to verify if your agents are using the Responses API.

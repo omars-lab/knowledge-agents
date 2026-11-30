@@ -23,8 +23,8 @@
 
 ```
 ┌─────────────┐  ┌──────────────┐  ┌──────────────┐
-│ agentic-api │  │ claude-agent  │  │ summarizer   │
-│ :8001       │  │ :8004        │  │ (batch)      │
+│ tidy-mcp    │  │ claude-agent  │  │ summarizer   │
+│ :8003       │  │ :8004        │  │ (batch)      │
 └──────┬──────┘  └──────┬───────┘  └──────┬───────┘
        │                │                  │
        │     Docker logging driver: loki   │
@@ -111,12 +111,8 @@ All prefixed with `claude_agent_` — scraped by Prometheus as `job="claude-agen
 | `claude_agent_cost_usd_total` | Counter | — | Cumulative API cost |
 | `claude_agent_stream_requests_total` | Counter | `status` | Streaming chat requests |
 
-## Agentic API Metrics
-
-Pre-existing, 65+ metrics. See `src/knowledge_agents/metrics.py` for the full catalog.
-Scraped by Prometheus as `job="agentic-api"`.
-
-Key metrics: `http_requests_total`, `workflow_analysis_duration_seconds`, `guardrails_total`, `openai_cost_total_usd`.
+The older `agentic-api` metrics (`metrics.py`, its recording rules and its Prometheus jobs) were
+removed with that API in Phase 8; see `docs/issues/retire-openai-agent-path.md`.
 
 ## Log Format
 
