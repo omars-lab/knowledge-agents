@@ -1,3 +1,6 @@
+> **Historical.** This guide is for the older OpenAI-library API and its LiteLLM proxy, retired in
+> Phase 8 (`docs/issues/retire-openai-agent-path.md`). It is kept as the record, not as instructions.
+
 # Model Onboarding Guide
 
 This guide explains how to add and configure new models in the knowledge-agents system.

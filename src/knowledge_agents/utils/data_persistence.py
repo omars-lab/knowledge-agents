@@ -11,8 +11,17 @@ import logging
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Dict, List, Optional, Tuple
 
+from ..notes.parser import read_noteplan_file
+from ..services.graph_extractor import extract_graph
+from .cache_utils import save_cache_metadata
+from .file_logging import file_logging_context, setup_file_logger
+from .text_splitters import split_content_into_sections
+from .vector_store_utils import estimate_tokens, generate_embeddings
+
 if TYPE_CHECKING:
-    from ..dependencies import Dependencies
+    from openai import AsyncOpenAI, OpenAI
+
+    from ..config.api_config import Settings
     from ..types.graph import GraphBuilderAgentOutput
 
 logger = logging.getLogger(__name__)
@@ -118,9 +127,8 @@ def save_nodes_edges(
     
     # Save cache metadata with content hash
     if source_file_path:
-        from .cache_utils import save_cache_metadata
         save_cache_metadata(file_path, source_file_path=source_file_path)
-    
+
     logger.debug(f"Saved nodes/edges to {file_path}")
     return file_path
 
@@ -164,9 +172,8 @@ def save_sections_embeddings(
     
     # Save cache metadata with content hash
     if source_file_path:
-        from .cache_utils import save_cache_metadata
         save_cache_metadata(file_path, source_file_path=source_file_path)
-    
+
     logger.debug(f"Saved sections/embeddings to {file_path}")
     return file_path
 
@@ -296,10 +303,13 @@ def load_sections_embeddings(file_path: Path) -> Dict[str, Any]:
 async def process_file_with_sections_and_embeddings(
     file_path: Path,
     relative_path: str,
-    dependencies: "Dependencies",
+    client: "AsyncOpenAI",
     data_dir: Path,
     generate_embeddings_flag: bool = True,
     use_cache: bool = True,
+    embed_client: Optional["OpenAI"] = None,
+    settings: Optional["Settings"] = None,
+    embedding_model: Optional[str] = None,
 ) -> Tuple[Optional["GraphBuilderAgentOutput"], List[Dict[str, Any]]]:
     """
     Process a file: extract nodes/edges and generate sections with embeddings.
@@ -320,11 +330,13 @@ async def process_file_with_sections_and_embeddings(
     Args:
         file_path: Full path to NotePlan file
         relative_path: Relative path from NotePlan root
-        dependencies: Dependencies container
+        client: LM Studio client for the graph (services.graph_extractor.make_client())
         data_dir: Base data directory
         generate_embeddings_flag: If True, generate embeddings (default: True)
         use_cache: If True, check cache before processing (default: True)
-        
+        embed_client, settings, embedding_model: needed when generate_embeddings_flag is True;
+            a sync OpenAI client on LM Studio, the Settings, and LM Studio's embedding model id
+
     Returns:
         Tuple of (output, sections_with_embeddings)
         - output: GraphBuilderAgentOutput or None if extraction failed
@@ -334,11 +346,13 @@ async def process_file_with_sections_and_embeddings(
         Logs are automatically written to stdout.log and stderr.log files.
         No need to capture or return log content separately.
     """
-    from ..notes.parser import read_noteplan_file
-    from ..agents.graph_builder_agent import run_graph_builder_agent
-    from .file_logging import file_logging_context, setup_file_logger
-    from .vector_store_utils import estimate_tokens, generate_embeddings
-    
+    if generate_embeddings_flag and (embed_client is None or settings is None):
+        raise ValueError(
+            "generate_embeddings_flag=True needs embed_client and settings: pass "
+            "OpenAI(base_url=<LM Studio url>, api_key='lm-studio') and Settings(), "
+            "or set generate_embeddings_flag=False."
+        )
+
     # Set up file logging
     stdout_file, stderr_file = setup_file_logger(relative_path, data_dir)
     
@@ -369,11 +383,7 @@ async def process_file_with_sections_and_embeddings(
         # Extract nodes/edges
         try:
             logger.info(f"Extracting entities and relationships from {relative_path}")
-            output = await run_graph_builder_agent(
-                note_content=content,
-                file_path=relative_path,
-                dependencies=dependencies,
-            )
+            output = await extract_graph(note_content=content, file_path=relative_path, client=client)
             if output:
                 logger.info(
                     f"Extracted {len(output.entities)} entities, "
@@ -388,7 +398,6 @@ async def process_file_with_sections_and_embeddings(
         # Split into sections and generate embeddings
         try:
             logger.info(f"Generating sections and embeddings for {relative_path}")
-            from .text_splitters import split_content_into_sections
             sections = split_content_into_sections(content, file_path=file_path)
             
             if generate_embeddings_flag:
@@ -397,8 +406,9 @@ async def process_file_with_sections_and_embeddings(
                 logger.debug(f"Generating embeddings for {len(section_texts)} sections")
                 embeddings_list = generate_embeddings(
                     texts=section_texts,
-                    dependencies=dependencies,
+                    openai_client=embed_client,
                     batch_size=10,
+                    embedding_model=embedding_model,
                 )
                 
                 # Combine sections with embeddings and tokens

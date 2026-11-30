@@ -200,7 +200,7 @@ Qwen3 and Qwen3.5 models have built-in reasoning ("thinking") that runs before c
 
 **To disable thinking via API** (for batch summarization):
 \`\`\`python
-# Call LM Studio DIRECTLY (not through LiteLLM — it strips this param)
+# Call LM Studio directly at mac-studio.local:1234
 response = await client.chat.completions.create(
     model="qwen3.5-35b-a3b",
     max_tokens=2000,  # MUST be high — model uses ~900 tokens reasoning overhead
@@ -248,7 +248,6 @@ lms load --yes 'model-name' --estimate-only
 ### Files to Update (MANDATORY after model change)
 After changing a model, update ALL of these:
 \`\`\`
-config/litellm_config.yaml           — Add model route (model_name + litellm_params)
 src/knowledge_agents/services/summarizer.py — DEFAULT_MODEL (for summarization)
 scripts/seed_sections.py              — --summarize-model default in argparse
 docs/MODEL_DECISIONS.md               — Add decision entry with rationale + links
@@ -258,7 +257,7 @@ docs/SECTION_INDEXING_PIPELINE.md     — Model requirements table
 \`\`\`
 For embedding model changes, also update:
 \`\`\`
-src/knowledge_agents/claude_agent/config.py — litellm_proxy_embedding_model
+src/knowledge_agents/config/api_config.py — embedding_model
 \`\`\`
 And re-index all Qdrant collections if dimensions change.
 ```

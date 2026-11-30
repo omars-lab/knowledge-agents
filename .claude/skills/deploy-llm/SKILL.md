@@ -11,14 +11,14 @@ Verify and start the local LLM infrastructure (LM Studio on Mac Studio) needed f
 ## Architecture
 
 ```
-Mac Studio (192.168.1.131)       Docker Host (local)
-┌───────────────────────┐        ┌──────────────────┐
-│  LM Studio (port 1234)│◄──HTTP─│  LiteLLM Proxy   │
-│  - Qwen3-Embed-8B     │        │  (port 4000)     │
-│  - Nomic-Embed-v1.5   │        │  - Routes to     │
-│  - Devstral/Ministral │        │    Mac Studio     │
-│  lms CLI bundled       │        └──────────────────┘
-└───────────────────────┘
+Mac Studio (mac-studio.local)    Docker Host (local)
+┌───────────────────────┐        ┌──────────────────────────┐
+│  LM Studio (port 1234)│◄──HTTP─│  claude-agent, tool      │
+│  - Qwen3-Embed-8B     │        │  server, seed scripts,   │
+│  - Nomic-Embed-v1.5   │        │  graph builder           │
+│  - Devstral/Ministral │        │  (LM_STUDIO_URL, called  │
+│  lms CLI bundled      │        │   directly, no proxy)    │
+└───────────────────────┘        └──────────────────────────┘
 ```
 
 ## Quick Start

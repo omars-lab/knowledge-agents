@@ -2,17 +2,11 @@
 
 A living catalog mapping each feature to its implementing code, tests, and evals.
 
-## UC-1: Natural Language Note Query (Existing)
+## UC-1: Natural Language Note Query (Retired)
 
-**What**: Ask questions about your notes, get AI-synthesized answers
-**Endpoint**: `POST /api/v1/notes/query` (agentic-api :8001)
-**Code**:
-- Agent: `src/knowledge_agents/agents/note_query_agent.py`
-- Service: `src/knowledge_agents/services/note_query_service.py`
-- Prompts: `src/knowledge_agents/prompts/note_query_agent.py`
-- Vector search: `src/knowledge_agents/database/queries/query_vector_store.py`
-- Guardrails: `src/knowledge_agents/guardrails/input/`, `output/`
-**Tests**: `tst/integration/agents/test_note_query_agent.py`
+**What**: The one-shot question API (`POST /api/v1/notes/query` on `agentic-api`) with input and
+output guardrails. Retired in Phase 8; UC-4, the Claude agent, answers the same questions.
+See `docs/issues/retire-openai-agent-path.md`.
 
 ## UC-2: Knowledge Graph Building (Graphiti-Powered)
 
@@ -24,7 +18,7 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Spike: `scripts/spike_graphiti.py`
 **Models**: Qwen3.5-35B-A3B (extraction), Qwen3-Embedding-8B (embeddings)
 **Docs**: `docs/GRAPHITI_INTEGRATION.md`
-**Legacy** (deprecated): `graph_builder_agent.py`, `graph_utils.py` — kept for backward compat with old agentic-api
+**Batch builder**: the `neo4j-graph-builder` service (`scripts/build_neo4j_graph.py`) calls LM Studio directly; `utils/graph_utils.py` holds its helpers
 
 ## UC-3: NotePlan File Ingestion (Existing)
 

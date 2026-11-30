@@ -99,7 +99,7 @@ def skip_if_service_unavailable():
     
     Usage:
         def test_something(skip_if_service_unavailable):
-            skip_if_service_unavailable("llm-proxy", "http://llm-proxy:4000/health")
+            skip_if_service_unavailable("qdrant", "http://qdrant:6333/readyz")
     """
     async def _skip_if_unavailable(service_name: str, health_url: str):
         import httpx

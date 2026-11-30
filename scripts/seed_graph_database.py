@@ -7,7 +7,8 @@ SCOPE: Read NotePlan files, extract entities/relationships using LLM agents, cre
 
 This script:
 - Iterates through NotePlan files in /noteplan directory
-- Uses graph builder agent to extract entities and relationships
+- Extracts entities and relationships with one LM Studio call per note
+  (services/graph_extractor.py; LM_STUDIO_URL and GRAPH_MODEL override the defaults)
 - Creates Note, Entity nodes and relationships in Neo4j
 - Sets up proper indexes and constraints
 - Links notes to entities via CONTAINS relationships
@@ -24,8 +25,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from knowledge_agents.config.api_config import Settings
 from knowledge_agents.config.logging_config import setup_logging
-from knowledge_agents.dependencies import Dependencies
 from knowledge_agents.clients.neo4j_client import Neo4jClientManager
+from knowledge_agents.services.graph_extractor import make_client
 from knowledge_agents.utils.graph_utils import (
     setup_graph_schema,
     create_graph_nodes_and_relationships,
@@ -36,6 +37,7 @@ from knowledge_agents.notes.traversal import get_files_from_last_month
 
 # Neo4j imports
 from neo4j import GraphDatabase
+from openai import AsyncOpenAI
 
 # Configure logging
 setup_logging()
@@ -51,8 +53,9 @@ NOTEPLAN_DIR = Path("/noteplan")
 
 async def process_note_file(
     file_path: Path,
-    dependencies: Dependencies,
+    client: AsyncOpenAI,
     driver: GraphDatabase.driver,
+    database: str,
 ) -> tuple[int, int]:
     """
     Process a single note file and update the graph.
@@ -62,8 +65,9 @@ async def process_note_file(
     
     Args:
         file_path: Path to note file
-        dependencies: Dependencies container
+        client: LM Studio client from graph_extractor.make_client()
         driver: Neo4j driver
+        database: Neo4j database name
         
     Returns:
         Tuple of (entities_created, relationships_created)
@@ -76,9 +80,9 @@ async def process_note_file(
         path, agent_output = await extract_from_note_file(
             file_path=file_path,
             relative_path=relative_path,
-            dependencies=dependencies,
+            client=client,
         )
-        
+
         if agent_output is None:
             logger.warning(f"Failed to extract data from {relative_path}")
             return 0, 0
@@ -108,7 +112,7 @@ async def process_note_file(
             driver=driver,
             file_path=relative_path,
             agent_output=agent_output,
-            database=dependencies.settings.neo4j_database,
+            database=database,
         )
         
         logger.info(
@@ -130,9 +134,8 @@ async def seed_graph_database_from_noteplan() -> None:
     logger.info("Starting Neo4j graph database seeding process from NotePlan files")
 
     try:
-        # Initialize Settings and Dependencies
         settings = Settings()
-        dependencies = Dependencies(settings=settings)
+        client = make_client()
 
         # Get Neo4j driver
         neo4j_manager = Neo4jClientManager(settings=settings)
@@ -161,7 +164,7 @@ async def seed_graph_database_from_noteplan() -> None:
             nonlocal total_entities, total_relationships
             async with semaphore:
                 entities, relationships = await process_note_file(
-                    file_path, dependencies, driver
+                    file_path, client, driver, settings.neo4j_database
                 )
                 total_entities += entities
                 total_relationships += relationships

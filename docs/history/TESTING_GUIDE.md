@@ -1,3 +1,6 @@
+> **Historical.** This guide is for the older OpenAI-library API and its LiteLLM proxy, retired in
+> Phase 8 (`docs/issues/retire-openai-agent-path.md`). It is kept as the record, not as instructions.
+
 # Testing Guide: API Token Header Authentication
 
 This guide shows how to test the new API token header-based authentication system.

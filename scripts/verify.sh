@@ -16,10 +16,8 @@ check() {
 
 echo "── 1. Service health endpoints ──"
 for pair in \
-  "knowledge-api:localhost:8001/health" \
   "claude-agent:localhost:8004/health" \
-  "tidy-mcp:localhost:8003/health" \
-  "litellm-proxy:localhost:4000/health/liveliness"; do
+  "tidy-mcp:localhost:8003/health"; do
   SVC=${pair%%:*}; URL=${pair#*:}
   CODE=$(curl -sf -o /dev/null -w "%{http_code}" --connect-timeout 5 "http://$URL" 2>/dev/null || true)
   check "$SVC" "$CODE" "200"

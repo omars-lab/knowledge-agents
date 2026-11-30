@@ -1,3 +1,6 @@
+> **Historical.** Written for the older OpenAI-library API and its LiteLLM proxy, retired in Phase 8
+> (`docs/issues/retire-openai-agent-path.md`). Kept as the record, not as current instructions.
+
 # Implementation Changelog
 
 This document tracks all major changes made during the implementation of the Knowledge Agents Note Query API project.

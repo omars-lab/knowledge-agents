@@ -6,10 +6,7 @@ runners:
     port: 7128                    # the chat page (nginx), from the hubs port plan
     other_ports:                  # everything else `make start` brings up from docker-compose.yml
       - 8004                      # claude-agent, the API the chat page calls
-      - 8001                      # agentic-api
-      - 8002                      # agentic-api metrics
       - 8003                      # tidy-mcp
-      - 4000                      # LiteLLM proxy
       - 3210                      # Langfuse
       - 7474                      # Neo4j browser
       - 7687                      # Neo4j Bolt
@@ -23,7 +20,7 @@ runners:
     runs_under: docker
     start: make start             # builds the images, then `docker compose up -d`
     stop: make stop
-    logs: { command: docker compose logs --no-color --tail 200 chat claude-agent agentic-api }   # the chat page and the two APIs it calls
+    logs: { command: docker compose logs --no-color --tail 200 chat claude-agent }   # the chat page and the API it calls
 
   - id: knowledge-agents-vault
     port: 7140                    # the question catalog site, served by the page-comments server

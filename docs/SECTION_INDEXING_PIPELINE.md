@@ -205,7 +205,7 @@ Produces 3 sections:
 When `--summarize` is enabled:
 - Sections ≥ 200 tokens are summarized via local LLM
 - Sections < 200 tokens are skipped (already concise)
-- Model: `ministral-3-14b-reasoning` on Mac Studio (via LiteLLM proxy)
+- Model: `ministral-3-14b-reasoning` on Mac Studio (called directly at `LM_STUDIO_URL`)
 - Bounded concurrency: `asyncio.Semaphore` (default 3 parallel calls)
 - Prompt: `"Summarize this note section in 1-2 sentences. Context: {heading_path}"`
 
@@ -250,7 +250,7 @@ Both use Qwen3-Embedding-8B with COSINE distance.
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `Cannot connect to host` | LiteLLM proxy can't reach LM Studio | `make lm-studio-status` to verify, then `docker compose up -d --force-recreate llm-proxy` |
+| `Cannot connect to host` | LM Studio unreachable at `LM_STUDIO_URL` | `make lm-studio-status` to verify, then fix the address and recreate the caller (CLAUDE.md gotcha 10) |
 | Embeddings hang/timeout | LM Studio not running or model not loaded | `make lm-studio-status && make lm-studio-load-embeddings` |
 | `0 sections to process` | All files already indexed (delta) | `make seed-sections-full` to force re-index |
 | Binary file warnings | Attachments (.jpg, etc.) in Notes | Normal — these are auto-skipped |

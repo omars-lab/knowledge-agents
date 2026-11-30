@@ -17,8 +17,13 @@ from typing import TYPE_CHECKING, Any, Dict, List, Tuple
 
 from neo4j import GraphDatabase
 
+from ..notes.filter import should_skip_file
+from ..notes.parser import read_noteplan_file
+from ..services.graph_extractor import extract_graph
+
 if TYPE_CHECKING:
-    from ..dependencies import Dependencies
+    from openai import AsyncOpenAI
+
     from ..types.graph import GraphBuilderAgentOutput
 
 logger = logging.getLogger(__name__)
@@ -131,7 +136,7 @@ def create_graph_nodes_and_relationships(
     """
     Create nodes and relationships in Neo4j from agent output.
     
-    Processes the output from `run_graph_builder_agent()` and creates the corresponding
+    Processes the output from `extract_from_note_file()` and creates the corresponding
     graph structure in Neo4j:
     
     1. Creates or updates a Note node for the file
@@ -151,14 +156,15 @@ def create_graph_nodes_and_relationships(
     
     **Usage:**
     ```python
-    from knowledge_agents.utils.graph_utils import create_graph_nodes_and_relationships
-    from knowledge_agents.agents.graph_builder_agent import run_graph_builder_agent
-    
+    from knowledge_agents.services.graph_extractor import make_client
+    from knowledge_agents.utils.graph_utils import (
+        create_graph_nodes_and_relationships,
+        extract_from_note_file,
+    )
+
     # Extract entities/relationships from a note
-    agent_output = await run_graph_builder_agent(
-        note_content="John works on the AI project...",
-        file_path="notes/project.md",
-        dependencies=dependencies
+    _, agent_output = await extract_from_note_file(
+        Path("/noteplan/notes/project.md"), "notes/project.md", make_client()
     )
     
     # Store in Neo4j
@@ -418,52 +424,26 @@ def link_section_entities(
 async def extract_from_note_file(
     file_path: Path,
     relative_path: str,
-    dependencies: "Dependencies",
+    client: "AsyncOpenAI",
 ) -> tuple[str, "GraphBuilderAgentOutput" | None]:
     """
-    Extract entities and relationships from a note file using the graph builder agent.
-    
-    Reads a NotePlan file and uses the LLM-powered graph builder agent to extract
-    structured information (entities, relationships, insights) from the note content.
-    
-    **Process:**
-    1. Reads the note file content using `read_noteplan_file()`
-    2. Calls `run_graph_builder_agent()` to extract structured data
-    3. Returns the extracted data or None if extraction fails
-    
+    Extract entities and relationships from one note with one LM Studio call.
+
+    Reads the note with `read_noteplan_file()` and calls `services.graph_extractor.extract_graph`.
+    The old OpenAI-Agents graph builder is retired (docs/issues/retire-openai-agent-path.md).
+
     **Usage:**
     ```python
-    import asyncio
     from pathlib import Path
+    from knowledge_agents.services.graph_extractor import make_client
     from knowledge_agents.utils.graph_utils import extract_from_note_file
-    from knowledge_agents.dependencies import Dependencies
-    
-    dependencies = Dependencies(settings=settings)
-    file_path = Path("/noteplan/2025-01-15.md")
-    relative_path = "2025-01-15.md"
-    
-    # Extract (async function)
-    path, output = await extract_from_note_file(file_path, relative_path, dependencies)
-    
-    # Or in a sync context (e.g., Jupyter notebook with nest_asyncio):
-    path, output = asyncio.run(extract_from_note_file(file_path, relative_path, dependencies))
-    
+
+    client = make_client()  # LM Studio; LM_STUDIO_URL overrides the address
+    path, output = await extract_from_note_file(Path("/noteplan/2025-01-15.md"), "2025-01-15.md", client)
     if output:
         print(f"Extracted {len(output.entities)} entities")
-        print(f"Extracted {len(output.relationships)} relationships")
-    else:
-        print("Extraction failed")
     ```
-    
-    **Input Example:**
-    ```python
-    file_path = Path("/Users/.../NotePlan3/2025-01-15.md")
-    relative_path = "2025-01-15.md"  # Relative from NotePlan root
-    dependencies = Dependencies(settings=settings)  # Contains LLM client, settings, etc.
-    
-    path, output = await extract_from_note_file(file_path, relative_path, dependencies)
-    ```
-    
+
     **Output Example:**
     ```python
     # Success case:
@@ -493,59 +473,28 @@ async def extract_from_note_file(
     **Notes:**
     - This function is async and must be called with `await` or `asyncio.run()`
     - In Jupyter notebooks, use `nest_asyncio` to allow `asyncio.run()` calls
-    - The `relative_path` is used as the `file_path` parameter when calling the agent
-    - Errors are logged but not raised - the function returns None on failure
-    
+    - The `relative_path` is the note's id in the graph and is what the prompt names
+    - Errors are logged as `ev=graph_note_failed` and not raised: the function returns None,
+      and the caller counts the note as failed
+
     Args:
-        file_path: Full absolute path to the note file (e.g., 
-                  `Path("/Users/.../NotePlan3/2025-01-15.md")`)
-        relative_path: Relative path from NotePlan directory root (e.g., "2025-01-15.md").
-                      This is used as the file identifier in the graph and agent output.
-        dependencies: Dependencies container containing:
-            - `settings`: Application settings (API keys, model config, etc.)
-            - LLM client for running the graph builder agent
-            
+        file_path: Full path to the note file
+        relative_path: Path from the NotePlan folder's root (e.g., "2025-01-15.md")
+        client: An LM Studio client from `graph_extractor.make_client()`
+
     Returns:
-        Tuple[str, GraphBuilderAgentOutput | None]:
-            - First element: The `relative_path` (same as input)
-            - Second element: GraphBuilderAgentOutput with extracted data, or None if extraction failed
-            
-    Raises:
-        Exception: Only if file reading fails (agent errors are caught and logged)
-        
-    Example:
-        ```python
-        # Processing multiple files in a loop
-        files = [
-            (Path("/noteplan/file1.md"), "file1.md"),
-            (Path("/noteplan/file2.md"), "file2.md"),
-        ]
-        
-        extracted_data = []
-        for file_path, relative_path in files:
-            path, output = await extract_from_note_file(
-                file_path, relative_path, dependencies
-            )
-            if output:
-                extracted_data.append((path, output))
-                print(f"✅ {path}: {len(output.entities)} entities")
-            else:
-                print(f"❌ {path}: Extraction failed")
-        ```
+        Tuple[str, GraphBuilderAgentOutput | None]: the `relative_path`, and the extracted
+        graph or None when the note could not be read or the reply was not the graph shape.
     """
-    from ..notes.parser import read_noteplan_file
-    from ..agents.graph_builder_agent import run_graph_builder_agent
-    
     try:
         content = read_noteplan_file(file_path)
-        agent_output = await run_graph_builder_agent(
-            note_content=content,
-            file_path=relative_path,
-            dependencies=dependencies,
-        )
-        return relative_path, agent_output
+        output = await extract_graph(note_content=content, file_path=relative_path, client=client)
+        return relative_path, output
     except Exception as e:
-        logger.error(f"Error processing {file_path}: {e}")
+        logger.error(
+            "ev=graph_note_failed note=%s error=%s msg=%r",
+            relative_path, type(e).__name__, str(e)[:300], exc_info=True,
+        )
         return relative_path, None
 
 
@@ -587,7 +536,7 @@ def read_noteplan_files_with_metadata(
     )
     
     # Now generate embeddings
-    embeddings = generate_embeddings(texts=file_contents, dependencies=dependencies)
+    embeddings = generate_embeddings(texts=file_contents, openai_client=embed_client, embedding_model=EMBED_MODEL)
     ```
     
     **Args:**
@@ -617,9 +566,6 @@ def read_noteplan_files_with_metadata(
         
     **Note:** Files that fail to read are skipped (logged as errors but don't stop processing).
     """
-    from ..notes.parser import read_noteplan_file
-    from ..notes.filter import should_skip_file
-    
     file_contents = []
     file_metadata = []
     
@@ -689,7 +635,7 @@ def store_notes_with_embeddings(
     driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", "password"))
     
     # After generating embeddings
-    embeddings = generate_embeddings(texts=file_contents, dependencies=dependencies)
+    embeddings = generate_embeddings(texts=file_contents, openai_client=embed_client, embedding_model=EMBED_MODEL)
     
     # Store in Neo4j
     notes_stored = store_notes_with_embeddings(

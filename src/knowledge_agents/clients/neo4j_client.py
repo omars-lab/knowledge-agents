@@ -85,9 +85,7 @@ class Neo4jClientManager:
 
         # Use dynamic embedding size based on configured model
         if vector_size is None:
-            vector_size = self.settings.get_embedding_size(
-                self.settings.litellm_proxy_embedding_model
-            )
+            vector_size = self.settings.get_embedding_size(self.settings.embedding_model)
 
         with driver.session(database=self.settings.neo4j_database) as session:
             # Check if index exists

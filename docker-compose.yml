@@ -41,7 +41,6 @@ services:
       - "${BIND_ADDRESS:-127.0.0.1}:9090:9090"
     volumes:
       - ./config/prometheus.yml:/etc/prometheus/prometheus.yml
-      - ./config/recording_rules.yml:/etc/prometheus/recording_rules.yml
       - prometheus_data:/prometheus
     command:
       - '--config.file=/etc/prometheus/prometheus.yml'
@@ -50,8 +49,6 @@ services:
       - '--web.console.templates=/etc/prometheus/consoles'
       - '--storage.tsdb.retention.time=200h'
       - '--web.enable-lifecycle'
-    depends_on:
-      - agentic-api
 
   # Qdrant Vector Database
   qdrant:
@@ -90,101 +87,6 @@ services:
       timeout: 10s
       retries: 3
 
-  # Agentic API
-  agentic-api:
-    logging: *loki-logging
-    build:
-      context: .
-      dockerfile: Dockerfile
-      target: app
-    ports:
-      - "${BIND_ADDRESS:-127.0.0.1}:8001:8000"      # Main service port
-      - "${BIND_ADDRESS:-127.0.0.1}:8002:8002"      # Metrics port
-    environment:
-      - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
-      - API_HOST=0.0.0.0
-      - API_PORT=8000
-      - TIDY_MCP_URL=http://tidy-mcp:8000  # URL for tidy-mcp HTTP service
-    secrets:
-      - openai_api_key
-    volumes:
-      - ./build/logs:/app/build/logs
-      - ./build/metrics:/app/build/metrics
-    depends_on:
-      postgres:
-        condition: service_healthy
-      qdrant:
-        condition: service_healthy
-      llm-proxy:
-        condition: service_healthy
-      tidy-mcp:
-        condition: service_healthy
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
-      interval: 30s
-      timeout: 10s
-      retries: 3
-
-  # Canary Container - Continuous monitoring with random payloads
-  # canary:
-  #   build:
-  #     context: .
-  #     dockerfile: Dockerfile
-  #     target: build
-  #   environment:
-  #     - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
-  #     - CANARY_INTERVAL=30  # Run canary every 30 seconds
-  #     - CANARY_DEBUG=true  # Enable debug logging for canary
-  #   volumes:
-  #     - ./scripts:/app/scripts
-  #     - ./build/logs:/app/build/logs
-  #   command: ["python", "/app/scripts/canary_monitor.py"]
-  #   depends_on:
-  #     agentic-api:
-  #       condition: service_healthy
-  #   restart: unless-stopped
-  #   healthcheck:
-  #     test: ["CMD", "python", "-c", "import requests; requests.get('http://agentic-api:8000/health')"]
-  #     interval: 60s
-  #     timeout: 10s
-  #     retries: 3
-
-  # LiteLLM Proxy Server
-  llm-proxy:
-    logging: *loki-logging
-    build:
-      context: .
-      dockerfile: Dockerfile
-      target: litellm-proxy
-    ports:
-      - "${BIND_ADDRESS:-127.0.0.1}:4000:4000"
-    environment:
-      - LM_STUDIO_HOST=${LM_STUDIO_HOST:-mac-studio.local}
-      - LM_STUDIO_PORT=${LM_STUDIO_PORT:-1234}
-      - LITELLM_PORT=4000
-      - LITELLM_HOST=0.0.0.0
-      - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
-    secrets:
-      - openai_api_key
-      - admin_api_key
-    volumes:
-      - ./config/litellm_config.yaml:/app/config/litellm_config.yaml:ro
-      - ./scripts/containers/litellm:/app/scripts:ro
-    command: >
-      sh -c "
-        python3 /app/scripts/start_litellm_proxy.py
-      "
-    depends_on:
-      postgres:
-        condition: service_healthy
-    healthcheck:
-      test: ["CMD-SHELL", "curl -sf http://localhost:4000/health/liveliness || exit 1"]
-      interval: 15s
-      timeout: 10s
-      retries: 5
-      start_period: 30s
-    restart: unless-stopped
-
   # Test Service (uses build stage with test dependencies)
   test:
     build:
@@ -195,8 +97,6 @@ services:
       - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
       - ENVIRONMENT=test
       - TIDY_MCP_URL=http://tidy-mcp:8000  # URL for tidy-mcp HTTP service
-    secrets:
-      - openai_api_key
     volumes:
       - ./build:/app/build
       - ./tst:/app/tst
@@ -207,10 +107,6 @@ services:
       postgres:
         condition: service_healthy
       qdrant:
-        condition: service_healthy
-      llm-proxy:
-        condition: service_healthy
-      agentic-api:
         condition: service_healthy
       tidy-mcp:
         condition: service_healthy
@@ -226,8 +122,8 @@ services:
     environment:
       - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
       - ENVIRONMENT=production
-    secrets:
-      - openai_api_key
+      # Embeddings come straight from LM Studio (the LiteLLM proxy is retired).
+      - LM_STUDIO_URL=http://${LM_STUDIO_HOST:-mac-studio.local}:${LM_STUDIO_PORT:-1234}/v1
     volumes:
       - ./build:/app/build
       # Mount source code and scripts for development (no rebuild needed)
@@ -239,8 +135,6 @@ services:
       postgres:
         condition: service_healthy
       qdrant:
-        condition: service_healthy
-      llm-proxy:
         condition: service_healthy
     restart: "no"  # Only run once, don't restart
     profiles:
@@ -283,9 +177,7 @@ services:
       - CLAUDE_AGENT_NEO4J_PASSWORD=${NEO4J_PASSWORD:-changeme}
       - CLAUDE_AGENT_NEO4J_DATABASE=neo4j
       - CLAUDE_AGENT_TIDY_MCP_URL=http://tidy-mcp:8000
-      - CLAUDE_AGENT_EMBEDDING_PROVIDER=proxy
-      - CLAUDE_AGENT_LITELLM_PROXY_HOST=llm-proxy
-      - CLAUDE_AGENT_LITELLM_PROXY_PORT=4000
+      - CLAUDE_AGENT_EMBEDDING_URL=http://${LM_STUDIO_HOST:-mac-studio.local}:${LM_STUDIO_PORT:-1234}/v1
       - CLAUDE_AGENT_NOTEPLAN_DIR=/noteplan
       - CLAUDE_AGENT_VAULT_DIR=/app/vault
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
@@ -315,7 +207,6 @@ services:
         condition: service_healthy
       tidy-mcp:
         condition: service_healthy
-      # llm-proxy dependency removed — embeddings handled externally (task #20)
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
       interval: 30s
@@ -336,10 +227,8 @@ services:
       - NEO4J_USERNAME=${NEO4J_USERNAME:-neo4j}
       - NEO4J_PASSWORD=${NEO4J_PASSWORD:-password}
       - NEO4J_DATABASE=${NEO4J_DATABASE:-neo4j}
-      - LITELLM_PROXY_HOST=llm-proxy
-      - LITELLM_PROXY_PORT=4000
-    secrets:
-      - openai_api_key
+      # Summaries and embeddings come straight from LM Studio (the LiteLLM proxy is retired).
+      - LM_STUDIO_URL=http://${LM_STUDIO_HOST:-mac-studio.local}:${LM_STUDIO_PORT:-1234}/v1
     volumes:
       - ./build:/app/build
       # Mount source code and scripts for development (no rebuild needed)
@@ -347,9 +236,6 @@ services:
       - ./scripts:/app/scripts
       # Mount NotePlan directory for graph building
       - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
-    depends_on:
-      llm-proxy:
-        condition: service_healthy
     command: ["python", "/app/scripts/build_neo4j_graph.py"]
     restart: unless-stopped
     network_mode: "bridge"  # Use bridge network to access host.docker.internal
@@ -542,9 +428,3 @@ volumes:
   grafana_data:
   langfuse_clickhouse_data:
   langfuse_minio_data:
-
-secrets:
-  openai_api_key:
-    file: ./secrets/openai_api_key.txt
-  admin_api_key:
-    file: ./secrets/admin_api_key.txt

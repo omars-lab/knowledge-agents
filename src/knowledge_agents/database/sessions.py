@@ -5,7 +5,6 @@ from typing import TYPE_CHECKING
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker
 from sqlalchemy.ext.asyncio import create_async_engine as sqlalchemy_create_async_engine
 
-from ..metrics import metrics
 from ..types.exceptions import DatabaseError
 
 if TYPE_CHECKING:
@@ -86,12 +85,8 @@ def get_async_session(settings: "Settings") -> AsyncSession:
         AsyncSessionLocal = async_sessionmaker(
             bind=engine, class_=AsyncSession, expire_on_commit=False
         )
-        # Record successful database connection
-        metrics.db_connections_total.labels(status="success").inc()
         return AsyncSessionLocal()
     except Exception as e:
-        # Record failed database connection
-        metrics.db_connections_total.labels(status="error").inc()
         raise DatabaseError(f"Failed to create async session: {e}")
 
 

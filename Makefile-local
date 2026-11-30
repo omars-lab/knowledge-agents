@@ -50,8 +50,6 @@ conda-setup: ## Create conda environment and install all dependencies
 	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-graph-builder.txt
 	@echo "📥 Installing seeder requirements..."
 	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-seeder.txt
-	@echo "📥 Installing LiteLLM requirements..."
-	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-litellm.txt
 	@echo "📦 Installing repository in editable mode..."
 	conda run -n $(CONDA_ENV_NAME) pip install -e .
 	@echo "✅ Conda environment setup complete!"
@@ -77,8 +75,6 @@ conda-install: ## Install/update dependencies in existing environment
 	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-graph-builder.txt
 	@echo "📥 Installing seeder requirements..."
 	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-seeder.txt
-	@echo "📥 Installing LiteLLM requirements..."
-	conda run -n $(CONDA_ENV_NAME) pip install -r requirements-litellm.txt
 	@echo "📦 Installing repository in editable mode..."
 	conda run -n $(CONDA_ENV_NAME) pip install -e .
 	@echo "✅ Dependencies updated!"

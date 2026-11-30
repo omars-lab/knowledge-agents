@@ -1,7 +1,7 @@
 """
 Integration tests for Claude Agent tools against real services.
 
-Requires running: Qdrant (seeded), Neo4j, tidy-mcp, llm-proxy.
+Requires running: Qdrant (seeded), Neo4j, tidy-mcp, LM Studio (embeddings).
 Skip unless CLAUDE_AGENT_TESTS_ENABLED=true.
 """
 import os
@@ -33,8 +33,6 @@ class TestSemanticSearchIntegration:
         settings = ClaudeAgentSettings(
             qdrant_host="localhost",
             qdrant_port=6333,
-            litellm_proxy_host="localhost",
-            litellm_proxy_port=4000,
             neo4j_uri="bolt://localhost:7687",
         )
         init_tool_clients(settings)
@@ -74,8 +72,6 @@ class TestBuildKnowledgeGraphIntegration:
         settings = ClaudeAgentSettings(
             qdrant_host="localhost",
             qdrant_port=6333,
-            litellm_proxy_host="localhost",
-            litellm_proxy_port=4000,
             neo4j_uri="bolt://localhost:7687",
             neo4j_password=require_env("NEO4J_PASSWORD", "the Claude agent tool tests"),
         )
@@ -142,8 +138,6 @@ class TestDeriveXcallbackUrlIntegration:
         settings = ClaudeAgentSettings(
             qdrant_host="localhost",
             qdrant_port=6333,
-            litellm_proxy_host="localhost",
-            litellm_proxy_port=4000,
             neo4j_uri="bolt://localhost:7687",
             tidy_mcp_url="http://localhost:8003",
         )

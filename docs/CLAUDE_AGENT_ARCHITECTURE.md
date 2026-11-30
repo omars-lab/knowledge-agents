@@ -7,7 +7,7 @@ Multi-turn conversational Claude agent for interactive note search, knowledge gr
 ```mermaid
 graph TB
     subgraph "Docker Compose Stack"
-        subgraph "Claude Agent Service (NEW)"
+        subgraph "Claude Agent Service"
             CA[claude-agent<br/>FastAPI :8004]
             SDK[Claude Agent SDK<br/>ClaudeSDKClient]
             TOOLS[In-Process MCP Server<br/>semantic_search<br/>read_note<br/>build_knowledge_graph<br/>query_knowledge_graph<br/>derive_xcallback_url]
@@ -17,11 +17,9 @@ graph TB
             QDR[Qdrant Vector Store<br/>:6333]
             NEO[Neo4j :7474/:7687]
             TMCP[tidy-mcp<br/>:8003]
-            PROXY[llm-proxy :4000<br/>embeddings only]
         end
 
         subgraph "Existing Services"
-            API[agentic-api :8001]
             PG[PostgreSQL :5432]
             PROM[Prometheus :9090]
         end
@@ -42,10 +40,9 @@ graph TB
     TOOLS --> QDR
     TOOLS --> NEO
     TOOLS --> TMCP
-    TOOLS -.->|embeddings| PROXY --> LMS
+    TOOLS -.->|embeddings, LM_STUDIO_URL| LMS
     CREDS -.->|mount :ro| CA
     NOTES -.->|mount :ro| CA
-    API --> PROXY
 ```
 
 ## Multi-Turn Streaming Flow

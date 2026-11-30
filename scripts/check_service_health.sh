@@ -30,7 +30,7 @@ done
 
 # If no services specified, check common services
 if [ ${#SERVICES[@]} -eq 0 ]; then
-    SERVICES=("postgres" "qdrant" "llm-proxy" "agentic-api")
+    SERVICES=("postgres" "qdrant" "neo4j" "claude-agent")
 fi
 
 # Function to check if a service is running

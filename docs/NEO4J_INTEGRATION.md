@@ -39,7 +39,7 @@ python scripts/seed_neo4j_vector_store.py
 
 **What it does:**
 - Reads NotePlan files from the last month
-- Generates embeddings using LiteLLM proxy
+- Generates embeddings by calling LM Studio directly (`LM_STUDIO_URL`)
 - Stores embeddings in Neo4j with vector index
 - Creates `Note` nodes with embeddings
 
@@ -130,7 +130,7 @@ python scripts/query_neo4j_graph.py --question "What projects am I working on?"
 
 ### Vector Search
 - Uses LangChain's `Neo4jVector` for semantic search
-- Embeds notes using LiteLLM proxy (local LLM)
+- Embeds notes by calling LM Studio directly (local model)
 - Stores embeddings in Neo4j with vector index
 - Enables similarity search across notes
 

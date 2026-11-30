@@ -1,8 +1,8 @@
 """
-Async batch summarization service via LiteLLM proxy.
+Async batch summarization service.
 
 Summarizes note sections using a local LLM (e.g., Qwen3.5-35B-A3B MoE)
-running on Mac Studio via LM Studio + LiteLLM proxy.
+running in LM Studio on the Mac Studio, called directly (no proxy).
 """
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ if TYPE_CHECKING:
 
 logger = logging.getLogger(__name__)
 
-# LM Studio direct (bypass LiteLLM — needed for chat_template_kwargs passthrough)
+# LM Studio, called directly: chat_template_kwargs only reaches it that way (CLAUDE.md gotcha 12)
 DEFAULT_LM_STUDIO_URL = "http://mac-studio.local:1234/v1"
 DEFAULT_LM_STUDIO_KEY = "lm-studio"
 DEFAULT_MODEL = "qwen3.5-9b"
@@ -85,8 +85,8 @@ async def summarize_sections_batch(
     Args:
         sections: List of SectionData to summarize (modified in place).
         model: LLM model name for summarization.
-        proxy_url: LiteLLM proxy base URL.
-        proxy_key: LiteLLM API key.
+        proxy_url: LM Studio's OpenAI-style base URL (LM_STUDIO_URL).
+        proxy_key: API key LM Studio accepts (any non-empty value).
         concurrency: Max parallel LLM calls.
         min_tokens: Skip sections under this token count.
         delay_between_batches: Seconds between batches (rate limiting).

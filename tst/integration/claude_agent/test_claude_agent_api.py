@@ -1,7 +1,7 @@
 """
 Integration tests for Claude Agent API endpoints.
 
-Requires running services: Qdrant, Neo4j, tidy-mcp, llm-proxy + Claude credentials.
+Requires running services: Qdrant, Neo4j, tidy-mcp, LM Studio (embeddings) + Claude credentials.
 Skip unless CLAUDE_AGENT_TESTS_ENABLED=true.
 """
 import json
