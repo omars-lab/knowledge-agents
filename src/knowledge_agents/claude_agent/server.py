@@ -30,7 +30,7 @@ from pydantic import BaseModel
 
 from .agent import run_agent_buffered, stream_agent_response
 from .config import ClaudeAgentSettings
-from .tools import close_tool_clients, init_tool_clients
+from .tools import close_tool_clients, create_notes_mcp_server, init_tool_clients
 
 logger = logging.getLogger(__name__)
 
@@ -193,6 +193,9 @@ async def lifespan(app: FastAPI):
     logger.info("Initializing Claude Agent tool clients...")
     try:
         init_tool_clients(settings)
+        # Build the in-process tool server once now: a broken SDK/mcp pairing then stops the
+        # container at startup instead of failing every chat with a 500 (mcp 2, 2026-11-30).
+        create_notes_mcp_server()
         stream_timeout = os.environ.get("CLAUDE_CODE_STREAM_CLOSE_TIMEOUT", "60000")
         logger.info(
             "Claude Agent service ready — qdrant=%s:%s neo4j=%s stream_close_timeout=%sms",

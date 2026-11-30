@@ -20,6 +20,11 @@ folded: no
 - The graph builder had the same gap (`markdown`, `beautifulsoup4` missing from
   `requirements-graph-builder.txt`), older than this branch. The image test now takes one row per
   image in `IMAGES`; a new image with its own requirements file should get a row.
+- `requirements-claude-agent.txt`: the SDK asks only for `mcp>=0.1.0`, so a fresh Studio build
+  took mcp 2.3.0 (no `Server.list_tools`) and every chat returned 500 while the health check
+  passed. Capped `mcp<2`, and the server now builds the tool server at startup so this fails there.
+- `make cross-network-check` said "run make chat-connect" when the private site had simply been
+  stopped for months on the Studio; it now says the private site is down.
 - `scripts/verify.sh` checked Grafana on 3001 (it is on 3002) and printed `000000` for a failure.
 - The Edit tool often refused edits in the Phase 8 worktree; small python exact-replace scripts
   that print `ev=edited` or raise `ev=edit_miss` worked every time.
