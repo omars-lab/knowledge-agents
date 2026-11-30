@@ -209,7 +209,7 @@ class TestStreamAgentResponse:
 
         mock_query.side_effect = mock_query_fn
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(runner="inprocess")  # this test mocks the inprocess SDK loop
         events = []
         async for event in stream_agent_response("test", settings):
             events.append(event)
@@ -277,7 +277,7 @@ class TestStreamAgentResponse:
 
         mock_query.side_effect = mock_query_fn
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(runner="inprocess")  # this test mocks the inprocess SDK loop
         events = []
         async for event in stream_agent_response("search AI", settings):
             events.append(event)
