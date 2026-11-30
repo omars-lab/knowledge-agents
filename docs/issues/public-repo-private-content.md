@@ -1,8 +1,9 @@
 # Private content in a public repo
 
 **Found:** 2026-11-28, while planning the question catalog (`docs/plans/question-catalog.md`).
-**Status:** removed from the current files on branch `phase0/public-safety`. Still in old git
-history (see "Open" below).
+**Status:** removed from the current files on branch `phase0/public-safety`, and from all git
+history on 2026-11-29 (see "Rewriting the history" below). GitHub still keeps copies of the three
+merged pull requests until its support removes them (see "Open").
 
 ## What happened
 
@@ -76,10 +77,44 @@ With collection fixed, 9 older failures show up. They fail the same way on a cle
   cache still required the nodes file, because `check_nodes_edges` defaulted to True. It now
   defaults to checking the nodes file unless only the sections cache was asked for.
 
+## Rewriting the history
+
+Omar chose on 2026-11-29 to scrub the old history, then push. How it was done, so it can be done
+again:
+
+1. A full backup first: `git bundle create <scratch>/pre-scrub.bundle --all`.
+2. The rewrite ran on a copy (`git clone --mirror --no-local` of the local repo, not of GitHub, so
+   unpushed branches were included), never in the shared checkout.
+3. One `git filter-repo` run on that copy:
+   - `--invert-paths` dropped `.claude/plans/`, `.claude/memory/`, `.claude/settings.local.json`,
+     `vault/private/`, and everything in `evals/model_config/results/` except its `.gitkeep`
+     (`--path-regex '^evals/model_config/results/(?!\.gitkeep$)'`; a plain `--path` removed the
+     placeholder too, so the rewritten branch no longer matched).
+   - `--strip-blobs-with-ids` dropped 17 old file versions: every earlier copy of the eval data
+     and `chat/demo.js`, and every notebook copy with saved outputs. The list came from a scan of
+     every file version reachable from any branch, keeping the copies on the current branch.
+   - `--replace-text` swapped home folder paths for `~/` and the personal email in file text for
+     the GitHub no-reply address. Commit author names and emails were left as they were (Omar's
+     call).
+4. Checks before pushing: a rescan of all 1774 file versions found none with a home path, an
+   email or notebook outputs; gitleaks found 4 hits, all deliberate (the published
+   out-of-the-box password the safety script tests for, and two "bad token" examples in
+   `docs/TESTING_GUIDE.md`); the current branches' file trees matched the originals exactly
+   (`git rev-parse <branch>^{tree}`), so no current file changed.
+5. `main` was force-pushed with `--force-with-lease` on its old id, and `phase1/vault` pushed.
+6. Local branches were moved with one `git update-ref --stdin` (each line naming the old id),
+   which leaves the working tree and other sessions' files alone.
+
+The three `.claude/worktrees/agent-*` branches were left on the old history, since their folders
+are checked out; they are local only and must not be pushed.
+
 ## Open
 
-- **Old git history still holds the private text.** Removing it means rewriting public history
-  (force-push, every clone breaks), which cannot be undone. Waiting on Omar's call.
+- **GitHub still serves the old commits of the merged pull requests #1–#3** (`refs/pull/N/head`
+  and their cached pages), which a force-push cannot reach. Only GitHub Support can remove them:
+  a request naming the repo and those pull requests. That one is for Omar to send.
+- Any other clone made before 2026-11-29 (the Mac Studio's) still holds the old history; reset it
+  to the new `main` rather than pulling, and never push from it.
 
 ## Done later: the old default password
 
