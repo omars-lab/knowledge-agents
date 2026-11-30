@@ -100,11 +100,13 @@ make verify
 ```
 
 Checks 5 categories:
-1. **Service health** — knowledge-api (:8001), claude-agent (:8004), tidy-mcp (:8003), litellm (:4000), chat (:7128)
+1. **Service health** — knowledge-api (:8001), claude-agent (:8004), tidy-mcp (:8003), litellm (:4000)
 2. **Database connectivity** — Qdrant (:6333), Neo4j (:7474), Postgres
 3. **LM Studio** — embedding model loaded (:1234)
 4. **Container status** — no Restarting/Exit containers
-5. **Observability** — Prometheus (:9090), Grafana (:3002), Loki (:3100), Langfuse (:3210, optional)
+5. **Observability** — Prometheus (:9090), Grafana (`GRAFANA_HOST_PORT`, default :3002), Langfuse (:3210, optional)
+
+It does not check chat (:7128) or Loki (:3100). A failed check prints `got 000` when nothing answered.
 
 ### 7. Seed Claude Agent auth
 
