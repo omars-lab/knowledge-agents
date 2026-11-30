@@ -186,7 +186,7 @@ def main():
     parser = argparse.ArgumentParser(description="Run Claude Agent evals")
     parser.add_argument(
         "--dataset",
-        choices=["note_search", "graph_building", "multi_turn", "tool_selection"],
+        choices=["note_search", "graph_building", "multi_turn", "tool_selection", "catalog"],
         help="Run a specific dataset (default: all)",
     )
     parser.add_argument("--url", default=AGENT_BASE_URL, help="Agent API URL")

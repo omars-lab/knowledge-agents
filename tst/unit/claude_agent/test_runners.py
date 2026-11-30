@@ -173,6 +173,12 @@ def test_the_sdk_runner_runs_the_same_claude_as_the_cli_runner(tmp_path, caplog)
     assert "ev=sdk_bundled_cli" in caplog.text
 
 
+def test_the_inprocess_runner_also_runs_the_installed_claude(tmp_path):
+    # The API refuses the SDK's bundled copy as too old, so the default runner must not use it.
+    settings, _ = _fake_claude(tmp_path, _stream())
+    assert agent._build_options(settings).cli_path == settings.claude_cli
+
+
 def test_sdk_messages_turn_back_into_the_lines_they_came_from():
     for line in _stream():
         back = sdk_message_to_line(parse_message(line))

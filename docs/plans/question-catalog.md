@@ -233,10 +233,25 @@ Check: render three cards, read the PNGs, confirm size limits and that no privat
 - **Status (2026-11-29):** built, documented and traced; 76 unit tests pass. The catalog question
   "What are the open questions about AI agents, and who answers them?" was asked through each
   runner on a laptop: both made the same 4 tool calls in 5 turns and gave the same shape of
-  answer (cli 19 s, $0.094; sdk 20 s, $0.123). **Waiting:** the scored eval for both runners
-  (`make claude-agent-eval RUNNER=sdk` / `cli`) and the chat-page check. Both need the stack
-  running on the Mac Studio, which was down (checked with `make deploy-status`). That means
-  deploying this unpushed branch there. The default stays `inprocess` until both are scored.
+  answer (cli 19 s, $0.094; sdk 20 s, $0.123).
+- **Catalog eval, scored (2026-11-29, laptop):** a new dataset, `evals/claude_agent/datasets/catalog.json`
+  (5 cases: search, read a question, answer-first order, similar claims, two turns), run with
+  `make claude-agent-eval-catalog RUNNER=<r> URL=<server>`, since it needs only `vault/`. Every
+  runner passed 5 of 5, each picking the expected catalog tool:
+
+  | Runner | Passed | Cost for 5 | Time per case |
+  |---|---|---|---|
+  | `cli` | 5/5 | $0.21 | 8–20 s |
+  | `sdk` | 5/5 | $0.27 | 9–21 s |
+  | `inprocess` | 5/5 | $0.37 | similar |
+
+  The first `inprocess` run failed every case in about a second: it still ran the SDK's bundled
+  Claude Code 2.1.81, which the API now refuses ("claude_code_version_too_old"). That also broke
+  the chat page's default. Fixed by pointing it at the installed `claude`, as the `sdk` runner
+  already did (`sdk_runner.use_installed_cli`, with a test). **Waiting:** the full eval on the
+  notes and graph datasets, and the chat-page check. Both need the stack on the Mac Studio, which
+  is down, so this unpushed branch has to be deployed there first. On these numbers `cli` is the
+  cheapest. Switching the default waits on that full eval.
 
 **Phase 7 — feed the social presence hub.**
 `make catalog-export` writes one generated file (questions with rank, claims with links, card

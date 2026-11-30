@@ -578,6 +578,11 @@ claude-agent-eval-graph: ## Run only graph evals
 	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner --dataset graph_building)
 	@echo "✅ Graph evals completed"
 
+claude-agent-eval-catalog: ## Catalog evals from this machine, against any agent server (only vault/ needed) [RUNNER=] [URL=http://127.0.0.1:8004]
+	@echo "📊 Running catalog evals$(if $(RUNNER), (runner $(RUNNER)))..."
+	@conda run -n knowledge-agents python -m evals.claude_agent.runner --dataset catalog --url $(or $(URL),http://127.0.0.1:8004)$(if $(RUNNER), --runner $(RUNNER))
+	@echo "✅ Catalog evals completed"
+
 claude-agent-eval-report: ## Generate eval report from latest results
 	@echo "📊 Generating eval report..."
 	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.report)

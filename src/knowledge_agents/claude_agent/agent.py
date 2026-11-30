@@ -141,6 +141,7 @@ def _build_options(
         permission_mode="bypassPermissions",
         stderr=_stderr_handler,
     )
+    sdk_runner.use_installed_cli(opts, settings)
 
     if settings.claude_model:
         opts.model = settings.claude_model
