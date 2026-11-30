@@ -108,6 +108,7 @@ make claude-agent-auth-status       # Check auth + token expiry
 make lm-studio-status       # Check server, loaded models, API
 make lm-studio-load-embeddings  # Load embedding model
 make lm-studio-test-embedding   # Test embedding pipeline
+make lm-studio-tunnel       # localhost:1234 → LM Studio on the Studio (it listens only on its own 127.0.0.1)
 
 # Langfuse (LLM tracing at http://localhost:3210)
 make langfuse-up            # Start Langfuse + ClickHouse + Redis + MinIO
@@ -252,6 +253,8 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 25. **Under the `sdk` and `cli` runners, a tool server that fails at startup shows up only as "not connected".** The stand-alone tool server runs `init_tool_clients`, which refuses to start without `CLAUDE_AGENT_NEO4J_PASSWORD` (compose passes `NEO4J_PASSWORD` from `.env`). Its own error goes to the server's stderr; the runner sees only the `notes` server missing from `system/init` and fails the request. When that happens outside Docker, check the password env var first. For a catalog-only try on a laptop with no Neo4j, any non-empty value lets it start, since the driver connects lazily.
 
 26. **Every service logs through the Loki Docker driver, which is installed once per machine.** On a machine without it, `docker compose up` fails with "logging driver loki not found" before any container starts. Run `make observability-install` once (it fails loudly if the install does not take). Installed on the Mac Studio 2026-11-29.
+
+27. **Away from home, `mac-studio.local` does not fail fast: it hangs ~5 s, then fails.** It is mDNS, which only works on the home network. The Makefile works out `STUDIO_HOST` once per run with `.claude/skills/deploy/scripts/studio_host.sh`: `mac-studio.local` when it answers within 1 s, else the Studio's `tailscale_ip` from the git-ignored `hosts.yml`, which is never written into tracked files. `STUDIO_HOST=<host>` overrides it, and `LMS_SSH_HOST` follows it. LM Studio on the Studio listens only on its own 127.0.0.1, so from the laptop no address reaches port 1234, at home or away; run `make lm-studio-tunnel` and set `LM_STUDIO_URL=http://localhost:1234` (checked 2026-11-30).
 
 ## Testing Rules
 
