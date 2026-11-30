@@ -23,8 +23,11 @@ help: ## Show this help message
 	@echo "Available targets:"
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-15s\033[0m %s\n", $$1, $$2}'
 
-start: build docker-up ## Start the application (build + run)
+start: build stack-up ## Start the application (build, then start services one at a time)
 	@echo "✅ Application started"
+
+stack-up: ## Start services one at a time under time limits; log in build/logs/start-stack.log (ONLY=, SKIP=)
+	@bash .claude/skills/deploy/scripts/start_stack.sh
 
 stop: docker-down ## Start the application (build + run)
 	@echo "❌ Application stopped"
@@ -558,14 +561,16 @@ claude-agent-integration-test: ## Run Claude Agent integration tests (requires r
 	docker compose run --rm -v $(PWD)/build:/app/build -v $(PWD)/tst:/app/tst -v $(PWD)/src:/app/src test pytest tst/integration/claude_agent/ -v -m "claude_agent" --log-cli-level=INFO
 	@echo "✅ Claude Agent integration tests completed"
 
-EVAL_DOCKER = docker compose run --rm \
+# --no-deps: the eval only calls the agent over HTTP; the test service's own depends_on
+# (tidy-mcp, agentic-api, llm-proxy) would block it when one of those is down.
+EVAL_DOCKER = docker compose run --rm --no-deps \
 	-e AGENT_BASE_URL=http://claude-agent:8000 \
 	-e PYTHONPATH=/app \
 	test
 
-claude-agent-eval: ## Run full Claude Agent eval suite (in Docker, works locally or on Mac Studio)
-	@echo "📊 Running Claude Agent eval suite..."
-	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner)
+claude-agent-eval: ## Run full Claude Agent eval suite (in Docker, works locally or on Mac Studio) [RUNNER=inprocess|sdk|cli]
+	@echo "📊 Running Claude Agent eval suite$(if $(RUNNER), (runner $(RUNNER)))..."
+	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner$(if $(RUNNER), --runner $(RUNNER)))
 	@echo "✅ Eval suite completed"
 
 claude-agent-eval-search: ## Run only search evals
@@ -577,6 +582,11 @@ claude-agent-eval-graph: ## Run only graph evals
 	@echo "📊 Running graph evals..."
 	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner --dataset graph_building)
 	@echo "✅ Graph evals completed"
+
+claude-agent-eval-catalog: ## Catalog evals from this machine, against any agent server (only vault/ needed) [RUNNER=] [URL=http://127.0.0.1:8004]
+	@echo "📊 Running catalog evals$(if $(RUNNER), (runner $(RUNNER)))..."
+	@conda run -n knowledge-agents python -m evals.claude_agent.runner --dataset catalog --url $(or $(URL),http://127.0.0.1:8004)$(if $(RUNNER), --runner $(RUNNER))
+	@echo "✅ Catalog evals completed"
 
 claude-agent-eval-report: ## Generate eval report from latest results
 	@echo "📊 Generating eval report..."
@@ -617,7 +627,7 @@ claude-agent-graph: ## Render knowledge graph as SVG (usage: make claude-agent-g
 	@echo "📊 Opening graph..."
 	@open build/graphs/latest.svg 2>/dev/null || echo "  Open: build/graphs/latest.svg"
 
-NOTEPLAN_DIR ?= ~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3
+NOTEPLAN_DIR ?= $(HOME)/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3
 
 seed-sections: ## Index NotePlan sections into Qdrant + Neo4j (delta — only changed files)
 	@conda run -n $(conda-env-name) python scripts/seed_sections.py \
@@ -631,7 +641,6 @@ seed-sections-summarize: ## Index sections with LLM summarization
 	@conda run -n $(conda-env-name) python scripts/seed_sections.py \
 		--noteplan-dir "$(NOTEPLAN_DIR)" --summarize --concurrency 3 --delay 1
 
-claude-agent-chat: ## Quick test of Claude Agent chat (usage: make claude-agent-chat MSG="your question")
 claude-agent-changelog: ## Render temporal knowledge graph (usage: make claude-agent-changelog START=2026-03-17 END=2026-03-24)
 	@if [ -z "$(START)" ] || [ -z "$(END)" ]; then echo "❌ Usage: make claude-agent-changelog START=YYYY-MM-DD END=YYYY-MM-DD"; exit 1; fi
 	@conda run -n $(conda-env-name) python scripts/render_temporal_graph.py \
@@ -639,12 +648,13 @@ claude-agent-changelog: ## Render temporal knowledge graph (usage: make claude-a
 	@echo "📊 Opening changelog graph..."
 	@open build/graphs/changelog.svg 2>/dev/null || echo "  Open: build/graphs/changelog.svg"
 
-claude-agent-chat: ## Quick test of Claude Agent chat (usage: make claude-agent-chat MSG="your question")
+comma := ,
+claude-agent-chat: ## Quick test of Claude Agent chat (usage: make claude-agent-chat MSG="your question" [RUNNER=inprocess|sdk|cli])
 	@if [ -z "$(MSG)" ]; then echo "❌ Please provide MSG=\"your question\""; exit 1; fi
-	@echo "💬 Sending message to Claude Agent: $(MSG)"
+	@echo "💬 Sending message to Claude Agent$(if $(RUNNER), (runner $(RUNNER))): $(MSG)"
 	@curl -s -X POST "http://localhost:8004/api/v1/chat" \
 		-H "Content-Type: application/json" \
-		-d "{\"message\": \"$(MSG)\"}" \
+		-d "{\"message\": \"$(MSG)\"$(if $(RUNNER),$(comma) \"runner\": \"$(RUNNER)\")}" \
 		| ( command -v jq >/dev/null 2>&1 && jq . || cat )
 
 # =============================================================================
@@ -665,7 +675,7 @@ observability-up: ## Start Grafana + Loki observability stack
 	@for i in 1 2 3 4 5 6 7 8 9 10; do \
 		curl -sf http://localhost:3100/ready >/dev/null 2>&1 && echo "✅ Loki ready" && break || sleep 2; \
 	done
-	@echo "✅ Grafana: http://localhost:3001 (admin/knowledge123)"
+	@echo "✅ Grafana: http://localhost:3001 (admin, password GRAFANA_ADMIN_PASSWORD in .env)"
 
 observability-down: ## Stop observability stack
 	@echo "🛑 Stopping observability stack..."
@@ -689,7 +699,7 @@ langfuse-up: ## Start Langfuse v3 LLM observability (ClickHouse + Redis + Minio 
 	@docker compose up -d langfuse-clickhouse langfuse-redis langfuse-minio langfuse-create-bucket langfuse-worker langfuse
 	@echo "⏳ Waiting for Langfuse to be healthy (may take 60-90s on first start)..."
 	@for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18; do \
-		curl -sf http://localhost:3210/api/public/health >/dev/null 2>&1 && echo "✅ Langfuse: http://localhost:3210 (admin@local / knowledge123)" && break || sleep 5; \
+		curl -sf http://localhost:3210/api/public/health >/dev/null 2>&1 && echo "✅ Langfuse: http://localhost:3210 (admin, password LANGFUSE_ADMIN_PASSWORD in .env)" && break || sleep 5; \
 	done
 
 langfuse-down: ## Stop Langfuse stack
@@ -805,6 +815,83 @@ verify: ## Verify deployment — health checks for all services (runs on target 
 check-ootb-secrets: ## Check that no OOTB/default credentials are in use
 	@bash scripts/check-ootb-secrets.sh
 
+public-check: ## Fail if a tracked file holds a home path, a personal email or notebook outputs (repo is public)
+	@python3 scripts/public_check.py
+
+vault-check: ## Check every catalog rule in vault/ (ids resolve, no loops, nothing private, sections current)
+	@PYTHONPATH=src python3 -m knowledge_agents.catalog check --vault vault
+
+vault-build: ## Rewrite the generated sections in vault/ (answers, rank, reading order, index)
+	@PYTHONPATH=src python3 -m knowledge_agents.catalog build --vault vault
+
+research-fetch: ## Search the web for one public question (Q=<id>) or all (ALL=1); writes a batch to the cache
+	@PYTHONPATH=src python3 .claude/skills/research-questions/scripts/research.py fetch $(if $(ALL),--all,--q "$(Q)")
+
+research-merge: ## Turn the judged batch into vault/research/<id>.yaml (Q=<id> or ALL=1)
+	@PYTHONPATH=src python3 .claude/skills/research-questions/scripts/research.py merge $(if $(ALL),--all,--q "$(Q)")
+
+captions-fetch: ## Fetch a video's raw captions (URL=<url or id>, TURNS=1 to list turns) and count its speaker-change marks
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/fetch_captions.py "$(URL)" $(if $(TURNS),--turns)
+
+batch-prepare: ## Write the batch the model reads for a video (URL=<url or id>): passages with the closest public questions, no title
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/prepare_batch.py "$(URL)"
+
+claims-merge: ## Check the claims the model wrote for a video (URL=<url or id>, DRY=1 to only report) and write them into vault/
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/merge_claims.py "$(URL)" $(if $(DRY),--dry-run)
+
+note-prepare: ## Write the batch the model reads for one NotePlan note (NOTE=<path>); refuses a note outside config/noteplan_sources.yaml
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/ingest_note.py --prepare "$(NOTE)"
+
+note-merge: ## Check the claims the model wrote for a note (ID=<note id>, DRY=1 to only report) and write them into vault/private/
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/ingest_note.py --merge "$(ID)" $(if $(DRY),--dry-run)
+
+vault-promote: ## Show what would go public for one note (NOTE=<note id>); GO=1 makes it public, only with Omar's OK
+	@PYTHONPATH=src python3 .claude/skills/ingest-source/scripts/promote_note.py "$(NOTE)" $(if $(GO),--go)
+
+organize-prepare: ## Write the batch the question organiser reads: public questions, themes, questions sources raised
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py prepare
+
+organize-merge: ## Check the organiser's suggestions (DRY=1 to only report) and add them to vault/suggestions.yaml as open
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py merge $(if $(DRY),--dry)
+
+organize-list: ## List the suggestions still waiting for Omar's yes or no
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py list
+
+organize-accept: ## Make one suggestion (S=<id>), tried on a copy of the vault first; only after Omar says yes
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py accept "$(S)" $(if $(DRY),--dry)
+
+organize-decline: ## Record Omar's no to one suggestion (S=<id>), so it is never suggested again
+	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py decline "$(S)"
+
+.PHONY: cards
+cards: ## Draw a card per public claim at 1080x1350, 1200x1200 and 1600x900 into build/cards (ONLY="<ids>" for some)
+	@PYTHONPATH=src python3 .claude/skills/make-cards/scripts/cards.py build $(if $(ONLY),--only $(ONLY))
+
+catalog-export: ## Write build/catalog/export.json for the social hub: public questions by rank, claims with links, card paths
+	@PYTHONPATH=src python3 -m knowledge_agents.catalog export
+
+site-build: ## Build the vault into a static site (public notes only) at build/site/public
+	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
+
+site-publish: ## Build for GitHub Pages and push to gh-pages (NO_PUSH=1 to commit only); needs Omar's OK
+	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py publish $(if $(NO_PUSH),--no-push,)
+
+site-serve: site-build ## Build the site, then serve it with page comments on http://127.0.0.1:7140
+	@$(MAKE) comments
+
+clean-notebooks: ## Clear saved outputs and home paths from every notebook
+	@python3 scripts/clean_notebooks.py notebooks/*.ipynb
+
+install-hooks: ## Run public-check before every commit (adds .git/hooks/pre-commit.local)
+	@chmod +x scripts/hooks/pre-commit-public-check.sh
+	@if [ -e .git/hooks/pre-commit.local ] && [ ! -L .git/hooks/pre-commit.local ]; then \
+		echo "❌ .git/hooks/pre-commit.local already exists and is not ours; merge it by hand"; exit 1; fi
+	@ln -sf ../../scripts/hooks/pre-commit-public-check.sh .git/hooks/pre-commit.local
+	@if ! grep -q "pre-commit.local" .git/hooks/pre-commit 2>/dev/null; then \
+		echo "⚠️  .git/hooks/pre-commit does not call pre-commit.local; linking it as pre-commit"; \
+		ln -sf ../../scripts/hooks/pre-commit-public-check.sh .git/hooks/pre-commit; fi
+	@echo "✅ public-check runs before each commit"
+
 # =============================================================================
 # CROSS-STACK NETWORKING (private-site integration)
 # =============================================================================
@@ -816,6 +903,7 @@ langfuse-disconnect: ## Disconnect Langfuse from private-site_internal network
 	@docker network disconnect private-site_internal knowledge-agents-langfuse-1 2>/dev/null && echo "✅ Langfuse disconnected" || echo "⚠️  Not connected"
 
 langfuse-check: ## Verify Langfuse is reachable from private-site network
+	@docker inspect -f "{{.State.Running}}" private-site-mcp-1 2>/dev/null | grep -q true || { echo "❌ private-site-mcp-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
 	@docker exec private-site-mcp-1 python3 -c "import urllib.request; print(urllib.request.urlopen('http://langfuse:3000/api/public/health').read().decode())" 2>/dev/null && echo "✅ Langfuse reachable from private-site" || echo "❌ Langfuse NOT reachable — run: make langfuse-connect"
 
 chat-connect: ## Connect chat UI to private-site_internal network (for Kong routing)
@@ -825,6 +913,7 @@ chat-disconnect: ## Disconnect chat UI from private-site_internal network
 	@docker network disconnect private-site_internal knowledge-agents-chat-1 2>/dev/null && echo "✅ Chat disconnected" || echo "⚠️  Not connected"
 
 chat-check: ## Verify chat UI is reachable from private-site network
+	@docker inspect -f "{{.State.Running}}" private-site-kong-1 2>/dev/null | grep -q true || { echo "❌ private-site-kong-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
 	@docker exec private-site-kong-1 wget -q --spider http://chat:80/health 2>/dev/null && echo "✅ Chat reachable from private-site" || echo "❌ Chat NOT reachable — run: make chat-connect"
 
 claude-agent-connect: ## Connect claude-agent to private-site_internal network (for Kong routing)
@@ -834,6 +923,7 @@ claude-agent-disconnect: ## Disconnect claude-agent from private-site_internal n
 	@docker network disconnect private-site_internal knowledge-agents-claude-agent-1 2>/dev/null && echo "✅ Claude-agent disconnected" || echo "⚠️  Not connected"
 
 claude-agent-check: ## Verify claude-agent is reachable from private-site network
+	@docker inspect -f "{{.State.Running}}" private-site-kong-1 2>/dev/null | grep -q true || { echo "❌ private-site-kong-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
 	@docker exec private-site-kong-1 wget -q --spider http://claude-agent:8000/health 2>/dev/null && echo "✅ Claude-agent reachable from private-site" || echo "❌ Claude-agent NOT reachable — run: make claude-agent-connect"
 
 cross-network-connect: ## Connect all services to private-site_internal network
@@ -845,3 +935,9 @@ cross-network-check: ## Verify all services reachable from private-site network
 	@$(MAKE) langfuse-check
 	@$(MAKE) chat-check
 	@$(MAKE) claude-agent-check
+
+# page-comments:begin
+.PHONY: comments
+comments:  ## Serve the pages with the comment button (development-manager)
+	@.page-comments/run serve --root build/site/public --port 7140
+# page-comments:end

@@ -1,0 +1,64 @@
+---
+id: q-small-local-models
+question: When is a small model run on your own machine good enough?
+theme: t-capabilities
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}
+asked_by: []
+search_terms: [local llm, small language models, running llms locally]
+visibility: public
+---
+
+# When is a small model run on your own machine good enough?
+
+Local models are private and cheap to run, but smaller. For which jobs is that trade worth it?
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 14th of 15** (score 5): discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
+- **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
+- **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+_No claims answer this yet._
+
+## Depended on by
+
+_Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "local llm", "small language models", "running llms locally".
+
+### Discussed
+
+- [Everything You Know About Local AI is OUTDATED](https://www.youtube.com/watch?v=6hQL9dbnNqA) (YouTube, Maddy Zhang, 249,771 views)
+- [We Just Hit the Local LLM Tipping Point (colibrì)](https://www.youtube.com/watch?v=SxkzFmn4Ww8) (YouTube, The Coding Gopher, 25,502 views)
+- [Small Language Models Explained: The Future of Business Transformation](https://www.youtube.com/watch?v=C4mcQ3gAUNg) (YouTube, Ragnar Pitla (Rbuild.ai-PPM-Microsoft), 23,961 views)
+- [Can a Local LLM Actually Replace Claude or Codex for Coding?](https://www.youtube.com/watch?v=uefMWJ1GBWg) (YouTube, Kai, 15,503 views)
+- [What are SMALL Language Models (And Why They're BETTER Than LLMs)](https://www.youtube.com/watch?v=OTTut7UpuKU) (YouTube, Veronica - Hey AI , 11,730 views)
+- [Building a fully local LLM voice assistant to control my smart home](https://news.ycombinator.com/item?id=38985152) (Hacker News, Jan 2024, 699 points)
+- [Why your local LLM feels dumber than it is](https://news.ycombinator.com/item?id=49402232) (Hacker News, Aug 2026, 511 points)
+- [Experimenting with Local LLMs on macOS](https://news.ycombinator.com/item?id=45168953) (Hacker News, Sep 2025, 388 points)
+- and 5 more in `vault/research/q-small-local-models.yaml`
+
+### Answered
+
+- [Small vs. Large AI Models: Trade-offs & Use Cases Explained](https://www.youtube.com/watch?v=0Wwn5IEqFcg) (YouTube, IBM Technology, 80,088 views)
+- [Large Language Models on Small Resource-Constrained Systems: Performance Characterization, Analysis and Trade-offs](https://arxiv.org/abs/2412.15352v1) (arXiv, arXiv cs.LG, Dec 2024)
+- [Case Study: Fine-tuning Small Language Models for Accurate and Private CWE Detection in Python Code](https://arxiv.org/abs/2504.16584v1) (arXiv, arXiv cs.CR, Apr 2025)
+- [Small but Significant: On the Promise of Small Language Models for Accessible AIED](https://arxiv.org/abs/2505.08588v1) (arXiv, arXiv cs.CL, May 2025)
+- [MedOrchestra: A Hybrid Cloud-Local LLM Approach for Clinical Data Interpretation](https://arxiv.org/abs/2505.23806v1) (arXiv, arXiv cs.CL, May 2025)
+- [SLM-Bench: A Comprehensive Benchmark of Small Language Models on Environmental Impacts--Extended Version](https://arxiv.org/abs/2508.15478v2) (arXiv, arXiv cs.CL, Aug 2025)
+- [Democratizing AI Development: Local LLM Deployment for India's Developer Ecosystem in the Era of Tokenized APIs](https://arxiv.org/abs/2508.16684v1) (arXiv, arXiv cs.SE, Aug 2025)
+- [Bench360: Benchmarking Local LLM Inference from 360 Degrees](https://arxiv.org/abs/2511.16682v2) (arXiv, arXiv cs.CL, Nov 2025)
+- and 5 more in `vault/research/q-small-local-models.yaml`
+<!-- catalog:generated:end -->

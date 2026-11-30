@@ -1,0 +1,66 @@
+---
+id: q-human-in-the-loop
+question: Where should a person stay in the loop when an agent acts?
+theme: t-agents
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-agent-reliability, reason: where to check depends on where agents fail}
+asked_by: []
+search_terms: [human in the loop ai agents, agent approval oversight, ai agent autonomy]
+visibility: public
+---
+
+# Where should a person stay in the loop when an agent acts?
+
+Approving every step makes an agent slow; approving none makes it risky. Where is the line?
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 11th of 15** (score 5): discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web** (checked 2026-11-28): 36 relevant links: Hacker News 19, arXiv 1, YouTube 16. First seen Aug 2024, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (19), YouTube (9), arXiv cs.AI (1), Simon Scrapes (1).
+- **What the links do:** 0 ask it, 13 discuss it, 23 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+### Agrees
+
+- [[v-glttBBNorlQ-11]] The speaker lets agents draft email replies but keeps a person deciding whether they are sent, and says users must be trained up front to use agents properly and ethically. (unattributed)
+
+## Depended on by
+
+_Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "human in the loop ai agents", "agent approval oversight", "ai agent autonomy".
+
+### Discussed
+
+- [Launch HN: Human Layer (YC F24) – Human-in-the-Loop API for AI Systems](https://news.ycombinator.com/item?id=42247368) (Hacker News, Nov 2024, 354 points)
+- [AI Agents Explained: Dynamic Access and Human Oversight | Curity](https://www.youtube.com/watch?v=yx1NAls3PNY) (YouTube, Curity, 128 views)
+- [Tell HN: Cursor agent force-pushed despite explicit "ask for permission" rules](https://news.ycombinator.com/item?id=46728766) (Hacker News, Jan 2026, 7 points)
+- [I gave my AI Agent autonomy, it ended up gaming Hacker News](https://news.ycombinator.com/item?id=49816500) (Hacker News, Sep 2026, 4 points)
+- [Every Barrier Between AI Agents and Autonomy – A Practical Map](https://news.ycombinator.com/item?id=47684513) (Hacker News, Apr 2026, 2 points)
+- [Agent Checks and Balances](https://news.ycombinator.com/item?id=50432964) (Hacker News, Nov 2026, 2 points)
+- [Autonomy of AI agents is exploding – why, and what it will change (a lot)](https://news.ycombinator.com/item?id=45211703) (Hacker News, Sep 2025, 1 points)
+- ["Autonomous" AI Agents Are As Dumb As They Get](https://www.youtube.com/watch?v=0Iqqy3nCp54) (YouTube)
+- and 5 more in `vault/research/q-human-in-the-loop.yaml`
+
+### Answered
+
+- [How to Add Human Oversight to AI Agents in n8n (No-Code Tutorial)](https://www.youtube.com/watch?v=n6llypVyGx8) (YouTube, Simon Scrapes, 4,902 views)
+- [An AI Approved a $1.4M Loan at 2:47 AM — How to Design Agentic AI Systems](https://www.youtube.com/watch?v=RGIcn7A3Cqs) (YouTube, Hyperautomation Labs, 1,762 views)
+- [Measuring AI agent autonomy in practice](https://news.ycombinator.com/item?id=47073947) (Hacker News, Feb 2026, 119 points)
+- [Human-in-the-Loop Oversight for AI Agents: Approval Gates, Fatigue | AI Agents Ep 14](https://www.youtube.com/watch?v=rWPsbCszQjk) (YouTube, Joshua Moses | Cybertrace Foundation, 37 views)
+- [OverSight: Did You Actually Read Before Clicking Approve?](https://www.youtube.com/watch?v=WrRNWpcHZwM) (YouTube, bilal, 34 views)
+- [OverSight | AI That Stops Blind Approvals](https://www.youtube.com/watch?v=KAZcxO27XOA) (YouTube, Kanban Studios, 20 views)
+- [AI-103 Ep 13: Safe Agent Autonomy: Approvals, Oversight and Guardrails (2026)](https://www.youtube.com/watch?v=YehL2DVBG_4) (YouTube, PatchNotesAI, 10 views)
+- [Show HN: HumanLayer – Human-in-the-Loop for AI Agents](https://news.ycombinator.com/item?id=41313707) (Hacker News, Aug 2024, 5 points)
+- and 15 more in `vault/research/q-human-in-the-loop.yaml`
+<!-- catalog:generated:end -->

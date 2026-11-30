@@ -20,7 +20,7 @@ import time
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Optional
+from typing import Literal, Optional
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -30,7 +30,7 @@ from pydantic import BaseModel
 
 from .agent import run_agent_buffered, stream_agent_response
 from .config import ClaudeAgentSettings
-from .tools import close_tool_clients, init_tool_clients
+from .tools import close_tool_clients, create_notes_mcp_server, init_tool_clients
 
 logger = logging.getLogger(__name__)
 
@@ -193,6 +193,9 @@ async def lifespan(app: FastAPI):
     logger.info("Initializing Claude Agent tool clients...")
     try:
         init_tool_clients(settings)
+        # Build the in-process tool server once now: a broken SDK/mcp pairing then stops the
+        # container at startup instead of failing every chat with a 500 (mcp 2, 2026-11-30).
+        create_notes_mcp_server()
         stream_timeout = os.environ.get("CLAUDE_CODE_STREAM_CLOSE_TIMEOUT", "60000")
         logger.info(
             "Claude Agent service ready — qdrant=%s:%s neo4j=%s stream_close_timeout=%sms",
@@ -239,6 +242,13 @@ app.add_middleware(
 class ChatRequest(BaseModel):
     message: str
     session_id: Optional[str] = None
+    # Which loop answers this one request; empty means CLAUDE_AGENT_RUNNER. Keep in step with runners.RUNNERS.
+    runner: Optional[Literal["inprocess", "sdk", "cli"]] = None
+
+
+def _settings_for(request: ChatRequest) -> ClaudeAgentSettings:
+    """The service settings, with this request's runner if it named one (a copy; the shared one is untouched)."""
+    return settings.model_copy(update={"runner": request.runner}) if request.runner else settings
 
 
 class ChatResponse(BaseModel):
@@ -279,7 +289,7 @@ async def chat(request: ChatRequest):
     try:
         response_text, metadata = await run_agent_buffered(
             message=request.message,
-            settings=settings,
+            settings=_settings_for(request),
             session_id=request.session_id,
         )
         elapsed_ms = int((time.monotonic() - start) * 1000)
@@ -348,7 +358,7 @@ async def chat_stream(request: ChatRequest):
         try:
             async for event in stream_agent_response(
                 message=request.message,
-                settings=settings,
+                settings=_settings_for(request),
                 session_id=request.session_id,
             ):
                 event_count += 1

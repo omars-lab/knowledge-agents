@@ -125,17 +125,30 @@ graph TB
     CLI -->|reads auth| CRED
 ```
 
-## Tools (5 Custom MCP Tools)
+## Tools (10 custom MCP tools)
 
-All defined via `@tool()` decorator, registered as in-process MCP server.
+All are defined with the `@tool()` decorator and listed in `ALL_TOOLS` (`tools.py`). The `inprocess`
+runner registers them inside the SDK's process; the `sdk` and `cli` runners start them as the
+stand-alone server `tool_server.py` over stdio. Names are `mcp__notes__<tool>`.
+`semantic_search` is switched off for now (its embedding client is not wired), so it is not listed.
 
 | Tool | Purpose | Reuses |
 |------|---------|--------|
-| `semantic_search(query, limit)` | Search notes via Qdrant | `query_vector_store.py` pattern |
 | `read_note(file_path)` | Read note file content | `notes.parser.read_noteplan_file()` |
 | `build_knowledge_graph(file_paths)` | Extract entities to Neo4j | `graph_utils.create_graph_nodes_and_relationships()` |
-| `query_knowledge_graph(cypher_query)` | Query Neo4j graph | Direct Cypher execution |
+| `query_knowledge_graph(...)` | Query Neo4j graph | Direct Cypher execution |
+| `knowledge_changelog(...)` | What changed in the graph, by date | Neo4j |
+| `query_graph_cypher(cypher)` | Read-only Cypher | Neo4j |
 | `derive_xcallback_url(file_path, heading)` | Generate NotePlan links | `noteplan_tools.py` pattern |
+| `search_questions(query, limit)` | Find public catalog questions by shared words; empty query lists the top ranked | `catalog.lookup` over `catalog.export.build_export` |
+| `read_question(id)` | One question: status, rank reasons, claims by stance with speaker, source and timestamped link, what it depends on and what depends on it | same |
+| `question_dependencies(id)` | Questions to answer first, in reading order, and every question that leans on it | same |
+| `find_similar_claims(text, limit)` | Claims that make a point like the text, with the questions they answer | same |
+
+The four catalog tools (`claude_agent/catalog_tools.py`) read `vault/` (setting `CLAUDE_AGENT_VAULT_DIR`,
+default `vault`, relative to where the agent runs) and only ever return public notes: they build the
+same export the social hub reads, and scan each answer for private text before returning it, since
+tool results go to the Claude API. A missing vault folder is an error that names the setting.
 
 ## Combined Vector + Graph Workflow
 
@@ -183,6 +196,10 @@ build/sessions/{session_id}/
 | `/api/v1/sessions` | GET | List active sessions |
 | `/api/v1/sessions/{id}` | DELETE | Close a session |
 | `/api/v1/sessions/{id}/artifacts` | GET | List session files |
+
+Both chat endpoints take `{message, session_id?, runner?}`. `runner` (`inprocess`, `sdk` or `cli`)
+picks the agent loop for that one request; without it, `CLAUDE_AGENT_RUNNER` applies. Any other
+value is a 422.
 
 ## Key Design Decisions
 

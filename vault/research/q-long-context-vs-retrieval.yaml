@@ -1,0 +1,241 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-long-context-vs-retrieval
+researched_at: '2026-11-28'
+search_terms:
+- long context vs rag
+- is rag dead
+- long context window retrieval
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 76
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41451771
+  title: Long Context vs. RAG
+  where: Hacker News
+  date: '2024-09-04'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42611325
+  title: 'Long Context vs. RAG for LLMs: An Evaluation and Revisits'
+  where: Hacker News
+  date: '2025-01-06'
+  role: answers
+  engagement: 3
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50292625
+  title: If the context window is a million tokens, why bother with search?
+  where: Hacker News
+  date: '2026-10-29'
+  role: discusses
+  engagement: 9
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43694368
+  title: Is RAG Dead?
+  where: Hacker News
+  date: '2025-04-15'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44132362
+  title: RAG is dead, long live agentic retrieval
+  where: Hacker News
+  date: '2025-05-30'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47254174
+  title: 'Is RAG Dead?: Building a smarter chatbot'
+  where: Hacker News
+  date: '2026-03-04'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43156294
+  title: RAG is dead, long live RAG
+  where: Hacker News
+  date: '2025-02-24'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45035584
+  title: '"RAG Is Dead, Context Engineering Is King"'
+  where: Hacker News
+  date: '2025-08-27'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49766365
+  title: Should you read the code, is RAG dead, and did Skills kill MCP?
+  where: Hacker News
+  date: '2026-09-19'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44563669
+  title: Stop Saying RAG Is Dead
+  where: Hacker News
+  date: '2025-07-14'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47668359
+  title: Is RAG Dead? Long Context, Grep, and the End of the Mandatory Vector DB
+  where: Hacker News
+  date: '2026-04-06'
+  role: discusses
+  engagement: 2
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40152658
+  title: RAG Is Dead. Long Live RAG
+  where: Hacker News
+  date: '2024-04-25'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39542650
+  title: RAG is dead Long live RAG
+  where: Hacker News
+  date: '2024-02-28'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2501.01880v1
+  title: 'Long Context vs. RAG for LLMs: An Evaluation and Revisits'
+  where: arXiv cs.CL
+  date: '2024-12-27'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=qN3vhWlzd4A
+  title: 'RAG vs. Long Context Models: Is Retrieval-Augmented Generation Dead?'
+  where: What's AI by Louis-François Bouchard
+  date: null
+  role: discusses
+  engagement: 31690
+- site: youtube
+  url: https://www.youtube.com/watch?v=UabBYexBD4k
+  title: Is RAG Still Needed? Choosing the Best Approach for LLMs
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 1144222
+- site: youtube
+  url: https://www.youtube.com/watch?v=DQXpQ25bvEI
+  title: 'RAG vs. Long-Context LLMs: Is the Vector Database Dead?'
+  where: System Decisions
+  date: null
+  role: discusses
+  engagement: 166
+- site: youtube
+  url: https://www.youtube.com/watch?v=A6_JNMsxC7Y
+  title: Long Context vs RAG | Which LLM Knowledge Retrieval Approach Should You Choose? | Uplatz
+  where: Uplatz
+  date: null
+  role: answers
+  engagement: 157
+- site: youtube
+  url: https://www.youtube.com/watch?v=8Jm4RQW8TIY
+  title: Is RAG Dead? | RAG vs Long Context Explained
+  where: CodeCraft Academy
+  date: null
+  role: answers
+  engagement: 440
+- site: youtube
+  url: https://www.youtube.com/watch?v=B_RrXwDupIg
+  title: 'CAG vs Long Context: How AI Models Use and Remember Information'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 34290
+- site: youtube
+  url: https://www.youtube.com/watch?v=o5_Vo1kQRA4
+  title: 'RAG vs Long Context: Head-to-Head Comparison'
+  where: Standarity
+  date: null
+  role: answers
+  engagement: 52
+- site: youtube
+  url: https://www.youtube.com/watch?v=FJQTT2B-imk
+  title: Is RAG Dead? How Top Companies Build in 2026 Explained
+  where: Aish Reganti
+  date: null
+  role: discusses
+  engagement: 134912
+- site: youtube
+  url: https://www.youtube.com/watch?v=rXFV1ivDe6c
+  title: Are Vector Databases Still Needed? RAG, AI Agents & Search
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 595424
+- site: youtube
+  url: https://www.youtube.com/watch?v=j4q0hHVdHMk
+  title: Is RAG dead? Agentic retrieval explained
+  where: Tech Wizzdom
+  date: null
+  role: discusses
+  engagement: 2035
+- site: youtube
+  url: https://www.youtube.com/watch?v=oacYfDZmVwM
+  title: RAG Is Dead? Everyone's Wrong About This
+  where: Holy Shifted - AI Engineering
+  date: null
+  role: discusses
+  engagement: 362
+- site: youtube
+  url: https://www.youtube.com/watch?v=UM6sFg_jdlE
+  title: RAG is dead, right?? — Kuba Rogut, Turbopuffer
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 36830
+- site: youtube
+  url: https://www.youtube.com/watch?v=VKPdMqxx634
+  title: RAG Is Dead? Why Context Engineering Is King in 2026
+  where: Refreshing AI Latest
+  date: null
+  role: discusses
+  engagement: 744
+- site: youtube
+  url: https://www.youtube.com/watch?v=RvkbPPZbPgc
+  title: 'RAG is Dead: Jeff Huber (Chroma) on Building Agentic Search'
+  where: Mastra
+  date: null
+  role: discusses
+  engagement: 10687
+- site: youtube
+  url: https://www.youtube.com/watch?v=bbgOfM5Tgs8
+  title: Have long context windows killed RAG?
+  where: 'Dan Cleary '
+  date: null
+  role: discusses
+  engagement: 472

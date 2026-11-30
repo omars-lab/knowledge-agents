@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -27,9 +28,23 @@ EXTRACTION_MODEL = "qwen3.5-35b-a3b"  # 35B for structured JSON (9B fails)
 EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 
 # Neo4j (same instance as existing, isolated by group_id)
-NEO4J_URI = "bolt://localhost:7687"
-NEO4J_USER = "neo4j"
-NEO4J_PASS = "knowledge123"
+NEO4J_URI = os.environ.get("CLAUDE_AGENT_NEO4J_URI") or os.environ.get("NEO4J_URI") or "bolt://localhost:7687"
+NEO4J_USER = os.environ.get("CLAUDE_AGENT_NEO4J_USERNAME") or os.environ.get("NEO4J_USERNAME") or "neo4j"
+
+
+class GraphitiConfigError(RuntimeError):
+    """A setting Graphiti needs is missing. Raised, never swallowed: the fix is one line in .env."""
+
+
+def _neo4j_password() -> str:
+    """The Neo4j password from the environment. There is no default: this repo is public."""
+    password = os.environ.get("CLAUDE_AGENT_NEO4J_PASSWORD") or os.environ.get("NEO4J_PASSWORD")
+    if not password:
+        raise GraphitiConfigError(
+            "ev=config_missing key=NEO4J_PASSWORD msg=\"Graphiti needs the Neo4j password. "
+            "Set NEO4J_PASSWORD in .env (see .env.example), or CLAUDE_AGENT_NEO4J_PASSWORD in the container.\""
+        )
+    return password
 
 # Group ID to partition Graphiti data
 GRAPHITI_GROUP = "noteplan"
@@ -191,7 +206,7 @@ async def get_graphiti():
         reranker.client = llm_client.client
 
         _graphiti_instance = Graphiti(
-            NEO4J_URI, NEO4J_USER, NEO4J_PASS,
+            NEO4J_URI, NEO4J_USER, _neo4j_password(),
             llm_client=llm_client,
             embedder=embedder,
             cross_encoder=reranker,
@@ -202,6 +217,9 @@ async def get_graphiti():
     except ImportError:
         logger.info("graphiti-core not installed — Graphiti disabled")
         _graphiti_instance = None
+    except GraphitiConfigError:
+        logger.error("Graphiti cannot start: Neo4j password is not set", exc_info=True)
+        raise
     except Exception as e:
         logger.warning("Graphiti initialization failed: %s — disabled", e)
         _graphiti_instance = None

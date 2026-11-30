@@ -144,8 +144,11 @@ RUN apt-get update && apt-get install -y \
     && apt-get install -y nodejs \
     && rm -rf /var/lib/apt/lists/*
 
-# Install Claude Code CLI globally
-RUN npm install -g @anthropic-ai/claude-code
+# Install Claude Code CLI globally. Pinned: unpinned, the Studio's build cache kept 2.1.197,
+# which reports the tool server as "pending" at start, so the sdk and cli runners failed every
+# request (2026-11-30). Raise it on purpose, then run the eval on all three runners.
+ARG CLAUDE_CODE_VERSION=2.1.332
+RUN npm install -g @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}
 
 # Create non-root user
 RUN useradd -m -s /bin/bash -d /home/agent agent

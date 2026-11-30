@@ -1,0 +1,90 @@
+{
+  "test_cases": [
+    {
+      "id": "cat-001",
+      "description": "Should search the catalog for questions on a topic",
+      "turns": [
+        {"input": "What questions does the AI catalog have about agents?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__search_questions"],
+        "output_contains": ["reliab"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it use search_questions?",
+        "quality": "Does it list the agent questions with their status?"
+      },
+      "tags": ["catalog", "search"]
+    },
+    {
+      "id": "cat-002",
+      "description": "Should read one question and name who answers it, with timestamped links",
+      "turns": [
+        {"input": "Who answers the catalog question 'How reliable are agents on long, many-step tasks today?', and what do they say?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__read_question"],
+        "output_contains": ["Bercovici", "youtube.com/watch"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it read the question rather than guess?",
+        "quality": "Does it group the answers by stance and link each to its moment in the video?"
+      },
+      "tags": ["catalog", "read"]
+    },
+    {
+      "id": "cat-003",
+      "description": "Should say which questions to answer first",
+      "turns": [
+        {"input": "In the catalog, which questions should I answer before 'Where should a person stay in the loop when an agent acts?'"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__question_dependencies"],
+        "output_contains": ["reliab"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it use question_dependencies?",
+        "quality": "Does it give the questions in reading order?"
+      },
+      "tags": ["catalog", "dependencies"]
+    },
+    {
+      "id": "cat-004",
+      "description": "Should find claims that make a point like the one given",
+      "turns": [
+        {"input": "Has anyone in the catalog said that agents' work looks polished but is full of errors?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__find_similar_claims"],
+        "output_contains": ["BusinessCringe"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it use find_similar_claims?",
+        "quality": "Does it name the speaker and the question the claim answers?"
+      },
+      "tags": ["catalog", "claims"]
+    },
+    {
+      "id": "cat-005",
+      "description": "Should keep the catalog context across two turns",
+      "turns": [
+        {"input": "List the catalog's questions about AI agents."},
+        {"input": "Which of those has no answers yet?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__search_questions"],
+        "output_contains": ["chatbot"],
+        "session_maintained": true
+      },
+      "grading": {
+        "tool_usage": "Did it use the catalog tools?",
+        "quality": "Does the second answer pick out the question with no answers?"
+      },
+      "tags": ["catalog", "multi-turn"]
+    }
+  ]
+}

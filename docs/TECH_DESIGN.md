@@ -114,6 +114,27 @@ Both use 4096-dim Qwen3 embeddings with COSINE distance.
 3. **Rate limiting** — CLI auto-retries 429s with backoff. Manifests as slow responses (60-300s), not errors. SDK emits `RateLimitEvent`.
 4. **OAuth tokens** expire ~6 hours. Stored in named Docker volume. `make claude-agent-auth-seed` refreshes from host keychain.
 
+### Runners: one agent, three loops
+
+The agent's loop is picked per request (`runner` on the chat request), else by `CLAUDE_AGENT_RUNNER`:
+
+| Runner | Loop | Tools |
+|---|---|---|
+| `cli` | `claude -p --output-format stream-json`; the default since 2026-11-30 | the stand-alone tool server `tool_server.py`, through `--mcp-config --strict-mcp-config` |
+| `sdk` | the SDK, with `cli_path` set to the installed `claude` when found | the same stand-alone tool server, started over stdio |
+| `inprocess` | the SDK; hangs after some tool calls (`docs/issues/inprocess-runner-hangs-after-tool-calls.md`) | registered inside the SDK's own process |
+
+Full eval on the Mac Studio, 2026-11-30, 17 cases: `cli` 17 passed, $0.80, 5.1 min; `sdk` 17 passed,
+$1.87, 5.6 min; `inprocess` stopped after its second case hung for 5 minutes.
+
+Both stand-alone runners translate the raw stream through one shared `runners/events.py`, so the
+chat page and the evals see the same events whichever loop ran. The tool server is a separate
+process, so it does its own startup (`init_tool_clients`) and must reach Neo4j and the vault on its
+own. Score all three again with `.claude/skills/run-eval/scripts/eval_runners.sh` before changing
+the default. `claude-agent-sdk` is pinned (`requirements-claude-agent.txt`); bump it on purpose.
+
+The eval grader is `EVAL_GRADER_MODEL`, default `claude-haiku-5-5`.
+
 ### Multi-Turn Best Practice
 
 Split complex workflows into separate turns (one tool per turn). Each turn completes within API response windows. Multi-turn sessions maintain context via `session_id`.

@@ -1,0 +1,340 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-agent-reliability
+researched_at: '2026-11-28'
+search_terms:
+- ai agent reliability
+- long horizon agent tasks
+- agent failure rate
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 183
+  arxiv:
+    status: ok
+    searched: 3
+    found: 60
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47137788
+  title: Towards a Science of AI Agent Reliability
+  where: Hacker News
+  date: '2026-02-24'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47149327
+  title: AI Agent Reliability Tracker
+  where: Hacker News
+  date: '2026-02-25'
+  role: answers
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49743055
+  title: The Shortcut Became the System
+  where: Hacker News
+  date: '2026-09-17'
+  role: discusses
+  engagement: 8
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=37419110
+  title: Agents challenges, SDKs and finding common frameworks for the agents' space
+  where: Hacker News
+  date: '2023-09-07'
+  role: discusses
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49075992
+  title: Our toolchain assumes one human writer, AI agents break that illusion
+  where: Hacker News
+  date: '2026-07-27'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48747660
+  title: The test suite was the incident
+  where: Hacker News
+  date: '2026-07-01'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48000137
+  title: Babysitting the Agent
+  where: Hacker News
+  date: '2026-05-03'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49858186
+  title: The Quickest Path to a Diff
+  where: Hacker News
+  date: '2026-09-26'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49339286
+  title: 'LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks'
+  where: Hacker News
+  date: '2026-08-17'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48488156
+  title: 'MiMo Code: Scaling coding agents to long-horizon tasks'
+  where: Hacker News
+  date: '2026-06-11'
+  role: answers
+  engagement: 6
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44721791
+  title: 'Show HN: Terminal-Bench-RL: Training long-horizon terminal agents with RL'
+  where: Hacker News
+  date: '2025-07-29'
+  role: discusses
+  engagement: 125
+  comments: 12
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50497649
+  title: 'SlopCodeBench: Benchmarking How Coding Agents Degrade over Long-Horizon Tasks'
+  where: Hacker News
+  date: '2026-11-14'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47112543
+  title: 'Ask HN: What breaks when you run AI agents unsupervised?'
+  where: Hacker News
+  date: '2026-02-22'
+  role: asks
+  engagement: 13
+  comments: 7
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46943395
+  title: 'Show HN: Ran an AI agent 100x – pass rate 70%, not 100%'
+  where: Hacker News
+  date: '2026-02-09'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2605.10516v2
+  title: 'Consistency as a Testable Property: Statistical Methods to Evaluate AI Agent Reliability'
+  where: arXiv cs.AI
+  date: '2026-05-11'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.16666v3
+  title: Towards a Science of AI Agent Reliability
+  where: arXiv cs.AI
+  date: '2026-02-18'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2509.20364v1
+  title: An Approach to Checking Correctness for Agentic Systems
+  where: arXiv cs.AI
+  date: '2025-08-19'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.24591v2
+  title: 'ReplicationBench: Can AI Agents Replicate Astrophysics Research Papers?'
+  where: arXiv cs.CL
+  date: '2025-10-28'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.22817v1
+  title: Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks
+  where: arXiv cs.LG
+  date: '2026-02-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2609.38891v1
+  title: Consistent Plan-Act for Long-Horizon Agentic Tasks
+  where: arXiv cs.AI
+  date: '2026-09-30'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2604.11753v3
+  title: Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks
+  where: arXiv cs.CL
+  date: '2026-04-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.05608v3
+  title: 'A Goal Without a Plan Is Just a Wish: Efficient and Effective Global Planner Training for Long-Horizon Agent Tasks'
+  where: arXiv cs.CL
+  date: '2025-10-07'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2607.22724v2
+  title: Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks
+  where: arXiv cs.LG
+  date: '2026-07-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.14966v1
+  title: 'SkillHorizon: Constructing Long-Horizon Agent Tasks through Skill Composition'
+  where: arXiv cs.AI
+  date: '2026-10-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.25673v1
+  title: 'CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks'
+  where: arXiv cs.AI
+  date: '2026-11-19'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.12635v3
+  title: 'Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks'
+  where: arXiv cs.AI
+  date: '2025-10-14'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=Pivz8ax-oPU
+  title: Towards a Science of AI Agent Reliability
+  where: Knut Jägersberg
+  date: null
+  role: answers
+  engagement: 106
+- site: youtube
+  url: https://www.youtube.com/watch?v=3Ox9Wqjn1Hk
+  title: AI Agents are Distributed Systems and Need Reliability
+  where: Temporal
+  date: null
+  role: discusses
+  engagement: 33972
+- site: youtube
+  url: https://www.youtube.com/watch?v=pYtC6OX8t-A
+  title: Towards a Science of AI Agent Reliability (Feb 2026)
+  where: AI Paper Slop
+  date: null
+  role: answers
+  engagement: 30
+- site: youtube
+  url: https://www.youtube.com/watch?v=lFXXMCfxXDo
+  title: 95% Accurate. Only 36% Finish? The AI Agent Reliability Trap
+  where: Agent Fieldnotes
+  date: null
+  role: discusses
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=To1l9S4043w
+  title: The Science of Agent Reliability
+  where: The Bearded AI Guy
+  date: null
+  role: discusses
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=KwPmSYI8OZo
+  title: 'Stephan Rabanser: Towards a Science of AI Agent Reliability'
+  where: UMN CSE Data Science Initiative
+  date: null
+  role: answers
+  engagement: 93
+- site: youtube
+  url: https://www.youtube.com/watch?v=tMlUJYi4FLI
+  title: 'KLong: Training LLM Agent for Extremely Long-horizon Tasks'
+  where: Emergent Mind
+  date: null
+  role: answers
+  engagement: 143
+- site: youtube
+  url: https://www.youtube.com/watch?v=vtugjs2chdA
+  title: 'Context Engineering Our Way to Long-Horizon Agents: LangChain’s Harrison Chase'
+  where: Sequoia Capital
+  date: null
+  role: discusses
+  engagement: 119023
+- site: youtube
+  url: https://www.youtube.com/watch?v=_GdoyYufuw8
+  title: 'Plan and Act: Enabling Agents to Solve Long Horizon Tasks'
+  where: Arize AI
+  date: null
+  role: answers
+  engagement: 587
+- site: youtube
+  url: https://www.youtube.com/watch?v=8JAqLnTaZu4
+  title: Stanford CS329A Self-Improving AI Agents | Part 8 | Agentic Evaluations and Long Horizon Tasks
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 16108
+- site: youtube
+  url: https://www.youtube.com/watch?v=54pwkcp48Lg
+  title: How to Build Autonomous, Long-Horizon AI Agents | Basis
+  where: The MAD Podcast with Matt Turck
+  date: null
+  role: discusses
+  engagement: 8286
+- site: youtube
+  url: https://www.youtube.com/watch?v=2aS7aKoXn64
+  title: Rethinking Environments for Long-Horizon Work — Rayan Garg, Theta Software
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 3869
+- site: youtube
+  url: https://www.youtube.com/watch?v=AJMRqBai5MY
+  title: AI Agents Have a 64% Failure Point (The Math Explains Why)
+  where: No Static
+  date: null
+  role: discusses
+  engagement: 795
+- site: youtube
+  url: https://www.youtube.com/watch?v=bk_c5Iyswwk
+  title: AI Agents 70% Failing Rate
+  where: Media Informatica Tech
+  date: null
+  role: discusses
+  engagement: 10
+- site: youtube
+  url: https://www.youtube.com/watch?v=fRKBfTvkJ1o
+  title: 5 Year AI Agent Engineer Interview When Evals Lie, Agents Fail Quietly
+  where: KRITYAAILABS
+  date: null
+  role: discusses
+  engagement: 79
+- site: youtube
+  url: https://www.youtube.com/watch?v=XhZDuaudqdw
+  title: 'LLM Agent Study: 77% of Systems Fail'
+  where: Agorà Intelligence
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=8OKWVwRXgcQ
+  title: 'The 70% Failure Rate: Why Enterprise AI Agents Crash (And The Vessel Architecture)'
+  where: Belén Idrovo | The Exponential Thinker
+  date: null
+  role: discusses
+  engagement: 1431

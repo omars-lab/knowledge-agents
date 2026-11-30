@@ -2,4 +2,4 @@
 
 __version__ = "0.1.0"
 __author__ = "Omar's Lab"
-__email__ = "12354639+omars-lab@users.noreply.github.com"
+__email__ = "omars-lab@users.noreply.github.com"

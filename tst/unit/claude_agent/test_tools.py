@@ -223,6 +223,52 @@ class TestQueryKnowledgeGraph:
             result = await query_knowledge_graph.handler({"query": "test"})
             assert result.get("is_error") is True
 
+    @pytest.mark.asyncio
+    async def test_query_with_dates_builds_a_filter(self):
+        """Date arguments become a search filter (they used to raise NameError on timezone)."""
+        from knowledge_agents.claude_agent.tools import query_knowledge_graph
+
+        mock_graphiti = AsyncMock()
+        mock_graphiti.search.return_value = []
+
+        with patch("knowledge_agents.claude_agent.tools.get_graphiti", return_value=mock_graphiti):
+            result = await query_knowledge_graph.handler({
+                "query": "made-up topic", "after_date": "2026-01-01", "before_date": "2026-02-01",
+            })
+
+        assert not result.get("is_error"), result
+        kwargs = mock_graphiti.search.call_args.kwargs
+        dates = [f.date for f in kwargs["search_filter"].created_at[0]]
+        assert [d.isoformat() for d in dates] == ["2026-01-01T00:00:00+00:00", "2026-02-01T00:00:00+00:00"]
+
+
+@pytest.mark.unit
+class TestKnowledgeChangelog:
+    """Tests for the knowledge_changelog tool."""
+
+    @pytest.mark.asyncio
+    async def test_changelog_reads_the_dates(self):
+        """Valid dates reach the queries as UTC (they used to raise NameError on timezone)."""
+        import knowledge_agents.claude_agent.tools as tools_mod
+
+        session = MagicMock()
+        session.run.return_value = []
+        driver = MagicMock()
+        driver.session.return_value.__enter__.return_value = session
+        settings = MagicMock()
+        with patch.object(tools_mod, "_neo4j_driver", driver), patch.object(tools_mod, "_settings", settings):
+            result = await tools_mod.knowledge_changelog.handler({"start_date": "2026-01-01", "end_date": "2026-01-31"})
+
+        assert not result.get("is_error"), result
+        assert session.run.call_args.kwargs["start"] == "2026-01-01T00:00:00+00:00"
+
+    @pytest.mark.asyncio
+    async def test_changelog_refuses_a_bad_date(self):
+        from knowledge_agents.claude_agent.tools import knowledge_changelog
+
+        result = await knowledge_changelog.handler({"start_date": "not a date", "end_date": "2026-01-31"})
+        assert result["is_error"] is True and "YYYY-MM-DD" in result["content"][0]["text"]
+
 
 @pytest.mark.unit
 class TestQueryGraphCypher:
@@ -345,7 +391,7 @@ class TestToolClientInitialization:
         from knowledge_agents.claude_agent.config import ClaudeAgentSettings
         from knowledge_agents.claude_agent.tools import init_tool_clients
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(neo4j_password="synthetic-test-password")
         init_tool_clients(settings)
 
         mock_qdrant.assert_called_once_with(host="qdrant", port=6333)
@@ -363,13 +409,30 @@ class TestToolClientInitialization:
         from knowledge_agents.claude_agent.config import ClaudeAgentSettings
         from knowledge_agents.claude_agent.tools import init_tool_clients
 
-        settings = ClaudeAgentSettings()
+        settings = ClaudeAgentSettings(neo4j_password="synthetic-test-password")
         init_tool_clients(settings)
 
         mock_graph_db.driver.assert_called_once_with(
             settings.neo4j_uri,
-            auth=(settings.neo4j_username, settings.neo4j_password),
+            auth=(settings.neo4j_username, "synthetic-test-password"),
         )
+
+    @patch("knowledge_agents.claude_agent.tools.QdrantClient")
+    @patch("knowledge_agents.claude_agent.tools.OpenAI")
+    @patch("knowledge_agents.claude_agent.tools.GraphDatabase")
+    def test_init_tool_clients_refuses_without_neo4j_password(
+        self, mock_graph_db, mock_openai, mock_qdrant, monkeypatch
+    ):
+        """With no Neo4j password set, start-up stops with an error that names the fix."""
+        from knowledge_agents.claude_agent.config import ClaudeAgentSettings
+        from knowledge_agents.claude_agent.tools import init_tool_clients
+
+        monkeypatch.delenv("CLAUDE_AGENT_NEO4J_PASSWORD", raising=False)
+        settings = ClaudeAgentSettings()
+
+        with pytest.raises(RuntimeError, match="NEO4J_PASSWORD"):
+            init_tool_clients(settings)
+        mock_graph_db.driver.assert_not_called()
 
 
 @pytest.mark.unit
@@ -421,6 +484,9 @@ class TestMCPServerCreation:
         """TOOL_NAMES should follow mcp__<server>__<tool> convention."""
         from knowledge_agents.claude_agent.tools import TOOL_NAMES
 
-        assert len(TOOL_NAMES) == 6  # read_note, build_knowledge_graph, query_knowledge_graph, knowledge_changelog, query_graph_cypher, derive_xcallback_url
+        # read_note, build_knowledge_graph, query_knowledge_graph, knowledge_changelog, query_graph_cypher,
+        # derive_xcallback_url, then the catalog's search_questions, read_question, question_dependencies,
+        # find_similar_claims
+        assert len(TOOL_NAMES) == 10
         for name in TOOL_NAMES:
             assert name.startswith("mcp__notes__"), f"Invalid tool name: {name}"

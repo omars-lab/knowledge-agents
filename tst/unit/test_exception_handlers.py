@@ -1,6 +1,7 @@
 """
 Unit tests for exception handlers (pure logic without external dependencies).
 """
+from typing import List, Optional
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -10,8 +11,8 @@ from openai import (
     AuthenticationError,
     RateLimitError,
 )
+from pydantic import BaseModel, Field
 
-from knowledge_agents.types.response import WorkflowStepAnalysisResponse
 from knowledge_agents.utils.exception_handlers import (
     GuardrailExceptionHandler,
     ServiceExceptionHandler,
@@ -19,6 +20,24 @@ from knowledge_agents.utils.exception_handlers import (
 )
 
 pytestmark = [pytest.mark.unit]
+
+
+class WorkflowStepAnalysisResponse(BaseModel):
+    """Made-up response type that is not a note answer.
+
+    The service handler first tries the note-answer fields, then falls back to
+    building any type from `reasoning` and `guardrails_tripped`. This model has no
+    `answer` field, so it exercises that fallback. (These tests once imported a
+    type of this name that never existed in this package, so the file could not load.)
+    """
+
+    model_config = {"extra": "forbid"}
+
+    reasoning: str
+    guardrails_tripped: List[str] = Field(default_factory=list)
+    app: Optional[str] = None
+    action: Optional[str] = None
+    workflow_step_detected: bool = False
 
 
 def create_mock_response():

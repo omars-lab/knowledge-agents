@@ -12,18 +12,25 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import signal
+from datetime import datetime as dt
+from datetime import timezone
 from pathlib import Path
 from typing import Any
 
 import requests
 from claude_agent_sdk import create_sdk_mcp_server, tool
+from graphiti_core.search.search_filters import ComparisonOperator, DateFilter, SearchFilters
 from neo4j import GraphDatabase
 from openai import OpenAI
 from qdrant_client import QdrantClient
 
 from .graphiti_client import get_graphiti, GRAPHITI_GROUP, derive_reference_time
+from ..notes.parser import read_noteplan_file
 from ..utils.graph_utils import setup_graph_schema  # Still needed for Neo4j index setup
 
+from . import catalog_tools
+from .catalog_tools import CATALOG_TOOLS
 from .config import ClaudeAgentSettings
 
 logger = logging.getLogger(__name__)
@@ -40,11 +47,16 @@ _settings: ClaudeAgentSettings | None = None
 _neo4j_schema_initialized: bool = False
 
 
-def init_tool_clients(settings: ClaudeAgentSettings) -> None:
-    """Initialize shared clients used by all tools. Call once at startup."""
-    global _qdrant_client, _embedding_client, _neo4j_driver, _settings
+def init_tool_clients(settings: ClaudeAgentSettings, setup_schema: bool = True) -> None:
+    """Initialize shared clients used by all tools. Call once at startup.
+
+    setup_schema=False skips the Neo4j index setup: the stand-alone tool server starts once per
+    chat and leaves it to the API server, which runs it once when it starts.
+    """
+    global _qdrant_client, _embedding_client, _neo4j_driver, _settings, _neo4j_schema_initialized
 
     _settings = settings
+    catalog_tools.configure(settings)
 
     # Qdrant
     logger.info("Connecting to Qdrant at %s:%s...", settings.qdrant_host, settings.qdrant_port)
@@ -72,6 +84,11 @@ def init_tool_clients(settings: ClaudeAgentSettings) -> None:
     #     _embedding_client = OpenAI()
 
     # Neo4j
+    if not settings.neo4j_password:
+        raise RuntimeError(
+            "ev=config_missing key=CLAUDE_AGENT_NEO4J_PASSWORD msg=\"The agent needs the Neo4j password. "
+            "Set NEO4J_PASSWORD in .env (see .env.example); docker-compose passes it to the agent.\""
+        )
     logger.info("Connecting to Neo4j at %s...", settings.neo4j_uri)
     _neo4j_driver = GraphDatabase.driver(
         settings.neo4j_uri,
@@ -80,10 +97,11 @@ def init_tool_clients(settings: ClaudeAgentSettings) -> None:
     try:
         _neo4j_driver.verify_connectivity()
         logger.info("Neo4j connected — database=%s", settings.neo4j_database)
-        # Initialize schema at startup (idempotent) so it doesn't block tool calls
-        setup_graph_schema(_neo4j_driver, settings.neo4j_database)
-        _neo4j_schema_initialized = True
-        logger.info("Neo4j schema initialized")
+        if setup_schema:
+            # Initialize schema at startup (idempotent) so it doesn't block tool calls
+            setup_graph_schema(_neo4j_driver, settings.neo4j_database)
+            _neo4j_schema_initialized = True
+            logger.info("Neo4j schema initialized")
     except Exception:
         logger.warning("Neo4j connection/schema check failed — graph tools may fail", exc_info=True)
 
@@ -103,8 +121,6 @@ def _generate_embedding(text: str) -> list[float]:
     Uses the configured embedding provider (LiteLLM proxy or OpenAI).
     Raises TimeoutError if the embedding service is unreachable.
     """
-    import signal
-
     def _timeout_handler(signum, frame):
         raise TimeoutError("Embedding service did not respond within 15 seconds")
 
@@ -230,8 +246,6 @@ async def semantic_search(args: dict[str, Any]) -> dict[str, Any]:
 )
 async def read_note(args: dict[str, Any]) -> dict[str, Any]:
     """Read a NotePlan file from the mounted noteplan directory."""
-    from ..notes.parser import read_noteplan_file
-
     file_path = args["file_path"]
 
     try:
@@ -274,15 +288,12 @@ async def read_note(args: dict[str, Any]) -> dict[str, Any]:
 )
 async def build_knowledge_graph(args: dict[str, Any]) -> dict[str, Any]:
     """Ingest a note as a Graphiti episode — automatic entity/relationship extraction."""
-    from datetime import datetime, timezone
-
     file_path = args["file_path"]
     note_content = args.get("note_content")
 
     try:
         # Read note content if not provided
         if not note_content:
-            from ..notes.parser import read_noteplan_file
             full_path = Path(_settings.noteplan_dir) / file_path
             note_content = read_noteplan_file(full_path)
 
@@ -360,8 +371,6 @@ async def build_knowledge_graph(args: dict[str, Any]) -> dict[str, Any]:
 )
 async def query_knowledge_graph(args: dict[str, Any]) -> dict[str, Any]:
     """Search the knowledge graph via Graphiti hybrid search with optional temporal filtering."""
-    from datetime import datetime as dt
-
     search_query = args["query"]
     limit = args.get("limit", 10)
 
@@ -377,35 +386,30 @@ async def query_knowledge_graph(args: dict[str, Any]) -> dict[str, Any]:
         search_filter = None
         filter_parts = []
 
-        try:
-            from graphiti_core.search.search_filters import SearchFilters, DateFilter, ComparisonOperator
+        created_at_filters = []
+        expired_at_filters = []
 
-            created_at_filters = []
-            expired_at_filters = []
+        if args.get("as_of_date"):
+            as_of = dt.fromisoformat(args["as_of_date"]).replace(tzinfo=timezone.utc)
+            created_at_filters.append(DateFilter(date=as_of, comparison_operator=ComparisonOperator.less_than_equal))
+            # Exclude expired facts (expired_at is null OR expired_at > as_of_date)
+            filter_parts.append(f"as_of={args['as_of_date']}")
 
-            if args.get("as_of_date"):
-                as_of = dt.fromisoformat(args["as_of_date"]).replace(tzinfo=timezone.utc)
-                created_at_filters.append(DateFilter(date=as_of, comparison_operator=ComparisonOperator.less_than_equal))
-                # Exclude expired facts (expired_at is null OR expired_at > as_of_date)
-                filter_parts.append(f"as_of={args['as_of_date']}")
+        if args.get("after_date"):
+            after = dt.fromisoformat(args["after_date"]).replace(tzinfo=timezone.utc)
+            created_at_filters.append(DateFilter(date=after, comparison_operator=ComparisonOperator.greater_than_equal))
+            filter_parts.append(f"after={args['after_date']}")
 
-            if args.get("after_date"):
-                after = dt.fromisoformat(args["after_date"]).replace(tzinfo=timezone.utc)
-                created_at_filters.append(DateFilter(date=after, comparison_operator=ComparisonOperator.greater_than_equal))
-                filter_parts.append(f"after={args['after_date']}")
+        if args.get("before_date"):
+            before = dt.fromisoformat(args["before_date"]).replace(tzinfo=timezone.utc)
+            created_at_filters.append(DateFilter(date=before, comparison_operator=ComparisonOperator.less_than_equal))
+            filter_parts.append(f"before={args['before_date']}")
 
-            if args.get("before_date"):
-                before = dt.fromisoformat(args["before_date"]).replace(tzinfo=timezone.utc)
-                created_at_filters.append(DateFilter(date=before, comparison_operator=ComparisonOperator.less_than_equal))
-                filter_parts.append(f"before={args['before_date']}")
-
-            if created_at_filters or expired_at_filters:
-                search_filter = SearchFilters(
-                    created_at=[created_at_filters] if created_at_filters else None,
-                    expired_at=[expired_at_filters] if expired_at_filters else None,
-                )
-        except ImportError:
-            logger.debug("SearchFilters not available — running unfiltered search")
+        if created_at_filters or expired_at_filters:
+            search_filter = SearchFilters(
+                created_at=[created_at_filters] if created_at_filters else None,
+                expired_at=[expired_at_filters] if expired_at_filters else None,
+            )
 
         results = await graphiti.search(
             search_query,
@@ -505,8 +509,6 @@ async def query_graph_cypher(args: dict[str, Any]) -> dict[str, Any]:
 )
 async def knowledge_changelog(args: dict[str, Any]) -> dict[str, Any]:
     """Query edges/entities/episodes created or expired between two dates."""
-    from datetime import datetime as dt
-
     try:
         start = dt.fromisoformat(args["start_date"]).replace(tzinfo=timezone.utc)
         end = dt.fromisoformat(args["end_date"]).replace(tzinfo=timezone.utc)
@@ -655,6 +657,7 @@ ALL_TOOLS = [
     knowledge_changelog,
     query_graph_cypher,
     derive_xcallback_url,
+    *CATALOG_TOOLS,
 ]
 
 TOOL_NAMES = [
@@ -664,6 +667,7 @@ TOOL_NAMES = [
     "mcp__notes__knowledge_changelog",
     "mcp__notes__query_graph_cypher",
     "mcp__notes__derive_xcallback_url",
+    *[f"mcp__notes__{t.name}" for t in CATALOG_TOOLS],
 ]
 
 

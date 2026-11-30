@@ -1,0 +1,145 @@
+# Written by research.py merge on 2026-11-29 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-rl-vs-fine-tuning-reasoning
+researched_at: '2026-11-29'
+search_terms:
+- reinforcement learning vs supervised fine-tuning reasoning
+- rl generalizes sft memorizes
+sites:
+  hackernews:
+    status: ok
+    searched: 2
+    found: 2
+  arxiv:
+    status: ok
+    searched: 2
+    found: 1
+  youtube:
+    status: ok
+    searched: 2
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50550530
+  title: 'Rethinking "RL Generalizes, SFT Memorizes": The Role of SFT Data'
+  where: Hacker News
+  date: '2026-11-18'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42886415
+  title: 'SFT Memorizes,RL Generalizes: Comparative Study of Foundation Model PostTraining'
+  where: Hacker News
+  date: '2025-01-31'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2611.14912v2
+  title: 'Rethinking "RL Generalizes, SFT Memorizes": The Role of SFT Data'
+  where: arXiv cs.LG
+  date: '2026-11-11'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=i40tCb7bkmg
+  title: What is Reinforcement Fine-Tuning (RFT) - Supervised vs. RL LLM Re-training
+  where: What's AI by Louis-François Bouchard
+  date: null
+  role: discusses
+  engagement: 4904
+- site: youtube
+  url: https://www.youtube.com/watch?v=YWB5Y18eFso
+  title: Post Training Reasoning Models
+  where: SpoonOS
+  date: null
+  role: discusses
+  engagement: 314
+- site: youtube
+  url: https://www.youtube.com/watch?v=RveLjcNl0ds
+  title: How to Train LLMs to "Think" (o1 & DeepSeek-R1)
+  where: Shaw Talebi
+  date: null
+  role: discusses
+  engagement: 32454
+- site: youtube
+  url: https://www.youtube.com/watch?v=SD5raqvYG-0
+  title: 'Research Seminar: Beyond Pretraining: A Deep Dive into RL-Based Fine-Tuning for Reasoning'
+  where: Clarifai
+  date: null
+  role: discusses
+  engagement: 271
+- site: youtube
+  url: https://www.youtube.com/watch?v=36OBX5lQjGc
+  title: Reinforcement learning is terrible – Andrej Karpathy
+  where: Dwarkesh Clips and Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 159814
+- site: youtube
+  url: https://www.youtube.com/watch?v=bOXHDih3fMA
+  title: 🧠 Reinforcement Fine-Tuning vs. Supervised Learning – Which Wins? 🚀
+  where: Predibase by Rubrik
+  date: null
+  role: discusses
+  engagement: 265
+- site: youtube
+  url: https://www.youtube.com/watch?v=vl7L3aMyL1c
+  title: SFT Memorizes, RL Generalizes A Comparative Study of Foundation Model Post training
+  where: How AI Thinks
+  date: null
+  role: answers
+  engagement: 70
+- site: youtube
+  url: https://www.youtube.com/watch?v=S0fx9gQ5qCo
+  title: '🧠SFT Memorizes, RL Generalizes: Foundation Model Post-training (video)'
+  where: Agility AI
+  date: null
+  role: answers
+  engagement: 96
+- site: youtube
+  url: https://www.youtube.com/watch?v=IwpYxANrpUs
+  title: Regularization in RL, Why RL Generalizes, and Why SFT Forgets | Post-Training Course, Lecture 10
+  where: Nathan Lambert
+  date: null
+  role: answers
+  engagement: 4638
+- site: youtube
+  url: https://www.youtube.com/watch?v=XBSyHFwHb_c
+  title: 'SFT Memorizes, RL Generalizes: a technical lecture'
+  where: PARTH VADERA
+  date: null
+  role: answers
+  engagement: 34
+- site: youtube
+  url: https://www.youtube.com/watch?v=QyZ8NzIVhSs
+  title: 'SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model | #ai #2025 #genai #google'
+  where: 'AI Today '
+  date: null
+  role: answers
+  engagement: 95
+- site: youtube
+  url: https://www.youtube.com/watch?v=kgUr5rH0nvk
+  title: '🧠SFT Memorizes, RL Generalizes: Foundation Model Post-training (audio)'
+  where: Agility AI
+  date: null
+  role: answers
+  engagement: 58
+- site: youtube
+  url: https://www.youtube.com/watch?v=41wt9e1XyY8
+  title: SFT Memorizes, RL Generalizes A Foundation Model Post training Study
+  where: LuxaK
+  date: null
+  role: answers
+  engagement: 34
+- site: youtube
+  url: https://www.youtube.com/watch?v=6krQPz4n4hw
+  title: SFT Memorizes, RL Generalizes
+  where: Keyur
+  date: null
+  role: answers
+  engagement: 151

@@ -1,0 +1,73 @@
+---
+id: q-measure-real-work
+question: How do you measure whether AI helps with real work?
+theme: t-evals
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-what-counts-as-eval, reason: measuring real work is an eval with a messier task}
+  - {id: q-benchmarks-trusted, reason: measuring real work matters most once you see where benchmark scores fall short}
+asked_by: []
+search_terms: [ai productivity study, measuring ai productivity, ai real world tasks evaluation]
+visibility: public
+---
+
+# How do you measure whether AI helps with real work?
+
+Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree with the scores.
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 2nd of 15** (score 11): 1 separate speaker answers it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-val-bercovici]].
+- **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
+- **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+### Adds nuance
+
+- [[v-0Iqqy3nCp54-01]] A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it. (unattributed)
+- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
+- [[v-0Iqqy3nCp54-04]] When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff. (unattributed)
+- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
+- [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
+- [[v-glttBBNorlQ-01]] Surveys of enterprise AI projects disagree sharply, one reporting most fail and a larger one reporting most succeed, partly because many projects are still experiments rather than production systems. (sp-val-bercovici)
+
+## Depended on by
+
+- [[q-ai-changes-software-work]]
+- [[q-ai-layoffs-pay-off]]
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "ai productivity study", "measuring ai productivity", "ai real world tasks evaluation".
+
+### Discussed
+
+- [Harvard Just Discovered AI Isn’t Actually Working](https://www.youtube.com/watch?v=xWk9MP4ed-4) (YouTube, Dylan John, 2,394,945 views)
+- [AI is causing productivity declines | Brian Merchant](https://www.youtube.com/watch?v=kTbQAALjvgc) (YouTube, The Tech Report, 353,785 views)
+- [Bombshell Harvard Study Debunks The AI Productivity Narrative](https://www.youtube.com/watch?v=idTBm06d6hQ) (YouTube, Wall Street Millennial, 262,192 views)
+- [An AI productivity crisis is coming for employers | Natasha Bernal](https://www.youtube.com/watch?v=vclKFMHfH4Y) (YouTube, The Tech Report, 214,261 views)
+- [Harvard Just Exposed the Biggest Lie About AI Productivity](https://www.youtube.com/watch?v=l6xqWJIZ_y4) (YouTube, Brendan Dell , 116,733 views)
+- [Harvard Just Measured the AI Productivity Paradox](https://www.youtube.com/watch?v=Oe9ipmsKNQA) (YouTube, Sarthak Vinayaka, 21,988 views)
+- [The AI productivity problem](https://www.youtube.com/watch?v=s1O4_BBUFpc) (YouTube, The Neuro Futurist with Prof Joel Pearson, 17,598 views)
+- [AI adoption and Solow's productivity paradox](https://news.ycombinator.com/item?id=47055979) (Hacker News, Feb 2026, 792 points)
+- and 10 more in `vault/research/q-measure-real-work.yaml`
+
+### Answered
+
+- [Measuring the impact of AI on software engineering – with Laura Tacho](https://www.youtube.com/watch?v=xHHlhoRC8W4) (YouTube, The Pragmatic Engineer, 324,509 views)
+- [Does AI Actually Boost Developer Productivity? (100k Devs Study) - Yegor Denisov-Blanch, Stanford](https://www.youtube.com/watch?v=tbDDYKRFjhk) (YouTube, AI Engineer, 313,775 views)
+- [Measuring the impact of AI on experienced open-source developer productivity](https://news.ycombinator.com/item?id=44522772) (Hacker News, Jul 2025, 775 points)
+- [Stop Wasting Money on AI: How to Measure Real Developer Productivity](https://www.youtube.com/watch?v=UJFbqvDsb3g) (YouTube, Apetech Tech Tutorials, 333 views)
+- [How Engineering Leaders Measure AI Productivity (ChaosMonkey Demo)](https://www.youtube.com/watch?v=XVqg_luNJhY) (YouTube, Matthieu McClintock, 333 views)
+- [How to Measure AI Impact on Business Productivity](https://www.youtube.com/watch?v=xCd_ENgn8yk) (YouTube, ActivTrak, 298 views)
+- [How to Measure AI's Impact on Business Productivity](https://www.youtube.com/watch?v=Bj6ef5e2RAw) (YouTube, ActivTrak, 295 views)
+- [Team '25 Europe | Highlight: From code to culture: Measuring dev productivity in the AI era](https://www.youtube.com/watch?v=hGd-aC8VB2g) (YouTube, Atlassian, 178 views)
+- and 20 more in `vault/research/q-measure-real-work.yaml`
+<!-- catalog:generated:end -->

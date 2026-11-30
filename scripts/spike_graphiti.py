@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
+from knowledge_agents.config.secrets_config import require_env  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -32,7 +33,6 @@ EMBED_MODEL = "text-embedding-qwen3-embedding-8b"
 # Neo4j
 NEO4J_URI = "bolt://localhost:7687"
 NEO4J_USER = "neo4j"
-NEO4J_PASS = "knowledge123"
 
 # Graphiti group_id to isolate from existing data
 GRAPHITI_GROUP = "graphiti-spike"
@@ -42,7 +42,7 @@ async def get_test_sections():
     """Pull 5 sections from existing Neo4j for testing."""
     from neo4j import GraphDatabase
 
-    d = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASS))
+    d = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, require_env("NEO4J_PASSWORD", "spike_graphiti.py")))
     sections = []
     with d.session(database="neo4j") as s:
         r = s.run("""
@@ -189,7 +189,7 @@ async def run_spike():
     reranker.client = llm_client.client
 
     graphiti = Graphiti(
-        NEO4J_URI, NEO4J_USER, NEO4J_PASS,
+        NEO4J_URI, NEO4J_USER, require_env("NEO4J_PASSWORD", "spike_graphiti.py"),
         llm_client=llm_client,
         embedder=embedder,
         cross_encoder=reranker,
@@ -260,7 +260,7 @@ async def run_spike():
     # Query graph state
     logger.info("\n=== Graph State ===")
     from neo4j import GraphDatabase
-    d = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASS))
+    d = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, require_env("NEO4J_PASSWORD", "spike_graphiti.py")))
     with d.session(database="neo4j") as s:
         # Count Graphiti entities
         r = s.run("MATCH (n) WHERE n.group_id = $gid RETURN labels(n)[0] AS label, count(n) AS count", gid=GRAPHITI_GROUP)

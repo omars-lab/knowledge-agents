@@ -39,4 +39,7 @@ litellm[proxy]==1.82.5  # Pinned: 1.82.7-1.82.8 are compromised (supply chain at
 pydantic>=2.10.0
 pydantic-settings>=2.0.0
 typing-extensions>=4.2.0
+# NotePlan parsing (knowledge_agents.notes.parser; the graph builder crashed without them, 2026-11-30)
+markdown>=3.5.0
+beautifulsoup4>=4.12.0
 

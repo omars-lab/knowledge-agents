@@ -1,0 +1,11 @@
+# NotePlan folders that may be read as catalog sources (ingest-source skill).
+#
+# Only Omar adds a folder here. A folder is relative to NotePlan's Notes folder, e.g. "AI/Reading".
+# Notes outside every listed folder are refused, and so are work folders, always.
+#
+# This file is tracked in a PUBLIC repo: every folder name written here becomes public.
+# Pick folder names that are fine to show.
+#
+# What is read goes to the git-ignored vault/private/ first. A note leaves it only through
+# `make vault-promote NOTE=<id>`, after Omar has read it.
+folders: []

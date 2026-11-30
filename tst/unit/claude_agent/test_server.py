@@ -103,6 +103,32 @@ class TestChatEndpoint:
         call_kwargs = mock_agent.call_args
         assert call_kwargs.kwargs.get("session_id") == "sess-123" or call_kwargs[1].get("session_id") == "sess-123"
 
+    @patch("knowledge_agents.claude_agent.server.run_agent_buffered")
+    def test_chat_runner_field_picks_the_runner_for_that_request_only(self, mock_agent):
+        """A runner on the request reaches the agent; the service's own setting is left alone."""
+        from knowledge_agents.claude_agent import server
+
+        mock_agent.return_value = ("Response", {"session_id": "s", "tools_used": []})
+        default = server.settings.runner
+        other = "sdk" if default == "cli" else "cli"
+        with patch.object(server, "init_tool_clients"), patch.object(server, "close_tool_clients"):
+            client = TestClient(server.app)
+            assert client.post("/api/v1/chat", json={"message": "q", "runner": other}).status_code == 200
+            assert mock_agent.call_args.kwargs["settings"].runner == other
+            assert server.settings.runner == default
+            client.post("/api/v1/chat", json={"message": "q"})
+            assert mock_agent.call_args.kwargs["settings"].runner == default
+            assert client.post("/api/v1/chat", json={"message": "q", "runner": "nope"}).status_code == 422
+
+    def test_request_runner_choices_match_the_runner_list(self):
+        from typing import get_args
+
+        from knowledge_agents.claude_agent.runners import RUNNERS
+        from knowledge_agents.claude_agent.server import ChatRequest
+
+        literal = get_args(ChatRequest.model_fields["runner"].annotation)[0]
+        assert set(get_args(literal)) == set(RUNNERS)
+
 
 @pytest.mark.unit
 class TestStreamEndpoint:

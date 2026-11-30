@@ -16,7 +16,7 @@ Options:
     --format FMT      Output format: svg, png, pdf (default: svg)
     --neo4j-uri URI   Neo4j connection (default: bolt://localhost:7687)
     --neo4j-user USER Neo4j username (default: neo4j)
-    --neo4j-pass PASS Neo4j password (default: knowledge123)
+    --neo4j-pass PASS Neo4j password (default: NEO4J_PASSWORD from .env)
     --neo4j-db DB     Neo4j database (default: neo4j)
 """
 import argparse
@@ -42,6 +42,7 @@ from knowledge_agents.claude_agent.link_resolver import (
     get_shape,
     resolve_link,
 )
+from knowledge_agents.config.secrets_config import require_env
 
 
 def query_neo4j(driver, database, cypher):
@@ -240,13 +241,13 @@ def main():
     parser.add_argument("--format", default="svg", choices=["svg", "png", "pdf"], help="Output format")
     parser.add_argument("--neo4j-uri", default="bolt://localhost:7687")
     parser.add_argument("--neo4j-user", default="neo4j")
-    parser.add_argument("--neo4j-pass", default="knowledge123")
+    parser.add_argument("--neo4j-pass", default=None, help="default: NEO4J_PASSWORD from .env")
     parser.add_argument("--neo4j-db", default="neo4j")
     parser.add_argument("--title", help="Graph title")
 
     args = parser.parse_args()
 
-    driver = GraphDatabase.driver(args.neo4j_uri, auth=(args.neo4j_user, args.neo4j_pass))
+    driver = GraphDatabase.driver(args.neo4j_uri, auth=(args.neo4j_user, args.neo4j_pass or require_env("NEO4J_PASSWORD", "render_graph.py")))
 
     try:
         driver.verify_connectivity()

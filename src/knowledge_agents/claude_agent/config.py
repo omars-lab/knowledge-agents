@@ -20,7 +20,9 @@ class ClaudeAgentSettings(BaseSettings):
     # Neo4j
     neo4j_uri: str = "bolt://neo4j:7687"
     neo4j_username: str = "neo4j"
-    neo4j_password: str = "knowledge123"
+    # No default: this repo is public. Set CLAUDE_AGENT_NEO4J_PASSWORD (compose passes NEO4J_PASSWORD
+    # from .env). init_tool_clients refuses to start while it is empty.
+    neo4j_password: str = ""
     neo4j_database: str = "neo4j"
 
     # NotePlan (read-only mount)
@@ -39,6 +41,15 @@ class ClaudeAgentSettings(BaseSettings):
     # Claude Agent SDK
     claude_model: str | None = None
     max_turns: int = 50
+
+    # Which loop answers a chat: "cli" (claude -p, the default), "sdk", or "inprocess" (tools inside
+    # the SDK's process). cli and sdk start the stand-alone tool server, tool_server.py. See runners/.
+    # cli is the default since 2026-11-30: inprocess hung after tool calls on the Studio, and cli
+    # passed the full eval for less than half sdk's cost (docs/issues/inprocess-runner-hangs-after-tool-calls.md).
+    runner: str = "cli"
+    claude_cli: str = "claude"  # the claude binary the cli runner starts
+    tool_server_python: str = ""  # Python that runs the tool server; empty means this one
+    vault_dir: str = "vault"  # the question catalog; relative to the folder the agent runs in
     session_idle_timeout: int = 600  # 10 min
 
     # Server

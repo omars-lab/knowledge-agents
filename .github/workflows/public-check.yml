@@ -1,0 +1,20 @@
+name: public-check
+
+# This repo is public: fail any push or PR that adds a home folder path,
+# a personal email address or saved notebook outputs, or breaks a catalog rule in vault/.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  public-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml==6.0.3
+      - run: make public-check
+      - run: make vault-check

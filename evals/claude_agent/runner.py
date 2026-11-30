@@ -21,7 +21,7 @@ from typing import Any
 
 import requests
 
-from .scorer import score_response
+from .scorer import _GRADING_MODEL, score_response
 
 logger = logging.getLogger(__name__)
 
@@ -31,6 +31,7 @@ AGENT_BASE_URL = os.environ.get("AGENT_BASE_URL", "http://localhost:8004")
 REQUEST_TIMEOUT = 300  # seconds per HTTP request
 DELAY_BETWEEN_CASES = 3  # seconds between eval test cases (rate limit spacing)
 LLM_GRADING = False  # opt-in LLM-based quality grading
+RUNNER = None  # which agent loop answers (inprocess, sdk, cli); None = the service's own setting
 
 
 def load_dataset(name: str) -> dict:
@@ -65,6 +66,8 @@ def run_test_case(case: dict) -> dict:
         turn_start = time.time()
         try:
             payload = {"message": turn["input"]}
+            if RUNNER:
+                payload["runner"] = RUNNER
             if session_id:
                 payload["session_id"] = session_id
 
@@ -128,6 +131,7 @@ def run_dataset(name: str) -> dict:
 
     run_results = {
         "dataset": name,
+        "runner": RUNNER or "default",
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "total_cases": len(test_cases),
         "passed": 0,
@@ -159,7 +163,7 @@ def run_dataset(name: str) -> dict:
     # Save results
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    result_path = RESULTS_DIR / f"{name}_{ts}.json"
+    result_path = RESULTS_DIR / f"{name}_{RUNNER + '_' if RUNNER else ''}{ts}.json"
     with open(result_path, "w") as f:
         json.dump(run_results, f, indent=2)
 
@@ -177,18 +181,19 @@ def run_dataset(name: str) -> dict:
 
 def main():
     """CLI entry point."""
-    global AGENT_BASE_URL, DELAY_BETWEEN_CASES, REQUEST_TIMEOUT, LLM_GRADING
+    global AGENT_BASE_URL, DELAY_BETWEEN_CASES, REQUEST_TIMEOUT, LLM_GRADING, RUNNER
 
     parser = argparse.ArgumentParser(description="Run Claude Agent evals")
     parser.add_argument(
         "--dataset",
-        choices=["note_search", "graph_building", "multi_turn", "tool_selection"],
+        choices=["note_search", "graph_building", "multi_turn", "tool_selection", "catalog"],
         help="Run a specific dataset (default: all)",
     )
     parser.add_argument("--url", default=AGENT_BASE_URL, help="Agent API URL")
     parser.add_argument("--delay", type=int, default=DELAY_BETWEEN_CASES, help="Seconds between test cases (default: 3)")
     parser.add_argument("--timeout", type=int, default=REQUEST_TIMEOUT, help="HTTP request timeout in seconds (default: 300)")
     parser.add_argument("--llm-grading", action="store_true", default=False, help="Enable LLM-based quality grading (requires ANTHROPIC_API_KEY)")
+    parser.add_argument("--runner", choices=["inprocess", "sdk", "cli"], help="Which agent loop answers (default: the service's setting)")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -197,13 +202,14 @@ def main():
     DELAY_BETWEEN_CASES = args.delay
     REQUEST_TIMEOUT = args.timeout
     LLM_GRADING = args.llm_grading
+    RUNNER = args.runner
 
     if LLM_GRADING:
         if not os.environ.get("ANTHROPIC_API_KEY"):
             logger.warning("--llm-grading requires ANTHROPIC_API_KEY env var; falling back to code-based grading")
             LLM_GRADING = False
         else:
-            logger.info("LLM-based quality grading enabled (model: claude-haiku-4-5)")
+            logger.info("LLM-based quality grading enabled (model: %s)", _GRADING_MODEL)
 
     if args.dataset:
         datasets = [args.dataset]

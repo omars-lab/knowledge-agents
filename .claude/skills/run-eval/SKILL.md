@@ -57,6 +57,23 @@ Evals run in the Docker `test` container and talk to the `claude-agent` containe
 
 The eval targets use the `run` macro — when run from a MacBook, they SSH to the Mac Studio and execute there. Results are written to `evals/claude_agent/results/` (mounted volume).
 
+### Comparing the three runners
+
+The agent can run through `inprocess`, `sdk` or `cli` (see `CLAUDE_AGENT_RUNNER`). To score them
+side by side, run the eval once per runner, detached on the Studio, so a dropped ssh or a reboot
+of the laptop can't stop it halfway:
+
+```bash
+ssh mac-studio "zsh -l -c 'cd ~/Workspace/git/knowledge-agents && nohup .claude/skills/run-eval/scripts/eval_runners.sh sdk cli >/dev/null 2>&1 &'"
+ssh mac-studio "grep -E 'ev=(dataset|eval_end|eval_timeout|error|runs_end)' ~/Workspace/git/knowledge-agents/build/logs/eval-runners.log"
+```
+
+## Scripts — when to use each
+
+| Script | What it does | When to reach for it | Command |
+|---|---|---|---|
+| `scripts/eval_runners.sh` | Runs `make claude-agent-eval` once per runner, in turn, each under a time limit (`EVAL_RUNNER_LIMIT`, default 3600 s). Writes each runner's output to `build/logs/eval-<runner>.log` and one `ev=dataset` line per dataset (passed, failed, errors, cost) plus `ev=eval_end` with the real exit code to `build/logs/eval-runners.log` | Comparing runners, or any eval long enough that the ssh session might drop | `.claude/skills/run-eval/scripts/eval_runners.sh [inprocess] [sdk] [cli]` |
+
 ### Running Model Config Evals
 
 1. Ensure LM Studio has models loaded: `make lm-studio-status`

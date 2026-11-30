@@ -1,0 +1,213 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-small-local-models
+researched_at: '2026-11-28'
+search_terms:
+- local llm
+- small language models
+- running llms locally
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 3115
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1348
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38985152
+  title: Building a fully local LLM voice assistant to control my smart home
+  where: Hacker News
+  date: '2024-01-13'
+  role: discusses
+  engagement: 699
+  comments: 186
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49402232
+  title: Why your local LLM feels dumber than it is
+  where: Hacker News
+  date: '2026-08-22'
+  role: discusses
+  engagement: 511
+  comments: 207
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45168953
+  title: Experimenting with Local LLMs on macOS
+  where: Hacker News
+  date: '2025-09-08'
+  role: discusses
+  engagement: 388
+  comments: 262
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44617078
+  title: Local LLMs versus offline Wikipedia
+  where: Hacker News
+  date: '2025-07-19'
+  role: discusses
+  engagement: 308
+  comments: 197
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44430311
+  title: Small language models are the future of agentic AI
+  where: Hacker News
+  date: '2025-07-01'
+  role: discusses
+  engagement: 113
+  comments: 45
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44048751
+  title: What even is a small language model now?
+  where: Hacker News
+  date: '2025-05-21'
+  role: discusses
+  engagement: 109
+  comments: 75
+- site: arxiv
+  url: https://arxiv.org/abs/2505.23806v1
+  title: 'MedOrchestra: A Hybrid Cloud-Local LLM Approach for Clinical Data Interpretation'
+  where: arXiv cs.CL
+  date: '2025-05-27'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2605.31452v1
+  title: 'Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows'
+  where: arXiv cs.CL
+  date: '2026-05-29'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2511.16682v2
+  title: 'Bench360: Benchmarking Local LLM Inference from 360 Degrees'
+  where: arXiv cs.CL
+  date: '2025-11-12'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.16684v1
+  title: 'Democratizing AI Development: Local LLM Deployment for India''s Developer Ecosystem in the Era of Tokenized APIs'
+  where: arXiv cs.SE
+  date: '2025-08-21'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2512.10043v1
+  title: Local LLM Ensembles for Zero-shot Portuguese Named Entity Recognition
+  where: arXiv cs.LG
+  date: '2025-12-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.08729v1
+  title: 'Self-hosted Lecture-to-Quiz: Local LLM MCQ Generation with Deterministic Quality Control'
+  where: arXiv cs.CY
+  date: '2026-02-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2505.08588v1
+  title: 'Small but Significant: On the Promise of Small Language Models for Accessible AIED'
+  where: arXiv cs.CL
+  date: '2025-05-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.15478v2
+  title: 'SLM-Bench: A Comprehensive Benchmark of Small Language Models on Environmental Impacts--Extended Version'
+  where: arXiv cs.CL
+  date: '2025-08-21'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2607.05571v1
+  title: 'CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming'
+  where: arXiv cs.AI
+  date: '2026-07-06'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2504.16584v1
+  title: 'Case Study: Fine-tuning Small Language Models for Accurate and Private CWE Detection in Python Code'
+  where: arXiv cs.CR
+  date: '2025-04-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2307.08189v2
+  title: 'Mini-Giants: "Small" Language Models and Open Source Win-Win'
+  where: arXiv cs.CL
+  date: '2023-07-17'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.21389v1
+  title: 'Task-Specific Efficiency Analysis: When Small Language Models Outperform Large Language Models'
+  where: arXiv cs.CL
+  date: '2026-03-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2412.15352v1
+  title: 'Large Language Models on Small Resource-Constrained Systems: Performance Characterization, Analysis and Trade-offs'
+  where: arXiv cs.LG
+  date: '2024-12-19'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=uefMWJ1GBWg
+  title: Can a Local LLM Actually Replace Claude or Codex for Coding?
+  where: Kai
+  date: null
+  role: discusses
+  engagement: 15503
+- site: youtube
+  url: https://www.youtube.com/watch?v=SxkzFmn4Ww8
+  title: We Just Hit the Local LLM Tipping Point (colibrì)
+  where: The Coding Gopher
+  date: null
+  role: discusses
+  engagement: 25502
+- site: youtube
+  url: https://www.youtube.com/watch?v=OTTut7UpuKU
+  title: What are SMALL Language Models (And Why They're BETTER Than LLMs)
+  where: 'Veronica - Hey AI '
+  date: null
+  role: discusses
+  engagement: 11730
+- site: youtube
+  url: https://www.youtube.com/watch?v=C4mcQ3gAUNg
+  title: 'Small Language Models Explained: The Future of Business Transformation'
+  where: Ragnar Pitla (Rbuild.ai-PPM-Microsoft)
+  date: null
+  role: discusses
+  engagement: 23961
+- site: youtube
+  url: https://www.youtube.com/watch?v=0Wwn5IEqFcg
+  title: 'Small vs. Large AI Models: Trade-offs & Use Cases Explained'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 80088
+- site: youtube
+  url: https://www.youtube.com/watch?v=nT8pZWK8I4U
+  title: Small Language Models Explained — Do You Really Need an LLM?
+  where: VibeVithV
+  date: null
+  role: discusses
+  engagement: 326
+- site: youtube
+  url: https://www.youtube.com/watch?v=6hQL9dbnNqA
+  title: Everything You Know About Local AI is OUTDATED
+  where: Maddy Zhang
+  date: null
+  role: discusses
+  engagement: 249771

@@ -2303,7 +2303,7 @@ The proxy configuration is in `config/litellm_config.yaml`:
 ```yaml
 general_settings:
   master_key: sk-1234
-  database_url: "postgresql://knowledge:knowledge123@postgres:5432/knowledge_workflow"
+  database_url: os.environ/DATABASE_URL  # built from POSTGRES_PASSWORD in .env
 
 litellm_settings:
   drop_params: true  # Drop unsupported parameters for LM Studio models

@@ -1,0 +1,75 @@
+# Suggestions for organising the questions, written by organize.py; each waits for
+# Omar's yes or no. Decide with organize.py accept|decline, not by hand.
+suggestions:
+- id: s-001
+  kind: depends-on
+  decision: accepted
+  suggested_at: '2026-11-29'
+  question: q-measure-real-work
+  'on': q-benchmarks-trusted
+  reason: measuring real work matters most once you see where benchmark scores fall short
+  decided_at: '2026-11-29'
+- id: s-002
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-11-29'
+  text: Do companies that replace staff with AI actually save money?
+  id_new: q-ai-layoffs-pay-off
+  theme: t-adoption
+  why: raised in a source; q-ai-changes-software-work covers how one job changes, not whether cutting
+    staff pays off
+  blurb: Some firms cut jobs expecting AI to do the work. Did the savings show up, or did they end up
+    hiring people back?
+  search_terms:
+  - ai layoffs rehiring
+  - replacing staff with ai cost savings
+  - ai layoffs roi
+  asked_by:
+  - source: v-0Iqqy3nCp54
+    at: 330
+  depends_on:
+  - id: q-measure-real-work
+    reason: whether AI can stand in for staff rests on measuring what it does at real work
+  decided_at: '2026-11-29'
+- id: s-003
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-11-29'
+  text: What would count as artificial general intelligence?
+  id_new: q-what-counts-as-agi
+  theme: t-evals
+  why: raised in a source; no question defines the milestone many progress claims point at
+  blurb: Labs and critics use the term AGI loosely. What test or line would show a system had reached
+    it?
+  search_terms:
+  - definition of agi
+  - what counts as agi
+  - how to tell if agi is reached
+  asked_by:
+  - source: v-glttBBNorlQ
+    at: 439
+  depends_on:
+  - id: q-what-makes-an-agent
+    reason: common definitions rest on a system doing work on its own, which is what makes an agent
+  decided_at: '2026-11-29'
+- id: s-004
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-11-29'
+  text: Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
+  id_new: q-rl-vs-fine-tuning-reasoning
+  theme: t-capabilities
+  why: raised in a source; q-reasoning-models asks what thinking longer changes, not how a model is trained
+    to reason
+  blurb: Models can be taught from worked examples or rewarded for right answers. Which one makes them
+    reason better on new problems?
+  search_terms:
+  - reinforcement learning vs supervised fine-tuning reasoning
+  - rl generalizes sft memorizes
+  asked_by:
+  - source: v-xCRvOUykOX0
+    at: 609
+  depends_on:
+  - id: q-reasoning-models
+    reason: you need to know what reasoning at answer time buys before asking how to train it
+  decided_at: '2026-11-29'

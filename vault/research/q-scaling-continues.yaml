@@ -1,0 +1,231 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-scaling-continues
+researched_at: '2026-11-28'
+search_terms:
+- scaling laws
+- ai scaling wall
+- end of llm scaling
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 316
+  arxiv:
+    status: ok
+    searched: 3
+    found: 7252
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=34550191
+  title: Transcending Scaling Laws with 0.1% Extra Compute
+  where: Hacker News
+  date: '2023-01-27'
+  role: answers
+  engagement: 127
+  comments: 28
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35646047
+  title: 'Large language models: Scaling laws and emergent properties'
+  where: Hacker News
+  date: '2023-04-20'
+  role: discusses
+  engagement: 110
+  comments: 124
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48689744
+  title: Scaling Laws, Carefully
+  where: Hacker News
+  date: '2026-06-26'
+  role: discusses
+  engagement: 88
+  comments: 20
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42399238
+  title: AI Scaling Laws
+  where: Hacker News
+  date: '2024-12-12'
+  role: discusses
+  engagement: 13
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44978720
+  title: 'GPT-5: Have We Hit the AI Scaling Wall? [video]'
+  where: Hacker News
+  date: '2025-08-21'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42165002
+  title: AI Scaling Hits Wall, Rumours Say. How Serious Is It? [video]
+  where: Hacker News
+  date: '2024-11-17'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42221790
+  title: Is AI Hitting a Wall?
+  where: Hacker News
+  date: '2024-11-23'
+  role: discusses
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42141657
+  title: OpenAI's Sutskever predicts new AI "age of discovery" as LLM scaling hits a wall
+  where: Hacker News
+  date: '2024-11-14'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40680118
+  title: 'Ask HN: When will we hit a limit on LLM performance?'
+  where: Hacker News
+  date: '2024-06-14'
+  role: asks
+  engagement: 5
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47634733
+  title: Scaling tool orchestration data will emerge different intelligence and LLMs
+  where: Hacker News
+  date: '2026-04-04'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2402.04177v3
+  title: Scaling Laws for Downstream Task Performance of Large Language Models
+  where: arXiv cs.CL
+  date: '2024-02-06'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2512.20264v1
+  title: 'The AI Scaling Wall of Diminishing Returns: Of LLMs, Electric Dogs, and General Relativity'
+  where: arXiv astro-ph.IM
+  date: '2025-12-23'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=GrloGdp5wdc
+  title: Scaling Laws of AI explained | Dario Amodei and Lex Fridman
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 77463
+- site: youtube
+  url: https://www.youtube.com/watch?v=5eqRuVp65eY
+  title: AI can't cross this line and we don't know why.
+  where: Welch Labs
+  date: null
+  role: discusses
+  engagement: 2532948
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q15rhEWZPQ4
+  title: 'Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 9: Scaling Laws'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 20344
+- site: youtube
+  url: https://www.youtube.com/watch?v=rl7B-LHiaNo
+  title: Scaling laws are explained by memorization and not intelligence – Francois Chollet
+  where: Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 27025
+- site: youtube
+  url: https://www.youtube.com/watch?v=HPaPOyENR_c
+  title: 'Anthropic CEO on scaling laws: ‘I don’t think we really believed it until it actually happened’'
+  where: CNBC Television
+  date: null
+  role: discusses
+  engagement: 62921
+- site: youtube
+  url: https://www.youtube.com/watch?v=WoNSsBWFyEk
+  title: The limits of AI scaling laws - NVIDIA CEO explains | Jensen Huang and Lex Fridman
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 101334
+- site: youtube
+  url: https://www.youtube.com/watch?v=cTWRgnBm384
+  title: Are AI Scaling Laws dead? | Lex Fridman Podcast
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 29509
+- site: youtube
+  url: https://www.youtube.com/watch?v=GFeGowKupMo
+  title: Why LLMs Will Hit a Wall (MIT Proved It)
+  where: Parthknowsai
+  date: null
+  role: discusses
+  engagement: 658147
+- site: youtube
+  url: https://www.youtube.com/watch?v=1zwPS5WTkeg
+  title: Will AI scaling plateau (hit a wall)? | Lex Fridman Podcast
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 7023
+- site: youtube
+  url: https://www.youtube.com/watch?v=raikcKu-_WI
+  title: 'Demis Hassabis on scaling laws: Will AI progress hit a wall? | Lex Fridman Podcast Clips'
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 11918
+- site: youtube
+  url: https://www.youtube.com/watch?v=b6EkiVFE0e8
+  title: LLMs Were Supposed to Hit a Wall. Why Didn't They?
+  where: The Next 1,000 Days
+  date: null
+  role: discusses
+  engagement: 575901
+- site: youtube
+  url: https://www.youtube.com/watch?v=mjB6HDot1Uk
+  title: 'GPT-5: Have We Finally Hit The AI Scaling Wall?'
+  where: Sabine Hossenfelder
+  date: null
+  role: discusses
+  engagement: 372593
+- site: youtube
+  url: https://www.youtube.com/watch?v=6xQ8LQfkBg4
+  title: MIT Just Found a Hard Limit in LLM Scaling, and Money Won't Fix It
+  where: Dan Grib
+  date: null
+  role: discusses
+  engagement: 1792900
+- site: youtube
+  url: https://www.youtube.com/watch?v=NWef4OQSH6I
+  title: 'Google CEO on AI scaling laws: Will progress hit a wall? | Sundar Pichai and Lex Fridman'
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 11330
+- site: youtube
+  url: https://www.youtube.com/watch?v=aI7XknJJC5Q
+  title: Gary Marcus on the Massive Problems Facing AI & LLM Scaling | The Real Eisman Playbook Episode 42
+  where: Steve Eisman
+  date: null
+  role: discusses
+  engagement: 534125
+- site: youtube
+  url: https://www.youtube.com/watch?v=COOAssGkF6I
+  title: The AI Scaling Problem
+  where: Edan Meyer
+  date: null
+  role: discusses
+  engagement: 1008469

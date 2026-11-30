@@ -73,7 +73,18 @@ case "$COMMAND" in
 
     load-embeddings)
         echo "🚀 Loading embedding model: $EMBED_MODEL_ID"
-        run_cmd "'$LMS_CLI' load --yes '$EMBED_MODEL'" | grep -v '^\[' | tail -5 || echo "❌ Failed"
+        # Load by the model's key as `lms ls` lists it; the GGUF file path ($EMBED_MODEL) stopped
+        # matching once LM Studio renamed downloads to keys. Show LM Studio's own error on failure.
+        if [ -n "$REMOTE_HOST" ]; then
+            out=$(ssh -o ConnectTimeout=5 "$REMOTE_HOST" "'$LMS_CLI' load --yes '$EMBED_MODEL_ID'" 2>&1); code=$?
+        else
+            out=$("$LMS_CLI" load --yes "$EMBED_MODEL_ID" 2>&1); code=$?
+        fi
+        echo "$out" | grep -v '^\[' | tail -5
+        if [ $code -ne 0 ]; then
+            echo "❌ Failed (exit $code). Check the key with: make lm-studio-ls"
+            exit $code
+        fi
         echo ""
         echo "📦 Loaded models:"
         run_cmd "'$LMS_CLI' ps"

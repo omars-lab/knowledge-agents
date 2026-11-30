@@ -209,3 +209,20 @@ secrets/
 evals/claude_agent/results/*.json
 evals/claude_agent/results/*.md
 !evals/claude_agent/results/.gitkeep
+
+# Model-config eval results: the summaries they hold come from whatever was fed in, so never public
+evals/model_config/results/*
+!evals/model_config/results/.gitkeep
+
+# Personal Claude Code state: this repo is public. Plans meant to be shared go in docs/plans/.
+.claude/settings.local.json
+.claude/plans/
+.claude/memory/
+
+# Catalog notes that are not cleared for publishing (NotePlan claims start here)
+vault/private/
+# Obsidian's per-machine state (open tabs, caches, installed plugins); the shared settings stay tracked
+vault/.obsidian/workspace*.json
+vault/.obsidian/cache
+vault/.obsidian/plugins/
+vault/.trash/

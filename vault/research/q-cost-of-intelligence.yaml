@@ -1,0 +1,144 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-cost-of-intelligence
+researched_at: '2026-11-28'
+search_terms:
+- llm inference cost
+- falling cost of ai
+- token price decline
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 171
+  arxiv:
+    status: ok
+    searched: 3
+    found: 31
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42117867
+  title: Welcome to LLMflation – LLM inference cost is going down fast ⬇
+  where: Hacker News
+  date: '2024-11-12'
+  role: answers
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49126687
+  title: What LLM Inference Costs
+  where: Hacker News
+  date: '2026-07-31'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42127598
+  title: LLM Inference Cost
+  where: Hacker News
+  date: '2024-11-13'
+  role: answers
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45055726
+  title: Arbitraging Down LLM Inference to the Cost of Electricity
+  where: Hacker News
+  date: '2025-08-28'
+  role: discusses
+  engagement: 6
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35164985
+  title: Falling costs of AI may leave its power in hands of a small group
+  where: Hacker News
+  date: '2023-03-15'
+  role: discusses
+  engagement: 2
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38951019
+  title: Generative AI and the falling costs of art creation
+  where: Hacker News
+  date: '2024-01-11'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49649157
+  title: Fable is $10/50. Opus 4.1 launched at $15/75
+  where: Hacker News
+  date: '2026-09-10'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=glttBBNorlQ
+  title: 'AI Token Economics: Real Costs of Running Models in 2026'
+  where: WEKA
+  date: null
+  role: discusses
+  engagement: 1867
+- site: youtube
+  url: https://www.youtube.com/watch?v=xP1kjDOisVw
+  title: The Strange Economics of LLM Inference-as-a-Service
+  where: bycloud
+  date: null
+  role: discusses
+  engagement: 309009
+- site: youtube
+  url: https://www.youtube.com/watch?v=dkt9KW7ECCQ
+  title: LLM Price Reductions explained in 9min..
+  where: Napkin Compute
+  date: null
+  role: answers
+  engagement: 9
+- site: youtube
+  url: https://www.youtube.com/watch?v=UjCgsF_oaSw
+  title: The Cost of Using AI is in Free Fall
+  where: Nina Schick
+  date: null
+  role: discusses
+  engagement: 58
+- site: youtube
+  url: https://www.youtube.com/watch?v=ui0_UOJ7Cu8
+  title: The cost of AI is falling faster than ever.
+  where: Andar Cole
+  date: null
+  role: discusses
+  engagement: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=L88fk0qPWWA
+  title: Ben Cottier - Rising Cost of Evaluations, Falling Cost of Intelligence [Technical AI Policy]
+  where: FAR․AI
+  date: null
+  role: answers
+  engagement: 249
+- site: youtube
+  url: https://www.youtube.com/watch?v=ToKHfaNHzPA
+  title: Sam Altman says AI Usage Cost Falling 10x Every Year | Vantage with Palki Sharma | N18G
+  where: Firstpost
+  date: null
+  role: discusses
+  engagement: 94699
+- site: youtube
+  url: https://www.youtube.com/watch?v=6l1WdYBpmhw
+  title: AI tokens got cheaper, so why did the bill go up?
+  where: Códigrafo
+  date: null
+  role: discusses
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=c-kFj1avb5Y
+  title: Uh oh, tokens are getting too expensive...
+  where: Logically Answered
+  date: null
+  role: discusses
+  engagement: 349661

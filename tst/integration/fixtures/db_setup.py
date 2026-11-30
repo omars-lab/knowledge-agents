@@ -8,6 +8,8 @@ import pytest
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
+from knowledge_agents.config.secrets_config import require_env
+
 logger = logging.getLogger(__name__)
 
 
@@ -36,10 +38,7 @@ async def setup_test_environment(wait_for_services):
     # DATABASE URL CONVERSION:
     # Convert synchronous PostgreSQL URL to async SQLAlchemy URL
     # This is required for async database operations in tests
-    db_url = os.getenv(
-        "DATABASE_URL",
-        "postgresql://knowledge:knowledge123@postgres:5432/knowledge_workflow",
-    )
+    db_url = require_env("DATABASE_URL", "the integration tests")
     if db_url.startswith("postgresql://"):
         # Convert to asyncpg driver for async operations
         async_db_url = db_url.replace("postgresql://", "postgresql+asyncpg://", 1)
@@ -105,10 +104,7 @@ async def setup_test_environment(wait_for_services):
 async def async_session():
     """Create an async database session for testing."""
     # Get database URL from environment
-    db_url = os.getenv(
-        "DATABASE_URL",
-        "postgresql://knowledge:knowledge123@postgres:5432/knowledge_workflow",
-    )
+    db_url = require_env("DATABASE_URL", "the integration tests")
     if db_url.startswith("postgresql://"):
         async_db_url = db_url.replace("postgresql://", "postgresql+asyncpg://", 1)
     else:

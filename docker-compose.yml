@@ -79,7 +79,7 @@ services:
       - PYTHONPATH=/app/src
     volumes:
       # Mount NotePlan directory for x-callback-url generation
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     ports:
       - "${BIND_ADDRESS:-127.0.0.1}:8003:8000"  # HTTP API port
     command: ["python", "-m", "uvicorn", "tidy_mcp.http_server:app", "--host", "0.0.0.0", "--port", "8000"]
@@ -163,6 +163,7 @@ services:
       - LM_STUDIO_PORT=${LM_STUDIO_PORT:-1234}
       - LITELLM_PORT=4000
       - LITELLM_HOST=0.0.0.0
+      - DATABASE_URL=postgresql://knowledge:${POSTGRES_PASSWORD:-changeme}@postgres:5432/knowledge_workflow
     secrets:
       - openai_api_key
       - admin_api_key
@@ -233,7 +234,7 @@ services:
       - ./src:/app/src
       - ./scripts:/app/scripts
       # Mount NotePlan directory for seeding scripts
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     depends_on:
       postgres:
         condition: service_healthy
@@ -286,6 +287,7 @@ services:
       - CLAUDE_AGENT_LITELLM_PROXY_HOST=llm-proxy
       - CLAUDE_AGENT_LITELLM_PROXY_PORT=4000
       - CLAUDE_AGENT_NOTEPLAN_DIR=/noteplan
+      - CLAUDE_AGENT_VAULT_DIR=/app/vault
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
       # Langfuse tracing (graceful degradation — no-op if Langfuse is down)
       - LANGFUSE_PUBLIC_KEY=${LANGFUSE_PROJECT_PUBLIC_KEY:-pk-lf-changeme}
@@ -299,8 +301,10 @@ services:
       - claude_agent_config:/home/agent/.claude
       # Source code (dev hot-reload)
       - ./src:/app/src
+      # The question catalog the catalog tools read (READ-ONLY)
+      - ./vault:/app/vault:ro
       # NotePlan notes directory (READ-ONLY)
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
       # Build artifacts (logs + session workspaces)
       - ./build/logs:/app/build/logs
       - ./build/sessions:/app/build/sessions
@@ -342,7 +346,7 @@ services:
       - ./src:/app/src
       - ./scripts:/app/scripts
       # Mount NotePlan directory for graph building
-      - "~/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3/:/noteplan:ro"
+      - "${NOTEPLAN_DIR:-${HOME}/Library/Containers/co.noteplan.NotePlan3/Data/Library/Application Support/co.noteplan.NotePlan3}/:/noteplan:ro"
     depends_on:
       llm-proxy:
         condition: service_healthy
@@ -503,7 +507,8 @@ services:
       LANGFUSE_INIT_USER_EMAIL: ${LANGFUSE_ADMIN_EMAIL:-admin@localhost.dev}
       LANGFUSE_INIT_USER_PASSWORD: ${LANGFUSE_ADMIN_PASSWORD:-changeme}
     healthcheck:
-      test: ["CMD-SHELL", "curl -sf http://localhost:3000/api/public/health || exit 1"]
+      # Node, not curl: the Langfuse image dropped curl (health check failed "curl: not found", 2026-11-30)
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/public/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
       interval: 15s
       timeout: 10s
       retries: 5

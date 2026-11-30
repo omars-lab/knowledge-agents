@@ -1,0 +1,59 @@
+---
+id: q-what-makes-an-agent
+question: What makes a system an agent rather than a chatbot?
+theme: t-agents
+status: open
+state: proposed
+weight: 0
+depends_on: []
+asked_by: []
+search_terms: [what is an ai agent, agents vs chatbots, agentic ai definition]
+visibility: public
+---
+
+# What makes a system an agent rather than a chatbot?
+
+The word is used for everything from a prompt with one tool to a system that works for hours.
+The other agent questions need a shared meaning first.
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 7th of 15** (score 7): 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
+- **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
+- **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+_No claims answer this yet._
+
+## Depended on by
+
+- [[q-agent-reliability]]
+- [[q-what-counts-as-agi]]
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "what is an ai agent", "agents vs chatbots", "agentic ai definition".
+
+### Discussed
+
+- [What Is an AI Agent?](https://news.ycombinator.com/item?id=43825858) (Hacker News, Apr 2025, 3 points)
+- [Four bad definitions of "Agentic AI"](https://news.ycombinator.com/item?id=43523108) (Hacker News, Mar 2025, 2 points)
+- [Agentic AI and Multiagentic: Are We Reinventing the Wheel?](https://arxiv.org/abs/2506.01463v1) (arXiv, arXiv cs.MA, Jun 2025)
+
+### Answered
+
+- [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (YouTube, Jeff Su, 5,851,222 views)
+- [What are AI Agents?](https://www.youtube.com/watch?v=F8NKVhkZZWI) (YouTube, IBM Technology, 1,815,470 views)
+- [AI Agents Explained Like You're 5 (Seriously, Easiest Explanation Ever!)](https://www.youtube.com/watch?v=wazHMMaiDEA) (YouTube, Vendasta, 877,316 views)
+- [Generative AI vs AI agents vs Agentic AI](https://www.youtube.com/watch?v=O2gerCxEXvc) (YouTube, codebasics, 747,398 views)
+- [AI Agents Explained: A Comprehensive Guide for Beginners](https://www.youtube.com/watch?v=hLJTcVHW8_I) (YouTube, AI Alfie , 626,877 views)
+- [AI Agents Explained - What Is an AI Agent and how to build one? (Real Examples, Not Hype)](https://www.youtube.com/watch?v=ZvDkJsKE80k) (YouTube, Tech With Tim, 522,980 views)
+- [AI Agents Explained for Beginners (And How to Build One)](https://www.youtube.com/watch?v=HTNz4L2XM58) (YouTube, Roboverse, 266,180 views)
+- [AI Agent vs. ChatBot vs. LLM : What's the difference ? | Simply Explained](https://www.youtube.com/watch?v=yWW7ZqnRWpo) (YouTube, Apna College, 230,053 views)
+- and 17 more in `vault/research/q-what-makes-an-agent.yaml`
+<!-- catalog:generated:end -->

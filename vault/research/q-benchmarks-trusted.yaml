@@ -1,0 +1,354 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-benchmarks-trusted
+researched_at: '2026-11-28'
+search_terms:
+- benchmark contamination
+- llm benchmarks trust
+- benchmark saturation
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 34
+  arxiv:
+    status: ok
+    searched: 3
+    found: 53
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45721820
+  title: The Fragility of Benchmark Contamination Detection in Reasoning Models
+  where: Hacker News
+  date: '2025-10-27'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48284939
+  title: 'DeepSWE: A contamination-free benchmark for long-horizon coding agents'
+  where: Hacker News
+  date: '2026-05-26'
+  role: answers
+  engagement: 67
+  comments: 20
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47041000
+  title: Soft Contamination Means Benchmarks Test Shallow Generalization
+  where: Hacker News
+  date: '2026-02-16'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48507641
+  title: Ramp SWE-Bench a private contamination-free benchmark from production work
+  where: Hacker News
+  date: '2026-06-12'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40658604
+  title: 'LiveBench: A Challenging, Contamination-Free LLM Benchmark'
+  where: Hacker News
+  date: '2024-06-12'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49893058
+  title: A challenging, contamination-free LLM benchmark
+  where: Hacker News
+  date: '2026-09-29'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47121315
+  title: 'Show HN: Give your LLM benchmark a built-in alarm for leakage and gaming'
+  where: Hacker News
+  date: '2026-02-23'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46336990
+  title: 'LLM Benchmark: Frontier models now statistically indistinguishable'
+  where: Hacker News
+  date: '2025-12-20'
+  role: discusses
+  engagement: 7
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47361482
+  title: 'Ask HN: What benchmarks do you trust most when comparing large LLMs?'
+  where: Hacker News
+  date: '2026-03-13'
+  role: asks
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44780721
+  title: 'Ask HN: How do you personally evaluate new LLM models?'
+  where: Hacker News
+  date: '2025-08-03'
+  role: asks
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49170915
+  title: 'When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation'
+  where: Hacker News
+  date: '2026-08-04'
+  role: answers
+  engagement: 104
+  comments: 131
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43176666
+  title: 'Recursive Improvement: AI Singularity or Just Benchmark Saturation?'
+  where: Hacker News
+  date: '2025-02-25'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45383920
+  title: 'The Benchmark Saturation Problem: Why AI Evaluation Needs Systems Thinking'
+  where: Hacker News
+  date: '2025-09-26'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2502.17259v2
+  title: Detecting Benchmark Contamination Through Watermarking
+  where: arXiv cs.CR
+  date: '2025-02-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2406.18326v2
+  title: 'PaCoST: Paired Confidence Significance Testing for Benchmark Contamination Detection in Large Language Models'
+  where: arXiv cs.CL
+  date: '2024-06-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2509.20909v2
+  title: 'LogitTrace: Detecting Benchmark Contamination via Layerwise Logit Trajectories'
+  where: arXiv cs.CL
+  date: '2025-09-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2509.00072v4
+  title: 'Test of Time: Rethinking Temporal Signal of Benchmark Contamination'
+  where: arXiv cs.AI
+  date: '2025-08-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.02386v2
+  title: On The Fragility of Benchmark Contamination Detection in Reasoning Models
+  where: arXiv cs.CR
+  date: '2025-09-30'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.12652v2
+  title: 'Excess Separability: Nuisance-Controlled Residual-Stream Probing for Benchmark Contamination Detection'
+  where: arXiv cs.CL
+  date: '2026-08-12'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.21315v1
+  title: 'Benchleaking Is Accelerating: Benchmark contamination has worsened sharply in the past month -- from post-training
+    down to pre-training bas…'
+  where: arXiv cs.AI
+  date: '2026-11-16'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.06655v2
+  title: Unbiased Evaluation of Large Language Models from a Causal Perspective
+  where: arXiv cs.AI
+  date: '2025-02-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.16763v4
+  title: 'When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation'
+  where: arXiv cs.AI
+  date: '2026-02-18'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.20667v1
+  title: Evaluating Model Capabilities After Benchmark Saturation
+  where: arXiv cs.AI
+  date: '2026-10-14'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2606.26158v1
+  title: 'Life After Benchmark Saturation: A Case Study of CORE-Bench'
+  where: arXiv cs.AI
+  date: '2026-06-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2203.04592v4
+  title: Mapping global dynamics of benchmark creation and saturation in artificial intelligence
+  where: arXiv cs.AI
+  date: '2022-03-09'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2601.19532v1
+  title: Benchmarks Saturate When The Model Gets Smarter Than The Judge
+  where: arXiv cs.AI
+  date: '2026-01-27'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=4N5fBnsBj08
+  title: What is Benchmark Contamination?
+  where: Standarity
+  date: null
+  role: discusses
+  engagement: 15
+- site: youtube
+  url: https://www.youtube.com/watch?v=mpYmwK-PNyE
+  title: 'AI Security Lesson 103: Benchmark Contamination Explained for Teams'
+  where: SecureTechIn
+  date: null
+  role: discusses
+  engagement: 40
+- site: youtube
+  url: https://www.youtube.com/watch?v=7GMUJyBM488
+  title: Benchmark Data Contamination
+  where: Brandon Toews
+  date: null
+  role: discusses
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=9LDaSDLJB0Q
+  title: AI Benchmark Contamination & Leaderboard Reliability | LLM Evaluation & Data Leakage | Uplatz
+  where: Uplatz
+  date: null
+  role: discusses
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=O1UVUDCRQz8
+  title: 'Benchmark Contamination: Why AI Scores May Not Mean What We Think'
+  where: Energetic Paradigm
+  date: null
+  role: discusses
+  engagement: 9
+- site: youtube
+  url: https://www.youtube.com/watch?v=m_ceHYbZFeE
+  title: Benchmark Contamination
+  where: AI Guru
+  date: null
+  role: discusses
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=iGGETtyYW2k
+  title: Why AI Benchmark Scores Lie (Contamination, Cheating & How to Fix Evals)
+  where: little five flower starfish
+  date: null
+  role: discusses
+  engagement: 125
+- site: youtube
+  url: https://www.youtube.com/watch?v=s-fwpnH0x4k
+  title: 'Benchmark Contamination Explained: Did the AI Learn the Test Answers?'
+  where: Emmanuel Corels Academy
+  date: null
+  role: discusses
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=JcFwTwfUyCM
+  title: Don’t trust LLM benchmarks - Testing OpenAI GPT 5.2 in 🤖 Agent Zero
+  where: Agent Zero
+  date: null
+  role: discusses
+  engagement: 7823
+- site: youtube
+  url: https://www.youtube.com/watch?v=bOj-au2u5D0
+  title: Why You Should Not Trust LLM Benchmarks (LREC 2026 Paper)
+  where: Haystack
+  date: null
+  role: answers
+  engagement: 148
+- site: youtube
+  url: https://www.youtube.com/watch?v=9Q1FByp8Ih4
+  title: 'Don''t Trust LLM Benchmarks: Build Your Own AI Evaluation Pipeline'
+  where: AI by Harjas
+  date: null
+  role: discusses
+  engagement: 319
+- site: youtube
+  url: https://www.youtube.com/watch?v=s8aY7rCEnOE
+  title: Limits of AI benchmarks | Demis Hassabis and Lex Fridman
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 6159
+- site: youtube
+  url: https://www.youtube.com/watch?v=-k8A-g_Snrs
+  title: 'The Future of AI Benchmarks: Saturation and Survival'
+  where: Knut Jägersberg
+  date: null
+  role: discusses
+  engagement: 18
+- site: youtube
+  url: https://www.youtube.com/watch?v=zW5B4JruZIY
+  title: 'AI Benchmark Scores: How Leaks and Saturation Mislead'
+  where: SKILLii
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=86DNFczRuI4
+  title: 'Benchmark Saturation and the Closed Open Gap: Inside the 2026'
+  where: The LLM Note
+  date: null
+  role: discusses
+  engagement: 75
+- site: youtube
+  url: https://www.youtube.com/watch?v=kLZeFWZewH0
+  title: Why AI Needs Better Benchmarks
+  where: 'The AI Daily Brief: Artificial Intelligence News'
+  date: null
+  role: discusses
+  engagement: 4249
+- site: youtube
+  url: https://www.youtube.com/watch?v=40uOUHpTkHs
+  title: 'When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation (Feb 2026)'
+  where: AI Paper Slop
+  date: null
+  role: answers
+  engagement: 40
+- site: youtube
+  url: https://www.youtube.com/watch?v=YPgkCOD4Cr0
+  title: What do benchmarks still measure?
+  where: NEURIVOZA
+  date: null
+  role: discusses
+  engagement: 10
+- site: youtube
+  url: https://www.youtube.com/watch?v=szIe1bJ1N4s
+  title: What Happens When AI Benchmarks Hit 100% ?
+  where: Bitloop
+  date: null
+  role: discusses
+  engagement: 9

@@ -1,0 +1,18 @@
+{
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "colorGroups": [
+    { "query": "path:questions", "color": { "a": 1, "rgb": 15105570 } },
+    { "query": "path:themes", "color": { "a": 1, "rgb": 3447003 } },
+    { "query": "path:claims", "color": { "a": 1, "rgb": 5763719 } },
+    { "query": "path:sources", "color": { "a": 1, "rgb": 10181046 } },
+    { "query": "path:speakers", "color": { "a": 1, "rgb": 15844367 } },
+    { "query": "path:private", "color": { "a": 1, "rgb": 9807270 } }
+  ],
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1
+}

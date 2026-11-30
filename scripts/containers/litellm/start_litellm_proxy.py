@@ -74,8 +74,10 @@ def wait_for_database(max_retries=30, delay=2):
     db_url = None
     import re
 
-    for line in config_content.split("\n"):
-        if "database_url" in line.lower() and ":" in line:
+    # The config says os.environ/DATABASE_URL, so the address itself comes from the env.
+    lines = [os.environ.get("DATABASE_URL", "")] + config_content.split("\n")
+    for line in lines:
+        if "postgresql://" in line:
             match = re.search(r"postgresql://([^:]+):([^@]+)@([^:]+):(\d+)/(\w+)", line)
             if match:
                 user, password, host, port, dbname = match.groups()

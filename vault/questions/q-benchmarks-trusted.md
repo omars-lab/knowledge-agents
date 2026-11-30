@@ -1,0 +1,70 @@
+---
+id: q-benchmarks-trusted
+question: Can public benchmark scores be trusted?
+theme: t-evals
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-what-counts-as-eval, reason: you judge a benchmark against what a good eval is}
+asked_by: []
+search_terms: [benchmark contamination, llm benchmarks trust, benchmark saturation]
+visibility: public
+---
+
+# Can public benchmark scores be trusted?
+
+Test questions leak into training data, and labs choose which scores to report. How much do
+the headline numbers still tell us?
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 8th of 15** (score 6.5): 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
+- **What the links do:** 2 ask it, 20 discuss it, 23 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+_No claims answer this yet._
+
+## Depended on by
+
+- [[q-measure-real-work]]
+
+## Where it's discussed on the web
+
+Searched 2026-11-28 for: "benchmark contamination", "llm benchmarks trust", "benchmark saturation".
+
+### Asked
+
+- [Ask HN: How do you personally evaluate new LLM models?](https://news.ycombinator.com/item?id=44780721) (Hacker News, Aug 2025, 2 points)
+- [Ask HN: What benchmarks do you trust most when comparing large LLMs?](https://news.ycombinator.com/item?id=47361482) (Hacker News, Mar 2026, 1 points)
+
+### Discussed
+
+- [Don’t trust LLM benchmarks - Testing OpenAI GPT 5.2 in 🤖 Agent Zero](https://www.youtube.com/watch?v=JcFwTwfUyCM) (YouTube, Agent Zero, 7,823 views)
+- [Limits of AI benchmarks | Demis Hassabis and Lex Fridman](https://www.youtube.com/watch?v=s8aY7rCEnOE) (YouTube, Lex Clips, 6,159 views)
+- [Why AI Needs Better Benchmarks](https://www.youtube.com/watch?v=kLZeFWZewH0) (YouTube, The AI Daily Brief: Artificial Intelligence News, 4,249 views)
+- [Don't Trust LLM Benchmarks: Build Your Own AI Evaluation Pipeline](https://www.youtube.com/watch?v=9Q1FByp8Ih4) (YouTube, AI by Harjas, 319 views)
+- [Why AI Benchmark Scores Lie (Contamination, Cheating & How to Fix Evals)](https://www.youtube.com/watch?v=iGGETtyYW2k) (YouTube, little five flower starfish, 125 views)
+- [Benchmark Saturation and the Closed Open Gap: Inside the 2026](https://www.youtube.com/watch?v=86DNFczRuI4) (YouTube, The LLM Note, 75 views)
+- [AI Security Lesson 103: Benchmark Contamination Explained for Teams](https://www.youtube.com/watch?v=mpYmwK-PNyE) (YouTube, SecureTechIn, 40 views)
+- [The Future of AI Benchmarks: Saturation and Survival](https://www.youtube.com/watch?v=-k8A-g_Snrs) (YouTube, Knut Jägersberg, 18 views)
+- and 12 more in `vault/research/q-benchmarks-trusted.yaml`
+
+### Answered
+
+- [Why You Should Not Trust LLM Benchmarks (LREC 2026 Paper)](https://www.youtube.com/watch?v=bOj-au2u5D0) (YouTube, Haystack, 148 views)
+- [When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation](https://news.ycombinator.com/item?id=49170915) (Hacker News, Aug 2026, 104 points)
+- [DeepSWE: A contamination-free benchmark for long-horizon coding agents](https://news.ycombinator.com/item?id=48284939) (Hacker News, May 2026, 67 points)
+- [When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation (Feb 2026)](https://www.youtube.com/watch?v=40uOUHpTkHs) (YouTube, AI Paper Slop, 40 views)
+- [LiveBench: A Challenging, Contamination-Free LLM Benchmark](https://news.ycombinator.com/item?id=40658604) (Hacker News, Jun 2024, 6 points)
+- [The Fragility of Benchmark Contamination Detection in Reasoning Models](https://news.ycombinator.com/item?id=45721820) (Hacker News, Oct 2025, 2 points)
+- [Soft Contamination Means Benchmarks Test Shallow Generalization](https://news.ycombinator.com/item?id=47041000) (Hacker News, Feb 2026, 2 points)
+- [Ramp SWE-Bench a private contamination-free benchmark from production work](https://news.ycombinator.com/item?id=48507641) (Hacker News, Jun 2026, 2 points)
+- and 15 more in `vault/research/q-benchmarks-trusted.yaml`
+<!-- catalog:generated:end -->

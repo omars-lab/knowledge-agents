@@ -1,0 +1,64 @@
+---
+id: q-rl-vs-fine-tuning-reasoning
+question: Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
+theme: t-capabilities
+status: open
+state: proposed
+weight: 0
+depends_on:
+  - {id: q-reasoning-models, reason: you need to know what reasoning at answer time buys before asking how to train it}
+asked_by:
+  - {source: v-xCRvOUykOX0, at: 609}
+search_terms: [reinforcement learning vs supervised fine-tuning reasoning, rl generalizes sft memorizes]
+visibility: public
+---
+
+# Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
+
+Models can be taught from worked examples or rewarded for right answers. Which one makes them reason better on new problems?
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## At a glance
+
+- **Rank 13th of 15** (score 5): discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** nobody yet: no claim in our sources answers it.
+- **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
+- **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+
+## Answers
+
+_No claims answer this yet._
+
+## Depended on by
+
+_Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-11-29 for: "reinforcement learning vs supervised fine-tuning reasoning", "rl generalizes sft memorizes".
+
+### Discussed
+
+- [Reinforcement learning is terrible – Andrej Karpathy](https://www.youtube.com/watch?v=36OBX5lQjGc) (YouTube, Dwarkesh Clips and Dwarkesh Patel, 159,814 views)
+- [How to Train LLMs to "Think" (o1 & DeepSeek-R1)](https://www.youtube.com/watch?v=RveLjcNl0ds) (YouTube, Shaw Talebi, 32,454 views)
+- [What is Reinforcement Fine-Tuning (RFT) - Supervised vs. RL LLM Re-training](https://www.youtube.com/watch?v=i40tCb7bkmg) (YouTube, What's AI by Louis-François Bouchard, 4,904 views)
+- [Post Training Reasoning Models](https://www.youtube.com/watch?v=YWB5Y18eFso) (YouTube, SpoonOS, 314 views)
+- [Research Seminar: Beyond Pretraining: A Deep Dive into RL-Based Fine-Tuning for Reasoning](https://www.youtube.com/watch?v=SD5raqvYG-0) (YouTube, Clarifai, 271 views)
+- [🧠 Reinforcement Fine-Tuning vs. Supervised Learning – Which Wins? 🚀](https://www.youtube.com/watch?v=bOXHDih3fMA) (YouTube, Predibase by Rubrik, 265 views)
+- [Rethinking "RL Generalizes, SFT Memorizes": The Role of SFT Data](https://news.ycombinator.com/item?id=50550530) (Hacker News, Nov 2026, 2 points)
+- [SFT Memorizes,RL Generalizes: Comparative Study of Foundation Model PostTraining](https://news.ycombinator.com/item?id=42886415) (Hacker News, Jan 2025, 1 points)
+
+### Answered
+
+- [Regularization in RL, Why RL Generalizes, and Why SFT Forgets | Post-Training Course, Lecture 10](https://www.youtube.com/watch?v=IwpYxANrpUs) (YouTube, Nathan Lambert, 4,638 views)
+- [SFT Memorizes, RL Generalizes](https://www.youtube.com/watch?v=6krQPz4n4hw) (YouTube, Keyur, 151 views)
+- [🧠SFT Memorizes, RL Generalizes: Foundation Model Post-training (video)](https://www.youtube.com/watch?v=S0fx9gQ5qCo) (YouTube, Agility AI, 96 views)
+- [SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model | #ai #2025 #genai #google](https://www.youtube.com/watch?v=QyZ8NzIVhSs) (YouTube, AI Today , 95 views)
+- [SFT Memorizes, RL Generalizes A Comparative Study of Foundation Model Post training](https://www.youtube.com/watch?v=vl7L3aMyL1c) (YouTube, How AI Thinks, 70 views)
+- [🧠SFT Memorizes, RL Generalizes: Foundation Model Post-training (audio)](https://www.youtube.com/watch?v=kgUr5rH0nvk) (YouTube, Agility AI, 58 views)
+- [SFT Memorizes, RL Generalizes A Foundation Model Post training Study](https://www.youtube.com/watch?v=41wt9e1XyY8) (YouTube, LuxaK, 34 views)
+- [SFT Memorizes, RL Generalizes: a technical lecture](https://www.youtube.com/watch?v=XBSyHFwHb_c) (YouTube, PARTH VADERA, 34 views)
+- and 1 more in `vault/research/q-rl-vs-fine-tuning-reasoning.yaml`
+<!-- catalog:generated:end -->

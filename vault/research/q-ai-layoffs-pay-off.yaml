@@ -1,0 +1,177 @@
+# Written by research.py merge on 2026-11-29 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-layoffs-pay-off
+researched_at: '2026-11-29'
+search_terms:
+- ai layoffs rehiring
+- replacing staff with ai cost savings
+- ai layoffs roi
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 64
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50407575
+  title: AI Layoffs Backfire as Companies Start Rehiring Workers
+  where: Hacker News
+  date: '2026-11-07'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45762979
+  title: 'AI layoffs to backfire: Half rehired at lower pay'
+  where: Hacker News
+  date: '2025-10-30'
+  role: discusses
+  engagement: 10
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50349740
+  title: The AI Layoff Experiment Is Backfiring as Companies Rehire Humans
+  where: Hacker News
+  date: '2026-11-03'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48112799
+  title: AI isn't paying off in the way companies think according to Gartner study
+  where: Hacker News
+  date: '2026-05-12'
+  role: answers
+  engagement: 44
+  comments: 15
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39588357
+  title: Meta replaces account team members with AI and layoffs impact advertisers
+  where: Hacker News
+  date: '2024-03-04'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=uPbdLnjpQsU
+  title: 'AI CEO EXPLAINS: AI Layoffs Have Just Reached Breaking Point'
+  where: AI With Soleyman
+  date: null
+  role: discusses
+  engagement: 39718
+- site: youtube
+  url: https://www.youtube.com/watch?v=O3gYyCB2n9o
+  title: Researchers studied AI layoffs. Here's their warning.
+  where: BBC Global
+  date: null
+  role: discusses
+  engagement: 2335194
+- site: youtube
+  url: https://www.youtube.com/watch?v=KhoR99-NqQM
+  title: Ford Rehires After AI Lay offs
+  where: ThePrimeagenHighlights
+  date: null
+  role: discusses
+  engagement: 39361
+- site: youtube
+  url: https://www.youtube.com/watch?v=LcLqC6M-cmo
+  title: The AI Takeover Has Completely Backfired
+  where: Sajjaad Khader
+  date: null
+  role: discusses
+  engagement: 299774
+- site: youtube
+  url: https://www.youtube.com/watch?v=k8pTfkA6sio
+  title: AI Layoffs Are Finally Showing the Truth
+  where: The Infographics Show
+  date: null
+  role: discusses
+  engagement: 984068
+- site: youtube
+  url: https://www.youtube.com/watch?v=D5kHdQsiWYI
+  title: The AI U-Turn - Why Two Thirds of Companies Are Already Rehiring
+  where: London Tech Leaders
+  date: null
+  role: discusses
+  engagement: 90
+- site: youtube
+  url: https://www.youtube.com/watch?v=PeWRX6QMsYo
+  title: Replacing Staff With AI Is Backfiring. Do This Instead.
+  where: Olly Sleep
+  date: null
+  role: answers
+  engagement: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=cfaZZPjA3g0
+  title: How AI Became More Expensive Than The Workers It Replaced
+  where: Economy Media
+  date: null
+  role: discusses
+  engagement: 4050526
+- site: youtube
+  url: https://www.youtube.com/watch?v=_pF6de8LE54
+  title: The Plan to Replace Workers With AI Backfired. Guess Who Pays for It
+  where: Shiva Ram
+  date: null
+  role: discusses
+  engagement: 24
+- site: youtube
+  url: https://www.youtube.com/watch?v=z1BJmcpgtkw
+  title: Replacing Employees With AI? Why It's Not Saving Money
+  where: Lia Garvin | Managing Made Simple
+  date: null
+  role: discusses
+  engagement: 34
+- site: youtube
+  url: https://www.youtube.com/watch?v=zHayaOYfnQw
+  title: Can AI Replace a Sales Team? (Here’s How It’s Saving $40k+)
+  where: Joe Lemin
+  date: null
+  role: answers
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=0_x51tk-rnU
+  title: 'AI Replacing Jobs 2026: Why Companies Are Really Cutting Jobs (and How to Protect Yours)'
+  where: Proxmedia
+  date: null
+  role: discusses
+  engagement: 76
+- site: youtube
+  url: https://www.youtube.com/watch?v=yqorXN7CnBQ
+  title: 120,000 Jobs Cut for AI Why Companies Are Now Calling Workers Back
+  where: AGI-Revolution
+  date: null
+  role: discusses
+  engagement: 408
+- site: youtube
+  url: https://www.youtube.com/watch?v=qCGe3Qgpzt0
+  title: 'Layoffs and AI: Are Companies Misunderstanding ROI?'
+  where: Practical Ai Playbook
+  date: null
+  role: discusses
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=YwVAutLjmxo
+  title: AI Layoffs Don’t Add Up. Here’s the Data
+  where: HuMan Intelligence
+  date: null
+  role: answers
+  engagement: 2910
+- site: youtube
+  url: https://www.youtube.com/watch?v=Xx4pGPgTifc
+  title: 'AI ROI: Show Me The Math - Snap Inc. AI Layoffs Analysis'
+  where: Olakai-ai
+  date: null
+  role: answers
+  engagement: 14

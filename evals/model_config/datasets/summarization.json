@@ -1,0 +1,155 @@
+{
+  "_note": "Made-up note sections only. Never put real note text here: this repo is public. Shapes mimic NotePlan sections (headings, tasks, bullets, links).",
+  "test_cases": [
+    {
+      "id": "sum-001",
+      "section": {
+        "heading": "Sync with the Lumen team",
+        "heading_path": "Projects > Lumen > Meetings > Sync with the Lumen team",
+        "raw_text": "## Sync with the Lumen team\n\nAttendees: Avery, Jordan, Sam\n\n- Avery walked through the new onboarding flow for the Lumen app. Drop-off between step 2 and step 3 fell from 40% to 22% after the copy change.\n- Jordan raised that the analytics events for step 3 are fired twice on Android, so the real number may be lower.\n- We agreed to fix the double event before reading more into the numbers.\n- Sam wants a short write-up of the experiment for the monthly review.\n\nAction items\n* [ ] Jordan: fix duplicate step-3 event on Android\n* [ ] Avery: rerun the funnel report after the fix\n* [ ] Sam: add the experiment to the monthly review deck",
+        "token_count": 208
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-002",
+      "section": {
+        "heading": "Why we picked a queue over cron",
+        "heading_path": "Areas > Engineering > Decisions > Why we picked a queue over cron",
+        "raw_text": "## Why we picked a queue over cron\n\nContext: the nightly import job for the Harbor sample store kept overlapping with itself when a run took longer than an hour. Two runs writing to the same table caused duplicate rows about once a week.\n\nOptions we looked at:\n1. Keep cron, add a lock file. Cheap, but a crashed run leaves a stale lock and the next night silently skips.\n2. Move to a job queue with one worker. Runs can never overlap, failed runs retry with backoff, and we get a dashboard of past runs for free.\n3. Rewrite the import to be idempotent. The right long-term answer, but it is two weeks of work and touches every table.\n\nDecision: option 2 now, option 3 later. The queue removes the overlap today and makes failures visible. We will revisit idempotency when the schema next changes.\n\nRisks: the queue is one more service to run. Mitigation: it runs in the same container group as the app, with a health check.",
+        "token_count": 284
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-003",
+      "section": {
+        "heading": "Garden plan for spring",
+        "heading_path": "Home > Garden > Garden plan for spring",
+        "raw_text": "## Garden plan for spring\n\nBeds\n- Bed A (full sun): tomatoes, basil, peppers. Rotate out of the corner where the blight was last year.\n- Bed B (morning sun): lettuce, spinach, radishes. Sow in two batches three weeks apart so it does not all bolt at once.\n- Bed C (shade by 3pm): mint in a pot, parsley, chard.\n\nSoil\n- Add two bags of compost to each bed before planting.\n- Test pH in Bed A; tomatoes did poorly last year and the test kit is in the shed.\n\nWatering\n- The drip line in Bed B leaks at the second joint. Replace the joint before April.\n- Set the timer to 6am, 20 minutes, every other day. Move to daily once it is over 85F.\n\nPests\n- Slugs ate most of the lettuce last spring. Try copper tape around Bed B and beer traps.\n- Netting over the peppers once they fruit; birds took most of them.\n\nBudget\n- Seeds and starts: about $60\n- Compost: about $40\n- Drip parts and copper tape: about $25\n\nTimeline\n* [ ] Mid-March: compost, pH test, fix drip line\n* [ ] Late March: first sowing in Bed B\n* [ ] Mid-April: transplant tomatoes and peppers into Bed A\n* [ ] Late April: second sowing in Bed B",
+        "token_count": 356
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-004",
+      "section": {
+        "heading": "Reading notes: spaced repetition",
+        "heading_path": "Resources > Reading > Reading notes: spaced repetition",
+        "raw_text": "## Reading notes: spaced repetition\n\n- Reviewing just before you would forget makes the memory last longer than reviewing often while it is fresh.\n- Intervals should grow: 1 day, 3 days, a week, two weeks, a month.\n- Cards should test one idea each. Long cards get skipped or half-remembered.\n- Writing the card yourself matters more than the app you use.\n- The author's warning: do not add cards for things you never actually need to recall.\n\nMy take: try it for vocabulary for one month and count how many cards I still know at the end.",
+        "token_count": 160
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-005",
+      "section": {
+        "heading": "Weekend errands",
+        "heading_path": "Daily > Weekend errands",
+        "raw_text": "## Weekend errands\n\n* [x] Return the library books\n* [ ] Pick up the bike from the repair shop (they close at 4 on Saturday)\n* [ ] Buy a birthday card for Riley\n* [ ] Groceries: oats, eggs, lemons, coffee beans\n* [ ] Drop the old laptop at the recycling center\n\nIf it rains, swap the bike pickup to Sunday morning.",
+        "token_count": 121
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-006",
+      "section": {
+        "heading": "Fixing the flaky login test",
+        "heading_path": "Projects > Harbor > Debugging > Fixing the flaky login test",
+        "raw_text": "## Fixing the flaky login test\n\nSymptom: `test_login_redirect` fails about 1 run in 10 in CI, never locally.\n\nWhat I found:\n- The test clicks Log in and checks the URL right away. On a slow CI runner the redirect has not happened yet.\n- Adding a sleep made it pass but slowed the suite by 3 seconds.\n\nFix: wait for the dashboard heading to appear instead of checking the URL. Ran it 200 times in CI with no failures.\n\n```python\npage.get_by_role(\"heading\", name=\"Dashboard\").wait_for()\n```\n\nLesson: wait for something the user would see, not for time to pass.",
+        "token_count": 165
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-007",
+      "section": {
+        "heading": "Trip plan: three days in the mountains",
+        "heading_path": "Personal > Travel > Trip plan: three days in the mountains",
+        "raw_text": "## Trip plan: three days in the mountains\n\nDay 1\n- Leave at 7am to beat traffic. About a 4 hour drive with one stop.\n- Check in to the cabin at 3pm. Keys are in the lockbox; code comes by text the day before.\n- Short walk to the lake before dinner. Bring headlamps; it gets dark early.\n\nDay 2\n- Main hike: the ridge loop, about 9 miles and 2,000 feet of climbing. Start by 8am so we are off the ridge before afternoon storms.\n- Pack: 3 liters of water each, lunch, rain shells, first-aid kit, map (no signal past the first mile).\n- Turnaround rule: if we are not at the saddle by noon, we turn back.\n\nDay 3\n- Slow morning, pancakes at the cabin.\n- Check out by 11am. Stop at the farm stand on the way home for peaches.\n\nPacking list\n- Boots, two pairs of wool socks per day\n- Warm layer; nights drop to the 40s\n- Bear canister for food on the hike\n- Board games for the evenings\n\nCosts\n- Cabin: $420 for two nights, split three ways\n- Gas: about $70\n- Food: about $120 total\n\nOpen questions\n* [ ] Does the cabin have a grill or should we bring the small one?\n* [ ] Is the ridge trail open? Check the ranger page the week before.",
+        "token_count": 365
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-008",
+      "section": {
+        "heading": "Quarterly goals for the Lumen app",
+        "heading_path": "Projects > Lumen > Planning > Quarterly goals for the Lumen app",
+        "raw_text": "## Quarterly goals for the Lumen app\n\nGoal 1: more people finish onboarding\n- Target: 70% of new sign-ups reach the home screen, up from 58%.\n- Bets: shorter copy on step 2, skip button for the optional profile photo, remember progress if the app is closed.\n- Owner: Avery\n\nGoal 2: the app opens faster\n- Target: cold start under 2 seconds on a mid-range Android phone, down from 3.4.\n- Bets: lazy-load the settings screen, cache the feed, drop one of the two analytics libraries.\n- Owner: Jordan\n\nGoal 3: fewer support tickets about billing\n- Target: half as many billing tickets per 1,000 users.\n- Bets: show the next charge date on the account page, send a reminder email three days before renewal, plain-language receipt.\n- Owner: Sam\n\nNot doing this quarter\n- Tablet layout\n- Dark mode for the web dashboard\n- A second language\n\nHow we will check\n- Weekly dashboard review on Mondays\n- Mid-quarter check-in to drop bets that are not moving the number\n\nRisks\n- Goal 2 depends on the analytics library swap, which needs sign-off from the data team.\n- Goal 3 needs copy from the support team, who are short-staffed until next month.",
+        "token_count": 353
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-009",
+      "section": {
+        "heading": "Recipe: weeknight lentil soup",
+        "heading_path": "Home > Recipes > Recipe: weeknight lentil soup",
+        "raw_text": "## Recipe: weeknight lentil soup\n\nServes 4, about 40 minutes.\n\n- 1 onion, 2 carrots, 2 celery sticks, chopped\n- 1 cup red lentils, rinsed\n- 1 can chopped tomatoes\n- 4 cups stock\n- 1 tsp cumin, 1 tsp smoked paprika, juice of half a lemon\n\nSoften the vegetables in oil for 8 minutes. Add spices for a minute, then lentils, tomatoes and stock. Simmer 25 minutes, blend half, and finish with lemon.\n\nNote to self: double the batch; it freezes well.",
+        "token_count": 143
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    },
+    {
+      "id": "sum-010",
+      "section": {
+        "heading": "Ideas for the team offsite",
+        "heading_path": "Areas > Team > Ideas for the team offsite",
+        "raw_text": "## Ideas for the team offsite\n\n- Morning: each person shares one thing they learned this year, five minutes each.\n- Workshop: map the three slowest steps in our release process and pick one to fix.\n- Lunch somewhere walkable so we do not need cars.\n- Afternoon: a cooking class or a short hike, put it to a vote.\n- Keep laptops closed until 4pm.\n\nBudget is about $75 per person. Need a date by the end of the month.",
+        "token_count": 131
+      },
+      "gold_summary": "",
+      "grading": {
+        "completeness": "Does the summary capture the main topics?",
+        "conciseness": "Is it 1-2 sentences?",
+        "faithfulness": "Only mentions things in source?"
+      }
+    }
+  ]
+}

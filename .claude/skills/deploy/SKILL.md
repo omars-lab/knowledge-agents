@@ -100,11 +100,13 @@ make verify
 ```
 
 Checks 5 categories:
-1. **Service health** — knowledge-api (:8001), claude-agent (:8004), tidy-mcp (:8003), litellm (:4000), chat (:7128)
+1. **Service health** — knowledge-api (:8001), claude-agent (:8004), tidy-mcp (:8003), litellm (:4000)
 2. **Database connectivity** — Qdrant (:6333), Neo4j (:7474), Postgres
 3. **LM Studio** — embedding model loaded (:1234)
 4. **Container status** — no Restarting/Exit containers
-5. **Observability** — Prometheus (:9090), Grafana (:3002), Loki (:3100), Langfuse (:3210, optional)
+5. **Observability** — Prometheus (:9090), Grafana (`GRAFANA_HOST_PORT`, default :3002), Langfuse (:3210, optional)
+
+It does not check chat (:7128) or Loki (:3100). A failed check prints `got 000` when nothing answered.
 
 ### 7. Seed Claude Agent auth
 
@@ -125,7 +127,27 @@ Verify with: `make claude-agent-auth-status`
 
 See `/refresh-auth` for full auth management details.
 
+## Scripts — when to use each
+
+| Script | What it does | When to reach for it | Command |
+|---|---|---|---|
+| `scripts/start_stack.sh` | Checks Docker answers and can start a throwaway container, then starts each service on its own (`docker compose up -d --no-deps`) under a time limit and waits for it to be running or healthy. Logs `ev=` lines to `build/logs/start-stack.log`; stops at the first service that hangs or fails and names it | Always: `make start`, `make deploy` and `make local-deploy` use it through `make stack-up`. By hand to start a few services, or to skip one that hangs | `make stack-up`, `make stack-up ONLY="postgres neo4j qdrant claude-agent"`, `make stack-up SKIP="tidy-mcp"` |
+| `scripts/service_logs.sh` | Prints a service's recent log lines from Loki, falling back to `docker compose logs`. Services on the loki log driver show nothing in `docker compose logs`, so a crash there looks silent | When a service crashed or never got healthy, or the start script names one | `.claude/skills/deploy/scripts/service_logs.sh claude-agent [lines] [since]` |
+
+Exit codes: 2 Docker is not answering or cannot start any container (restart Docker Desktop, and
+check its screen for a dialog first); 3 starting a service hung or failed (the log names it; the
+daemon is probably wedged, so restart and rerun with `SKIP=<it>`); 4 a service stopped or never got
+healthy (`.claude/skills/deploy/scripts/service_logs.sh <it>`; `docker compose logs` is empty for
+services on the loki log driver). A service marked unhealthy while its own log looks fine usually
+has a broken health check: read `docker inspect -f '{{json .State.Health.Log}}' <container>`
+(Langfuse's image dropped `curl` in 2026-11 and its check failed with "curl: not found").
+
+Why one at a time: a single `docker compose up -d` for the whole stack froze the Studio's Docker
+daemon on 2026-11-29 and 2026-11-30, with containers stuck at "Created" and no error.
+
 ## Troubleshooting
+
+| Docker hangs: containers stuck at "Created", `docker start` never returns | The daemon is wedged. Restart Docker Desktop on the Studio, then `make deploy`; the start log names the service it stopped at |
 
 
 ### 8. Security and cross-stack checks

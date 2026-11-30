@@ -1,0 +1,417 @@
+# Written by research.py merge on 2026-11-28 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-reasoning-models
+researched_at: '2026-11-28'
+search_terms:
+- reasoning models
+- test time compute
+- chain of thought reasoning llm
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 1315
+  arxiv:
+    status: ok
+    searched: 3
+    found: 3114
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44203562
+  title: 'The Illusion of Thinking: Strengths and limitations of reasoning models [pdf]'
+  where: Hacker News
+  date: '2025-06-06'
+  role: answers
+  engagement: 488
+  comments: 270
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45769971
+  title: Reasoning models reason well, until they don't
+  where: Hacker News
+  date: '2025-10-31'
+  role: answers
+  engagement: 218
+  comments: 217
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44215273
+  title: 'The Illusion of Thinking: Strengths and Limitations of Reasoning Models'
+  where: Hacker News
+  date: '2025-06-08'
+  role: answers
+  engagement: 132
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43732506
+  title: OpenAI's new reasoning AI models hallucinate more
+  where: Hacker News
+  date: '2025-04-18'
+  role: discusses
+  engagement: 123
+  comments: 96
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43004416
+  title: 'Scaling up test-time compute with latent reasoning: A recurrent depth approach'
+  where: Hacker News
+  date: '2025-02-10'
+  role: answers
+  engagement: 149
+  comments: 44
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43695562
+  title: 'M1: Towards Scalable Test-Time Compute with Mamba Reasoning Models'
+  where: Hacker News
+  date: '2025-04-15'
+  role: answers
+  engagement: 33
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42436539
+  title: Scaling Test Time Compute with Open Models
+  where: Hacker News
+  date: '2024-12-16'
+  role: answers
+  engagement: 8
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42439520
+  title: Scaling Test Time Compute
+  where: Hacker News
+  date: '2024-12-17'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42009981
+  title: Compound AI, test-time compute, and wasting your users' time
+  where: Hacker News
+  date: '2024-10-31'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42450316
+  title: Scaling Test-Time Compute with Open LLM Models
+  where: Hacker News
+  date: '2024-12-18'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50378788
+  title: The Limits of Test-Time Compute for Self-Evaluation
+  where: Hacker News
+  date: '2026-11-05'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50227852
+  title: Implications of Large-Scale Test-Time Compute
+  where: Hacker News
+  date: '2026-10-25'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47935255
+  title: Scaling Test-Time Compute for Agentic Coding
+  where: Hacker News
+  date: '2026-04-28'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45825681
+  title: 'Best-Of-∞: Asymptotic Performance of Test-Time Compute (Infinite Compute Budget)'
+  where: Hacker News
+  date: '2025-11-05'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45819069
+  title: Generalizing Test-Time Compute-Optimal Scaling as an Optimizable Graph
+  where: Hacker News
+  date: '2025-11-05'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45684396
+  title: How Test Time Compute Algorithms Impact Different Models
+  where: Hacker News
+  date: '2025-10-23'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44872850
+  title: Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens
+  where: Hacker News
+  date: '2025-08-12'
+  role: discusses
+  engagement: 160
+  comments: 131
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42983429
+  title: Demystifying Long Chain-of-Thought Reasoning in LLMs
+  where: Hacker News
+  date: '2025-02-08'
+  role: answers
+  engagement: 11
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45304928
+  title: Is Chain-of-Thought Reasoning of LLMs a Mirage?
+  where: Hacker News
+  date: '2025-09-19'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47893429
+  title: Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens (2025)
+  where: Hacker News
+  date: '2026-04-24'
+  role: answers
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42555320
+  title: Coconut by Meta AI – Better LLM Reasoning with Chain of Continuous Thought?
+  where: Hacker News
+  date: '2024-12-31'
+  role: answers
+  engagement: 362
+  comments: 156
+- site: arxiv
+  url: https://arxiv.org/abs/2610.22538v1
+  title: Are Large Reasoning Models Good Everyday Reasoners? A Comparison with Non-Reasoning Models on Logical Reasoning Tasks
+  where: arXiv cs.AI
+  date: '2026-10-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2504.10903v2
+  title: 'Efficient Reasoning Models: A Survey'
+  where: arXiv cs.CL
+  date: '2025-04-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2505.14489v2
+  title: Reasoning Models Better Express Their Confidence
+  where: arXiv cs.AI
+  date: '2025-05-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2506.12928v1
+  title: Scaling Test-time Compute for LLM Agents
+  where: arXiv cs.AI
+  date: '2025-06-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2601.21839v3
+  title: Test-Time Compute Games
+  where: arXiv cs.CY
+  date: '2026-01-29'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2507.14417v2
+  title: Inverse Scaling in Test-Time Compute
+  where: arXiv cs.AI
+  date: '2025-07-19'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2503.07572v1
+  title: Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning
+  where: arXiv cs.LG
+  date: '2025-03-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2501.14723v2
+  title: 'CodeMonkeys: Scaling Test-Time Compute for Software Engineering'
+  where: arXiv cs.LG
+  date: '2025-01-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2501.02497v3
+  title: 'A Survey of Test-Time Compute: From Intuitive Inference to Deliberate Reasoning'
+  where: arXiv cs.AI
+  date: '2025-01-05'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.10024v1
+  title: 'RTTC: Reward-Guided Collaborative Test-Time Compute'
+  where: arXiv cs.CL
+  date: '2025-08-07'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.18418v2
+  title: 'Rank1: Test-Time Compute for Reranking in Information Retrieval'
+  where: arXiv cs.IR
+  date: '2025-02-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2511.01203v1
+  title: 'FEval-TTC: Fair Evaluation Protocol for Test-Time Compute'
+  where: arXiv cs.LG
+  date: '2025-11-03'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=enLbj0igyx4
+  title: What Are Large Reasoning Models (LRMs)? Smarter AI Beyond LLMs
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 169434
+- site: youtube
+  url: https://www.youtube.com/watch?v=k5Fh-UgTuCo
+  title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 6 - LLM Reasoning
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 107830
+- site: youtube
+  url: https://www.youtube.com/watch?v=hEjFklOoq_w
+  title: What are Large Reasoning Models? | LLMs vs. LRMs Explained
+  where: TestMu AI (Formerly LambdaTest)
+  date: null
+  role: answers
+  engagement: 1489
+- site: youtube
+  url: https://www.youtube.com/watch?v=xCRvOUykOX0
+  title: How do thinking and reasoning models work?
+  where: Google for Developers
+  date: null
+  role: answers
+  engagement: 56741
+- site: youtube
+  url: https://www.youtube.com/watch?v=gAwCSHujtGo
+  title: Understanding the Structure of Reasoning in Language Models
+  where: Simons Institute for the Theory of Computing
+  date: null
+  role: discusses
+  engagement: 39638
+- site: youtube
+  url: https://www.youtube.com/watch?v=f0RbwrBcFmc
+  title: Understanding and Effectively Using AI Reasoning Models
+  where: LangChain
+  date: null
+  role: answers
+  engagement: 50074
+- site: youtube
+  url: https://www.youtube.com/watch?v=ebnX5Ur1hBk
+  title: 'Stanford CS25: V5 I Large Language Model Reasoning, Denny Zhou of Google Deepmind'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 91760
+- site: youtube
+  url: https://www.youtube.com/watch?v=DAlC8mL5ZlI
+  title: 'Why AI Models Pause to Think: Test Time Compute Explained'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 27679
+- site: youtube
+  url: https://www.youtube.com/watch?v=pi7LF-OpO6k
+  title: 'OpenAI o1''s New Paradigm: Test-Time Compute Explained'
+  where: bycloud
+  date: null
+  role: answers
+  engagement: 51921
+- site: youtube
+  url: https://www.youtube.com/watch?v=AfAmwIP2ntY
+  title: Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters (Paper)
+  where: Yannic Kilcher
+  date: null
+  role: answers
+  engagement: 31819
+- site: youtube
+  url: https://www.youtube.com/watch?v=pt2p7kbREdI
+  title: What Is Test-Time Compute? Why Letting AI Think Longer Makes It Smarter
+  where: EdgeNeuralAI
+  date: null
+  role: answers
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=7YvBV59bS0s
+  title: 'Why Reasoning Models Think Longer: Test-Time Compute Explained'
+  where: Clyep
+  date: null
+  role: answers
+  engagement: 12065
+- site: youtube
+  url: https://www.youtube.com/watch?v=OXwGp9YeuBg
+  title: 'Charlie Snell, UC Berkeley. Title: Scaling LLM Test-Time Compute'
+  where: Decentralized AI
+  date: null
+  role: answers
+  engagement: 8673
+- site: youtube
+  url: https://www.youtube.com/watch?v=YlB7_bsk8sI
+  title: How to Allocate LLM Test-Time Compute
+  where: The ML Tech Lead!
+  date: null
+  role: answers
+  engagement: 539
+- site: youtube
+  url: https://www.youtube.com/watch?v=CpuOJwVFmCg
+  title: 'Test-Time Compute Explained: Benchmarking and Optimizing AI Agents'
+  where: NVIDIA Developer
+  date: null
+  role: answers
+  engagement: 2576
+- site: youtube
+  url: https://www.youtube.com/watch?v=HexYxABNYj0
+  title: Demystifying Long Chain-of-Thought Reasoning in LLMs
+  where: Xiaol.x
+  date: null
+  role: answers
+  engagement: 232
+- site: youtube
+  url: https://www.youtube.com/watch?v=w9eQJdBRC5o
+  title: Chain-of-thought explained | Aravind Srinivas and Lex Fridman
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 41905
+- site: youtube
+  url: https://www.youtube.com/watch?v=pKR3Vr6yg4U
+  title: 'CMU LLM Inference (7): Chain of Thought and Intermediate Steps'
+  where: Graham Neubig
+  date: null
+  role: answers
+  engagement: 1297
+- site: youtube
+  url: https://www.youtube.com/watch?v=hDP7SkR6vK8
+  title: CoT -- Chain of Thought Reasoning in LLMs (Advanced Prompt Engineering Technique)
+  where: Patralekh Satyam
+  date: null
+  role: answers
+  engagement: 3927
+- site: youtube
+  url: https://www.youtube.com/watch?v=ut5kp56wW_4
+  title: 'Tree of Thoughts: Deliberate Problem Solving with Large Language Models (Full Paper Review)'
+  where: Yannic Kilcher
+  date: null
+  role: answers
+  engagement: 128500
