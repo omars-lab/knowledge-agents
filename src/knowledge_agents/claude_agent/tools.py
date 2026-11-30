@@ -45,9 +45,13 @@ _settings: ClaudeAgentSettings | None = None
 _neo4j_schema_initialized: bool = False
 
 
-def init_tool_clients(settings: ClaudeAgentSettings) -> None:
-    """Initialize shared clients used by all tools. Call once at startup."""
-    global _qdrant_client, _embedding_client, _neo4j_driver, _settings
+def init_tool_clients(settings: ClaudeAgentSettings, setup_schema: bool = True) -> None:
+    """Initialize shared clients used by all tools. Call once at startup.
+
+    setup_schema=False skips the Neo4j index setup: the stand-alone tool server starts once per
+    chat and leaves it to the API server, which runs it once when it starts.
+    """
+    global _qdrant_client, _embedding_client, _neo4j_driver, _settings, _neo4j_schema_initialized
 
     _settings = settings
 
@@ -90,10 +94,11 @@ def init_tool_clients(settings: ClaudeAgentSettings) -> None:
     try:
         _neo4j_driver.verify_connectivity()
         logger.info("Neo4j connected — database=%s", settings.neo4j_database)
-        # Initialize schema at startup (idempotent) so it doesn't block tool calls
-        setup_graph_schema(_neo4j_driver, settings.neo4j_database)
-        _neo4j_schema_initialized = True
-        logger.info("Neo4j schema initialized")
+        if setup_schema:
+            # Initialize schema at startup (idempotent) so it doesn't block tool calls
+            setup_graph_schema(_neo4j_driver, settings.neo4j_database)
+            _neo4j_schema_initialized = True
+            logger.info("Neo4j schema initialized")
     except Exception:
         logger.warning("Neo4j connection/schema check failed — graph tools may fail", exc_info=True)
 
