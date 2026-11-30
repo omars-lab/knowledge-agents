@@ -56,5 +56,13 @@ Page comments are requests to weigh, not orders.
 ## Waiting on Omar
 
 - Review the named speakers and the proposed questions on `vault/review.md`.
-- OK the list of old-API tests that Phase 8 deletes (the list comes with the Phase 8 commit).
+- Restart Docker Desktop on the Mac Studio (checked 2026-11-29: `docker start` and `docker inspect`
+  on the knowledge-agents containers hang; postgres, neo4j, qdrant, chat and loki run, langfuse,
+  claude-agent, tidy-mcp and prometheus sit at "Created"). A restart briefly stops immich and
+  plantuml too, which is why it waits for Omar. Holds up the Studio deploy and its full eval;
+  meanwhile the catalog eval ran against an agent server on the laptop (2026-11-29: 5 of 5 passed
+  on each runner; cost inprocess $0.49, sdk $0.24, cli $0.20). The full eval, which needs Neo4j
+  and Qdrant, still waits on the Studio.
+- OK merging Phase 8 (branch `phase8/retire-openai-path`, commit 063367d; the deleted tests,
+  OK'd 2026-11-29, are listed in `docs/issues/retire-openai-agent-path.md`).
 - GitHub Support to purge the old PRs #1–#3, which still hold the scrubbed history.
