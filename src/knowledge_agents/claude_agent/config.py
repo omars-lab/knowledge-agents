@@ -47,6 +47,7 @@ class ClaudeAgentSettings(BaseSettings):
     runner: str = "inprocess"
     claude_cli: str = "claude"  # the claude binary the cli runner starts
     tool_server_python: str = ""  # Python that runs the tool server; empty means this one
+    vault_dir: str = "vault"  # the question catalog; relative to the folder the agent runs in
     session_idle_timeout: int = 600  # 10 min
 
     # Server

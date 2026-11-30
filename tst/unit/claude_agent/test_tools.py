@@ -484,6 +484,9 @@ class TestMCPServerCreation:
         """TOOL_NAMES should follow mcp__<server>__<tool> convention."""
         from knowledge_agents.claude_agent.tools import TOOL_NAMES
 
-        assert len(TOOL_NAMES) == 6  # read_note, build_knowledge_graph, query_knowledge_graph, knowledge_changelog, query_graph_cypher, derive_xcallback_url
+        # read_note, build_knowledge_graph, query_knowledge_graph, knowledge_changelog, query_graph_cypher,
+        # derive_xcallback_url, then the catalog's search_questions, read_question, question_dependencies,
+        # find_similar_claims
+        assert len(TOOL_NAMES) == 10
         for name in TOOL_NAMES:
             assert name.startswith("mcp__notes__"), f"Invalid tool name: {name}"

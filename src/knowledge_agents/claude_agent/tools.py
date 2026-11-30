@@ -29,6 +29,8 @@ from .graphiti_client import get_graphiti, GRAPHITI_GROUP, derive_reference_time
 from ..notes.parser import read_noteplan_file
 from ..utils.graph_utils import setup_graph_schema  # Still needed for Neo4j index setup
 
+from . import catalog_tools
+from .catalog_tools import CATALOG_TOOLS
 from .config import ClaudeAgentSettings
 
 logger = logging.getLogger(__name__)
@@ -54,6 +56,7 @@ def init_tool_clients(settings: ClaudeAgentSettings, setup_schema: bool = True) 
     global _qdrant_client, _embedding_client, _neo4j_driver, _settings, _neo4j_schema_initialized
 
     _settings = settings
+    catalog_tools.configure(settings)
 
     # Qdrant
     logger.info("Connecting to Qdrant at %s:%s...", settings.qdrant_host, settings.qdrant_port)
@@ -654,6 +657,7 @@ ALL_TOOLS = [
     knowledge_changelog,
     query_graph_cypher,
     derive_xcallback_url,
+    *CATALOG_TOOLS,
 ]
 
 TOOL_NAMES = [
@@ -663,6 +667,7 @@ TOOL_NAMES = [
     "mcp__notes__knowledge_changelog",
     "mcp__notes__query_graph_cypher",
     "mcp__notes__derive_xcallback_url",
+    *[f"mcp__notes__{t.name}" for t in CATALOG_TOOLS],
 ]
 
 
