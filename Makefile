@@ -710,6 +710,11 @@ install-hooks: ## Run public-check before every commit (adds .git/hooks/pre-comm
 # CROSS-STACK NETWORKING (private-site integration)
 # =============================================================================
 
+# $(call private_site_reach,<url>,<name>,<connect target>): fetch <url> from inside the private
+# site's mcp container (it has python; Kong's image no longer has wget). Exits 1 on failure.
+private_site_reach = docker inspect -f "{{.State.Running}}" private-site-mcp-1 2>/dev/null | grep -q true || { echo "❌ private-site-mcp-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }; \
+	docker exec private-site-mcp-1 python3 -c "import sys,urllib.request; urllib.request.urlopen(sys.argv[1], timeout=5)" $(1) 2>/dev/null && echo "✅ $(2) reachable from private-site" || { echo "❌ $(2) NOT reachable from private-site: run make $(3)"; exit 1; }
+
 langfuse-connect: ## Connect Langfuse to private-site_internal network (for Kong routing)
 	@docker network connect --alias langfuse private-site_internal knowledge-agents-langfuse-1 2>/dev/null && echo "✅ Langfuse connected to private-site_internal" || echo "⚠️  Already connected (or container not running)"
 
@@ -717,8 +722,7 @@ langfuse-disconnect: ## Disconnect Langfuse from private-site_internal network
 	@docker network disconnect private-site_internal knowledge-agents-langfuse-1 2>/dev/null && echo "✅ Langfuse disconnected" || echo "⚠️  Not connected"
 
 langfuse-check: ## Verify Langfuse is reachable from private-site network
-	@docker inspect -f "{{.State.Running}}" private-site-mcp-1 2>/dev/null | grep -q true || { echo "❌ private-site-mcp-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
-	@docker exec private-site-mcp-1 python3 -c "import urllib.request; print(urllib.request.urlopen('http://langfuse:3000/api/public/health').read().decode())" 2>/dev/null && echo "✅ Langfuse reachable from private-site" || echo "❌ Langfuse NOT reachable — run: make langfuse-connect"
+	@$(call private_site_reach,http://langfuse:3000/api/public/health,Langfuse,langfuse-connect)
 
 chat-connect: ## Connect chat UI to private-site_internal network (for Kong routing)
 	@docker network connect --alias chat private-site_internal knowledge-agents-chat-1 2>/dev/null && echo "✅ Chat connected to private-site_internal" || echo "⚠️  Already connected (or container not running)"
@@ -727,8 +731,7 @@ chat-disconnect: ## Disconnect chat UI from private-site_internal network
 	@docker network disconnect private-site_internal knowledge-agents-chat-1 2>/dev/null && echo "✅ Chat disconnected" || echo "⚠️  Not connected"
 
 chat-check: ## Verify chat UI is reachable from private-site network
-	@docker inspect -f "{{.State.Running}}" private-site-kong-1 2>/dev/null | grep -q true || { echo "❌ private-site-kong-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
-	@docker exec private-site-kong-1 wget -q --spider http://chat:80/health 2>/dev/null && echo "✅ Chat reachable from private-site" || echo "❌ Chat NOT reachable — run: make chat-connect"
+	@$(call private_site_reach,http://chat:80/health,Chat,chat-connect)
 
 claude-agent-connect: ## Connect claude-agent to private-site_internal network (for Kong routing)
 	@docker network connect --alias claude-agent private-site_internal knowledge-agents-claude-agent-1 2>/dev/null && echo "✅ Claude-agent connected to private-site_internal" || echo "⚠️  Already connected (or container not running)"
@@ -737,8 +740,7 @@ claude-agent-disconnect: ## Disconnect claude-agent from private-site_internal n
 	@docker network disconnect private-site_internal knowledge-agents-claude-agent-1 2>/dev/null && echo "✅ Claude-agent disconnected" || echo "⚠️  Not connected"
 
 claude-agent-check: ## Verify claude-agent is reachable from private-site network
-	@docker inspect -f "{{.State.Running}}" private-site-kong-1 2>/dev/null | grep -q true || { echo "❌ private-site-kong-1 is not running: the private site is down, so nothing there can reach us (start it from the private-site repo)"; exit 1; }
-	@docker exec private-site-kong-1 wget -q --spider http://claude-agent:8000/health 2>/dev/null && echo "✅ Claude-agent reachable from private-site" || echo "❌ Claude-agent NOT reachable — run: make claude-agent-connect"
+	@$(call private_site_reach,http://claude-agent:8000/health,Claude-agent,claude-agent-connect)
 
 cross-network-connect: ## Connect all services to private-site_internal network
 	@$(MAKE) langfuse-connect
