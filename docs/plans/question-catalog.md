@@ -42,6 +42,7 @@ itself. What that means, in his words and the decisions made while planning:
 | Say whether to scrub the private note text from git **history** too (rewrites public history, cannot be undone) | file is tracked in a public repo | nothing; Phase 0 removes it from the current tree either way | — |
 | OK the first publish of the shared site | — | Phase 4's last step | site is built and viewed locally |
 | OK deleting the old API's tests (Phase 8) | project rule: never remove tests without discussion | Phase 8 only | — |
+| Name the NotePlan folders the catalog may read (they go in `config/noteplan_sources.yaml`, which is public, so each folder name is public) | the list is empty; `make note-prepare` refuses every note (2026-11-30) | Phase 2's "one approved note" check, and every NotePlan claim | the note path was run end to end on a made-up folder and a copy of the vault |
 
 ## How the catalog is organised
 
