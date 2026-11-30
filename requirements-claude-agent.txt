@@ -2,7 +2,9 @@
 # Dependencies for the Claude Agent service
 
 # Claude Agent SDK
-claude-agent-sdk>=0.1.0
+# Pinned: the sdk runner reads its message types and the inprocess runner its in-process
+# tool server. Bump on purpose, then run make claude-agent-test and the eval with each runner.
+claude-agent-sdk==0.1.50
 
 # FastAPI + server
 fastapi>=0.100.0

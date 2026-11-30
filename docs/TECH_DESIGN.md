@@ -114,6 +114,24 @@ Both use 4096-dim Qwen3 embeddings with COSINE distance.
 3. **Rate limiting** — CLI auto-retries 429s with backoff. Manifests as slow responses (60-300s), not errors. SDK emits `RateLimitEvent`.
 4. **OAuth tokens** expire ~6 hours. Stored in named Docker volume. `make claude-agent-auth-seed` refreshes from host keychain.
 
+### Runners: one agent, three loops
+
+The agent's loop is picked per request (`runner` on the chat request), else by `CLAUDE_AGENT_RUNNER`:
+
+| Runner | Loop | Tools |
+|---|---|---|
+| `inprocess` | the SDK, today's default | registered inside the SDK's own process |
+| `sdk` | the SDK, with `cli_path` set to the installed `claude` when found | the stand-alone tool server `tool_server.py`, started over stdio |
+| `cli` | `claude -p --output-format stream-json` | the same stand-alone tool server, through `--mcp-config --strict-mcp-config` |
+
+Both stand-alone runners translate the raw stream through one shared `runners/events.py`, so the
+chat page and the evals see the same events whichever loop ran. The tool server is a separate
+process, so it does its own startup (`init_tool_clients`) and must reach Neo4j and the vault on its
+own. Choosing the default waits on scoring both with `make claude-agent-eval RUNNER=sdk` and
+`RUNNER=cli`. `claude-agent-sdk` is pinned (`requirements-claude-agent.txt`); bump it on purpose.
+
+The eval grader is `EVAL_GRADER_MODEL`, default `claude-haiku-5-5`.
+
 ### Multi-Turn Best Practice
 
 Split complex workflows into separate turns (one tool per turn). Each turn completes within API response windows. Multi-turn sessions maintain context via `session_id`.

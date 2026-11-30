@@ -197,6 +197,10 @@ build/sessions/{session_id}/
 | `/api/v1/sessions/{id}` | DELETE | Close a session |
 | `/api/v1/sessions/{id}/artifacts` | GET | List session files |
 
+Both chat endpoints take `{message, session_id?, runner?}`. `runner` (`inprocess`, `sdk` or `cli`)
+picks the agent loop for that one request; without it, `CLAUDE_AGENT_RUNNER` applies. Any other
+value is a 422.
+
 ## Key Design Decisions
 
 1. **Streaming-first with `StreamEvent`** -- Uses `query()` with `include_partial_messages=True` for real-time SSE streaming

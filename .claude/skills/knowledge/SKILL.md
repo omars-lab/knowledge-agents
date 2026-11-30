@@ -45,6 +45,11 @@ curl -s -m 300 -X POST http://localhost:8004/api/v1/chat \
   -d '{"message": "<USER_QUERY>"}'
 ```
 
+Add `"runner": "cli"` (or `"sdk"`, `"inprocess"`) to the body to pick which agent loop answers;
+without it the service's `CLAUDE_AGENT_RUNNER` is used. Questions about the AI question catalog
+("what are the open questions about X, who answers them") go to the catalog tools, which return
+public notes only.
+
 Parse the JSON response:
 - `response` — the agent's answer text
 - `tools_used` — which tools the agent called
