@@ -20,7 +20,7 @@ import time
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Optional
+from typing import Literal, Optional
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -239,6 +239,13 @@ app.add_middleware(
 class ChatRequest(BaseModel):
     message: str
     session_id: Optional[str] = None
+    # Which loop answers this one request; empty means CLAUDE_AGENT_RUNNER. Keep in step with runners.RUNNERS.
+    runner: Optional[Literal["inprocess", "sdk", "cli"]] = None
+
+
+def _settings_for(request: ChatRequest) -> ClaudeAgentSettings:
+    """The service settings, with this request's runner if it named one (a copy; the shared one is untouched)."""
+    return settings.model_copy(update={"runner": request.runner}) if request.runner else settings
 
 
 class ChatResponse(BaseModel):
@@ -279,7 +286,7 @@ async def chat(request: ChatRequest):
     try:
         response_text, metadata = await run_agent_buffered(
             message=request.message,
-            settings=settings,
+            settings=_settings_for(request),
             session_id=request.session_id,
         )
         elapsed_ms = int((time.monotonic() - start) * 1000)
@@ -348,7 +355,7 @@ async def chat_stream(request: ChatRequest):
         try:
             async for event in stream_agent_response(
                 message=request.message,
-                settings=settings,
+                settings=_settings_for(request),
                 session_id=request.session_id,
             ):
                 event_count += 1
