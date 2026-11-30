@@ -2,7 +2,7 @@
 id: v-0Iqqy3nCp54-01
 statement: A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it.
 source: v-0Iqqy3nCp54
-speaker: sp-businesscringe
+speaker: unattributed
 answers:
 - question: q-measure-real-work
   stance: nuance

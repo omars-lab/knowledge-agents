@@ -47,6 +47,7 @@ def test_a_name_spelled_in_the_details_is_kept_and_its_turns_join_up():
     ({"key": "A", "name": "Lovelace-Smith Ada"}, "not spelled"),
     ({"key": "A", "name": "Ada Lovelace-Smith", "same_as": "sp-nobody"}, "known speakers"),
     ({"key": "", "name": "Ada Lovelace-Smith"}, "key and a name"),
+    ({"key": "A", "name": "Example Channel"}, "channel's name does not count"),  # a channel is not a person
 ])
 def test_unanchored_speakers_are_refused_and_their_turns_stay_unattributed(speaker, why):
     got = check(BATCH, {"speakers": [speaker], "turns": [{"n": 2, "speaker": "A"}]})

@@ -2,7 +2,7 @@
 id: v-0Iqqy3nCp54-04
 statement: When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff.
 source: v-0Iqqy3nCp54
-speaker: sp-businesscringe
+speaker: unattributed
 answers:
 - question: q-measure-real-work
   stance: nuance

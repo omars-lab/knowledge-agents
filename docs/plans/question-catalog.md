@@ -293,3 +293,14 @@ Docs: every living doc named in `CLAUDE.md`, `hub.yaml` ports, `docs/issues/reti
   hub's job.
 - Naming speakers starts from metadata and the transcript; audio analysis is added only if Phase 0's
   research and real use show it is needed.
+
+## Decisions (Omar, 2026-11-29)
+
+- **Go ahead:** deploy this branch to the Mac Studio, publish the catalog site for the first
+  time, and retire the old OpenAI-based path, including deleting its tests (Phase 8).
+- **Git history:** scrub the private note text from history, then push. This is done before any
+  push, because a scrub afterwards would mean overwriting a public branch.
+- **Licence:** GPL v3. `pyproject.toml` now says so, to match `LICENSE`.
+- **Speakers:** a channel's name never stands in for a speaker. A claim with no clear speaker
+  stays unattributed until it is labelled by hand.
+- **NotePlan:** no folders are approved for now; `config/noteplan_sources.yaml` stays empty.

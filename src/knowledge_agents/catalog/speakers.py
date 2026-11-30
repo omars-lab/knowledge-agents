@@ -7,8 +7,9 @@ The speaker step hands back an answers file:
 
 A turn left out stays unattributed. Two rules keep a confident wrong name off a public page:
 
-- a name must be spelled out in the video's own written details (title, channel, description or
-  chapter titles). Captions mishear names, so a name heard only in them is refused;
+- a name must be spelled out in the video's own written details (title, description or chapter
+  titles). Captions mishear names, so a name heard only in them is refused. The channel's name
+  never counts: a channel is not a person;
 - `same_as` may only point at a speaker the batch listed, and a new speaker's id is made here from
   the name, never by the model, so one person gets one id.
 
@@ -50,8 +51,10 @@ def speaker_id(name: str) -> str:
 
 
 def written_details(details: dict[str, Any]) -> str:
+    """The title, description and chapter titles. The channel's name is left out on purpose: it
+    never stands in for a speaker (Omar, 2026-11-29), so a name found only there is refused."""
     chapters = " ".join(str(c.get("title", "")) for c in details.get("chapters") or [])
-    return _fold(" ".join(str(details.get(k) or "") for k in ("title", "channel", "description")) + " " + chapters)
+    return _fold(" ".join(str(details.get(k) or "") for k in ("title", "description")) + " " + chapters)
 
 
 def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
@@ -65,8 +68,9 @@ def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
             out.refused.append(f"speaker {s!r} needs a key and a name")
             continue
         if f" {_fold(name)} " not in details:
-            out.refused.append(f"speaker {key} '{name}' is not spelled in the video's title, channel, "
-                               "description or chapters; leave them unattributed")
+            out.refused.append(f"speaker {key} '{name}' is not spelled in the video's title, "
+                               "description or chapters (the channel's name does not count); "
+                               "leave them unattributed")
             continue
         same = s.get("same_as")
         if same is not None and same not in known:

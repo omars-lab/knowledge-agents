@@ -15,11 +15,12 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
      miss some changes, so one turn can hold two voices;
    - `known_speakers`: people already in the catalog, each `id` and `name`.
 2. Work out who is in the video. Use, in order: the description and title; a host introducing a
-   guest, or someone saying who they are; the channel, for a creator talking to camera. A host who
-   is never named is a speaker you can't name: leave their turns out.
+   guest, or someone saying who they are. The channel's name is never a speaker's name, even for a
+   creator talking to camera. A host who is never named is a speaker you can't name: leave their
+   turns out.
 3. List each person you can name under `speakers`:
    `{"key": "A", "name": "<as the details spell it>", "role": "<a few words, e.g. AI strategist at a storage company>"}`.
-   Spell the name exactly as the title, channel, description or a chapter title spells it;
+   Spell the name exactly as the title, description or a chapter title spells it;
    name_speakers.py refuses any other spelling. When the person is in `known_speakers`, add
    `"same_as": <their id>`.
 4. Under `turns`, list `{"n": <turn>, "speaker": "<key>"}` only for turns where the words make it
@@ -37,6 +38,7 @@ Rules:
 - Read only the batch file. If the answers file already exists, overwrite it; never read it or
   keep anything from it. A rerun must be a fresh read, or it cannot show what a second read finds.
 - Work only from the batch. Do not search the web or guess from what a name sounds like.
-- A satirical or acted character is not a speaker. A creator voicing their own commentary is,
-  named as the channel when the channel is their name for themselves.
+- A satirical or acted character is not a speaker. A creator voicing their own commentary is
+  named only when the title, description or a chapter spells their own name; otherwise leave
+  their turns out.
 - Reply with one line: how many speakers, and how many of the turns you named.

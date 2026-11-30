@@ -20,8 +20,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 15** (score 13): 2 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-businesscringe]], [[sp-val-bercovici]].
+- **Rank 2nd of 15** (score 11): 1 separate speaker answers it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
@@ -31,11 +31,11 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 
 ### Adds nuance
 
-- [[v-0Iqqy3nCp54-01]] A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it. (sp-businesscringe)
-- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (sp-businesscringe)
-- [[v-0Iqqy3nCp54-04]] When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff. (sp-businesscringe)
-- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (sp-businesscringe)
-- [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (sp-businesscringe)
+- [[v-0Iqqy3nCp54-01]] A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it. (unattributed)
+- [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
+- [[v-0Iqqy3nCp54-04]] When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff. (unattributed)
+- [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
+- [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
 - [[v-glttBBNorlQ-01]] Surveys of enterprise AI projects disagree sharply, one reporting most fail and a larger one reporting most succeed, partly because many projects are still experiments rather than production systems. (sp-val-bercovici)
 
 ## Depended on by
