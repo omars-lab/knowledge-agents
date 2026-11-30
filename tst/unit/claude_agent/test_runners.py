@@ -139,6 +139,13 @@ async def test_the_cli_runner_fails_loudly_when_the_tool_server_did_not_connect(
 
 
 @pytest.mark.asyncio
+async def test_a_pending_tool_server_names_the_claude_code_version_to_fix(tmp_path):
+    settings, _ = _fake_claude(tmp_path, _stream(server_status="pending"))
+    with pytest.raises(RunnerError, match="still connecting.*CLAUDE_CODE_VERSION"):
+        await _collect(cli_runner.run("q", settings))
+
+
+@pytest.mark.asyncio
 async def test_the_cli_runner_fails_loudly_on_a_non_zero_exit(tmp_path):
     settings, _ = _fake_claude(tmp_path, _stream(), code=3)
     with pytest.raises(RunnerError, match="exited 3: a line on stderr"):

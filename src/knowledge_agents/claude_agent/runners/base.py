@@ -36,6 +36,12 @@ def check_init(init: dict[str, Any] | None) -> None:
         raise RunnerError("the run ended before its init line; no tools were checked")
     servers = {s.get("name"): s.get("status") for s in init.get("mcp_servers", [])}
     status = servers.get(SERVER_NAME)
+    if status == "pending":
+        raise RunnerError(
+            f"the {SERVER_NAME!r} tool server was still connecting when the run started "
+            f"(claude_code_version={init.get('claude_code_version', 'unknown')}); this Claude Code "
+            "did not wait for it. Use the version pinned in the Dockerfile (CLAUDE_CODE_VERSION)"
+        )
     if status != "connected":
         raise RunnerError(
             f"the {SERVER_NAME!r} tool server is {status or 'missing'} (servers: {servers}); "
