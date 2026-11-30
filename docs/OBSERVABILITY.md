@@ -65,7 +65,7 @@
 
 | Source | Trace Name | Data Captured |
 |--------|-----------|---------------|
-| Claude Agent chat | `chat` | Input message, output response, cost, duration, tools used, session ID |
+| Claude Agent chat | `chat` | Input message, output response, cost, duration, tools used, session ID; under the `sdk` and `cli` runners also `runner` in the metadata, so the loops can be compared |
 | Summarizer batch | `summarize_batch` | Section count, model, per-section generation spans |
 | Tool calls | Tool name (e.g., `mcp__notes__read_note`) | Input parameters |
 
@@ -80,7 +80,7 @@ make langfuse-open   # Open Langfuse UI in browser
 ### Integration
 
 Langfuse tracing is integrated via `src/knowledge_agents/utils/langfuse_trace.py`:
-- **Graceful degradation** — if Langfuse is down, tracing is silently disabled
+- **Graceful degradation** — if Langfuse is down, tracing is switched off; on the `sdk`/`cli` runner path each failed Langfuse call logs `ev=langfuse_failed` instead of being hidden
 - **Config via env vars:** `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `LANGFUSE_HOST`
 - **SDK:** Langfuse Python v4 (`start_observation()` + `update()` + `end()`)
 - **Gotcha:** v4 SDK's `end()` doesn't accept `output` — must call `update(output=...)` first

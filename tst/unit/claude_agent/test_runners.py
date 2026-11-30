@@ -194,6 +194,65 @@ async def test_the_agent_uses_the_runner_setting_and_writes_the_session(monkeypa
     assert session["tools_used"] == [TOOL] and session["turns"] == 2
 
 
+class _FakeObservation:
+    def __init__(self, log, name):
+        self.log, self.name = log, name
+
+    def update(self, **kw):
+        self.log.append(("update", self.name, kw))
+
+    def end(self):
+        self.log.append(("end", self.name))
+
+
+class _FakeLangfuse:
+    def __init__(self, fail=False):
+        self.log, self.fail = [], fail
+
+    def start_observation(self, name, **kw):
+        if self.fail:
+            raise RuntimeError("langfuse is down")
+        self.log.append(("start", name, kw))
+        return _FakeObservation(self.log, name)
+
+
+def _fake_cli_run(monkeypatch):
+    async def fake_run(message, settings, session_id=None, translator=None):
+        for line in _stream():
+            for event in translator.feed(line):
+                yield event
+
+    monkeypatch.setattr(cli_runner, "run", fake_run)
+
+
+@pytest.mark.asyncio
+async def test_the_runner_path_traces_the_chat_and_its_tools_in_langfuse(monkeypatch, tmp_path):
+    _fake_cli_run(monkeypatch)
+    lf = _FakeLangfuse()
+    monkeypatch.setattr(agent, "get_langfuse", lambda: lf)
+    monkeypatch.setattr(agent, "langfuse_flush", lambda: lf.log.append(("flush",)))
+    monkeypatch.chdir(tmp_path)
+    await agent.run_agent_buffered("q", ClaudeAgentSettings(runner="cli"))
+
+    starts = [e for e in lf.log if e[0] == "start"]
+    assert starts[0][1] == "chat" and starts[0][2]["metadata"]["runner"] == "cli"
+    assert starts[1][1] == TOOL and starts[1][2]["as_type"] == "tool"
+    update = next(e for e in lf.log if e[0] == "update" and e[1] == "chat")[2]
+    assert update["output"] == "You have two widget notes."
+    assert update["metadata"]["runner"] == "cli" and update["metadata"]["tools_used"] == [TOOL]
+    assert ("end", "chat") in lf.log and lf.log[-1] == ("flush",)
+
+
+@pytest.mark.asyncio
+async def test_a_langfuse_failure_is_logged_and_the_chat_still_answers(monkeypatch, tmp_path, caplog):
+    _fake_cli_run(monkeypatch)
+    monkeypatch.setattr(agent, "get_langfuse", lambda: _FakeLangfuse(fail=True))
+    monkeypatch.chdir(tmp_path)
+    text, _ = await agent.run_agent_buffered("q", ClaudeAgentSettings(runner="cli"))
+    assert text == "You have two widget notes."
+    assert "ev=langfuse_failed" in caplog.text
+
+
 @pytest.mark.asyncio
 async def test_an_unknown_runner_is_refused():
     with pytest.raises(RunnerError, match="CLAUDE_AGENT_RUNNER"):

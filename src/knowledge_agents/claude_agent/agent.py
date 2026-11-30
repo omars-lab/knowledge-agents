@@ -382,22 +382,53 @@ async def _stream_from_runner(
     settings: ClaudeAgentSettings,
     session_id: str | None = None,
 ) -> AsyncIterator[dict[str, Any]]:
-    """Run the sdk or cli runner, then write the same session files the in-process path writes."""
+    """Run the sdk or cli runner, then write the same session files and Langfuse trace the in-process path writes."""
     runner = sdk_runner if settings.runner == "sdk" else cli_runner
     tr = StreamTranslator()
     start = time.monotonic()
     logger.info("ev=runner_start runner=%s message=%r", settings.runner, message[:120])
+    langfuse = get_langfuse()
+    trace = _trace_call(lambda: langfuse.start_observation(
+        name="chat", input=message,
+        metadata={"runner": settings.runner, "model": settings.claude_model or "default",
+                  "max_turns": settings.max_turns, "session_id": session_id or "new"},
+    )) if langfuse else None
     try:
         async for event in runner.run(message, settings, session_id, translator=tr):
-            if event["type"] == "result":
+            if event["type"] == "tool_complete" and trace:
+                _trace_call(lambda: langfuse.start_observation(
+                    name=event["name"], as_type="tool", input=(event.get("input") or "")[:500],
+                    trace_context=trace,
+                ).end())
+            elif event["type"] == "result":
                 _write_runner_session(settings, message, event, tr.text, tr.tool_calls)
+                if trace:
+                    _trace_call(lambda: trace.update(output=tr.text[:1000], metadata={
+                        "runner": settings.runner, "session_id": event.get("session_id"),
+                        "cost_usd": event.get("cost_usd") or 0, "turns": event.get("turns"),
+                        "duration_ms": int((time.monotonic() - start) * 1000),
+                        "tools_used": [tc["name"] for tc in tr.tool_calls],
+                    }))
             yield event
     except Exception as exc:
         logger.error("ev=runner_failed runner=%s secs=%.1f err=%s: %s", settings.runner,
                      time.monotonic() - start, type(exc).__name__, exc, exc_info=True)
         raise
+    finally:
+        if trace:
+            _trace_call(trace.end)
+            langfuse_flush()
     logger.info("ev=runner_end runner=%s secs=%.1f tools=%d", settings.runner,
                 time.monotonic() - start, len(tr.tool_calls))
+
+
+def _trace_call(fn):
+    """Run one Langfuse call; tracing must never break a chat, but a failure is logged, not hidden."""
+    try:
+        return fn()
+    except Exception as exc:
+        logger.warning("ev=langfuse_failed err=%s: %s", type(exc).__name__, exc)
+        return None
 
 
 def _write_runner_session(settings: ClaudeAgentSettings, message: str, result: dict[str, Any],
