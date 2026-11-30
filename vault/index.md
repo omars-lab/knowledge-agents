@@ -18,10 +18,10 @@ These seed questions are drafts (`state: proposed`) until Omar accepts them.
 | 7 | [[q-what-makes-an-agent]] What makes a system an agent rather than a chatbot? | 7 | 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1) |
 | 8 | [[q-benchmarks-trusted]] Can public benchmark scores be trusted? | 6.5 | 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched |
 | 9 | [[q-ai-changes-software-work]] How is AI changing the work of software engineers? | 5 | discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched |
-| 10 | [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts? | 5 | discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched |
-| 11 | [[q-long-context-vs-retrieval]] When does a long context window replace searching for the right documents? | 5 | discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched |
-| 12 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
-| 13 | [[q-ai-layoffs-pay-off]] Do companies that replace staff with AI actually save money? | 0 | no answers, dependents or weight yet |
-| 14 | [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning? | 0 | no answers, dependents or weight yet |
-| 15 | [[q-what-counts-as-agi]] What would count as artificial general intelligence? | 0 | no answers, dependents or weight yet |
+| 10 | [[q-ai-layoffs-pay-off]] Do companies that replace staff with AI actually save money? | 5 | discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched |
+| 11 | [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts? | 5 | discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched |
+| 12 | [[q-long-context-vs-retrieval]] When does a long context window replace searching for the right documents? | 5 | discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched |
+| 13 | [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning? | 5 | discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched |
+| 14 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
+| 15 | [[q-what-counts-as-agi]] What would count as artificial general intelligence? | 5 | discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched |
 <!-- catalog:generated:end -->

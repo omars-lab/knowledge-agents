@@ -1,0 +1,210 @@
+# Written by research.py merge on 2026-11-29 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-what-counts-as-agi
+researched_at: '2026-11-29'
+search_terms:
+- definition of agi
+- what counts as agi
+- how to tell if agi is reached
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 494
+  arxiv:
+    status: ok
+    searched: 3
+    found: 6
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45713959
+  title: A definition of AGI
+  where: Hacker News
+  date: '2025-10-26'
+  role: answers
+  engagement: 305
+  comments: 514
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42521530
+  title: Leaked Documents Show OpenAI Has a Clear Definition of 'AGI'
+  where: Hacker News
+  date: '2024-12-27'
+  role: discusses
+  engagement: 19
+  comments: 10
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49695333
+  title: When Did Our Definition of AGI Become So Piss-Weak?
+  where: Hacker News
+  date: '2026-09-14'
+  role: discusses
+  engagement: 14
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42111852
+  title: 'Ask HN: What''s the definition of AGI for 2025?'
+  where: Hacker News
+  date: '2024-11-12'
+  role: asks
+  engagement: 7
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45627764
+  title: The viral new "Definition of AGI" paper has fake citations which do not exist
+  where: Hacker News
+  date: '2025-10-18'
+  role: discusses
+  engagement: 7
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45733763
+  title: Microsoft and OpenAI have a financial definition of AGI (2024)
+  where: Hacker News
+  date: '2025-10-28'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42611738
+  title: 'Microsoft and OpenAI have a financial definition of AGI: Report'
+  where: Hacker News
+  date: '2025-01-06'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42593972
+  title: Microsoft and OpenAI have a financial definition of AGI
+  where: Hacker News
+  date: '2025-01-04'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45657618
+  title: Can we find a good definition of AGI?
+  where: Hacker News
+  date: '2025-10-21'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45638737
+  title: A Definition of AGI [pdf]
+  where: Hacker News
+  date: '2025-10-19'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2510.18212v3
+  title: A Definition of AGI
+  where: arXiv cs.AI
+  date: '2025-10-21'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.23643v1
+  title: AI Must Embrace Specialization via Superhuman Adaptable Intelligence
+  where: arXiv cs.AI
+  date: '2026-02-27'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2202.03153v1
+  title: 'Approaches to Artificial General Intelligence: An Analysis'
+  where: arXiv cs.AI
+  date: '2022-01-29'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2401.13142v4
+  title: 'Unsocial Intelligence: an Investigation of the Assumptions of AGI Discourse'
+  where: arXiv cs.CY
+  date: '2024-01-23'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2311.02462v5
+  title: Levels of AGI for Operationalizing Progress on the Path to AGI
+  where: arXiv cs.AI
+  date: '2023-11-04'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=_P9UykEJ3eU
+  title: What is artificial general intelligence? | Ian Bremmer Explains
+  where: GZERO Media
+  date: null
+  role: answers
+  engagement: 158396
+- site: youtube
+  url: https://www.youtube.com/watch?v=BTQhhj0NLe0
+  title: AGI Explained Without Hype
+  where: There's An AI For That
+  date: null
+  role: answers
+  engagement: 38410
+- site: youtube
+  url: https://www.youtube.com/watch?v=FgEF7sOW1_Q
+  title: What Is AGI? Artificial General Intelligence Explained | Boom or Doom?!
+  where: The Industry Portal
+  date: null
+  role: answers
+  engagement: 3361
+- site: youtube
+  url: https://www.youtube.com/watch?v=APSli0XHvh0
+  title: What the Heck Is AGI? A Beginner’s Guide to the Next Big Thing
+  where: AI For Humans
+  date: null
+  role: answers
+  engagement: 45897
+- site: youtube
+  url: https://www.youtube.com/watch?v=OwrWBRllPTY
+  title: What Is AGI? The True Definition of Human-Level AI Work
+  where: Reflecting AI
+  date: null
+  role: answers
+  engagement: 11
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q161VLqYbk4
+  title: What Is AGI? Artificial General Intelligence Explained Simply
+  where: What Is?
+  date: null
+  role: answers
+  engagement: 768
+- site: youtube
+  url: https://www.youtube.com/watch?v=jv3yz9NN2_A
+  title: What Is Artificial General Intelligence (AGI)? | AGI vs Narrow AI Explained
+  where: Expedition Money Snacks
+  date: null
+  role: answers
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=us_pnC6ETNA
+  title: 'It''s Official: We''ve Entered AGI'
+  where: Julia McCoy
+  date: null
+  role: discusses
+  engagement: 241471
+- site: youtube
+  url: https://www.youtube.com/watch?v=noPuRPDiY6k
+  title: AGI, are we there yet..
+  where: Caleb Writes Code
+  date: null
+  role: discusses
+  engagement: 132144
+- site: youtube
+  url: https://www.youtube.com/watch?v=YX0j2KSkr0A
+  title: The 5 Stages of AI Development | AGI | ANI | ASI | SINGULARITY
+  where: Technomics
+  date: null
+  role: answers
+  engagement: 306574
