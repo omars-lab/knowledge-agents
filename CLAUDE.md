@@ -244,6 +244,8 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 23. **A site page and a folder must not share a name.** With `cards.md` plus a `cards/` folder of PNGs, the comment server sends `/cards` to the empty folder (a 301 to `/cards/`), and browsers remember that redirect even after the folder is gone. The PNGs live in `card-pictures/` (`PICTURES_DIR` in `catalog/cards.py`); check a fixed redirect in a fresh browser context.
 
+24. **The Agent SDK runs its own bundled Claude Code unless told otherwise, and it lags far behind.** claude-agent-sdk 0.1.50 bundles 2.1.81; the installed `claude` was 2.1.332 (2026-11-29). On the old copy the rate-limit lines lacked the usage figure and a one-tool question cost ~30x more. The SDK runner sets `cli_path` to `CLAUDE_AGENT_CLAUDE_CLI` when it is on the PATH, and logs `ev=sdk_bundled_cli` each time it has to fall back. The stand-alone tool server inherits the parent's environment under both runners, so `CLAUDE_AGENT_*` settings reach it without going into the MCP config. Try either runner without the API server: `python -m knowledge_agents.claude_agent.runners --runner cli|sdk "question"`.
+
 ## Testing Rules
 
 ### Never Remove or Skip Tests

@@ -41,6 +41,12 @@ class ClaudeAgentSettings(BaseSettings):
     # Claude Agent SDK
     claude_model: str | None = None
     max_turns: int = 50
+
+    # Which loop answers a chat: "inprocess" (tools inside the SDK's process, the default),
+    # "sdk" or "cli" (both start the stand-alone tool server, tool_server.py). See runners/.
+    runner: str = "inprocess"
+    claude_cli: str = "claude"  # the claude binary the cli runner starts
+    tool_server_python: str = ""  # Python that runs the tool server; empty means this one
     session_idle_timeout: int = 600  # 10 min
 
     # Server
