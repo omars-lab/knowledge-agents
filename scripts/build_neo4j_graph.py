@@ -17,6 +17,7 @@ import asyncio
 import logging
 import os
 import sys
+import time
 from pathlib import Path
 
 # Add src to path for imports
@@ -51,8 +52,43 @@ async def build_neo4j_graph() -> None:
     await seed_graph_database_from_noteplan()
 
 
+def build_interval_seconds() -> int:
+    """Seconds between passes, from GRAPH_BUILD_INTERVAL_SECONDS (default 3600). 0 means one pass, then exit.
+
+    Before this, a pass exited 0 and Docker's restart policy started the next one about a minute
+    later, so the notes were rescanned every minute and `make verify` saw the service as restarting.
+    """
+    raw = os.environ.get("GRAPH_BUILD_INTERVAL_SECONDS", "3600")
+    try:
+        value = int(raw)
+    except ValueError:
+        raise SystemExit(
+            f"GRAPH_BUILD_INTERVAL_SECONDS is {raw!r}; set it to a whole number of seconds (0 = one pass)"
+        )
+    if value < 0:
+        raise SystemExit(f"GRAPH_BUILD_INTERVAL_SECONDS is {value}; it must be 0 or more")
+    return value
+
+
+async def run_forever(interval: int) -> None:
+    """One pass, then wait `interval` seconds, repeat. A failed pass is logged and retried next time."""
+    while True:
+        started = time.monotonic()
+        try:
+            await build_neo4j_graph()
+            logger.info(f"ev=graph_pass_ok secs={time.monotonic() - started:.1f} next_in={interval}")
+        except Exception as e:
+            secs = time.monotonic() - started
+            logger.error(f"ev=graph_pass_failed secs={secs:.1f} next_in={interval} err={e!r}", exc_info=True)
+        await asyncio.sleep(interval)
+
+
 def main():
     """Entry point for the script."""
+    interval = build_interval_seconds()
+    if interval:
+        asyncio.run(run_forever(interval))
+        return
     try:
         asyncio.run(build_neo4j_graph())
         logger.info("Neo4j graph building completed successfully")
