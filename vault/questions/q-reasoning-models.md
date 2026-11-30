@@ -19,7 +19,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 12** (score 7): 1 separate speaker answers it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 5th of 15** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
@@ -49,7 +49,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-rl-vs-fine-tuning-reasoning]]
 
 ## Where it's discussed on the web
 

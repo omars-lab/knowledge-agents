@@ -3,14 +3,15 @@
 suggestions:
 - id: s-001
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-11-29'
   question: q-measure-real-work
   'on': q-benchmarks-trusted
   reason: measuring real work matters most once you see where benchmark scores fall short
+  decided_at: '2026-11-29'
 - id: s-002
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-11-29'
   text: Do companies that replace staff with AI actually save money?
   id_new: q-ai-layoffs-pay-off
@@ -29,9 +30,10 @@ suggestions:
   depends_on:
   - id: q-measure-real-work
     reason: whether AI can stand in for staff rests on measuring what it does at real work
+  decided_at: '2026-11-29'
 - id: s-003
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-11-29'
   text: What would count as artificial general intelligence?
   id_new: q-what-counts-as-agi
@@ -49,9 +51,10 @@ suggestions:
   depends_on:
   - id: q-what-makes-an-agent
     reason: common definitions rest on a system doing work on its own, which is what makes an agent
+  decided_at: '2026-11-29'
 - id: s-004
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-11-29'
   text: Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
   id_new: q-rl-vs-fine-tuning-reasoning
@@ -69,3 +72,4 @@ suggestions:
   depends_on:
   - id: q-reasoning-models
     reason: you need to know what reasoning at answer time buys before asking how to train it
+  decided_at: '2026-11-29'

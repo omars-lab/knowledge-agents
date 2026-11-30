@@ -7,6 +7,7 @@ state: proposed
 weight: 0
 depends_on:
   - {id: q-what-counts-as-eval, reason: measuring real work is an eval with a messier task}
+  - {id: q-benchmarks-trusted, reason: measuring real work matters most once you see where benchmark scores fall short}
 asked_by: []
 search_terms: [ai productivity study, measuring ai productivity, ai real world tasks evaluation]
 visibility: public
@@ -19,7 +20,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 12** (score 11.5): 2 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 2nd of 15** (score 13): 2 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-businesscringe]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
@@ -40,6 +41,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 ## Depended on by
 
 - [[q-ai-changes-software-work]]
+- [[q-ai-layoffs-pay-off]]
 
 ## Where it's discussed on the web
 
