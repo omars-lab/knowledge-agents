@@ -125,7 +125,23 @@ Verify with: `make claude-agent-auth-status`
 
 See `/refresh-auth` for full auth management details.
 
+## Scripts — when to use each
+
+| Script | What it does | When to reach for it | Command |
+|---|---|---|---|
+| `scripts/start_stack.sh` | Checks Docker answers and can start a throwaway container, then starts each service on its own (`docker compose up -d --no-deps`) under a time limit and waits for it to be running or healthy. Logs `ev=` lines to `build/logs/start-stack.log`; stops at the first service that hangs or fails and names it | Always: `make start`, `make deploy` and `make local-deploy` use it through `make stack-up`. By hand to start a few services, or to skip one that hangs | `make stack-up`, `make stack-up ONLY="postgres neo4j qdrant claude-agent"`, `make stack-up SKIP="tidy-mcp"` |
+
+Exit codes: 2 Docker is not answering or cannot start any container (restart Docker Desktop, and
+check its screen for a dialog first); 3 starting a service hung or failed (the log names it; the
+daemon is probably wedged, so restart and rerun with `SKIP=<it>`); 4 a service stopped or never got
+healthy (`docker compose logs <it>`).
+
+Why one at a time: a single `docker compose up -d` for the whole stack froze the Studio's Docker
+daemon on 2026-11-29 and 2026-11-30, with containers stuck at "Created" and no error.
+
 ## Troubleshooting
+
+| Docker hangs: containers stuck at "Created", `docker start` never returns | The daemon is wedged. Restart Docker Desktop on the Studio, then `make deploy`; the start log names the service it stopped at |
 
 
 ### 8. Security and cross-stack checks

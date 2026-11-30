@@ -23,8 +23,11 @@ help: ## Show this help message
 	@echo "Available targets:"
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-15s\033[0m %s\n", $$1, $$2}'
 
-start: build docker-up ## Start the application (build + run)
+start: build stack-up ## Start the application (build, then start services one at a time)
 	@echo "✅ Application started"
+
+stack-up: ## Start services one at a time under time limits; log in build/logs/start-stack.log (ONLY=, SKIP=)
+	@bash .claude/skills/deploy/scripts/start_stack.sh
 
 stop: docker-down ## Start the application (build + run)
 	@echo "❌ Application stopped"

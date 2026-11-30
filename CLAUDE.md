@@ -122,6 +122,7 @@ make claude-agent-connect   # Connect claude-agent to private-site network
 
 # Deploy (Mac Studio or local)
 make deploy                 # Deploy to Mac Studio (or locally if on it)
+make stack-up [ONLY=] [SKIP=]  # Start services one at a time under time limits (make start uses it); log in build/logs/start-stack.log
 make local-deploy           # Deploy locally (LM_STUDIO_HOST=localhost)
 make verify                 # Post-deploy health checks (all services)
 make deploy-status          # Check container status on Mac Studio
