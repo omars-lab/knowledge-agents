@@ -15,6 +15,9 @@ from knowledge_agents.catalog.vault import Note, Vault
 SIZES = ((1080, 1350), (1200, 1200), (1600, 900))
 # The same words the question pages group answers under.
 STANCE_LABEL = {"agrees": "Agrees", "disagrees": "Disagrees", "nuance": "Adds nuance"}
+# Where the site keeps the PNGs. Not "cards": Quartz would make a cards/ folder next to
+# cards.html, and the server then sends /cards to the empty folder instead of the page.
+PICTURES_DIR = "card-pictures"
 STANCE_COLOUR = {"agrees": "#1f7a4d", "disagrees": "#b23a2e", "nuance": "#8a5a00"}
 
 
@@ -167,7 +170,7 @@ def gallery_markdown(entries: list[dict]) -> str:
         if not square:
             continue
         alt = row["alt"].replace("[", "(").replace("]", ")").replace("\n", " ")
-        lines += [f"## [[{row['id']}]]", "", f"![{alt}](cards/{row['id']}/{square})", "",
+        lines += [f"## [[{row['id']}]]", "", f"![{alt}]({PICTURES_DIR}/{row['id']}/{square})", "",
                   f"Answers [[{row['question_id']}]]."
                   + (f" [Watch the moment]({row['link']})." if row.get("link") else ""), ""]
     return "\n".join(lines)

@@ -32,7 +32,7 @@ sys.path.insert(0, str(REPO / "src"))
 
 from knowledge_agents.catalog.check import check_vault  # noqa: E402
 from knowledge_agents.catalog import graph  # noqa: E402
-from knowledge_agents.catalog.cards import gallery_markdown  # noqa: E402
+from knowledge_agents.catalog.cards import PICTURES_DIR, gallery_markdown  # noqa: E402
 from knowledge_agents.catalog.flow import flow_page  # noqa: E402
 from knowledge_agents.catalog.leaks import private_markers  # noqa: E402
 from knowledge_agents.catalog.vault import Vault, load_vault, split_frontmatter  # noqa: E402
@@ -206,10 +206,11 @@ def copy_cards(vault: Vault, content: Path, cards_dir: Path = CARDS_DIR) -> int:
         log("site_cards", cards=0, msg="no cards drawn yet; run make cards to add the page")
         return 0
     rows = [r for r in json.loads(manifest.read_text(encoding="utf-8"))["cards"]
-            if r["id"] in vault.notes and vault.notes[r["id"]].public]
+            if r["id"] in vault.notes and vault.notes[r["id"]].public
+            and not vault.notes[r["id"]].in_private_dir]
     for row in rows:
         for name in row["files"].values():
-            dest = content / "cards" / row["id"] / name
+            dest = content / PICTURES_DIR / row["id"] / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(cards_dir / row["id"] / name, dest)
     (content / "cards.md").write_text(gallery_markdown(rows), encoding="utf-8")
@@ -254,7 +255,9 @@ def build(vault_dir: Path, out: Path, content: Path) -> int:
 
     public, quartz = out / "public", REPO / "build" / "quartz"
     copied = copy_public(vault, content)
-    log("site_copy", public_notes=copied, private_left_out=len(vault.notes) - copied, content=content)
+    private = sum(1 for n in vault.notes.values() if not n.public or n.in_private_dir)
+    log("site_copy", public_notes=copied, private_left_out=private,
+        proposed_concepts_left_out=len(vault.notes) - copied - private, content=content)
 
     env = dict(os.environ, PATH=f"{node_bin_dir()}{os.pathsep}{os.environ.get('PATH', '')}")
     ensure_quartz(quartz, env)

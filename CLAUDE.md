@@ -241,6 +241,8 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 22. **Quartz's sidebar graph is a canvas, so page comments can't pin to one dot in it.** Comment on the matching box on `/flow`; each row and box there carries a `data-comment-id` (`flow-row-<id>`, `flow-<id>`, `flow-<id>-helps-<other>`).
 
+23. **A site page and a folder must not share a name.** With `cards.md` plus a `cards/` folder of PNGs, the comment server sends `/cards` to the empty folder (a 301 to `/cards/`), and browsers remember that redirect even after the folder is gone. The PNGs live in `card-pictures/` (`PICTURES_DIR` in `catalog/cards.py`); check a fixed redirect in a fresh browser context.
+
 ## Testing Rules
 
 ### Never Remove or Skip Tests

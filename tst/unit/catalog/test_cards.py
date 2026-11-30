@@ -91,6 +91,6 @@ def test_gallery_lists_square_cards_with_alt_and_links():
              "files": {"1200x1200": "1200x1200.png"}},
             {"id": "v-made-02", "question_id": "q-widgets", "alt": "x", "link": "", "files": {}}]
     text = gallery_markdown(rows)
-    assert "![Card (one)](cards/v-made-01/1200x1200.png)" in text
+    assert "![Card (one)](card-pictures/v-made-01/1200x1200.png)" in text
     assert "[Watch the moment](https://example.com/v)" in text
     assert "v-made-02" not in text
