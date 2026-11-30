@@ -20,7 +20,8 @@ logger = logging.getLogger(__name__)
 
 # LLM grading client — initialized lazily on first use
 _anthropic_client = None
-_GRADING_MODEL = "claude-haiku-4-5-20251001"
+# The model that grades answers; set EVAL_GRADER_MODEL to compare graders.
+_GRADING_MODEL = os.environ.get("EVAL_GRADER_MODEL") or "claude-haiku-5-5"
 
 
 def _get_anthropic_client():

@@ -10,6 +10,7 @@ Dimensions:
 from __future__ import annotations
 
 import logging
+import os
 from typing import Any
 
 logger = logging.getLogger(__name__)
@@ -72,7 +73,7 @@ def _llm_grade(
 
         client = anthropic.Anthropic()
         response = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model=os.environ.get("EVAL_GRADER_MODEL") or "claude-haiku-5-5",
             max_tokens=100,
             messages=[{
                 "role": "user",

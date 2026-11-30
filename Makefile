@@ -563,9 +563,9 @@ EVAL_DOCKER = docker compose run --rm \
 	-e PYTHONPATH=/app \
 	test
 
-claude-agent-eval: ## Run full Claude Agent eval suite (in Docker, works locally or on Mac Studio)
-	@echo "📊 Running Claude Agent eval suite..."
-	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner)
+claude-agent-eval: ## Run full Claude Agent eval suite (in Docker, works locally or on Mac Studio) [RUNNER=inprocess|sdk|cli]
+	@echo "📊 Running Claude Agent eval suite$(if $(RUNNER), (runner $(RUNNER)))..."
+	@$(call run,$(EVAL_DOCKER) python -m evals.claude_agent.runner$(if $(RUNNER), --runner $(RUNNER)))
 	@echo "✅ Eval suite completed"
 
 claude-agent-eval-search: ## Run only search evals
