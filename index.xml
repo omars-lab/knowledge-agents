@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>AI questions</title>
+      <link>https://omars-lab.github.io/knowledge-agents</link>
+      <description>Last 10 notes on AI questions</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>claims</title>
+    <link>https://omars-lab.github.io/knowledge-agents/claims/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/claims/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>questions</title>
+    <link>https://omars-lab.github.io/knowledge-agents/questions/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/questions/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>videos</title>
+    <link>https://omars-lab.github.io/knowledge-agents/sources/videos/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/sources/videos/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>sources</title>
+    <link>https://omars-lab.github.io/knowledge-agents/sources/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/sources/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>speakers</title>
+    <link>https://omars-lab.github.io/knowledge-agents/speakers/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/speakers/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>themes</title>
+    <link>https://omars-lab.github.io/knowledge-agents/themes/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/themes/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>ai</title>
+    <link>https://omars-lab.github.io/knowledge-agents/tags/ai</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/tags/ai</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>genai</title>
+    <link>https://omars-lab.github.io/knowledge-agents/tags/genai</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/tags/genai</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>google</title>
+    <link>https://omars-lab.github.io/knowledge-agents/tags/google</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/tags/google</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item><item>
+    <title>Tag Index</title>
+    <link>https://omars-lab.github.io/knowledge-agents/tags/</link>
+    <guid>https://omars-lab.github.io/knowledge-agents/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:01:39 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
