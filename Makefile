@@ -853,6 +853,10 @@ organize-accept: ## Make one suggestion (S=<id>), tried on a copy of the vault f
 organize-decline: ## Record Omar's no to one suggestion (S=<id>), so it is never suggested again
 	@PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py decline "$(S)"
 
+.PHONY: cards
+cards: ## Draw a card per public claim at 1080x1350, 1200x1200 and 1600x900 into build/cards (ONLY="<ids>" for some)
+	@PYTHONPATH=src python3 .claude/skills/make-cards/scripts/cards.py build $(if $(ONLY),--only $(ONLY))
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 

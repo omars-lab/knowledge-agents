@@ -19,6 +19,7 @@ The plan behind it is [`plans/question-catalog.md`](plans/question-catalog.md).
 | `make research-merge Q=<id>` / `ALL=1` | After the judge agent has labelled the batch, writes `vault/research/<id>.yaml`. |
 | `make organize-prepare` / `organize-merge` | Suggest how to organise the questions; each suggestion lands in `vault/suggestions.yaml` as open. See `/organize-questions`. |
 | `make organize-accept S=<id>` / `organize-decline S=<id>` | Apply one suggestion after Omar's yes (tried on a copy of the vault first), or record his no. |
+| `make cards` (`ONLY="<ids>"`) | Draws one card per public claim at 1080×1350, 1200×1200 and 1600×900 into `build/cards/` (not committed), with alt text; `make site-build` then adds a Cards page. Stops on private text or text that does not fit. See `/make-cards`. |
 | `make public-check` | The whole-repo check for home paths, personal emails and notebook outputs. Runs before `vault-check` in the commit hook and CI. |
 
 Both vault commands are `python -m knowledge_agents.catalog check|build --vault vault` and need
@@ -272,5 +273,7 @@ dependency loop it also skips `generated-current`, because the reading order can
 reading order), `rank.py`, `concepts.py` (concept types, everyday words, concept rules, finding concepts in note text), `discussion.py` (research file shape and rules), `dates.py`, `derive.py` (answers and edges from public notes), `generate.py`
 (generated sections), `check.py` (the rules), `patterns.py` (private-text patterns shared with
 `scripts/public_check.py`), `suggestions.py` (the suggestions file: rules, merge, applying one),
-`trial.py` (try a change on a copy of the vault first), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
+`trial.py` (try a change on a copy of the vault first), `cards.py` (what each claim card says,
+its HTML and the site's Cards page), `leaks.py` (the private-text scan the cards and the site
+share), `__main__.py` (the two commands). Tests: `tst/unit/catalog/`, made-up
 data only.

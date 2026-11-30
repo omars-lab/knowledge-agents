@@ -139,3 +139,14 @@ A living catalog mapping each feature to its implementing code, tests, and evals
 - Script: `.claude/skills/organize-questions/scripts/organize.py`; agent: `.claude/agents/question-organizer.md`
 **Tests**: `tst/unit/catalog/test_suggestions.py` (made-up questions)
 **Docs**: `.claude/skills/organize-questions/SKILL.md`, `docs/CATALOG.md` ("Suggestions file")
+
+## UC-13: Claim Cards to Share (NEW)
+
+**What**: One card per public claim: the question, the paraphrased answer with its stance, who said it and on which channel, and the moment in the video with its link. Drawn as PNGs at 1080×1350, 1200×1200 and 1600×900 with alt text, and shown on the catalog site's Cards page. Built from public notes only; the build stops if a card holds private text or its text does not fit
+**Commands**: `make cards [ONLY="<claim ids>"]`, then `make site-build`
+**Code**:
+- What a card says, its HTML, the Cards page: `src/knowledge_agents/catalog/cards.py`
+- Private-text scan shared with the site: `src/knowledge_agents/catalog/leaks.py`
+- Drawing with headless Chrome: `.claude/skills/make-cards/scripts/cards.py`; site copy: `copy_cards` in `.claude/skills/publish-hub/scripts/site.py`
+**Tests**: `tst/unit/catalog/test_cards.py` (made-up claims)
+**Docs**: `.claude/skills/make-cards/SKILL.md`, `docs/CATALOG.md`

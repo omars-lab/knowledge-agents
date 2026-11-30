@@ -17,6 +17,7 @@ Steps, each logged as one `ev=` line on stderr:
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import shutil
 import subprocess
@@ -31,7 +32,9 @@ sys.path.insert(0, str(REPO / "src"))
 
 from knowledge_agents.catalog.check import check_vault  # noqa: E402
 from knowledge_agents.catalog import graph  # noqa: E402
+from knowledge_agents.catalog.cards import gallery_markdown  # noqa: E402
 from knowledge_agents.catalog.flow import flow_page  # noqa: E402
+from knowledge_agents.catalog.leaks import private_markers  # noqa: E402
 from knowledge_agents.catalog.vault import Vault, load_vault, split_frontmatter  # noqa: E402
 
 SKILL = Path(__file__).resolve().parents[1]
@@ -44,6 +47,7 @@ SITE_PAGES = ("index.md",)  # vault-root pages that go on the site
 # Quartz always skips git-ignored files (`gitignore: true` in quartz/util/glob.ts), and build/ is
 # git-ignored, so the clean copy of public notes must sit outside the repo.
 DEFAULT_CONTENT = Path.home() / "Library" / "Caches" / "knowledge-agents" / "site-content"
+CARDS_DIR = REPO / "build" / "cards"  # drawn by .claude/skills/make-cards/scripts/cards.py
 
 
 class SiteError(Exception):
@@ -97,20 +101,6 @@ def ensure_quartz(quartz: Path, env: dict[str, str]) -> None:
     if not (quartz / "node_modules").exists():
         run(["npm", "ci", "--no-audit", "--no-fund"], cwd=quartz, env=env)
     log("quartz_ready", tag=tag)
-
-
-def private_markers(vault: Vault) -> dict[str, str]:
-    """Strings that must never appear in the site: each private note's id and title."""
-    markers: dict[str, str] = {}
-    for note in vault.notes.values():
-        if note.public:
-            continue
-        markers[note.id] = note.path
-        for key in ("question", "title", "statement", "name"):
-            value = str(note.meta.get(key, "")).strip()
-            if len(value) >= 12:  # short titles would match ordinary words
-                markers[value] = note.path
-    return markers
 
 
 BLOCK_START = ("#", "-", "*", ">", "|", "```", "<", "%%")
@@ -204,7 +194,27 @@ def copy_public(vault: Vault, content: Path) -> int:
                     text = link + text
             (content / page).write_text(text, encoding="utf-8")
     (content / "flow.md").write_text(flow_markdown(vault), encoding="utf-8")
+    copy_cards(vault, content)
     return count
+
+
+def copy_cards(vault: Vault, content: Path, cards_dir: Path = CARDS_DIR) -> int:
+    """The cards page and its square PNGs, when `make cards` has drawn them. Only cards for
+    claims that are public now are copied, so a claim made private since drops out."""
+    manifest = cards_dir / "manifest.json"
+    if not manifest.exists():
+        log("site_cards", cards=0, msg="no cards drawn yet; run make cards to add the page")
+        return 0
+    rows = [r for r in json.loads(manifest.read_text(encoding="utf-8"))["cards"]
+            if r["id"] in vault.notes and vault.notes[r["id"]].public]
+    for row in rows:
+        for name in row["files"].values():
+            dest = content / "cards" / row["id"] / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(cards_dir / row["id"] / name, dest)
+    (content / "cards.md").write_text(gallery_markdown(rows), encoding="utf-8")
+    log("site_cards", cards=len(rows))
+    return len(rows)
 
 
 def flow_markdown(vault: Vault) -> str:

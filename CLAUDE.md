@@ -84,6 +84,7 @@ make organize-merge [DRY=1]         # Add the agent's checked suggestions to vau
 make organize-list                  # The suggestions waiting for Omar's yes or no (also on vault/review.md)
 make organize-accept S=<id>         # Apply one, only after Omar says yes; tried on a copy of the vault first
 make organize-decline S=<id>        # Record Omar's no, so it is never suggested again
+make cards [ONLY="<ids>"]           # A card per public claim, PNG at 3 sizes, in build/cards; site-build adds a Cards page
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
@@ -135,6 +136,7 @@ make model-eval-report      # Generate comparison report from latest results
 - `/deploy [local|status|verify|down|logs]` — Deploy the stack to Mac Studio or locally
 - `/research-questions <id|all>` — How much each public question is asked, discussed and answered on the web; feeds "At a glance" and the rank
 - `/organize-questions` — Suggest new questions, "answer this first" links, theme moves, merges and splits; each waits for Omar's yes or no on `vault/review.md`
+- `/make-cards` — Draw a shareable card per public claim (question, answer, speaker, moment in the video) and add them to the site
 - `/ingest-source <youtube url>` — Read a video into the catalog; so far it fetches the raw captions and finds where the speaker changes
 
 ## Skill Conventions
