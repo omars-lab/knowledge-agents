@@ -59,14 +59,23 @@ def passage_hash(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
+def is_note_batch(batch: dict[str, Any]) -> bool:
+    """A batch cut from a NotePlan note: its passages carry heading paths, not times."""
+    return batch.get("kind") == "note"
+
+
 def check(batch: dict[str, Any], answers: dict[str, Any], public_questions: set[str]) -> Checked:
     passages = {p["n"]: p for p in batch.get("passages", [])}
+    timed = not is_note_batch(batch)
     out = Checked()
     for i, c in enumerate(answers.get("claims") or []):
-        c, note = _trim_to_passage(c, passages)
-        if note:
-            out.trimmed.append((i, note))
-        why = _problem(c, passages, public_questions)
+        if timed:
+            c, note = _trim_to_passage(c, passages)
+            if note:
+                out.trimmed.append((i, note))
+        else:
+            c = {k: v for k, v in c.items() if k not in ("start_seconds", "end_seconds")}
+        why = _problem(c, passages, public_questions, timed)
         if why:
             out.refused.append((i, why))
         else:
@@ -99,7 +108,8 @@ def _trim_to_passage(c: dict[str, Any], passages: dict[int, dict[str, Any]]) -> 
     return new, f"{start}-{end}s trimmed to {new['start_seconds']}-{new['end_seconds']}s (passage {p['n']})"
 
 
-def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_questions: set[str]) -> str | None:
+def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_questions: set[str],
+             timed: bool = True) -> str | None:
     p = passages.get(c.get("passage"))
     if p is None:
         return f"passage {c.get('passage')!r} is not in the batch"
@@ -111,12 +121,13 @@ def _problem(c: dict[str, Any], passages: dict[int, dict[str, Any]], public_ques
     run = longest_copied_run(statement, p["text"])
     if run > MAX_COPIED_WORDS:
         return f"statement copies {run} words in a row from the passage; paraphrase it"
-    start, end = c.get("start_seconds"), c.get("end_seconds")
-    if not all(isinstance(t, int) and not isinstance(t, bool) for t in (start, end)):
-        return "start_seconds and end_seconds must be whole seconds"
-    lo, hi = int(p["start_seconds"]), int(p["end_seconds"]) + 1
-    if not lo <= start <= end <= hi:
-        return f"{start}-{end}s is outside passage {p['n']} ({lo}-{hi}s)"
+    if timed:
+        start, end = c.get("start_seconds"), c.get("end_seconds")
+        if not all(isinstance(t, int) and not isinstance(t, bool) for t in (start, end)):
+            return "start_seconds and end_seconds must be whole seconds"
+        lo, hi = int(p["start_seconds"]), int(p["end_seconds"]) + 1
+        if not lo <= start <= end <= hi:
+            return f"{start}-{end}s is outside passage {p['n']} ({lo}-{hi}s)"
     pairs = c.get("answers") or []
     if not pairs:
         return "answers no question; propose it under new_questions instead"
@@ -147,6 +158,46 @@ def seen_before(claim: dict[str, Any], earlier: list[dict[str, Any]]) -> bool:
         if shared >= SEEN_OVERLAP * min(e - s, oe - os_) and asked & {a["question"] for a in old["answers"]}:
             return True
     return False
+
+
+def seen_before_in_note(claim: dict[str, Any], heading_path: list[str], earlier: list[dict[str, Any]]) -> bool:
+    """A note has no times, so a re-read's claim restates an earlier one from the same note when
+    both sit under the same heading path and answer a question in common."""
+    asked = {a["question"] for a in claim["answers"]}
+    return any(list(old.get("heading_path") or []) == list(heading_path)
+               and asked & {a["question"] for a in old.get("answers") or []} for old in earlier)
+
+
+def note_claim_notes(nid: str, batch: dict[str, Any], claims: list[dict[str, Any]],
+                     visibility: str = "private") -> dict[str, str]:
+    """Claim id -> note text for claims from a NotePlan note. Ids are the note id and a number in
+    section order, so a rerun on the same answers writes the same files. A note claim carries
+    its heading path in place of times and a link; its speaker is the note's author, Omar, so it
+    is left unattributed until a note says otherwise."""
+    passages = {p["n"]: p for p in batch["passages"]}
+    notes = {}
+    ordered = sorted(enumerate(claims), key=lambda kc: (kc[1]["passage"], kc[0]))
+    for k, (_, c) in enumerate(ordered, start=1):
+        cid = f"{nid}-{k:02d}"
+        meta = {
+            "id": cid,
+            "statement": c["statement"].strip(),
+            "source": nid,
+            "speaker": "unattributed",
+            "answers": [{"question": a["question"], "stance": a["stance"]} for a in c["answers"]],
+            **({"same_as": c["same_as"]} if c.get("same_as") else {"new": True}),
+            "heading_path": list(passages[c["passage"]]["heading_path"]),
+            "passage_hash": passage_hash(passages[c["passage"]]["text"]),
+            "visibility": visibility,
+        }
+        where = " › ".join(meta["heading_path"])
+        notes[cid] = _note(meta, f"# {meta['statement']}\n\nFrom the note, under {where}.\n")
+    return notes
+
+
+def note_source_note(nid: str, title: str, visibility: str = "private") -> str:
+    """The source note for a NotePlan note: its title only. Its file path never enters the vault."""
+    return _note({"id": nid, "title": title, "visibility": visibility}, f"# {title}\n\nA NotePlan note.\n")
 
 
 def video_id_note(vid: str) -> str:

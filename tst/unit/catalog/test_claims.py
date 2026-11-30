@@ -7,7 +7,16 @@ import pytest
 
 from knowledge_agents.catalog import generate
 from knowledge_agents.catalog.check import check_vault
-from knowledge_agents.catalog.claims import check, claim_notes, longest_copied_run, seen_before, video_note
+from knowledge_agents.catalog.claims import (
+    check,
+    claim_notes,
+    longest_copied_run,
+    note_claim_notes,
+    note_source_note,
+    seen_before,
+    seen_before_in_note,
+    video_note,
+)
 from knowledge_agents.catalog.vault import load_vault
 
 pytestmark = pytest.mark.unit
@@ -119,3 +128,67 @@ EARLIER = [{"start_seconds": 30, "end_seconds": 60, "answers": [{"question": "q-
 def test_a_rerun_claim_counts_as_had_before_only_on_the_same_time_and_question(start, end, question, had):
     claim = {"start_seconds": start, "end_seconds": end, "answers": [{"question": question, "stance": "agrees"}]}
     assert seen_before(claim, EARLIER) is had
+
+
+NOTE_ID = "n-model-notes"
+NOTE_BATCH = {"note": NOTE_ID, "kind": "note", "passages": [
+    {"n": 1, "heading_path": ["Model notes"], "text": "an opening about nothing much"},
+    {"n": 2, "heading_path": ["Model notes", "Cost"], "text": PASSAGE, "similar_claims": []},
+]}
+
+
+def note_claim(**over):
+    c = {"passage": 2, "statement": "Cheaper tokens lead to more use, so total spend rises.",
+         "answers": [{"question": "q-cost", "stance": "nuance"}]}
+    return {**c, **over}
+
+
+def test_a_note_claim_needs_no_times_and_any_given_are_dropped():
+    got = check(NOTE_BATCH, {"claims": [note_claim(), note_claim(start_seconds=5, end_seconds=900)]}, QUESTIONS)
+    assert got.refused == [] and got.trimmed == []
+    assert all("start_seconds" not in c for c in got.claims)
+
+
+@pytest.mark.parametrize("over,why", [
+    ({"passage": 9}, "not in the batch"),
+    ({"statement": PASSAGE}, "copies"),
+    ({"answers": [{"question": "q-private", "stance": "agrees"}]}, "not a public catalog question"),
+])
+def test_bad_note_claims_are_refused_like_video_claims(over, why):
+    got = check(NOTE_BATCH, {"claims": [note_claim(**over)]}, QUESTIONS)
+    assert len(got.refused) == 1 and why in got.refused[0][1]
+
+
+def test_note_claims_go_to_private_and_leave_the_public_pages_alone(tmp_path: Path):
+    root = tmp_path / "vault"
+    files = {
+        "themes/t-cost.md": "---\nid: t-cost\ntitle: Cost\nvisibility: public\n---\n",
+        "questions/q-cost.md": ("---\nid: q-cost\nquestion: Is intelligence getting cheaper?\ntheme: t-cost\n"
+                                "status: open\nstate: proposed\nweight: 0\nvisibility: public\ndepends_on: []\n---\n"),
+    }
+    for rel, text in files.items():
+        (root / rel).parent.mkdir(parents=True, exist_ok=True)
+        (root / rel).write_text(text, encoding="utf-8")
+    generate.write(load_vault(root))
+    before = {p: p.read_text() for p in root.rglob("*.md")}
+
+    private = {f"private/sources/notes/{NOTE_ID}.md": note_source_note(NOTE_ID, "Model notes")}
+    for cid, text in note_claim_notes(NOTE_ID, NOTE_BATCH, [note_claim()]).items():
+        private[f"private/claims/{cid}.md"] = text
+    for rel, text in private.items():
+        (root / rel).parent.mkdir(parents=True, exist_ok=True)
+        (root / rel).write_text(text, encoding="utf-8")
+    generate.write(load_vault(root))
+    vault = load_vault(root)
+    assert check_vault(vault).problems == []
+    assert {p: p.read_text() for p in before} == before  # no public page changed
+    c = vault.notes[f"{NOTE_ID}-01"]
+    assert c.meta["heading_path"] == ["Model notes", "Cost"] and c.meta["visibility"] == "private"
+
+
+def test_a_note_reread_claim_counts_as_had_before_only_under_the_same_heading_and_question():
+    earlier = [{"heading_path": ["Model notes", "Cost"], "answers": [{"question": "q-cost", "stance": "agrees"}]}]
+    assert seen_before_in_note(note_claim(), ["Model notes", "Cost"], earlier)
+    assert not seen_before_in_note(note_claim(), ["Model notes"], earlier)
+    other = note_claim(answers=[{"question": "q-other", "stance": "agrees"}])
+    assert not seen_before_in_note(other, ["Model notes", "Cost"], earlier)
