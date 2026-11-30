@@ -223,6 +223,52 @@ class TestQueryKnowledgeGraph:
             result = await query_knowledge_graph.handler({"query": "test"})
             assert result.get("is_error") is True
 
+    @pytest.mark.asyncio
+    async def test_query_with_dates_builds_a_filter(self):
+        """Date arguments become a search filter (they used to raise NameError on timezone)."""
+        from knowledge_agents.claude_agent.tools import query_knowledge_graph
+
+        mock_graphiti = AsyncMock()
+        mock_graphiti.search.return_value = []
+
+        with patch("knowledge_agents.claude_agent.tools.get_graphiti", return_value=mock_graphiti):
+            result = await query_knowledge_graph.handler({
+                "query": "made-up topic", "after_date": "2026-01-01", "before_date": "2026-02-01",
+            })
+
+        assert not result.get("is_error"), result
+        kwargs = mock_graphiti.search.call_args.kwargs
+        dates = [f.date for f in kwargs["search_filter"].created_at[0]]
+        assert [d.isoformat() for d in dates] == ["2026-01-01T00:00:00+00:00", "2026-02-01T00:00:00+00:00"]
+
+
+@pytest.mark.unit
+class TestKnowledgeChangelog:
+    """Tests for the knowledge_changelog tool."""
+
+    @pytest.mark.asyncio
+    async def test_changelog_reads_the_dates(self):
+        """Valid dates reach the queries as UTC (they used to raise NameError on timezone)."""
+        import knowledge_agents.claude_agent.tools as tools_mod
+
+        session = MagicMock()
+        session.run.return_value = []
+        driver = MagicMock()
+        driver.session.return_value.__enter__.return_value = session
+        settings = MagicMock()
+        with patch.object(tools_mod, "_neo4j_driver", driver), patch.object(tools_mod, "_settings", settings):
+            result = await tools_mod.knowledge_changelog.handler({"start_date": "2026-01-01", "end_date": "2026-01-31"})
+
+        assert not result.get("is_error"), result
+        assert session.run.call_args.kwargs["start"] == "2026-01-01T00:00:00+00:00"
+
+    @pytest.mark.asyncio
+    async def test_changelog_refuses_a_bad_date(self):
+        from knowledge_agents.claude_agent.tools import knowledge_changelog
+
+        result = await knowledge_changelog.handler({"start_date": "not a date", "end_date": "2026-01-31"})
+        assert result["is_error"] is True and "YYYY-MM-DD" in result["content"][0]["text"]
+
 
 @pytest.mark.unit
 class TestQueryGraphCypher:
