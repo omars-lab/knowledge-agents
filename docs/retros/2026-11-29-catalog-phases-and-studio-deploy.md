@@ -25,6 +25,13 @@ folded: no
   passed. Capped `mcp<2`, and the server now builds the tool server at startup so this fails there.
 - `make cross-network-check` said "run make chat-connect" when the private site had simply been
   stopped for months on the Studio; it now says the private site is down.
+- `Dockerfile`: Claude Code was installed unpinned, so the Studio's build cache kept 2.1.197 while
+  the laptop ran 2.1.332. On the old one the sdk and cli runners failed every case ("tool server
+  pending") and the inprocess runner hung for 5 minutes after tool calls. Pinned. My wrapper
+  around the eval logged `exit=0` with every case in error, because it took the exit code of a
+  pipe's last command; the eval itself exits 1. Use `set -o pipefail` in such wrappers.
+- `.claude/skills/deploy/scripts/service_logs.sh` crashed with a traceback when Loki answered
+  with something that was not JSON; it now prints `ev=loki_bad_reply` and falls back.
 - `scripts/verify.sh` checked Grafana on 3001 (it is on 3002) and printed `000000` for a failure.
 - The Edit tool often refused edits in the Phase 8 worktree; small python exact-replace scripts
   that print `ev=edited` or raise `ev=edit_miss` worked every time.

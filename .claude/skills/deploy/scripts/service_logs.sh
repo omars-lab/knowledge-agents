@@ -20,7 +20,12 @@ out="$(curl -sG --max-time 20 "$LOKI/loki/api/v1/query_range" \
 
 if [ -n "$out" ] && printf '%s' "$out" | python3 -c '
 import json, sys
-d = json.load(sys.stdin)
+raw = sys.stdin.read()
+try:
+    d = json.loads(raw)
+except ValueError:
+    print(f"ev=loki_bad_reply msg=\"Loki answered with something that is not JSON: {raw[:120]!r}\"", file=sys.stderr)
+    sys.exit(1)
 rows = sorted(v for s in d.get("data", {}).get("result", []) for v in s["values"])
 if not rows:
     sys.exit(1)
