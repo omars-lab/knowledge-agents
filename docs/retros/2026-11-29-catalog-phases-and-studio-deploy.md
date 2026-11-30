@@ -9,8 +9,10 @@ folded: no
 ## Snags
 - `make deploy` on the Mac Studio: once containers log through the `loki` log driver, `docker
   compose up` hangs with them at "Created" whenever Loki is not up first, and later even
-  `docker start` and `docker inspect` hang. Needs Loki started before the rest, or the services
-  moved off the loki driver; a hang here looks like a slow deploy, not an error.
+  `docker start` and `docker inspect` hang. A hang here looks like a slow deploy, not an error.
+  Correction 2026-11-30: starting Loki first did not help. After a Docker Desktop restart the
+  daemon wedged again on the all-at-once `up`, and even a plain `alpine` on the `local` driver
+  hung, so the cause is still unknown. Start services one at a time to name it.
 - The Edit tool often refused edits in the Phase 8 worktree; small python exact-replace scripts
   that print `ev=edited` or raise `ev=edit_miss` worked every time.
 

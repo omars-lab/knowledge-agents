@@ -56,10 +56,15 @@ Page comments are requests to weigh, not orders.
 ## Waiting on Omar
 
 - Review the named speakers and the proposed questions on `vault/review.md`.
-- Restart Docker Desktop on the Mac Studio (checked 2026-11-29: `docker start` and `docker inspect`
-  on the knowledge-agents containers hang; postgres, neo4j, qdrant, chat and loki run, langfuse,
-  claude-agent, tidy-mcp and prometheus sit at "Created"). A restart briefly stops immich and
-  plantuml too, which is why it waits for Omar. Holds up the Studio deploy and its full eval;
+- Restart Docker Desktop on the Mac Studio again, and first look at its screen for a Docker or
+  macOS permission dialog. Omar restarted it on 2026-11-30; Loki was started first and was ready,
+  then `make deploy` wedged the whole daemon again within minutes. Qdrant, clickhouse and minio
+  started; every other start hung, including a throwaway `alpine` with the `local` log driver, so
+  the Loki log driver alone is not the cause (qdrant uses it and started). The daemon's logs on the
+  Mac name no cause. Next time: no all-at-once `make deploy`; start one service at a time with
+  `docker compose up -d --no-deps <svc>` under a time limit (loki, postgres, neo4j, qdrant,
+  claude-agent first; tidy-mcp, grafana, prometheus last), so the one that hangs is named. A
+  restart briefly stops immich and plantuml too, which is why it waits for Omar. Holds up the Studio deploy and its full eval;
   meanwhile the catalog eval ran against an agent server on the laptop (2026-11-29: 5 of 5 passed
   on each runner; cost inprocess $0.49, sdk $0.24, cli $0.20). The full eval, which needs Neo4j
   and Qdrant, still waits on the Studio.
