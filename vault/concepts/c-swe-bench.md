@@ -24,5 +24,5 @@ _No public note mentions it yet._
 
 ## Narrower
 
-_None._
+- [[c-swe-bench-verified]] SWE-bench Verified
 <!-- catalog:generated:end -->
