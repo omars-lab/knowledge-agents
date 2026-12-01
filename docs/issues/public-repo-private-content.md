@@ -112,7 +112,8 @@ are checked out; they are local only and must not be pushed.
 
 - **GitHub still serves the old commits of the merged pull requests #1–#3** (`refs/pull/N/head`
   and their cached pages), which a force-push cannot reach. Only GitHub Support can remove them:
-  a request naming the repo and those pull requests. That one is for Omar to send.
+  a request naming the repo and those pull requests. Omar decided on 2026-12-01 not to send it,
+  so that text stays readable to anyone who opens those pull requests.
 - Any other clone made before 2026-11-29 (the Mac Studio's) still holds the old history; reset it
   to the new `main` rather than pulling, and never push from it.
 
