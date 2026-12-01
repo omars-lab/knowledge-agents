@@ -1,7 +1,7 @@
 # Done
 
-Finished work on the question catalog (branch `phase1/vault`, PR #4), moved here from the
-session's task list on 2026-11-29. What each piece does is in `docs/CATALOG.md`; why the plan
+Finished work on the question catalog, moved here from the session's task list (first on
+2026-11-29, for branch `phase1/vault`, PR #4). Open work is in `.claude/loop/question-catalog.md`. What each piece does is in `docs/CATALOG.md`; why the plan
 looks the way it does is in `docs/plans/question-catalog.md`.
 
 ## Making the public repo safe
@@ -35,3 +35,21 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 ## The site
 - The vault site built locally with Quartz 5.3.1 and added to the hub.
 - First publish, online at https://blog.bytesofpurpose.com/knowledge-agents/.
+
+## The agent and the stack (2026-11-29 to 2026-12-01)
+- Phase 6: one agent, three runners (inprocess, sdk, cli), scored on the catalog evals.
+- Phase 8: the old OpenAI-based path retired, its tests deleted with Omar's OK.
+- PR #6 brought back and merged; tidy-mcp PR #1 merged.
+- The Mac Studio switched to main and redeployed; the full eval run there.
+- The deploy check no longer refuses because of untracked local folders (PR #15).
+
+## The catalog, second stretch (2026-11-30 to 2026-12-01)
+- Search resolves glossary names to the questions that use them.
+- Benchmarks research (two researchers and a checker) became 15 glossary terms (PR #11).
+- Jobs-automation research (two researchers and a checker) became the question
+  q-share-of-jobs-agents-do.
+- Omar accepted all 15 terms and all 16 questions (PR #13); the review page is empty.
+- Web research for q-share-of-jobs-agents-do: 16 links, ranks 14th of 16 (PR #14).
+- The GitHub Support purge of old PRs #1–#3 added to the waiting list.
+- The loop prompt moved to `.claude/loop/question-catalog.md`, with `make loop-score` to measure
+  each round.

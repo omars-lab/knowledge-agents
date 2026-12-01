@@ -685,6 +685,9 @@ cards: ## Draw a card per public claim at 1080x1350, 1200x1200 and 1600x900 into
 catalog-export: ## Write build/catalog/export.json for the social hub: public questions by rank, claims with links, card paths
 	@PYTHONPATH=src python3 -m knowledge_agents.catalog export
 
+loop-score: catalog-export ## One line of catalog numbers into build/logs/loop.log: ITEM= USED=yes|no EVAL="cli=7/7" COST= MINUTES= [DRY=1]
+	@python3 scripts/loop_score.py --item "$(or $(ITEM),none)" --used "$(or $(USED),unknown)" --eval "$(or $(EVAL),unknown)" --cost "$(or $(COST),unknown)" --minutes "$(or $(MINUTES),unknown)" $(if $(DRY),--dry)
+
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build
 
