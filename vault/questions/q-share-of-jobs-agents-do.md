@@ -3,7 +3,7 @@ id: q-share-of-jobs-agents-do
 question: What share of US jobs can AI agents do on their own today?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-measure-real-work, reason: a share of jobs is only as good as the way real work was measured}

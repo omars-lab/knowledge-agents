@@ -3,7 +3,7 @@ id: q-agent-reliability
 question: How reliable are agents on long, many-step tasks today?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-what-makes-an-agent, reason: you need to agree on what an agent is before judging one}

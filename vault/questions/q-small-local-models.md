@@ -3,7 +3,7 @@ id: q-small-local-models
 question: When is a small model run on your own machine good enough?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}

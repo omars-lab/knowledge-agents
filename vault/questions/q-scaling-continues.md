@@ -3,7 +3,7 @@ id: q-scaling-continues
 question: Is making models bigger still the main way they get better?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on: []
 asked_by: []

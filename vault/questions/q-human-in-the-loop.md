@@ -3,7 +3,7 @@ id: q-human-in-the-loop
 question: Where should a person stay in the loop when an agent acts?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-agent-reliability, reason: where to check depends on where agents fail}

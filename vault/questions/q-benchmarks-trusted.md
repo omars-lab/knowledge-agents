@@ -3,7 +3,7 @@ id: q-benchmarks-trusted
 question: Can public benchmark scores be trusted?
 theme: t-evals
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-what-counts-as-eval, reason: you judge a benchmark against what a good eval is}
