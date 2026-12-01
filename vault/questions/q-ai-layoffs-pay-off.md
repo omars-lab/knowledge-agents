@@ -3,7 +3,7 @@ id: q-ai-layoffs-pay-off
 question: Do companies that replace staff with AI actually save money?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-measure-real-work, reason: whether AI can stand in for staff rests on measuring what it does at real work}

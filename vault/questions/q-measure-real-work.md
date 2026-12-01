@@ -3,7 +3,7 @@ id: q-measure-real-work
 question: How do you measure whether AI helps with real work?
 theme: t-evals
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-what-counts-as-eval, reason: measuring real work is an eval with a messier task}

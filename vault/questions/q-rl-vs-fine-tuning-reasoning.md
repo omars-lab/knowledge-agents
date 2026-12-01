@@ -3,7 +3,7 @@ id: q-rl-vs-fine-tuning-reasoning
 question: Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-reasoning-models, reason: you need to know what reasoning at answer time buys before asking how to train it}

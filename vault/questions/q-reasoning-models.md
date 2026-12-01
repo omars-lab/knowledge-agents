@@ -3,7 +3,7 @@ id: q-reasoning-models
 question: What changes when a model thinks longer before it answers?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-scaling-continues, reason: thinking longer is one answer to where gains come from now}

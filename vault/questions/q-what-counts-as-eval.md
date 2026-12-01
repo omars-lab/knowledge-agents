@@ -3,7 +3,7 @@ id: q-what-counts-as-eval
 question: What makes a good eval for an AI model?
 theme: t-evals
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on: []
 asked_by: []

@@ -3,7 +3,7 @@ id: q-ai-changes-software-work
 question: How is AI changing the work of software engineers?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-agent-reliability, reason: how much work moves to agents depends on how far they can be trusted}

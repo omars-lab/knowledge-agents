@@ -3,7 +3,7 @@ id: q-cost-of-intelligence
 question: How fast is the cost of AI falling, and what does that make possible?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on: []
 asked_by: []

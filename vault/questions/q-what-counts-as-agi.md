@@ -3,7 +3,7 @@ id: q-what-counts-as-agi
 question: What would count as artificial general intelligence?
 theme: t-evals
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on:
   - {id: q-what-makes-an-agent, reason: 'common definitions rest on a system doing work on its own, which is what makes an agent'}

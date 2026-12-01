@@ -3,7 +3,7 @@ id: q-what-makes-an-agent
 question: What makes a system an agent rather than a chatbot?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
 depends_on: []
 asked_by: []
