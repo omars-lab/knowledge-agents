@@ -26,6 +26,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
+**Concepts:** [[c-context-window|context window]] (term) · [[c-rag|search-then-answer]] (method)
+
 ## Answers
 
 _No claims answer this yet._

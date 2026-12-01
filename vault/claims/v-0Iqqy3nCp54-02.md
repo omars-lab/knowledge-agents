@@ -18,3 +18,7 @@ visibility: public
 # Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised.
 
 [At 0:15 in the video](https://www.youtube.com/watch?v=0Iqqy3nCp54&t=15s)
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+**Concepts:** [[c-ai-agent|AI agents]] (term)
+<!-- catalog:generated:end -->

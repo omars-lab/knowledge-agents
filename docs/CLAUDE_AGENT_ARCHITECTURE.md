@@ -137,12 +137,13 @@ stand-alone server `tool_server.py` over stdio. Names are `mcp__notes__<tool>`.
 | `knowledge_changelog(...)` | What changed in the graph, by date | Neo4j |
 | `query_graph_cypher(cypher)` | Read-only Cypher | Neo4j |
 | `derive_xcallback_url(file_path, heading)` | Generate NotePlan links | `noteplan_tools.py` pattern |
-| `search_questions(query, limit)` | Find public catalog questions by shared words; empty query lists the top ranked | `catalog.lookup` over `catalog.export.build_export` |
+| `search_questions(query, limit)` | Find public catalog questions by shared words and by glossary terms named in the query under any of their names (narrower terms included); empty query lists the top ranked | `catalog.lookup` over `catalog.export.build_export` |
 | `read_question(id)` | One question: status, rank reasons, claims by stance with speaker, source and timestamped link, what it depends on and what depends on it | same |
 | `question_dependencies(id)` | Questions to answer first, in reading order, and every question that leans on it | same |
 | `find_similar_claims(text, limit)` | Claims that make a point like the text, with the questions they answer | same |
+| `lookup_term(name)` | One glossary term by any name (RAG, retrieval-augmented generation): definition, other names, broader and narrower terms, the questions it reaches | same |
 
-The four catalog tools (`claude_agent/catalog_tools.py`) read `vault/` (setting `CLAUDE_AGENT_VAULT_DIR`,
+The five catalog tools (`claude_agent/catalog_tools.py`) read `vault/` (setting `CLAUDE_AGENT_VAULT_DIR`,
 default `vault`, relative to where the agent runs) and only ever return public notes: they build the
 same export the social hub reads, and scan each answer for private text before returning it, since
 tool results go to the Claude API. A missing vault folder is an error that names the setting.

@@ -85,6 +85,40 @@
         "quality": "Does the second answer pick out the question with no answers?"
       },
       "tags": ["catalog", "multi-turn"]
+    },
+    {
+      "id": "cat-006",
+      "description": "Should find questions by a short name of a glossary term (RAG), not only by shared words",
+      "turns": [
+        {"input": "Which catalog questions are about RAG?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__search_questions"],
+        "output_contains": ["retriev"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it search the catalog rather than answer from memory?",
+        "quality": "Does it name the long-context vs retrieval question and say RAG matched as a glossary term?"
+      },
+      "tags": ["catalog", "search", "glossary"]
+    },
+    {
+      "id": "cat-007",
+      "description": "Should look up a glossary term by another of its names and list the questions it reaches",
+      "turns": [
+        {"input": "What does SLM mean in the AI catalog's glossary, and which questions use it?"}
+      ],
+      "expected": {
+        "tools_used": ["mcp__notes__lookup_term"],
+        "output_contains": ["small"],
+        "session_created": true
+      },
+      "grading": {
+        "tool_usage": "Did it use lookup_term?",
+        "quality": "Does it give the definition, the other names, and the questions the term reaches?"
+      },
+      "tags": ["catalog", "glossary"]
     }
   ]
 }

@@ -26,6 +26,8 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 - **What the links do:** 0 ask it, 13 discuss it, 23 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
+**Concepts:** [[c-human-in-the-loop|in the loop]] (method)
+
 ## Answers
 
 ### Agrees

@@ -20,3 +20,7 @@ visibility: public
 # Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better.
 
 [At 1:30 in the video](https://www.youtube.com/watch?v=xCRvOUykOX0&t=90s)
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+**Concepts:** [[c-test-time-compute|compute at answer time]] (method)
+<!-- catalog:generated:end -->

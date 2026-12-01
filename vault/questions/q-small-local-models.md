@@ -26,6 +26,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
+**Concepts:** [[c-small-language-model|small model]] (term) · [[c-local-inference|run on your own machine]] (method)
+
 ## Answers
 
 _No claims answer this yet._

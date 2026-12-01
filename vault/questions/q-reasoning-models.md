@@ -26,6 +26,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - **What the links do:** 0 ask it, 6 discuss it, 47 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
+**Concepts:** [[c-test-time-compute|thinks longer]] (method)
+
 ## Answers
 
 ### Agrees

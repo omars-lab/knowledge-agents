@@ -11,7 +11,7 @@ broader: []
 related: [c-reasoning-model, c-scaling-law]
 wikidata: null
 url: null
-state: proposed
+state: accepted
 visibility: public
 ---
 
@@ -19,8 +19,6 @@ visibility: public
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
-
-_Proposed: these are the notes it would mark once accepted._
 
 - [[q-reasoning-models]] (question, as "thinks longer")
 - [[v-xCRvOUykOX0-03]] (claim, as "compute at answer time")

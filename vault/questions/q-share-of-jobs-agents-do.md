@@ -23,6 +23,8 @@ Studies built on US government job data give very different numbers. Some measur
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-share-of-jobs-agents-do`.
 
+**Concepts:** [[c-ai-agent|AI agents]] (term)
+
 ## Answers
 
 _No claims answer this yet._

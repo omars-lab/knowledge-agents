@@ -64,7 +64,9 @@ async def _answer(name: str, fn: Callable[[dict], Any], missing: str | None = No
     name="search_questions",
     description=(
         "Search the public AI question catalog: the key questions the AI field is asking, ranked. "
-        "Matches by shared words in the question and its theme; best match first, ties by rank. "
+        "Matches by shared words in the question and its theme, and by glossary terms: a query "
+        "naming a term by any of its names (an abbreviation like RAG, or a synonym) finds the "
+        "questions that term reaches. Best match first, ties by rank. "
         "An empty query lists the top-ranked questions. Returns each question's id, text, theme, "
         "status (open, partly answered, contested, settled) and rank score. Use read_question next."
     ),
@@ -140,4 +142,24 @@ async def find_similar_claims(args: dict[str, Any]) -> dict[str, Any]:
     return await _answer("find_similar_claims", lambda d: lookup.similar_claims(d, args["text"], limit))
 
 
-CATALOG_TOOLS = [search_questions, read_question, question_dependencies, find_similar_claims]
+@tool(
+    name="lookup_term",
+    description=(
+        "Look up a term in the catalog's glossary by any name it goes by (\"RAG\", "
+        "\"retrieval-augmented generation\" and \"search-then-answer\" are one term). Returns its "
+        "definition, other names, broader and narrower terms, and the questions it reaches, "
+        "narrower terms included. Use it when the user names a technical term or abbreviation."
+    ),
+    input_schema={
+        "type": "object",
+        "properties": {"name": {"type": "string", "description": "The term, abbreviation or phrase"}},
+        "required": ["name"],
+    },
+)
+async def lookup_term(args: dict[str, Any]) -> dict[str, Any]:
+    name = str(args["name"])
+    return await _answer("lookup_term", lambda d: lookup.find_term(d, name),
+                         missing=f"No glossary term goes by {name!r}. Try search_questions with the same words.")
+
+
+CATALOG_TOOLS = [search_questions, read_question, question_dependencies, find_similar_claims, lookup_term]

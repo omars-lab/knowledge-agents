@@ -157,7 +157,7 @@ See `docs/issues/retire-openai-agent-path.md`.
 
 ## UC-15: Ask the Agent About the Question Catalog (NEW)
 
-**What**: The Claude agent answers "what are the open questions about X, and who answers them?" from the public catalog. Four tools: search questions by shared words (or list the top ranked), read one question with its claims grouped by stance, the questions to answer first and the ones that lean on it, and claims that make a similar point. Public notes only: each tool builds the export and scans its answer for private text before it goes to the Claude API
+**What**: The Claude agent answers "what are the open questions about X, and who answers them?" from the public catalog. Five tools: search questions by shared words and by glossary terms under any of their names (so "RAG" finds the question about long context versus retrieval, which never says RAG; a broader term reaches its narrower terms' questions), or list the top ranked; read one question with its claims grouped by stance; the questions to answer first and the ones that lean on it; claims that make a similar point; and look up a glossary term by any name, with its definition, broader and narrower terms and the questions it reaches. Public notes only: each tool builds the export and scans its answer for private text before it goes to the Claude API
 **Commands**: `python -m knowledge_agents.claude_agent.runners --runner cli "What are the top open questions about agents?"` from the repo root (`CLAUDE_AGENT_VAULT_DIR` points elsewhere)
 **Code**:
 - Lookups over the export: `src/knowledge_agents/catalog/lookup.py`
