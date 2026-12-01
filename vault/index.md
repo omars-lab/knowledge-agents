@@ -10,7 +10,7 @@ These seed questions are drafts (`state: proposed`) until Omar accepts them.
 | Rank | Question | Score | Why |
 |---|---|---|---|
 | 1 | [[q-agent-reliability]] How reliable are agents on long, many-step tasks today? | 13 | 1 separate speaker answers it; 2 questions depend on it; contested: 1 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched |
-| 2 | [[q-measure-real-work]] How do you measure whether AI helps with real work? | 11 | 1 separate speaker answers it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched |
+| 2 | [[q-measure-real-work]] How do you measure whether AI helps with real work? | 12.5 | 1 separate speaker answers it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched |
 | 3 | [[q-what-counts-as-eval]] What makes a good eval for an AI model? | 11 | 4 questions depend on it; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched |
 | 4 | [[q-cost-of-intelligence]] How fast is the cost of AI falling, and what does that make possible? | 8.5 | 1 separate speaker answers it; 1 question depends on it; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched |
 | 5 | [[q-reasoning-models]] What changes when a model thinks longer before it answers? | 8.5 | 1 separate speaker answers it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched |
@@ -24,4 +24,5 @@ These seed questions are drafts (`state: proposed`) until Omar accepts them.
 | 13 | [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning? | 5 | discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched |
 | 14 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
 | 15 | [[q-what-counts-as-agi]] What would count as artificial general intelligence? | 5 | discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched |
+| 16 | [[q-share-of-jobs-agents-do]] What share of US jobs can AI agents do on their own today? | 0 | no answers, dependents or weight yet |
 <!-- catalog:generated:end -->

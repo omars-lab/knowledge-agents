@@ -25,7 +25,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Term
 
-- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 1 note.
+- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 2 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 0 notes.
 - **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 0 notes.
 - **[[c-context-window|context window]]** (also context length, long context): How much text a model can read at once, counted in tokens. Mentioned in 1 note.
