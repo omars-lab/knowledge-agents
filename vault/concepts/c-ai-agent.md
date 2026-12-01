@@ -22,6 +22,7 @@ visibility: public
 
 _Proposed: these are the notes it would mark once accepted._
 
+- [[q-share-of-jobs-agents-do]] (question, as "AI agents")
 - [[v-0Iqqy3nCp54-02]] (claim, as "AI agents")
 
 ## Narrower

@@ -19,7 +19,7 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 15** (score 7): 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Rank 7th of 16** (score 7): 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
