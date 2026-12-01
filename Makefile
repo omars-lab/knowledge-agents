@@ -323,6 +323,18 @@ claude-agent-auth-seed: ## Seed container auth from host macOS Keychain (no inte
 		'mkdir -p /home/agent/.claude && cat > /home/agent/.claude/.credentials.json && chmod 600 /home/agent/.claude/.credentials.json && echo "✅ Credentials seeded to container volume (.credentials.json)"'
 	@$(MAKE) claude-agent-auth-status
 
+claude-agent-auth-seed-studio: ## Copy this Mac's Claude login into the Studio's agent container (its login runs out ~every 6 h)
+	@CREDS=$$(security find-generic-password -s "Claude Code-credentials" -w 2>/dev/null); \
+	if [ -z "$$CREDS" ] || [ "$${#CREDS}" -lt 50 ]; then \
+		echo "ev=auth_seed_failed reason=no_keychain_login msg=\"run 'claude auth login' on this Mac first\""; \
+		exit 1; \
+	fi; \
+	echo "$$CREDS" | ssh $(STUDIO_HOST) "zsh -l -c 'docker exec -i knowledge-agents-claude-agent-1 bash -c \"mkdir -p /home/agent/.claude && umask 077 && cat > /home/agent/.claude/.credentials.json\"'" \
+		|| { echo "ev=auth_seed_failed reason=ssh_or_docker host=$(STUDIO_HOST)"; exit 1; }
+	@OUT=$$(ssh $(STUDIO_HOST) "zsh -l -c 'docker exec knowledge-agents-claude-agent-1 claude -p \"say ok\"'" 2>&1); \
+	case "$$OUT" in *ok*|*OK*|*Ok*) echo "ev=auth_seed_ok host=$(STUDIO_HOST)";; \
+	*) echo "ev=auth_seed_failed reason=check_failed msg=\"$$OUT\""; exit 1;; esac
+
 claude-agent-auth-status: ## Check Claude CLI auth status + credential expiry in container
 	@echo "🔍 Claude CLI auth status:"
 	@AUTH_JSON=$$(docker exec knowledge-agents-claude-agent-1 claude auth status --json 2>/dev/null); \
@@ -684,6 +696,9 @@ cards: ## Draw a card per public claim at 1080x1350, 1200x1200 and 1600x900 into
 
 catalog-export: ## Write build/catalog/export.json for the social hub: public questions by rank, claims with links, card paths
 	@PYTHONPATH=src python3 -m knowledge_agents.catalog export
+
+loop-score: catalog-export ## One line of catalog numbers into build/logs/loop.log: ITEM= USED=yes|no EVAL="cli=7/7" COST= MINUTES= [DRY=1]
+	@python3 scripts/loop_score.py --item "$(or $(ITEM),none)" --used "$(or $(USED),unknown)" --eval "$(or $(EVAL),unknown)" --cost "$(or $(COST),unknown)" --minutes "$(or $(MINUTES),unknown)" $(if $(DRY),--dry)
 
 site-build: ## Build the vault into a static site (public notes only) at build/site/public
 	@PYTHONPATH=src python3 .claude/skills/publish-hub/scripts/site.py build

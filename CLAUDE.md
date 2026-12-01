@@ -87,6 +87,7 @@ make organize-accept S=<id>         # Apply one, only after Omar says yes; tried
 make organize-decline S=<id>        # Record Omar's no, so it is never suggested again
 make cards [ONLY="<ids>"]           # A card per public claim, PNG at 3 sizes, in build/cards; site-build adds a Cards page
 make catalog-export                 # build/catalog/export.json for the social hub: questions by rank, claims, card paths (docs/CATALOG.md)
+make loop-score ITEM=<what> [USED=yes|no] [EVAL=] [DRY=1]  # One line of catalog numbers (answered, videos, claims...) into build/logs/loop.log; see .claude/loop/question-catalog.md
 
 # Data
 make db-seed                # Seed PostgreSQL + Qdrant from NotePlan files
@@ -103,6 +104,7 @@ make claude-agent-graph             # Render full knowledge graph as SVG
 make claude-agent-graph ENTITY="X"  # Render connections for entity X
 make claude-agent-auth-seed         # Refresh auth from host keychain
 make claude-agent-auth-status       # Check auth + token expiry
+make claude-agent-auth-seed-studio  # Copy this Mac's Claude login into the Studio's agent (it runs out ~every 6 h)
 
 # LM Studio (embedding infrastructure on Mac Studio)
 make lm-studio-status       # Check server, loaded models, API
