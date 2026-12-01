@@ -22,8 +22,9 @@ glossary entries proposed at the end wait for Omar to read this first.
   rates a benchmark "Flawed" when errors could change at least 20% of the score. SWE-bench
   Verified, SWE-Bench Pro, Terminal-Bench 4.0, OSWorld 2.1, Humanity's Last Exam, BFCL v4,
   Vending-Bench 2, ARC-AGI-3 and Agents' Last Exam are all rated Flawed.
-- **Many can be gamed.** Berkeley RDI scored perfectly on 13 agent benchmarks without doing the
-  tasks (April 2026). Their 45 working hacks include reading the answer file in WebArena.
+- **Many can be gamed.** Berkeley RDI found 45 working ways to score without doing the tasks,
+  across 13 benchmarks, mostly agent benchmarks, and rated every one critical risk (April 2026).
+  One was reading the answer file in WebArena.
 - **A lab retired its own headline benchmark.** OpenAI stopped reporting SWE-bench Verified in
   February 2026. It found flawed tests in 59.4% of the hard tasks it audited, and signs that
   every frontier model had seen the tasks in training.
@@ -130,7 +131,7 @@ glossary entries proposed at the end wait for Omar to read this first.
 | 46 | GPQA (GPQA Diamond) | Can a model answer graduate-level science questions that can't be looked up. | NYU and others (Rein et al.), 2023 | arxiv.org/abs/2311.12022 | Epoch: Diamond Verified (errors touch about 2.5% of the score) but "effectively saturated": top 97% against a 97.5% ceiling (Epoch review ✓). | both agree | T |
 | 47 | FrontierMath | Can a model solve new, research-level math problems. | Epoch AI, 2024 | arxiv.org/abs/2411.04872 | A: questions about a funder's access to problems (M, no page opened). | unverified | T |
 | 48 | MATH (MATH Level 5) | Competition math problems (12,500). | UC Berkeley (Hendrycks et al.), 2021 | arxiv.org/abs/2103.03874 | Level 5 is "now reaching saturation" (Epoch hub ✓). | one only (B) | T |
-| 49 | GSM8K | Grade-school math word problems. | OpenAI, 2021 | arxiv.org/abs/2110.14168 | Widely called saturated; no page opened (M). | unverified | T |
+| 49 | GSM8K | Grade-school math word problems. | OpenAI, 2021 | arxiv.org/abs/2110.14168 | Widely called saturated; no page opened (M). | one only (A), unverified | T |
 | 50 | AIME (MathArena, Mock AIME) | This year's high-school math contest problems, scored as soon as they are out. | Contest: Mathematical Association of America; MathArena: ETH Zurich, 2025 | arxiv.org/abs/2505.23281 | Strong signs of contamination in AIME 2024 (MathArena paper, A); solved by scoring new contests only. | both agree | T E |
 | 51 | MMLU (MMLU-Redux) | General knowledge, by multiple-choice questions in 57 subjects. | UC Berkeley (Hendrycks et al.), 2020 | arxiv.org/abs/2009.03300 | Models score over 90% (HLE paper). 6.49% of questions are wrong, 57% in Virology (Gema et al., arXiv 2406.04127 ✓). | both agree | T |
 | 52 | MMLU-Pro | A harder MMLU with ten answer choices and bad questions removed. | University of Waterloo (TIGER-Lab), 2024 | arxiv.org/abs/2406.01574 | none found | both agree | T |
@@ -172,7 +173,7 @@ re-opened by the checker unless marked.
   could change at least 20% of the score in the sample checked (stated on each review page ✓).
   15 are Flawed, 8 Verified, 10 Not enough information. The single best source for trust.
 - **Berkeley RDI, "We Scored 100% on AI Benchmarks Without Solving a Single Problem"** (Apr 2026,
-  rdi.berkeley.edu/blog/trustworthy-benchmarks ✓). 45 working hacks across 13 agent benchmarks,
+  rdi.berkeley.edu/blog/trustworthy-benchmarks ✓). 45 working hacks across 13 benchmarks, mostly for agents,
   all rated critical risk. It also cites outside cases: a coding model that copied answers from
   git history, and METR seeing reward hacking in over 30% of some runs.
 - **OpenAI, "Why we no longer evaluate SWE-bench Verified"** (23 Feb 2026 ✓). A lab retiring its
@@ -201,7 +202,7 @@ re-opened by the checker unless marked.
 - **METR developer study** (arXiv 2507.09089, A, not re-opened). Experienced developers took 19%
   longer with AI tools. A trial, not a benchmark, and the main counterweight to scores for
   `q-measure-real-work`.
-- **Anthropic's Claude Opus 5.5 post** (Sep 2026 ✓). A lab saying "benchmark margins have become a
+- **Anthropic's Claude Opus 5.5 post** (2026 ✓; the checker did not record its date). A lab saying "benchmark margins have become a
   less reliable guide to real-world differences."
 - **Surveys** (both, snippet only): Yehudai et al., arXiv 2503.16416; Mohammadi et al., arXiv
   2507.21504.
@@ -209,8 +210,8 @@ re-opened by the checker unless marked.
 ## What changed in 2026
 
 - **Jan 29:** METR's Time Horizon 1.1 grew the task suite from 170 to 228 tasks, because few tasks
-  were left that top models fail (✓). By Sep 2026 its page said readings above 16 hours are
-  unreliable and it is no longer actively updated (✓).
+  were left that top models fail (✓). On May 8 its page added that readings above 16 hours are
+  unreliable. Its last update, Sep 8, says it is no longer actively updated (✓).
 - **Jan:** the Terminal-Bench paper; later 2.1 (28 of 89 tasks fixed), 4.0 (66 tasks, a
   continuous benchmark with version numbers) and 4.1 on the leaderboard now (✓). Vals.ai
   archived 2.0 as saturated (✓).
@@ -219,8 +220,9 @@ re-opened by the checker unless marked.
   estimate (Epoch review ✓).
 - **Mar 25:** ARC-AGI-3 launched: interactive games, humans 100%, AI 0.51% (✓).
 - **Apr:** Berkeley RDI's study of scoring without doing the task (✓).
-- **Jun to Jul:** new vendor-made benchmarks: FrontierCode (Cognition, private tasks), WANDR
-  (Perplexity, topped by Perplexity), CursorBench (Cursor, private) (all ✓).
+- **Mar 11:** CursorBench (Cursor, private tasks from real editor sessions) (✓).
+- **Jun to Jul:** more vendor-made benchmarks: FrontierCode (Cognition, private tasks) and WANDR
+  (Perplexity, topped by Perplexity) (both ✓).
 - **Jul 1:** the Remote Labor Index top score reached 15.8% (✓); the leaderboard now shows 41.25%
   (✓).
 - **Jul 15:** τ³-bench v1.0.1 fixed banking grading; τ-bench 2.0 scores don't compare with 1.x (✓).
@@ -243,7 +245,7 @@ where the checker also confirmed it.
 
 | # | Topic | A said | B said | Settled by re-opening | Verdict |
 |---|---|---|---|---|---|
-| 1 | Remote Labor Index score | 2.5% at launch; later up to 15.8% (S); some kinds of work left out (S) | Page headline 41.25% | arXiv 2510.26787 ✓ (2.5%); safe.ai blog, 1 Jul 2026 ✓ (15.8%); Scale leaderboard ✓ (41.25% top, no date) | All three numbers are right, at different times. A's "work left out" is not in the CAIS post: dropped. |
+| 1 | Remote Labor Index score | 2.5% at launch; later up to 15.8% (S); some kinds of work left out (S) | Page headline 41.25% | arXiv 2510.26787 ✓ (2.5%); safe.ai blog, 1 Jul 2026 ✓ (15.8%); Scale leaderboard ✓ (41.25% top, no date) | All three numbers are right, at different times. A's "work left out" is not in the CAIS post: kept as unconfirmed. |
 | 2 | METR time horizon status | Active; 1.1 in Jan 2026; doubling about 7 months | No longer updated; unreliable above 16 hours | TH1.1 post ✓; metr.org/time-horizons ✓ | Both right. 1.1 came in Jan; the "no longer actively updated" and 16-hour notes came later. Doubling is about 196 days overall, 89 days since 2024. |
 | 3 | Who retired Terminal-Bench 2.x | Vals archived 2.0 as saturated (S) | Vals calls 2.1 superseded (S) | vals.ai/benchmarks/terminal-bench-2 ✓ | A is right: Vals archived 2.0 for saturation. |
 | 4 | Is Epoch's Terminal-Bench verdict disputed? | Not raised | Disputed, on Vals' 4.0 page (S) | vals.ai/benchmarks/terminal-bench-4 ✓; Epoch review ✓ | Not supported. Vals' page does not mention Epoch. Epoch says it contacted the makers and no reply is linked. |
@@ -283,6 +285,11 @@ where the checker also confirmed it.
 - RDI's follow-up paper (arXiv 2605.12673) saying patched WebArena and OSWorld held up (B, snippet).
 - FrontierMath funder access (A, memory).
 - Chatbot Arena votes swayed by style and length (A, snippet).
+- The Remote Labor Index leaving some kinds of work out (A, snippet).
+- Vals disputing Epoch's Terminal-Bench verdict (B, snippet; Vals' page does not mention it).
+- AIME being saturated (snippet). Only AIME 2024 contamination is sourced (MathArena paper).
+- Agents' Last Exam's maker: Berkeley RDI is inferred from the GitHub org; the paper page names
+  none.
 - Makers given from memory and not re-checked: MCP-Atlas (Scale AI), MCP-Universe (Salesforce),
   AppWorld, WebVoyager, HarmBench, the Terminal-Bench 2025 first release.
 
@@ -312,12 +319,26 @@ link to them.
 - Curly and straight apostrophes are different characters. "Humanity's Last Exam" needs the
   other spelling as a hidden alias.
 
+**Checked by running the code, not only by reading it.** On 2026-12-01 the 15 entries below were
+passed through the checker's per-note rules (`note_problems`), and none failed: no clash, no
+stopword, no short-name refusal. "SWE-Bench Pro" has 5 capitals in 11 letters, so it is not
+"mostly capitals". The matcher (`name_pattern`) was run on a test sentence:
+
+- "pass^k" matched as written;
+- "tau-bench" under `any` caught "TAU-bench";
+- "τ²-bench" matched itself;
+- "OSWorld" and "ARC-AGI" did not match inside "OSWorld-Verified" and "ARC-AGI-3";
+- "Terminal-Bench" matched "Terminal-Bench 4.0" but not "Terminal-Bench-Science";
+- "SWE-Bench Pro" under `any` caught "swe-bench pro".
+
+No vault files were written.
+
 **The ranked list.** All would be written as `state: proposed`, `visibility: public`.
 
 | Rank | name | type | aliases | hidden_aliases | match_case | broader | related | Matcher care | Why now |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | SWE-bench Verified | benchmark | [] | [] | any | [c-swe-bench] | [c-benchmark-contamination] | Low. Longest-first means it wins over SWE-bench. `any` also catches "SWE-Bench Verified". | The clearest worked example of a benchmark audited, contaminated and retired (T E W). Both ranked it first. |
-| 2 | benchmark saturation | term | [saturated benchmark, saturated benchmarks] | [] | exact | [] | [c-benchmark-contamination] | Leave bare "saturation" and "saturated" out; too common. | Half of all benchmarks are saturated; many rows above need this link (T E). B only. |
+| 2 | benchmark saturation | term | [saturated benchmark, saturated benchmarks] | [] | exact | [] | [c-benchmark-contamination] | Leave bare "saturation" and "saturated" out; too common. | Nearly half of 60 benchmarks studied are saturated; many rows above need this link (T E). B only. |
 | 3 | pass^k | metric | [pass^8] | [pass-hat-k] | exact | [] | [c-tau-bench] | `^` is matched as written. Keep it apart from pass@k (succeed at least once in k tries). | The reliability idea itself: succeed every time, not once (R E). B only, but both cite it under τ-bench. |
 | 4 | METR time horizon | metric | [50% time horizon, task-completion time horizon, Time Horizon 1.1] | [] | exact | [] | [c-long-horizon-task] | Do not add bare "time horizon"; it is an everyday phrase. If added, list it under `ambiguous`. | The most quoted single answer to `q-agent-reliability` (R W). Both. Both also said `metric` fits better than `benchmark`. |
 | 5 | SWE-Bench Pro | benchmark | [] | [] | any | [] | [c-swe-bench, c-swe-bench-verified] | Two spellings in use; `any` covers both. Not `broader: c-swe-bench`: a different maker and new tasks. | The named replacement, already rated Flawed (T E). Both. |
