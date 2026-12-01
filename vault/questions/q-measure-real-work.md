@@ -20,7 +20,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 15** (score 11): 1 separate speaker answers it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 2nd of 16** (score 12.5): 1 separate speaker answers it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
@@ -42,6 +42,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 
 - [[q-ai-changes-software-work]]
 - [[q-ai-layoffs-pay-off]]
+- [[q-share-of-jobs-agents-do]]
 
 ## Where it's discussed on the web
 
