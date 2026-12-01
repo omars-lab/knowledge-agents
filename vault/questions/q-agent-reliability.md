@@ -27,6 +27,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
+**Concepts:** [[c-long-horizon-task|many-step tasks]] (task)
+
 ## Answers
 
 ### Agrees

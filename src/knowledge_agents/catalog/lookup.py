@@ -10,6 +10,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from knowledge_agents.catalog import concepts
+
 WORD_RE = re.compile(r"[a-z0-9]+")
 # Words too common to tell two questions apart.
 STOPWORDS = {
@@ -48,22 +50,101 @@ def _brief(q: dict, themes: dict[str, str]) -> dict[str, Any]:
             "status": q["status"], "rank_score": q["rank"]["score"]}
 
 
-def search_questions(data: dict, query: str, limit: int = 10) -> list[dict[str, Any]]:
-    """Public questions sharing words with the query, best first; ties go to the higher rank.
+# A glossary term named in the query counts as this many shared words, so a question the term
+# marks ranks above one that only shares an everyday word with the query.
+TERM_WEIGHT = 2
 
+
+def _concepts(data: dict) -> dict[str, dict]:
+    return {c["id"]: c for c in data.get("concepts", [])}
+
+
+def narrower(data: dict, cid: str) -> list[str]:
+    """Every glossary term below this one through `broader`, all the way down."""
+    below: list[str] = []
+    queue = [cid]
+    while queue:
+        cur = queue.pop(0)
+        for c in data.get("concepts", []):
+            if cur in c["broader"] and c["id"] not in below and c["id"] != cid:
+                below.append(c["id"])
+                queue.append(c["id"])
+    return below
+
+
+def terms_in(data: dict, text: str) -> dict[str, str]:
+    """concept id -> the words in the text that named it, by any of its names (its aliases and
+    matched-only names too), ignoring case. A longer name wins over a shorter one inside it."""
+    found = []
+    for c in data.get("concepts", []):
+        for name in c["names"]:
+            found.append((len(name), name, concepts.name_pattern(name, re.IGNORECASE), c["id"]))
+    found.sort(key=lambda f: (-f[0], f[1]))
+    return concepts.find(text, [(p, cid) for _, _, p, cid in found])
+
+
+def term_questions(data: dict, cid: str) -> set[str]:
+    """The questions a term reaches: those it marks, those answered by claims it marks, and the
+    same for every narrower term (a search for "language model" finds "small language model")."""
+    by_id = _concepts(data)
+    claims = _claims(data)
+    out: set[str] = set()
+    for c in [cid, *narrower(data, cid)]:
+        row = by_id[c]
+        out.update(row["questions"])
+        for claim in row["claims"]:
+            out.update(a["question"] for a in claims.get(claim, {}).get("answers", []))
+    return out
+
+
+def search_questions(data: dict, query: str, limit: int = 10) -> list[dict[str, Any]]:
+    """Public questions for the query, best first; ties go to the higher rank.
+
+    A question scores one per word it shares with the query, plus TERM_WEIGHT per glossary term
+    the query names that reaches it (by any of the term's names, see term_questions). So "RAG"
+    finds the question about long context windows versus retrieval, which never says "RAG".
     An empty query lists the top questions by rank.
     """
     themes = _themes(data)
     want = words(query)
+    by_id = _concepts(data)
+    named = terms_in(data, query)
+    reach = {cid: term_questions(data, cid) for cid in named}
     scored = []
     for order, q in enumerate(data.get("questions", [])):  # already in rank order
         have = words(q["question"]) | words(themes.get(q["theme"], ""))
-        hits = len(want & have)
-        if want and not hits:
+        terms = sorted(by_id[cid]["name"] for cid, qids in reach.items() if q["id"] in qids)
+        hits = len(want & have) + TERM_WEIGHT * len(terms)
+        if (want or named) and not hits:
             continue
-        scored.append((-hits, order, q, sorted(want & have)))
+        scored.append((-hits, order, q, sorted(want & have), terms))
     scored.sort(key=lambda s: (s[0], s[1]))
-    return [{**_brief(q, themes), "matched_words": matched} for _, _, q, matched in scored[:limit]]
+    return [{**_brief(q, themes), "matched_words": matched, "matched_terms": terms}
+            for _, _, q, matched, terms in scored[:limit]]
+
+
+def find_term(data: dict, name: str) -> dict[str, Any] | None:
+    """One glossary term by any of its names (or its id), with its definition, the terms above
+    and below it, and the questions it reaches. None when no accepted term goes by that name."""
+    by_id = _concepts(data)
+    key = name.strip().casefold()
+    cid = next((c["id"] for c in by_id.values()
+                if key == c["id"].casefold() or key in {n.casefold() for n in c["names"]}), None)
+    if cid is None:
+        named = terms_in(data, name)
+        cid = next(iter(named), None)
+    if cid is None:
+        return None
+    row = by_id[cid]
+    questions = _questions(data)
+    return {
+        "id": cid, "name": row["name"], "type": row["type"], "definition": row["definition"],
+        "other_names": [n for n in row["names"] if n != row["name"]],
+        "broader": [{"id": b, "name": by_id[b]["name"]} for b in row["broader"] if b in by_id],
+        "narrower": [{"id": n, "name": by_id[n]["name"]} for n in narrower(data, cid)],
+        "questions": [{"id": q["id"], "question": q["question"]} for q in data.get("questions", [])
+                      if q["id"] in term_questions(data, cid) and q["id"] in questions],
+    }
 
 
 def _claim_row(c: dict, stance: str | None = None) -> dict[str, Any]:

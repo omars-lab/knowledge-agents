@@ -486,7 +486,7 @@ class TestMCPServerCreation:
 
         # read_note, build_knowledge_graph, query_knowledge_graph, knowledge_changelog, query_graph_cypher,
         # derive_xcallback_url, then the catalog's search_questions, read_question, question_dependencies,
-        # find_similar_claims
-        assert len(TOOL_NAMES) == 10
+        # find_similar_claims, lookup_term
+        assert len(TOOL_NAMES) == 11
         for name in TOOL_NAMES:
             assert name.startswith("mcp__notes__"), f"Invalid tool name: {name}"

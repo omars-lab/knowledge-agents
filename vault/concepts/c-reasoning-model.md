@@ -11,7 +11,7 @@ broader: [c-language-model]
 related: [c-test-time-compute]
 wikidata: null
 url: null
-state: proposed
+state: accepted
 visibility: public
 ---
 
@@ -19,8 +19,6 @@ visibility: public
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
-
-_Proposed: these are the notes it would mark once accepted._
 
 - [[v-xCRvOUykOX0-01]] (claim, as "reasoning models")
 - [[v-xCRvOUykOX0]] (video, as "reasoning models")

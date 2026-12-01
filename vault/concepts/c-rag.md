@@ -11,7 +11,7 @@ broader: []
 related: [c-context-window]
 wikidata: null
 url: null
-state: proposed
+state: accepted
 visibility: public
 ---
 
@@ -19,8 +19,6 @@ visibility: public
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
-
-_Proposed: these are the notes it would mark once accepted._
 
 - [[q-long-context-vs-retrieval]] (question, as "search-then-answer")
 

@@ -298,6 +298,13 @@ finds anything, nothing is written.
     "same_as": null,
     "cards": {"1080x1350": "build/cards/<claim id>/1080x1350.png", "1200x1200": "...", "1600x900": "..."},
     "card_alt": "Card. Question: ... (the alt text to post with the picture)"
+  }],
+  "concepts": [{
+    "id": "c-rag", "name": "retrieval-augmented generation", "type": "method",
+    "definition": "...",
+    "names": ["retrieval-augmented generation", "RAG", "search-then-answer"],
+    "broader": ["c-..."],
+    "questions": ["q-..."], "claims": ["<claim id>"]
   }]
 }
 ```
@@ -312,6 +319,10 @@ finds anything, nothing is written.
 - **`cards`** are paths from the repo root, from `build/cards/manifest.json`, and `card_alt` is the
   card's alt text from the same file. They are `{}` and `""` when
   `make cards` has not run, and the command says so; run `make cards` first to include them.
+- **`concepts`** is the glossary: accepted, public terms only. `names` holds every name the
+  term goes by, the matched-only ones too, because search matches on them; `questions` and
+  `claims` are the public notes its names are found in. The agent's search uses it so that a
+  question asked by another name (RAG, SLM, a synonym) still finds the right questions.
 - It logs `ev=catalog_export out=... questions=N claims=N claims_with_cards=N format=1`, or
   `ev=catalog_export result=refused why=vault_check|private_text`.
 

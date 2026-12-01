@@ -24,7 +24,19 @@ def question(qid: str, text: str, deps: list[str] = (), visibility: str = "publi
             + (f"depends_on:\n{dep}" if deps else "") + f"visibility: {visibility}\n---\n")
 
 
+def concept(cid: str, name: str, aliases: list[str] = (), hidden: list[str] = (), broader: list[str] = (),
+            state: str = "accepted") -> str:
+    return (f"---\nid: {cid}\nname: {name}\ntype: term\naliases: [{', '.join(aliases)}]\n"
+            f"hidden_aliases: [{', '.join(hidden)}]\nmatch_case: exact\nambiguous: []\n"
+            f"definition: A made-up definition of {name}.\nbroader: [{', '.join(broader)}]\nrelated: []\n"
+            f"state: {state}\nvisibility: public\n---\n\n# {name}\n")
+
+
 FILES = {
+    "concepts/c-money.md": concept("c-money", "money"),
+    "concepts/c-cost.md": concept("c-cost", "cost", aliases=["TCO"], hidden=["price tag"], broader=["c-money"]),
+    "concepts/c-gadget.md": concept("c-gadget", "gadget", aliases=["gadgets"]),
+    "concepts/c-draft.md": concept("c-draft", "widget build", aliases=["WB"], state="proposed"),
     "themes/t-one.md": "---\nid: t-one\ntitle: Widget economics\nvisibility: public\n---\n",
     "questions/q-what.md": question("q-what", "What is a widget?"),
     "questions/q-build.md": question("q-build", "How are widgets built?", deps=["q-what"]),
@@ -68,6 +80,37 @@ def test_search_finds_by_shared_words_and_never_private(data):
 def test_an_empty_search_lists_the_top_questions_by_rank(data):
     ids = [h["id"] for h in lookup.search_questions(data, "", limit=2)]
     assert ids == [q["id"] for q in data["questions"][:2]]
+
+
+def test_the_export_holds_accepted_terms_marking_public_notes_only(data):
+    rows = {c["id"]: c for c in data["concepts"]}
+    assert set(rows) == {"c-money", "c-cost", "c-gadget"}  # the proposed term stays out
+    assert rows["c-cost"]["names"] == ["cost", "TCO", "price tag"]
+    assert rows["c-cost"]["questions"] == ["q-worth"] and "v-made-01" in rows["c-cost"]["claims"]
+    assert rows["c-gadget"]["questions"] == [] and rows["c-gadget"]["claims"] == []  # only private notes say it
+
+
+def test_search_finds_a_question_by_another_name_of_a_term(data):
+    hits = lookup.search_questions(data, "tco")
+    assert [h["id"] for h in hits] == ["q-worth"]
+    assert hits[0]["matched_terms"] == ["cost"] and hits[0]["matched_words"] == []
+    assert [h["id"] for h in lookup.search_questions(data, "what's the price tag")] == ["q-worth"]
+
+
+def test_search_by_a_broader_term_reaches_the_narrower_terms_questions(data):
+    hits = lookup.search_questions(data, "money")
+    assert [h["id"] for h in hits] == ["q-worth"] and hits[0]["matched_terms"] == ["money"]
+    assert lookup.search_questions(data, "WB") == []  # a proposed term's name is not matched
+
+
+def test_find_term_by_any_name_with_broader_narrower_and_questions(data):
+    term = lookup.find_term(data, "TCO")
+    assert term["id"] == "c-cost" and term["other_names"] == ["TCO", "price tag"]
+    assert term["broader"] == [{"id": "c-money", "name": "money"}]
+    assert term["questions"] == [{"id": "q-worth", "question": "Are widgets worth the cost?"}]
+    assert lookup.find_term(data, "money")["narrower"] == [{"id": "c-cost", "name": "cost"}]
+    assert lookup.find_term(data, "gadgets")["questions"] == []  # never the private question
+    assert lookup.find_term(data, "WB") is None and lookup.find_term(data, "nothing like it") is None
 
 
 def test_read_question_groups_claims_and_hides_private_links(data):

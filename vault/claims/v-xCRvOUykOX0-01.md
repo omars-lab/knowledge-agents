@@ -18,3 +18,7 @@ visibility: public
 # Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis.
 
 [At 0:10 in the video](https://www.youtube.com/watch?v=xCRvOUykOX0&t=10s)
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+**Concepts:** [[c-reasoning-model|reasoning models]] (term)
+<!-- catalog:generated:end -->

@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from knowledge_agents.catalog import concepts
 from knowledge_agents.catalog.derive import claim_answers, derive
 from knowledge_agents.catalog.leaks import private_markers, scan_text
 from knowledge_agents.catalog.vault import Note, Vault
@@ -104,7 +105,31 @@ def build_export(vault: Vault, manifest: dict | None = None, cards_dir: str = "b
         "themes": [{"id": t.id, "title": str(t.meta.get("title", ""))} for t in themes.values()],
         "questions": q_rows,
         "claims": c_rows,
+        "concepts": _concept_rows(vault, set(questions), {c["id"] for c in c_rows}),
     }
+
+
+def _concept_rows(vault: Vault, question_ids: set[str], claim_ids: set[str]) -> list[dict[str, Any]]:
+    """The glossary: public accepted concepts, each with every name it goes by (hidden ones too,
+    since search matches on them) and the public questions and claims its names are found in."""
+    accepted = [c for c in vault.of_kind("concept", public_only=True)
+                if not c.in_private_dir and c.meta.get("state") == "accepted"]
+    notes = [n for n in vault.notes.values() if n.public and not n.in_private_dir and n.kind != "concept"]
+    found = concepts.mentions(notes, accepted)
+    rows = []
+    for c in sorted(accepted, key=lambda c: c.id):
+        marked = [nid for nid, hits in found.items() if c.id in hits]
+        rows.append({
+            "id": c.id,
+            "name": str(c.meta.get("name", "")),
+            "type": str(c.meta.get("type", "")),
+            "definition": str(c.meta.get("definition", "")).strip(),
+            "names": [text for text, _ in concepts.labels(c.meta)],
+            "broader": [b for b in concepts.ids(c.meta, "broader") if b in {a.id for a in accepted}],
+            "questions": sorted(n for n in marked if n in question_ids),
+            "claims": sorted(n for n in marked if n in claim_ids),
+        })
+    return rows
 
 
 def check_export(vault: Vault, text: str) -> None:
