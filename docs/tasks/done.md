@@ -42,6 +42,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - PR #6 brought back and merged; tidy-mcp PR #1 merged.
 - The Mac Studio switched to main and redeployed; the full eval run there.
 - The deploy check no longer refuses because of untracked local folders (PR #15).
+- Redeployed to the Studio after #14 and #15; its expired login re-copied with the new
+  `make claude-agent-auth-seed-studio`; catalog evals 7 of 7 ($0.34). The retired `test`
+  container removed from the Studio.
 
 ## The catalog, second stretch (2026-11-30 to 2026-12-01)
 - Search resolves glossary names to the questions that use them.

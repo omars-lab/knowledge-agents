@@ -104,6 +104,7 @@ make claude-agent-graph             # Render full knowledge graph as SVG
 make claude-agent-graph ENTITY="X"  # Render connections for entity X
 make claude-agent-auth-seed         # Refresh auth from host keychain
 make claude-agent-auth-status       # Check auth + token expiry
+make claude-agent-auth-seed-studio  # Copy this Mac's Claude login into the Studio's agent (it runs out ~every 6 h)
 
 # LM Studio (embedding infrastructure on Mac Studio)
 make lm-studio-status       # Check server, loaded models, API

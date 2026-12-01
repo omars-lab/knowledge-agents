@@ -323,6 +323,18 @@ claude-agent-auth-seed: ## Seed container auth from host macOS Keychain (no inte
 		'mkdir -p /home/agent/.claude && cat > /home/agent/.claude/.credentials.json && chmod 600 /home/agent/.claude/.credentials.json && echo "✅ Credentials seeded to container volume (.credentials.json)"'
 	@$(MAKE) claude-agent-auth-status
 
+claude-agent-auth-seed-studio: ## Copy this Mac's Claude login into the Studio's agent container (its login runs out ~every 6 h)
+	@CREDS=$$(security find-generic-password -s "Claude Code-credentials" -w 2>/dev/null); \
+	if [ -z "$$CREDS" ] || [ "$${#CREDS}" -lt 50 ]; then \
+		echo "ev=auth_seed_failed reason=no_keychain_login msg=\"run 'claude auth login' on this Mac first\""; \
+		exit 1; \
+	fi; \
+	echo "$$CREDS" | ssh $(STUDIO_HOST) "zsh -l -c 'docker exec -i knowledge-agents-claude-agent-1 bash -c \"mkdir -p /home/agent/.claude && umask 077 && cat > /home/agent/.claude/.credentials.json\"'" \
+		|| { echo "ev=auth_seed_failed reason=ssh_or_docker host=$(STUDIO_HOST)"; exit 1; }
+	@OUT=$$(ssh $(STUDIO_HOST) "zsh -l -c 'docker exec knowledge-agents-claude-agent-1 claude -p \"say ok\"'" 2>&1); \
+	case "$$OUT" in *ok*|*OK*|*Ok*) echo "ev=auth_seed_ok host=$(STUDIO_HOST)";; \
+	*) echo "ev=auth_seed_failed reason=check_failed msg=\"$$OUT\""; exit 1;; esac
+
 claude-agent-auth-status: ## Check Claude CLI auth status + credential expiry in container
 	@echo "🔍 Claude CLI auth status:"
 	@AUTH_JSON=$$(docker exec knowledge-agents-claude-agent-1 claude auth status --json 2>/dev/null); \
