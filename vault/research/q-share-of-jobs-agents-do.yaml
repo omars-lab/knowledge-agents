@@ -1,0 +1,138 @@
+# Written by research.py merge on 2026-12-01 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-share-of-jobs-agents-do
+researched_at: '2026-12-01'
+search_terms:
+- percent of jobs ai can automate
+- iceberg index mit
+- onet ai exposure
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 45
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47722758
+  title: 'The Iceberg Index: Measuring Skills-Centered Exposure in the AI Economy [pdf]'
+  where: Hacker News
+  date: '2026-04-10'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=7c1xhcV9QqU
+  title: 'Godfather of AI: "These jobs won''t exist in 24 months..."'
+  where: IQByte
+  date: null
+  role: discusses
+  engagement: 53482
+- site: youtube
+  url: https://www.youtube.com/watch?v=TJCZynXOUWU
+  title: 27% Percent of Jobs Are At Highest Risk of AI Automation
+  where: 'The AI Daily Brief: Artificial Intelligence News'
+  date: null
+  role: discusses
+  engagement: 851
+- site: youtube
+  url: https://www.youtube.com/watch?v=nzAG99YVd14
+  title: Top 20 Jobs AI Will Replace
+  where: The Infographics Show
+  date: null
+  role: discusses
+  engagement: 308153
+- site: youtube
+  url: https://www.youtube.com/watch?v=0lwftepuvYA
+  title: AI Will Replace White Collar Jobs in 12 Months? The Truth No One Explains
+  where: Asian Dad Energy
+  date: null
+  role: discusses
+  engagement: 357420
+- site: youtube
+  url: https://www.youtube.com/watch?v=y1cgKcpjWqI
+  title: 'The Iceberg Index: Beyond AI Job Hype, MIT Reveals a $1 2 Trillion Hidden Risk'
+  where: Binary Verse AI
+  date: null
+  role: discusses
+  engagement: 974
+- site: youtube
+  url: https://www.youtube.com/watch?v=DZSfVPnzDfs
+  title: 'MIT''s $1.2 Trillion Warning: AI Already Capable of Replacing 11.7% of US Workers | Iceberg Index'
+  where: BclarkCodes
+  date: null
+  role: discusses
+  engagement: 1899
+- site: youtube
+  url: https://www.youtube.com/watch?v=vWYdsoqgSl8
+  title: 'AI & Jobs: The Iceberg Index'
+  where: Phenomenal STEM(ist)
+  date: null
+  role: discusses
+  engagement: 139
+- site: youtube
+  url: https://www.youtube.com/watch?v=yoFAEKqU5bI
+  title: 'The Iceberg Index: The Silent Death of the Office Job'
+  where: IBU Official
+  date: null
+  role: discusses
+  engagement: 297
+- site: youtube
+  url: https://www.youtube.com/watch?v=A0xLaOdwitQ
+  title: AI can already replace 11.7% of the U.S. workforce, MIT study finds
+  where: CNBC Television
+  date: null
+  role: discusses
+  engagement: 51941
+- site: youtube
+  url: https://www.youtube.com/watch?v=S1hIY51nwHQ
+  title: 'MIT''s $1.2 Trillion Warning: AI Already Capable of Replacing 11.7% of US Workers Deep Dive w/Slides'
+  where: BclarkCodes
+  date: null
+  role: discusses
+  engagement: 1022
+- site: youtube
+  url: https://www.youtube.com/watch?v=0D-tUgE-pS0
+  title: 'GenAI (2026) - Lec 16. LLM Application: Measuring AI Exposure of O*NET Jobs'
+  where: YunSsam Deep Learning in Finance
+  date: null
+  role: answers
+  engagement: 64
+- site: youtube
+  url: https://www.youtube.com/watch?v=iZClSHzq2oU
+  title: 'How exposed is your job to AI? Not guesses. Not hype. Actual data !#AI #FutureOfWork #GPT4'
+  where: nishant vats
+  date: null
+  role: discusses
+  engagement: 113
+- site: youtube
+  url: https://www.youtube.com/watch?v=6IAwcqzPA68
+  title: Will AI Take Your Job? We Built a Free Tool to Track 778 US Occupations
+  where: AI Workforce Insights
+  date: null
+  role: discusses
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=RlTgexaFKF8
+  title: Which Jobs Will AI Transform Without Actually Eliminating
+  where: Analytics in Practice
+  date: null
+  role: discusses
+  engagement: 63
+- site: youtube
+  url: https://www.youtube.com/watch?v=J_te-vHcXTU
+  title: 'PIAAC Conference 2025: Automation and Task Differences Across Countries'
+  where: GESIS - Leibniz-Institut für Sozialwissenschaften
+  date: null
+  role: discusses
+  engagement: 19

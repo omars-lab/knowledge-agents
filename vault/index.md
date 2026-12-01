@@ -4,7 +4,7 @@ The questions the AI field keeps asking, ranked. Each question's page lists who 
 how, with a link to the moment in the video where it is said.
 
 The ranking is computed, never hand-edited: see the "Rank" section on each question for its reasons.
-These seed questions are drafts (`state: proposed`) until Omar accepts them.
+New questions start as drafts (`state: proposed`) and wait on the review page until Omar accepts them.
 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 | Rank | Question | Score | Why |
@@ -22,7 +22,7 @@ These seed questions are drafts (`state: proposed`) until Omar accepts them.
 | 11 | [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts? | 5 | discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched |
 | 12 | [[q-long-context-vs-retrieval]] When does a long context window replace searching for the right documents? | 5 | discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched |
 | 13 | [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning? | 5 | discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched |
-| 14 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
-| 15 | [[q-what-counts-as-agi]] What would count as artificial general intelligence? | 5 | discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched |
-| 16 | [[q-share-of-jobs-agents-do]] What share of US jobs can AI agents do on their own today? | 0 | no answers, dependents or weight yet |
+| 14 | [[q-share-of-jobs-agents-do]] What share of US jobs can AI agents do on their own today? | 5 | discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched |
+| 15 | [[q-small-local-models]] When is a small model run on your own machine good enough? | 5 | discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched |
+| 16 | [[q-what-counts-as-agi]] What would count as artificial general intelligence? | 5 | discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched |
 <!-- catalog:generated:end -->
