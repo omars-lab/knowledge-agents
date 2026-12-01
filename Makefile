@@ -568,9 +568,10 @@ local-deploy: ## Deploy stack locally (LM_STUDIO_HOST=localhost)
 
 deploy: ## Deploy to Mac Studio (or locally if already on Mac Studio)
 	@echo "── Pre-flight: git status ──"
-	@if [ -n "$$(git status -s --ignore-submodules)" ]; then \
-		echo "✗ Uncommitted changes — commit and push first"; \
-		git status -s; \
+	@# Untracked files are ignored: a deploy ships only the pushed commit.
+	@if [ -n "$$(git status -s -uno --ignore-submodules)" ]; then \
+		echo "✗ Uncommitted changes to tracked files — commit and push first"; \
+		git status -s -uno --ignore-submodules; \
 		exit 1; \
 	fi
 	@LOCAL_BRANCH=$$(git rev-parse --abbrev-ref HEAD) && \
