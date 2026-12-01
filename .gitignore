@@ -218,6 +218,7 @@ evals/model_config/results/*
 .claude/settings.local.json
 .claude/plans/
 .claude/memory/
+.claude/worktrees/
 
 # Catalog notes that are not cleared for publishing (NotePlan claims start here)
 vault/private/
