@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[q-share-of-jobs-agents-do]] (question, as "AI agents")
 - [[v-0Iqqy3nCp54-02]] (claim, as "AI agents")
 
 ## Narrower
