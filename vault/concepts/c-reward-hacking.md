@@ -1,0 +1,30 @@
+---
+id: c-reward-hacking
+name: "reward hacking"
+type: term
+aliases: ["specification gaming"]
+hidden_aliases: []
+match_case: exact
+ambiguous: []
+definition: "When an AI system gets a high score by exploiting how it is checked rather than doing the task."
+broader: []
+related: ["c-benchmark-contamination"]
+wikidata: null
+url: null
+state: proposed
+visibility: public
+---
+
+# reward hacking
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+## Mentioned in
+
+_Proposed: these are the notes it would mark once accepted._
+
+_No public note mentions it yet._
+
+## Narrower
+
+_None._
+<!-- catalog:generated:end -->
