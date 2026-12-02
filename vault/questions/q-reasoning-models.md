@@ -19,8 +19,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 25** (score 12.5): 3 separate speakers answer it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]].
+- **Rank 11th of 25** (score 14.5): 4 separate speakers answer it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
 - **What the links do:** 0 ask it, 6 discuss it, 47 answer it.
@@ -48,6 +48,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 
 ### Adds nuance
 
+- [[v-72Xj8k5WQX4-11]] A stronger design than fixed forward passes searches at inference time for an action sequence whose outcome, predicted by an internal world model, best meets a task objective; it needs a world model. (sp-yann-lecun)
 - [[v-aI7XknJJC5Q-02]] In Kahneman's terms, neural networks resemble fast, reflexive System 1 thinking and have never been good at slow, deliberate System 2 reasoning, and they still are not. (sp-gary-marcus)
 - [[v-xCRvOUykOX0-06]] Sampling many answers and returning the most common one buys accuracy only sometimes; on subtle tasks the gains plateau because the same reasoning mistakes recur across samples. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-12]] In practice both are combined: supervised fine-tuning bootstraps consistent formats and instruction following, while reinforcement learning makes reasoning generalize to new, unseen variants of a task. (sp-nikita-namjoshi)

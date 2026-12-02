@@ -20,8 +20,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 25** (score 30): 8 separate speakers answer it; 4 questions depend on it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-val-bercovici]].
+- **Rank 1st of 25** (score 38): 12 separate speakers answer it; 4 questions depend on it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 12 speakers: [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -45,6 +45,12 @@ Small error rates add up over many steps. How long can an agent work before it n
 ### Adds nuance
 
 - [[v-4LINhsEZEDI-06]] In the most autonomous, event-driven loop, a separate reviewer agent with fresh context and possibly a different model checks the work, and humans see only the cases it is unsure about. (sp-martin-keen)
+- [[v-4e3Gd7CruCU-12]] Working 98% of the time is not enough; reliably handling the last 2% of edge cases is what makes automation economic, which is why self-driving stays 'two years out' and robot vacuums remain uncommon. (sp-lyn-alden)
+- [[v-72Xj8k5WQX4-03]] Teenagers learn to drive in hours, yet millions of hours of human driving data have not let imitation-trained cars reach level 5; consumer cars sit at level 2 or 3 and robotaxis are heavily engineered. (sp-yann-lecun)
+- [[v-72Xj8k5WQX4-14]] Getting machines to plan hierarchically, breaking a goal into sub-goals down to simple actions as people do, is an unsolved problem that nobody knows how to do. (sp-yann-lecun)
+- [[v-8SUJEqQNClw-06]] When one model call over a large medical document misses details, splitting it into one call per symptom is a typical way to recover accuracy by adding structure. (sp-sam-bhagwat)
+- [[v-8SUJEqQNClw-08]] Agents tend to start failing once handed a double-digit number of tools, so it helps to inject only the tools a given task needs at that moment. (sp-sam-bhagwat)
+- [[v-8SUJEqQNClw-09]] In this young field practice is moving faster than theory, so if an agent works well with many tools despite advice against it, trust the result over the theory. (unattributed)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-F8NKVhkZZWI-09]] Agentic systems are still early but progressing quickly, and in most cases a human stays in the loop while their accuracy improves. (sp-maya-murad)
 - [[v-RvkbPPZbPgc-01]] Most failures of today's AI agents come from giving them the wrong context, not from weak reasoning. (sp-jeff-huber)
@@ -53,6 +59,7 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-aI7XknJJC5Q-16]] Even the newer reasoning models still struggle with novelty: they do well in fixed-rule domains like chess or Go but break down in open-ended real-world areas such as politics or strategy. (sp-gary-marcus)
 - [[v-glttBBNorlQ-10]] Agents today still need close supervision, much like an intern, though the speaker expects that within a year they will make sound choices even from vague instructions. (unattributed)
 - [[v-glttBBNorlQ-12]] Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review. (sp-val-bercovici)
+- [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
 - [[v-m5pn6XH9rdM-12]] Because all experiments and code are open, agents can be handed an experiment idea as a GitHub issue and run it themselves, which the speaker expects to greatly speed up research. (sp-percy-liang)
 
 ## Depended on by

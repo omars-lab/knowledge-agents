@@ -20,8 +20,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 25** (score 16): 3 separate speakers answer it; contested: 2 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-paul-brzozowski]].
+- **Rank 8th of 25** (score 20): 5 separate speakers answer it; contested: 2 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
 - **What the links do:** 0 ask it, 16 discuss it, 5 answer it.
@@ -46,10 +46,15 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 
 ### Adds nuance
 
+- [[v-4e3Gd7CruCU-08]] From venture investing, the speaker sees AI as a large productivity gain that frees white-collar time and lets young companies grow without hiring as many people. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-16]] Data suggests AI-forward companies end up hiring more than laggards: rather than cutting headcount, they use AI to become efficient, win market share, then hire because AI cannot do everything. (sp-lyn-alden)
 - [[v-7c1xhcV9QqU-02]] The replacement may come as fewer workers each paired with an AI assistant, so one person plus AI does what ten people used to. (unattributed)
 - [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
 - [[v-CkA1zF6QB-s-02]] Recent tech layoffs mostly reflect a correction after a decade of near-zero interest rates fed a status-driven hiring race, a boom-and-bust cycle in headcount rather than AI replacing workers. (sp-gagan-biyani)
+- [[v-SHiZJf6hfjk-27]] A financial services executive described building AI systems that deliberately keep people in the workflow so skills don't decay and juniors can still grow into managers and partners. (unattributed)
+- [[v-SHiZJf6hfjk-29]] Dropping AI into one step of an unchanged workflow usually gives only small gains that may not justify the disruption; real payoff comes from redesigning the whole system. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-36]] Profits from automation reach many people through stocks, pensions and other investments, so the wealth gets spent rather than vanishing from the economy. (sp-avi-goldfarb)
 - [[v-Xx4pGPgTifc-01]] Snap's 16% workforce cut, justified by its CEO as AI efficiency, sent the stock up about 10%, showing Wall Street rewards layoffs framed as AI gains regardless of proof. (sp-paul-brzozowski)
 - [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-01]] US firms announced about 1.1 million job cuts from January to October, with October alone the worst month in two decades, yet the data does not support the headline that AI caused them. (unattributed)

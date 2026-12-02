@@ -20,8 +20,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 25** (score 15.5): 3 separate speakers answer it; 1 question depends on it; contested: 1 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]].
+- **Rank 4th of 25** (score 21.5): 6 separate speakers answer it; 1 question depends on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -40,6 +40,9 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-10]] The speaker doubts AI will take millions of jobs; the bigger worry is misuse, such as AI seizing weapons or running cyberattacks, which needs guardrails and security safeguards. (sp-gagan-biyani)
+- [[v-SHiZJf6hfjk-28]] Fully automating a job is hard: the automatic telephone switch dated from the 1890s, yet the last traditional US operator lost the job only in 1978. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-37]] Full workflow automation is harder and slower than AI leaders suggest; people are more likely to be augmented, though the shift to a new economy may be rocky over 10 to 20 years. (unattributed)
 - [[v-YwVAutLjmxo-02]] In 2025 AI is not actually replacing workers; firms invoke AI to justify cuts while the technology still struggles with basic customer service calls, and the real change is people working alongside it. (unattributed)
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
 - [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)
@@ -47,16 +50,25 @@ Studies built on US government job data give very different numbers. Some measur
 
 ### Adds nuance
 
+- [[v-4e3Gd7CruCU-09]] The speaker rejects the view that AI will replace all humans within five years and expects physical robotics to take longer than most forecasts, because hardware in the real world is much harder. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-11]] Automation that touches human safety moves very slowly: cockpit automation research from 2009 has changed little, and planes still fly much as they did 18 years ago. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-12]] Working 98% of the time is not enough; reliably handling the last 2% of edge cases is what makes automation economic, which is why self-driving stays 'two years out' and robot vacuums remain uncommon. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-13]] Over 5 to 10 years robotics is unlikely to be a massive game changer since hardware moves slower than people think; only around 20 years out does widespread automation become plausible. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-16]] Data suggests AI-forward companies end up hiring more than laggards: rather than cutting headcount, they use AI to become efficient, win market share, then hire because AI cannot do everything. (sp-lyn-alden)
 - [[v-7c1xhcV9QqU-01]] Unlike ATMs, which freed bank tellers for other tasks, AI resembles industrial machinery: it will take over essentially all routine intellectual work, much as machines took over digging ditches. (unattributed)
 - [[v-7c1xhcV9QqU-02]] The replacement may come as fewer workers each paired with an AI assistant, so one person plus AI does what ten people used to. (unattributed)
 - [[v-7c1xhcV9QqU-03]] The usual argument that new technology creates new jobs fails here, because a system that can do all routine mental work leaves only highly skilled jobs it cannot do. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-04]] Saying a human using AI will take your job is true, but in many roles it simply means employers need far fewer people. (unattributed)
 - [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-07]] The industrial revolution made physical strength cheap; AI is doing the same to routine thinking, so ordinary intellectual labor loses most of its value. (unattributed)
+- [[v-IhizZJBfJCY-10]] Only about 10,000 of nearly 300,000 firms studied had hired staff to integrate generative AI, so most companies are still far from real AI adoption. (sp-jon-krohn)
 - [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
 - [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
 - [[v-RlTgexaFKF8-04]] Job transformation scores built from keyword-matched tasks are rough research heuristics, not forecasts of which jobs AI will displace, and employment also moves with demand and regulation. (unattributed)
+- [[v-SHiZJf6hfjk-09]] Research such as GPTs are GPTs finds the most AI-exposed jobs are high-skill roles near the 80th to 90th income percentile, like coding and junior legal work, though exposure can help or hurt. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-16]] AI may already beat many physicians at diagnosis, though experts disagree whether it surpasses the 10th, 50th or 90th percentile doctor. (unattributed)
 - [[v-YwVAutLjmxo-08]] AI already handles simple jobs like generating images, basic audio edits and simple reports, but fails at complex multi-step work, tool use and detailed specs, still inventing 5 to 20 percent of complex outputs. (unattributed)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)

@@ -157,3 +157,15 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   an agent search files directly or use a prebuilt index (s-016, folding round 9's three), are the
   power and water costs of AI data centers worth it (s-017), and does grading each reasoning step
   beat grading only the final answer (s-018).
+- Section summaries date a regular note by its file's time (PR #41).
+- Round 10 (2026-12-02): first sources for the nine questions Omar accepted from the decide page.
+  Seven videos, all merged clean: Sam Bhagwat on workflows vs agents (8SUJEqQNClw, 9 claims), a
+  news explainer on why models make things up (lcl0eYM0w_w, 10, no one named), Fernando Rejon
+  Barrera and Eric Pugh on who should grade evals (kIvjiH8yJoU, 15), Lyn Alden on whether AI
+  investment is a bubble (4e3Gd7CruCU, 16), Jon Krohn on entry-level hiring (IhizZJBfJCY, 10), Yann
+  LeCun on world models (72Xj8k5WQX4, 28) and Avi Goldfarb on jobs created vs lost (SHiZJf6hfjk,
+  39 merged; 4 refused because their times fell outside their passage). Seven new speakers.
+  Skipped Li2Vuc1nd5g (unavailable) and GZaFstiLM4E (private). Eleven new proposed questions went
+  to the organizer. Then two one-voice talks on technical debt from AI-written code
+  (S5kQRgJ-iug, 13 claims; HA81b7XgmRw, 19), so that question has its first answers; neither
+  speaker could be named (the channel name was never said aloud, or was a brand).

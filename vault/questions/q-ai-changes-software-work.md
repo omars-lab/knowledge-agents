@@ -20,8 +20,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 25** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]].
+- **Rank 12th of 25** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-avi-goldfarb]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
@@ -40,6 +40,9 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-CkA1zF6QB-s-05]] Employers increasingly expect engineers to build whole products end to end, widening the gap between theory-only new graduates and top engineers; students should ship real products while in school. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-08]] AI consulting for firms such as law and accounting practices, like the old website agencies, and architecting swarms of agents are emerging roles that amount to a new form of software engineering. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-11]] The engineer whose job was only turning a product manager's requirements into code is gone; engineers now need agent architecture skills and product taste to set requirements themselves. (sp-gagan-biyani)
+- [[v-HA81b7XgmRw-17]] Since AI already handles formatting and naming, code review should shift from syntax to guarding structural integrity, with PR checklists asking whether new code fits the architecture. (unattributed)
+- [[v-HA81b7XgmRw-19]] Codebases in 2026 are larger, noisier and harder to navigate than in 2023, so software engineering is becoming more about managing code written for us than writing more of it. (unattributed)
+- [[v-IhizZJBfJCY-04]] Employment of software developers aged 22 to 25 dropped nearly 20% from late 2022 to mid-2025, suggesting entry-level tasks like debugging, document review and research are being handed to AI. (sp-jon-krohn)
 - [[v-MLSs8Asmthk-16]] AI coding makes prototyping dramatically faster and lets developers take on ambitious side projects they previously lacked the hours for. (unattributed)
 - [[v-MLSs8Asmthk-17]] A working first version that is about 70 percent good now takes minutes to an hour, and one person can build what used to need two or three, though mass layoffs are not warranted. (unattributed)
 - [[v-MLSs8Asmthk-18]] Where average results are acceptable, a developer can hand specialist work such as database administration to AI instead of relying on other experts. (unattributed)
@@ -65,6 +68,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-CkA1zF6QB-s-02]] Recent tech layoffs mostly reflect a correction after a decade of near-zero interest rates fed a status-driven hiring race, a boom-and-bust cycle in headcount rather than AI replacing workers. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-06]] Interns at top Silicon Valley companies who can build anything are not struggling to find jobs, so new graduates who tackle the skills gap directly can still succeed. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
+- [[v-HA81b7XgmRw-06]] Because models write code in separate chunks without a view of the whole architecture, they re-implement similar logic in each file instead of sharing it, so code gets written faster but far more must be read during maintenance. (unattributed)
 - [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)
 - [[v-MLSs8Asmthk-03]] In the DORA survey a few percent of developers felt AI lowered their productivity and over a fifth reported no effect at all. (unattributed)
 - [[v-MLSs8Asmthk-04]] Over 60 percent of DORA respondents put their gain in the slight-to-moderate band, while only about 10 percent even self-report extreme, tenfold-style gains. (unattributed)
@@ -81,6 +85,14 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-MLSs8Asmthk-15]] Arguing over productivity percentages misses the point, since lines shipped per day matter little next to the other things these tools make possible. (unattributed)
 - [[v-MLSs8Asmthk-19]] Whether AI makes coding fun is contested: some feel it takes away the hands-on part they enjoy, while others, the speaker included, find programming exciting again. (unattributed)
 - [[v-MLSs8Asmthk-21]] Tenfold gains exist only in narrow areas like rapid prototyping; for general programming the speaker sees a bit over 30 percent, which is still too much to ignore. (unattributed)
+- [[v-S5kQRgJ-iug-05]] When nobody on a team understands AI-written code, the time saved is only borrowed; critical code such as authentication, payments and data migrations should be written by someone who understands it. (unattributed)
+- [[v-S5kQRgJ-iug-10]] Abandoning AI is not the fix: it multiplies the effectiveness of engineers who already have discipline, and is risky in the hands of those who don't. (unattributed)
+- [[v-S5kQRgJ-iug-12]] Clear pass-fail review questions made reviews of AI code faster, cutting client teams' turnaround from three days to the same day. (unattributed)
+- [[v-S5kQRgJ-iug-13]] The same AI tools make disciplined teams far stronger and undisciplined teams dangerous; consistency and maintainability, not volume of code, separated the fastest teams. (unattributed)
+- [[v-SHiZJf6hfjk-23]] Computer science enrollment has dropped for the first time after about 15 years of growth, alongside fewer junior software hires. (unattributed)
+- [[v-SHiZJf6hfjk-24]] Software graduates still earn well compared with other 22-year-olds, though openings at the wages they expected are fewer and they are doing worse than before. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-25]] As no-code tools did for web design, AI coding will mean more code and many more people writing it who don't call themselves software engineers, reshaping the profession. (unattributed)
+- [[v-SHiZJf6hfjk-26]] The host expects the top of software engineering to become more complex system architecture work, while a larger group builds simple things themselves. (unattributed)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
 - [[v-sf5g7ebcW0Y-01]] Developers face a choice between using AI everywhere, which floods maintainers and costs money and energy, and using it sparingly, which brings back the careful engineering work AI was meant to remove. (sp-gabe-goodhart)
 

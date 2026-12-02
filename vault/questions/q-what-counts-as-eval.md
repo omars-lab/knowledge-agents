@@ -19,8 +19,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 25** (score 19.5): 3 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-bogdan-kostic]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 25** (score 23.5): 5 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-bogdan-kostic]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -44,18 +44,32 @@ question comes first.
 - [[v-gv4w23xYj-0-10]] Pass and fail conditions should be spelled out in specific bullets, as you would explain success to a coworker, because they become the prompt the judge model follows. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-12]] An LLM judge should be aligned by annotating examples by hand and checking that its labels match human judgment, then run continuously on live traces. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-13]] Every stakeholder, from product and engineering to support, experts and security, should help define what success for the agent means according to their own outcomes. (sp-sallyann-delucia)
+- [[v-kIvjiH8yJoU-09]] Eval metrics need not be numbers: a judge's written explanation or a colored label can be a useful metric for understanding why one system beat another. (sp-eric-pugh)
+- [[v-kIvjiH8yJoU-12]] Agent evaluation should look inside the run, at how many tool calls were made and whether the agent games its searches, as the demo showed a model doing. (unattributed)
+- [[v-lcl0eYM0w_w-07]] The proposed fix is to penalize confident errors more than abstaining and give partial credit for honest uncertainty, applied to the main benchmarks rather than a few add-on uncertainty tests. (unattributed)
 - [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
 
 ### Adds nuance
 
 - [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
 - [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
+- [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-aI7XknJJC5Q-07]] Unlike a calculator, a language model can be asked anything, so claims that one model beats another mostly mean it does better on the speaker's own tasks, judged by intuition rather than data. (unattributed)
 - [[v-gv4w23xYj-0-02]] An agent eval is not just a unit test: agent logic cannot be read in code, there are many valid outputs, and quality must be judged on several criteria at once. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-05]] Different eval types suit different needs: cheap, fast decision models give a label without reasoning, code checks handle deterministic rules like JSON format, and agent-as-judge fits complex success criteria. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-11]] Judge labels need not be binary; options like partially correct or not applicable can capture useful distinctions in some use cases. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-14]] Metrics signal that something may be broken while evals reveal the specific failure mode, so both are needed to monitor an agent. (sp-sallyann-delucia)
+- [[v-kIvjiH8yJoU-01]] Companies want generative AI over their internal data, but no one should ship such a system before checking it behaves correctly, and that evaluation is hard to do well. (unattributed)
+- [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
+- [[v-kIvjiH8yJoU-06]] When system variants are ordered from worst to best, LLM judges and experts agree on the ordering across many domains, so asking the judge to compare two answers works better than grading one. (sp-fernando-rejon-barrera)
+- [[v-kIvjiH8yJoU-07]] An Elo rating, as in chess, turns many pairwise judge verdicts into a ranking of system variants; the open-source RAGElo tool first grades each retrieved hit, then compares the two answers. (unattributed)
+- [[v-kIvjiH8yJoU-11]] Overlap measures like RBO and Jaccard are good for flagging which search queries a human should inspect, but there is no equivalent yet for spotting long RAG answers that disagree. (unattributed)
+- [[v-kIvjiH8yJoU-13]] Aggregate scores like Elo are not averages of per-query results, so an eval tool should store them as top-level metrics rather than averaging win labels into meaningless fractions. (unattributed)
+- [[v-kIvjiH8yJoU-15]] LLM judges are not reproducible run to run, but Elo plays many games so occasional upsets are absorbed; models are also far less prompt-sensitive than in 2022 and should keep stabilizing. (unattributed)
+- [[v-lcl0eYM0w_w-01]] Models confidently invent answers instead of admitting they are unsure because the way they are trained and evaluated rewards guessing over expressing uncertainty. (unattributed)
+- [[v-lcl0eYM0w_w-05]] OpenAI's paper argues hallucinations persist partly because evaluations score only exact accuracy, so, like a multiple-choice test, a wild guess beats leaving the answer blank. (unattributed)
+- [[v-lcl0eYM0w_w-06]] Across thousands of test questions, a model that guesses a birthday it does not know outscores a careful model that says it doesn't know, so accuracy-only scoreboards favor guessing. (unattributed)
 - [[v-m5pn6XH9rdM-01]] Judging a model by throwing hard tasks at it is a different goal from testing generalization, because the model's training data is often unknown, so a strong score does not show held-out generalization. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-09]] Predicted loss also carries over to downstream tasks: fitting a nonlinear mapping from loss to task scores let the team predict results like HumanEval pass rates reasonably well. (sp-percy-liang)
 

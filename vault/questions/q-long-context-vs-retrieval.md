@@ -19,8 +19,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 25** (score 19): 4 separate speakers answer it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 7th of 25** (score 21): 5 separate speakers answer it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -63,6 +63,7 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - [[v-UabBYexBD4k-02]] Retrieval-augmented generation only works if the search step actually surfaces the right passages; long context skips the embedding model and database and leaves the model's attention to find the answer. (sp-martin-keen)
 - [[v-UabBYexBD4k-03]] Early models held only about 4K tokens, which made retrieval unavoidable, but windows of a million or more tokens (around 700,000 words) now raise the question of whether retrieval is needless complexity. (sp-martin-keen)
 - [[v-UabBYexBD4k-10]] The speaker's verdict: use long context for a bounded set of documents needing whole-document reasoning, like one legal contract or a book summary, and keep a vector database for open-ended enterprise knowledge. (sp-martin-keen)
+- [[v-kIvjiH8yJoU-02]] Retrieval-augmented generation never required vector search; vector lookup was just the simplest early option, and today the model itself picks among search tools such as BM25, vector or hybrid. (sp-fernando-rejon-barrera)
 
 ## Depended on by
 

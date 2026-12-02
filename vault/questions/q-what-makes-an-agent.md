@@ -19,8 +19,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 25** (score 19.5): 5 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 5 speakers: [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 5th of 25** (score 21.5): 6 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 6 speakers: [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -32,6 +32,7 @@ The other agent questions need a shared meaning first.
 
 - [[v-4LINhsEZEDI-01]] Every agentic loop follows one basic cycle: take a goal, act on it (edit a file, run a command), observe the outcome, adjust, and repeat until the job is done. (sp-martin-keen)
 - [[v-6hQL9dbnNqA-08]] To get a local coding agent, the model acts as the brain but needs a harness that lets it read files, write changes and run commands in your editor. (sp-maddy)
+- [[v-8SUJEqQNClw-03]] An agent works like a turn-based game, trading turns with the user and sometimes calling tools, while a workflow is a dependency chain where each step must finish before the next can run. (sp-sam-bhagwat)
 - [[v-F8NKVhkZZWI-02]] Most retrieval-augmented systems follow a fixed path set by a human, so a query outside that path, like asking about weather, fails; who controls that path is what separates them from agents. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-04]] A system becomes agentic when a language model controls the program's logic, reasoning out a plan and deciding when and how to call external tools to act. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-05]] Besides reasoning and tools, agents need memory: stored records of their own step-by-step thinking and past conversations with the user, which make the experience more personal. (sp-maya-murad)
@@ -40,6 +41,7 @@ The other agent questions need a shared meaning first.
 
 ### Adds nuance
 
+- [[v-8SUJEqQNClw-02]] The field still lacks a shared, accepted vocabulary for agentic and agentic-workflow patterns, much as software lacked one before the design patterns movement. (sp-sam-bhagwat)
 - [[v-F8NKVhkZZWI-07]] Because an agent can explore many paths to a solution, it can take on far more complex multi-step problems, and compound AI systems are expected to grow steadily more agentic. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)
 - [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)

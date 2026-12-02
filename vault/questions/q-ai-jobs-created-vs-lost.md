@@ -20,13 +20,49 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 25** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 17th of 25** (score 9): 3 separate speakers answer it; contested: 4 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-SHiZJf6hfjk-05]] US employment has grown quickly in every category except a narrow AI-exposed slice, which makes up only a small share of total work. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-17]] Under Baumol's cost disease, as one sector gets efficient, workers move to sectors that did not: farming fell from about half of workers to under 10 percent, then manufacturing shrank and services grew. (unattributed)
+- [[v-SHiZJf6hfjk-21]] Likely homes for future human work include caring professions, competitions people enjoy watching, the arts, and status-seeking work, since scarce things persist even amid abundance. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-35]] The view that AI automation will destroy its own consumer base needs a knife-edge case: every job automated, nothing left for humans, and wants fully satisfied, which the economist finds unlikely. (sp-avi-goldfarb)
+
+### Disagrees
+
+- [[v-SHiZJf6hfjk-01]] A clip argues AI will push millions of white-collar workers out of work within about 18 months, hollowing out local spending and entry-level hiring and leaving most of the population behind. (unattributed)
+
+### Adds nuance
+
+- [[v-4e3Gd7CruCU-09]] The speaker rejects the view that AI will replace all humans within five years and expects physical robotics to take longer than most forecasts, because hardware in the real world is much harder. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-13]] Over 5 to 10 years robotics is unlikely to be a massive game changer since hardware moves slower than people think; only around 20 years out does widespread automation become plausible. (sp-lyn-alden)
+- [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
+- [[v-IhizZJBfJCY-01]] Aggregate US data shows no AI job shock: the share of white-collar jobs most exposed to automation held steady, and Yale's Budget Lab found no big change in the mix of occupations since ChatGPT launched. (sp-jon-krohn)
+- [[v-IhizZJBfJCY-08]] Entry-level workers with AI skills saw pay rise 12% in a year, splitting young workers into those who leverage AI and gain and those competing with it who get displaced. (sp-jon-krohn)
+- [[v-IhizZJBfJCY-09]] There is no AI jobs apocalypse in aggregate data, but several studies show a small, measurable hit to entry-level hiring that could grow as more firms adopt AI. (sp-jon-krohn)
+- [[v-SHiZJf6hfjk-02]] If AI really can replace lawyers, accountants and coders, it must be much better at that work, so everyone else gains cheap access to those services and can produce and consume more. (unattributed)
+- [[v-SHiZJf6hfjk-03]] Many jobs cited as threatened by AI, such as lawyers and coders, belong to the top fifth of earners, not the bottom 80 percent, which undercuts the winner-take-all story. (unattributed)
+- [[v-SHiZJf6hfjk-04]] The Canaries in the Coal Mine paper finds 22 to 25 year olds in AI-exposed jobs faring worse, while workers outside that narrow group are doing better. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-07]] Lawyers might instead shift to other legal tasks, and if AI cuts a contract's cost from thousands of dollars to a few, demand for contracts could grow enough to need more lawyers. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-08]] A job apocalypse needs two things: AI must automate whole jobs with no human bottleneck, and falling prices must not raise demand; food demand barely grew as it got cheaper, healthcare demand may keep growing. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-09]] Research such as GPTs are GPTs finds the most AI-exposed jobs are high-skill roles near the 80th to 90th income percentile, like coding and junior legal work, though exposure can help or hurt. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-10]] Exposure to AI is not necessarily bad: if part of a job is automated, the worker can become far more productive and earn more, so the doom narrative contradicts itself. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-11]] Computers and the internet widened inequality by empowering skilled workers, but early AI data shows the reverse: those most at risk are high earners while middle and lower earners seem to gain. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-12]] One person's automation is another's augmentation: automating doctors' diagnosis would hurt doctors but empower nurses and pharmacists, likely lifting nurse wages while doctors' pay stagnates. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-15]] AI will spark new turf battles over professional boundaries, such as doctor versus nurse or lawyer versus clerk, much like the 20th-century fights sociologist Abbott described. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-18]] The economist is confident AI won't take all jobs in the long run, but warns the short run could be very disruptive once firms work out how to deploy AI in certain professions. (unattributed)
+- [[v-SHiZJf6hfjk-19]] Some human work will remain, but it is unclear whether it will be good work like caregiving and the arts or menial tasks robots happen to be unable to do. (unattributed)
+- [[v-SHiZJf6hfjk-20]] A 2019 study of AI's labor impact could pinpoint which jobs were at risk but not where new tasks would arise; expecting new jobs rests on economic theory and faith in ingenuity, not evidence. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-22]] If AI delivers great abundance, the real issues are whether society can share income fairly and give people meaning outside work, not jobs as such. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-31]] Lower early employment for some young workers after ChatGPT partly reflected universities being unprepared; curricula have since adapted so graduates can use AI productively from day one. (unattributed)
+- [[v-SHiZJf6hfjk-33]] Augmenting rather than automating cannot avoid job loss, since augmenting some automates others, as word processors made typists obsolete; better to weigh who is vulnerable when choosing what to automate. (unattributed)
+- [[v-SHiZJf6hfjk-34]] The best task-exposure papers repeatedly state that exposure does not mean substitution and may mean complement; headlines and social media wrongly read them as disaster. (sp-avi-goldfarb)
+- [[v-SHiZJf6hfjk-38]] The transition will likely be slower than expected because industries must redesign their business models, as electricity took about 40 years and computers 30 to 40 to pay off. (sp-avi-goldfarb)
 
 ## Depended on by
 

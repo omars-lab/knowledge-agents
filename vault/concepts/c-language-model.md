@@ -24,6 +24,7 @@ visibility: public
 - [[q-why-models-make-things-up]] (question, as "language models")
 - [[v-F8NKVhkZZWI-03]] (claim, as "language model")
 - [[v-F8NKVhkZZWI-04]] (claim, as "language model")
+- [[v-IhizZJBfJCY-05]] (claim, as "language models")
 - [[v-Q15rhEWZPQ4-04]] (claim, as "language models")
 - [[v-_P9UykEJ3eU-02]] (claim, as "language models")
 - [[v-_P9UykEJ3eU-03]] (claim, as "language models")
@@ -33,6 +34,7 @@ visibility: public
 - [[v-aI7XknJJC5Q-21]] (claim, as "language models")
 - [[v-m5pn6XH9rdM-03]] (claim, as "language models")
 - [[sp-gary-marcus]] (speaker, as "language models")
+- [[v-lcl0eYM0w_w]] (video, as "language models")
 
 ## Narrower
 
