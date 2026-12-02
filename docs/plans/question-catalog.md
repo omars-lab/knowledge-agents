@@ -302,5 +302,7 @@ Docs: every living doc named in `CLAUDE.md`, `hub.yaml` ports, `docs/issues/reti
   push, because a scrub afterwards would mean overwriting a public branch.
 - **Licence:** GPL v3. `pyproject.toml` now says so, to match `LICENSE`.
 - **Speakers:** a channel's name never stands in for a speaker. A claim with no clear speaker
-  stays unattributed until it is labelled by hand.
+  stays unattributed until it is labelled by hand. Changed 2026-12-02 (Omar): a channel's name
+  counts when it is a full personal name, the video has one voice, and the speaker says the name
+  (`catalog/speakers.py: channel_speaker`).
 - **NotePlan:** no folders are approved for now; `config/noteplan_sources.yaml` stays empty.

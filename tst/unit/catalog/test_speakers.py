@@ -47,12 +47,50 @@ def test_a_name_spelled_in_the_details_is_kept_and_its_turns_join_up():
     ({"key": "A", "name": "Lovelace-Smith Ada"}, "not spelled"),
     ({"key": "A", "name": "Ada Lovelace-Smith", "same_as": "sp-nobody"}, "known speakers"),
     ({"key": "", "name": "Ada Lovelace-Smith"}, "key and a name"),
-    ({"key": "A", "name": "Example Channel"}, "channel's name does not count"),  # a channel is not a person
+    ({"key": "A", "name": "Example Channel"}, "not a full personal name"),  # a channel is not a person
 ])
 def test_unanchored_speakers_are_refused_and_their_turns_stay_unattributed(speaker, why):
     got = check(BATCH, {"speakers": [speaker], "turns": [{"n": 2, "speaker": "A"}]})
     assert why in got.refused[0] and got.spans == []
     assert any("not a kept speaker" in r for r in got.refused)
+
+
+SOLO = {"video": "BBBBBBBBBBB",
+        "turns": [{"n": 1, "start_seconds": 0.0, "end_seconds": 60.0,
+                   "text": "hi im cara quill and today the cost of tokens keeps falling"}],
+        "details": {"title": "Why tokens get cheaper", "channel": "Cara Quill",
+                    "description": "A short look at costs.", "chapters": []},
+        "known_speakers": []}
+
+
+def test_a_one_voice_video_names_its_speaker_from_a_personal_channel_they_say_aloud():
+    got = check(SOLO, {"speakers": [{"key": "A", "name": "Cara Quill", "role": "AI writer"}],
+                       "turns": [{"n": 1, "speaker": "A"}]})
+    assert got.refused == []
+    assert got.speakers == {"sp-cara-quill": {"name": "Cara Quill", "role": "AI writer", "new": True}}
+    assert got.spans == [{"start_seconds": 0, "end_seconds": 60, "speaker": "sp-cara-quill"}]
+
+
+@pytest.mark.parametrize("change,why", [
+    ({"details": {**SOLO["details"], "channel": "Cara Quill AI"}}, "not a full personal name"),
+    ({"details": {**SOLO["details"], "channel": "Quill"}}, "not a full personal name"),
+    ({"details": {**SOLO["details"], "channel": "Cara Quill 2"}}, "not a full personal name"),
+    ({"turns": SOLO["turns"] + [{"n": 2, "start_seconds": 60.0, "end_seconds": 70.0,
+                                 "text": "thanks cara"}]}, "more than one voice"),
+    ({"turns": [{**SOLO["turns"][0], "text": "hi everyone today the cost of tokens keeps falling"}]},
+     "never says it"),
+])
+def test_a_channel_name_outside_the_limits_is_refused(change, why):
+    batch = {**SOLO, **change}
+    name = batch["details"]["channel"]
+    got = check(batch, {"speakers": [{"key": "A", "name": name}], "turns": [{"n": 1, "speaker": "A"}]})
+    assert why in got.refused[0] and got.speakers == {} and got.spans == []
+
+
+def test_a_second_listed_speaker_means_the_channel_does_not_count():
+    got = check(SOLO, {"speakers": [{"key": "A", "name": "Cara Quill"}, {"key": "B", "name": "Dee Roe"}],
+                       "turns": [{"n": 1, "speaker": "A"}]})
+    assert "more than one voice" in got.refused[0] and got.spans == []
 
 
 def test_same_as_reuses_the_known_id_and_name():

@@ -9,7 +9,8 @@ A turn left out stays unattributed. Two rules keep a confident wrong name off a 
 
 - a name must be spelled out in the video's own written details (title, description or chapter
   titles). Captions mishear names, so a name heard only in them is refused. The channel's name
-  never counts: a channel is not a person;
+  counts only within limits (`channel_speaker`): a full personal name, a video with one voice,
+  and that voice saying the name;
 - `same_as` may only point at a speaker the batch listed, and a new speaker's id is made here from
   the name, never by the model, so one person gets one id.
 
@@ -51,10 +52,38 @@ def speaker_id(name: str) -> str:
 
 
 def written_details(details: dict[str, Any]) -> str:
-    """The title, description and chapter titles. The channel's name is left out on purpose: it
-    never stands in for a speaker (Omar, 2026-11-29), so a name found only there is refused."""
+    """The title, description and chapter titles. The channel's name is left out: it stands in for
+    a speaker only within the limits `channel_speaker` checks."""
     chapters = " ".join(str(c.get("title", "")) for c in details.get("chapters") or [])
     return _fold(" ".join(str(details.get(k) or "") for k in ("title", "description")) + " " + chapters)
+
+
+# Words that mark a channel as a brand or a show, not one person's name.
+NOT_A_PERSON = frozenset(
+    "ai academy agency channel clips club co company daily digital ft hq inc institute lab labs "
+    "learn live llc ltd media network news official podcast school show studio studios tech "
+    "the tv university videos weekly".split())
+
+
+def channel_speaker(name: str, batch: dict[str, Any], speakers: int) -> str | None:
+    """Why a channel's name may not stand for this speaker, or None when it may.
+
+    Omar, 2026-12-02: a channel name counts as the speaker's name only when it is a full personal
+    name, the video has one voice, and the speaker says that name. Captions do not punctuate, so
+    "says the name" means the whole name, folded, appears in the caption text.
+    """
+    channel = _fold(str((batch.get("details") or {}).get("channel") or ""))
+    if _fold(name) != channel:
+        return "is not spelled in the video's title, description or chapters, nor is it the channel's name"
+    words = channel.split()
+    if not 2 <= len(words) <= 4 or any(w.isdigit() or w in NOT_A_PERSON for w in words):
+        return "is the channel's name, but the channel is not a full personal name"
+    turns = batch.get("turns") or []
+    if len(turns) != 1 or speakers != 1:
+        return "is the channel's name, but the video has more than one voice"
+    if f" {channel} " not in f" {_fold(' '.join(str(t.get('text') or '') for t in turns))} ":
+        return "is the channel's name, but the speaker never says it in the captions"
+    return None
 
 
 def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
@@ -62,16 +91,17 @@ def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
     details = f" {written_details(batch.get('details') or {})} "
     known = {s["id"]: s["name"] for s in batch.get("known_speakers") or []}
     keys: dict[str, str] = {}
-    for s in answers.get("speakers") or []:
+    listed = answers.get("speakers") or []
+    for s in listed:
         key, name = str(s.get("key", "")).strip(), str(s.get("name", "")).strip()
         if not key or not name:
             out.refused.append(f"speaker {s!r} needs a key and a name")
             continue
         if f" {_fold(name)} " not in details:
-            out.refused.append(f"speaker {key} '{name}' is not spelled in the video's title, "
-                               "description or chapters (the channel's name does not count); "
-                               "leave them unattributed")
-            continue
+            why = channel_speaker(name, batch, len(listed))
+            if why:
+                out.refused.append(f"speaker {key} '{name}' {why}; leave them unattributed")
+                continue
         same = s.get("same_as")
         if same is not None and same not in known:
             out.refused.append(f"speaker {key} same_as {same!r} is not one of the batch's known speakers")

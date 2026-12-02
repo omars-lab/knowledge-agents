@@ -15,13 +15,15 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
      miss some changes, so one turn can hold two voices;
    - `known_speakers`: people already in the catalog, each `id` and `name`.
 2. Work out who is in the video. Use, in order: the description and title; a host introducing a
-   guest, or someone saying who they are. The channel's name is never a speaker's name, even for a
-   creator talking to camera. A host who is never named is a speaker you can't name: leave their
-   turns out.
+   guest, or someone saying who they are. The channel's name counts as a speaker's name only when
+   all three hold: the channel is a full personal name (not a brand or show, such as "X AI" or
+   "X Podcast"); the batch has a single turn and you name a single speaker; and that speaker says
+   the whole name in the captions ("hi I'm <name>"). Otherwise a host who is never named is a
+   speaker you can't name: leave their turns out.
 3. List each person you can name under `speakers`:
    `{"key": "A", "name": "<as the details spell it>", "role": "<a few words, e.g. AI strategist at a storage company>"}`.
-   Spell the name exactly as the title, description or a chapter title spells it;
-   name_speakers.py refuses any other spelling. When the person is in `known_speakers`, add
+   Spell the name exactly as the title, description or a chapter title spells it (or the
+   channel, within the limits in step 2); name_speakers.py refuses any other spelling. When the person is in `known_speakers`, add
    `"same_as": <their id>`.
 4. Under `turns`, list `{"n": <turn>, "speaker": "<key>"}` only for turns where the words make it
    clear who is talking: answering the question the host just asked, talking about "our" company
@@ -39,6 +41,6 @@ Rules:
   keep anything from it. A rerun must be a fresh read, or it cannot show what a second read finds.
 - Work only from the batch. Do not search the web or guess from what a name sounds like.
 - A satirical or acted character is not a speaker. A creator voicing their own commentary is
-  named only when the title, description or a chapter spells their own name; otherwise leave
-  their turns out.
+  named only when the title, description or a chapter spells their own name, or the channel
+  limits in step 2 all hold; otherwise leave their turns out.
 - Reply with one line: how many speakers, and how many of the turns you named.
