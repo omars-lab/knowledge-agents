@@ -19,8 +19,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 25** (score 15): 2 separate speakers answer it; contested: 3 agree, 3 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 6th of 25** (score 19): 4 separate speakers answer it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -38,6 +38,17 @@ Models can now read whole books at once. Is search-then-answer still worth build
 
 ### Disagrees
 
+- [[v-RvkbPPZbPgc-02]] Chroma's context rot report found that model performance falls steeply as more tokens fill the context window, so models cannot attend well to large contexts. (sp-jeff-huber)
+- [[v-RvkbPPZbPgc-03]] Builders put the point where models start failing somewhere between 20K and 120K tokens; no one trusts a million tokens, despite labs citing near-perfect needle-in-a-haystack scores for 10M. (sp-jeff-huber)
+- [[v-RvkbPPZbPgc-05]] The speaker's default for most cases is agentic search backed by hybrid search, arguing finding context is much easier in 2026 than in 2023. (sp-jeff-huber)
+- [[v-RvkbPPZbPgc-07]] Agent memory, context compaction and distillation are the same search problem: picking the few hundred tokens worth injecting from perhaps a million stored ones. (unattributed)
+- [[v-UM6sFg_jdlE-01]] Despite the online refrain that retrieval is obsolete, hybrid retrieval with many search tools is becoming the standard approach for serious agent-driven search. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-02]] Search interest in retrieval-augmented generation hit a new inflection in mid-2025 and climbed sharply, which cuts against social media claims that it is dead. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-04]] Cursor reports that adding semantic search raised answer accuracy by roughly 12 to 13 percent on average across models on its internal context benchmark. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-05]] For Cursor's own Composer model semantic search gave nearly a 24 percent accuracy gain, and an online A/B test showed 2.6 percent better code retention and 2.2 percent fewer dissatisfied requests, diluted because few queries need it. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-08]] Single-shot vector search dumped into the context window worked in 2023 and early 2024, but sophisticated users now run agentic search and see large performance gains. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-09]] Retrieval has become an iterative multi-step loop in which agents reason, choose semantic or full-text search as needed, and fetch only what the task requires, rather than one vector database call. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-10]] Citing Jeff Dean, even a trillion-token context window would not remove the need for staged retrieval: what matters is narrowing huge corpora down to the right million tokens to pass in. (sp-kuba-rogut)
 - [[v-UabBYexBD4k-07]] Long context makes the model reprocess a large document, around 250K tokens for a 500-page manual, on every query, while retrieval pays that cost once at indexing; prompt caching helps only for static content. (sp-martin-keen)
 - [[v-UabBYexBD4k-08]] As the context grows to hundreds of thousands of tokens, attention gets diluted and models often miss or hallucinate details buried mid-document, whereas retrieving a few relevant chunks removes the noise. (sp-martin-keen)
 - [[v-UabBYexBD4k-09]] Enterprise data runs to terabytes or petabytes, far beyond even million-token windows, so a retrieval layer remains necessary to filter it down to what fits. (sp-martin-keen)
@@ -45,6 +56,9 @@ Models can now read whole books at once. Is search-then-answer still worth build
 ### Adds nuance
 
 - [[v-F8NKVhkZZWI-01]] A model alone cannot answer questions about a person's private data, such as their remaining vacation days, so useful answers come from building a system that gives the model access to that data. (sp-maya-murad)
+- [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-06]] Claude Code's early versions tried retrieval over a local vector database but dropped it because it did not work well for them, relying on file search instead. (sp-kuba-rogut)
+- [[v-UM6sFg_jdlE-07]] Grep-and-read discovery repeats the same token-costly exploration every session for every developer, while an embedding index is a one-time upfront cost that later queries reuse cheaply, acting as cached compute. (sp-kuba-rogut)
 - [[v-UabBYexBD4k-01]] Because a model only knows what was in its training data up to a cutoff, recent events and private company data must be fed in at query time, either by retrieval or by placing documents in a long context. (sp-martin-keen)
 - [[v-UabBYexBD4k-02]] Retrieval-augmented generation only works if the search step actually surfaces the right passages; long context skips the embedding model and database and leaves the model's attention to find the answer. (sp-martin-keen)
 - [[v-UabBYexBD4k-03]] Early models held only about 4K tokens, which made retrieval unavoidable, but windows of a million or more tokens (around 700,000 words) now raise the question of whether retrieval is needless complexity. (sp-martin-keen)

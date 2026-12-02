@@ -23,6 +23,7 @@ visibility: public
 - [[q-share-of-jobs-agents-do]] (question, as "AI agents")
 - [[v-0Iqqy3nCp54-02]] (claim, as "AI agents")
 - [[v-4kXxgpZo7lE-16]] (claim, as "AI agents")
+- [[v-RvkbPPZbPgc-01]] (claim, as "AI agents")
 - [[sp-maya-murad]] (speaker, as "AI agents")
 - [[v-sf5g7ebcW0Y]] (video, as "AI agents")
 

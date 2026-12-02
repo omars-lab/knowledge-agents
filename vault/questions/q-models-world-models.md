@@ -19,7 +19,7 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 25** (score 0): no answers, dependents or weight yet.
+- **Rank 22nd of 25** (score 0): no answers, dependents or weight yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-models-world-models`.
 
