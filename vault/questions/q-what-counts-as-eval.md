@@ -41,6 +41,7 @@ question comes first.
 - [[v-gv4w23xYj-0-10]] Pass and fail conditions should be spelled out in specific bullets, as you would explain success to a coworker, because they become the prompt the judge model follows. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-12]] An LLM judge should be aligned by annotating examples by hand and checking that its labels match human judgment, then run continuously on live traces. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-13]] Every stakeholder, from product and engineering to support, experts and security, should help define what success for the agent means according to their own outcomes. (sp-sallyann-delucia)
+- [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
 
 ### Adds nuance
 

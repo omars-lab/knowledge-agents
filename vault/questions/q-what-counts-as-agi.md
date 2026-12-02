@@ -20,8 +20,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 16** (score 5): discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 13th of 16** (score 7): 1 separate speaker answers it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-ian-bremmer]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -29,7 +29,17 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-_P9UykEJ3eU-05]] Unlike a search engine that returns links or a chatbot that writes text, an AGI would carry a goal through to the end by itself, such as ordering food, hiring a cook and having dinner ready. (sp-ian-bremmer)
+
+### Adds nuance
+
+- [[v-_P9UykEJ3eU-01]] Experts disagree on what AGI means: some define it as a machine able to do any intellectual task a person can, others as transfer learning, carrying knowledge into new situations. (sp-ian-bremmer)
+- [[v-_P9UykEJ3eU-02]] Today's large language models are not general intelligence: they are skilled but narrow pattern matchers, while AGI would understand, learn and adapt as well as or better than people. (sp-ian-bremmer)
+- [[v-_P9UykEJ3eU-03]] Because many language models have arguably already passed the Turing test, that test no longer marks AGI and experts are proposing new benchmarks for human-level cognition. (sp-ian-bremmer)
+- [[v-_P9UykEJ3eU-04]] Proposed practical tests for AGI include an AI independently growing $100,000 into a million dollars, and a robot managing to brew coffee in an unfamiliar person's kitchen. (sp-ian-bremmer)
+- [[v-_P9UykEJ3eU-06]] AGI remains some way off because computers still struggle with spatial understanding and sensory perception, and the huge energy it would need also limits it. (sp-ian-bremmer)
 
 ## Depended on by
 

@@ -20,7 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-YwVAutLjmxo-07]] (claim, as "Remote Labor Index")
 
 ## Narrower
 

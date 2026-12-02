@@ -20,7 +20,7 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 16** (score 5): discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Rank 10th of 16** (score 7): contested: 2 agree, 1 disagree; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
@@ -29,7 +29,23 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-YwVAutLjmxo-11]] Klarna cut 700 support roles for AI, saw satisfaction fall and rehired some, netting about 500 fewer jobs and 73 percent higher revenue per employee; IBM's AskHR similarly left far fewer HR staff. (unattributed)
+- [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
+
+### Disagrees
+
+- [[v-YwVAutLjmxo-06]] An MIT survey found 95 percent of enterprise AI projects gave no return within six months, and 55 percent of firms that cut staff for AI regret it, yet 80 percent of them are raising AI spending. (unattributed)
+
+### Adds nuance
+
+- [[v-YwVAutLjmxo-01]] US firms announced about 1.1 million job cuts from January to October, with October alone the worst month in two decades, yet the data does not support the headline that AI caused them. (unattributed)
+- [[v-YwVAutLjmxo-02]] In 2025 AI is not actually replacing workers; firms invoke AI to justify cuts while the technology still struggles with basic customer service calls, and the real change is people working alongside it. (unattributed)
+- [[v-YwVAutLjmxo-03]] Challenger, Gray and Christmas attributes about 48,000 US layoffs through October 2025 to AI, roughly 4.4 percent of 1.1 million total cuts, so AI explains only a small slice. (unattributed)
+- [[v-YwVAutLjmxo-05]] Companies unable to make AI pay off blame layoffs on AI to reassure investors, when the true causes are weak revenue, pandemic overhiring, the economy or ordinary cost cutting. (unattributed)
+- [[v-YwVAutLjmxo-13]] UK graduate roles fell 32 percent since ChatGPT launched as firms stop hiring juniors in anticipation of AI, which will leave no mid-level or senior talent in coming years. (unattributed)
+- [[v-YwVAutLjmxo-15]] The transition will be uneven: firms that master AI implementation will cut jobs, while those that cannot will still cite AI to cover their layoffs. (unattributed)
 
 ## Depended on by
 
