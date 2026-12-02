@@ -20,6 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[q-models-world-models]] (question, as "language models")
+- [[q-why-models-make-things-up]] (question, as "language models")
 - [[v-F8NKVhkZZWI-03]] (claim, as "language model")
 - [[v-F8NKVhkZZWI-04]] (claim, as "language model")
 - [[v-Q15rhEWZPQ4-04]] (claim, as "language models")

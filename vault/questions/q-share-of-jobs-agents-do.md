@@ -7,6 +7,7 @@ state: accepted
 weight: 0
 depends_on:
   - {id: q-measure-real-work, reason: a share of jobs is only as good as the way real work was measured}
+  - {id: q-agent-reliability, reason: whether an agent can do a job on its own rests on how long it can work before a person has to step in}
 asked_by: []
 search_terms: [percent of jobs ai can automate, iceberg index mit, onet ai exposure]
 visibility: public
@@ -19,7 +20,7 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 16** (score 14): 3 separate speakers answer it; contested: 1 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 8th of 25** (score 15.5): 3 separate speakers answer it; 1 question depends on it; contested: 1 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
@@ -64,7 +65,7 @@ Studies built on US government job data give very different numbers. Some measur
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-ai-jobs-created-vs-lost]]
 
 ## Where it's discussed on the web
 

@@ -19,7 +19,7 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 16** (score 18): 3 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Rank 3rd of 25** (score 19.5): 3 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-bogdan-kostic]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
@@ -65,6 +65,7 @@ question comes first.
 - [[q-benchmarks-trusted]]
 - [[q-measure-real-work]]
 - [[q-small-local-models]]
+- [[q-who-grades-evals]]
 
 ## Where it's discussed on the web
 

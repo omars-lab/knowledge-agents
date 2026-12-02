@@ -382,7 +382,8 @@ def review_block(vault: Vault) -> str:
     lines = ["## Suggestions for the questions", ""]
     if not open_rows:
         return "\n".join(lines + ["_Nothing waiting._"])
-    lines += ["Say yes or no to each in the chat; Claude then runs `make organize-accept S=<id>` or "
+    lines += ["Say yes or no to each with the buttons on http://127.0.0.1:7140/decide (after "
+              "`make site-serve`), or in the chat; Claude then runs `make organize-accept S=<id>` or "
               "`make organize-decline S=<id>`. A no is kept, so it is never suggested again.", ""]
     lines += [f"- `{s['id']}` {describe(s)}" for s in open_rows]
     return "\n".join(lines)
