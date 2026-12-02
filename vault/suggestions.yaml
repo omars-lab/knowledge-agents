@@ -228,3 +228,64 @@ suggestions:
   - source: v-F8NKVhkZZWI
     at: 180
   depends_on: []
+- id: s-013
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Why do language models make things up, and can it be fixed?
+  id_new: q-why-models-make-things-up
+  theme: t-capabilities
+  why: raised in a source; no question asks why models state false things with confidence or whether better
+    models stop doing it
+  blurb: Models sometimes invent facts or sources and present them as true. People ask whether this is
+    built into how the models work or something more training and better tools will remove.
+  search_terms:
+  - why do llms hallucinate
+  - can ai hallucinations be fixed
+  - llm hallucination rate
+  asked_by:
+  - source: v-aI7XknJJC5Q
+    at: 901
+  depends_on: []
+- id: s-014
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Is the money pouring into AI a bubble that will burst?
+  id_new: q-ai-investment-bubble
+  theme: t-adoption
+  why: raised in a source; q-cost-of-intelligence asks how fast prices fall, not whether the spending
+    on chips and data centers will ever earn back
+  blurb: Companies are spending huge sums on chips and data centers while the biggest labs still lose
+    money. The question is whether revenue will catch up or the spending will collapse.
+  search_terms:
+  - ai bubble
+  - is ai a bubble
+  - ai investment returns data centers
+  asked_by:
+  - source: v-aI7XknJJC5Q
+    at: 2886
+  depends_on:
+  - id: q-cost-of-intelligence
+    reason: whether the spending pays off rests on how cheap each answer becomes and what new uses that
+      opens
+- id: s-015
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Do language models build an inner model of the world, and do they need one?
+  id_new: q-models-world-models
+  theme: t-capabilities
+  why: raised in a source; q-scaling-continues asks where gains come from, not whether models understand
+    how the world works or only match patterns
+  blurb: Some researchers say models already hold a working picture of how the world behaves; others point
+    to their basic mistakes as signs they only match patterns. The answer bears on what bigger models
+    can and cannot fix.
+  search_terms:
+  - do llms have world models
+  - llm world model debate
+  - language models understanding vs pattern matching
+  asked_by:
+  - source: v-aI7XknJJC5Q
+    at: 3227
+  depends_on: []
