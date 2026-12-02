@@ -60,11 +60,13 @@ It prints, for example:
 
 ## Open tasks (highest value for the effort first)
 
-1. **Read in videos that answer the 7 unanswered questions.** `/ingest-source <url>`. Pick videos
+1. **Read in videos that answer the 5 unanswered questions.** `/ingest-source <url>`. Pick videos
    from each question's "Answered" web links in its research file (`vault/research/<id>.yaml`),
-   starting with the top-ranked unanswered questions: q-benchmarks-trusted (bOj-au2u5D0 or
-   40uOUHpTkHs), q-ai-changes-software-work. Each video moves `answered` directly. Done so far:
-   q-what-counts-as-eval (gv4w23xYj-0) and q-what-makes-an-agent (F8NKVhkZZWI), 2026-12-01.
+   starting with the top-ranked unanswered ones. Each video moves `answered` directly. To list
+   the unanswered: `grep -rhoE "question: q-[a-z0-9-]+" vault/claims/ | sort | uniq -c` and
+   compare with `vault/questions/`. Done so far (2026-12-01): q-what-counts-as-eval
+   (gv4w23xYj-0), q-what-makes-an-agent (F8NKVhkZZWI), q-benchmarks-trusted (bOj-au2u5D0),
+   q-ai-changes-software-work (4kXxgpZo7lE). Skip auto-generated podcasts (40uOUHpTkHs).
    Keep `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
 2. **Give a second speaker to the 6 questions answered by one.** Same skill; the rank counts
    separate speakers, so this also reorders the site.

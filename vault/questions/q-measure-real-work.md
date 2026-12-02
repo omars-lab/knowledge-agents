@@ -29,6 +29,10 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 
 ## Answers
 
+### Agrees
+
+- [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+
 ### Adds nuance
 
 - [[v-0Iqqy3nCp54-01]] A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it. (unattributed)
@@ -36,6 +40,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-0Iqqy3nCp54-04]] When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff. (unattributed)
 - [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
 - [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
+- [[v-4kXxgpZo7lE-04]] An early warning sign of AI-driven debt is fragility: unexplained bugs that pull senior engineers into root-cause hunts, after an initial burst of speed turns into tangled code that slows everything. (unattributed)
+- [[v-4kXxgpZo7lE-11]] Cited data: Google's DevOps research found 25% more AI use improved documentation but cut delivery stability by 7.2%, and GitClear found code duplication rose eightfold over four years. (unattributed)
 - [[v-glttBBNorlQ-01]] Surveys of enterprise AI projects disagree sharply, one reporting most fail and a larger one reporting most succeed, partly because many projects are still experiments rather than production systems. (sp-val-bercovici)
 
 ## Depended on by

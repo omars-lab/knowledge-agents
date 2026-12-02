@@ -60,3 +60,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 ## The loop, first rounds (2026-12-01)
 - Read in two videos: an AI evals talk (gv4w23xYj-0, 14 claims) and IBM on AI agents
   (F8NKVhkZZWI, 9 claims), each with its speaker named. Answered questions went from 6 to 9 of 16.
+- Read in two more: a Haystack talk on why not to trust LLM benchmarks (bOj-au2u5D0, 10 claims,
+  speaker named) and MIT Sloan on AI coding and technical debt (4kXxgpZo7lE, 18 claims; its
+  speakers' names are only in the captions, so they stay unnamed). Answered went from 9 to 11.
+  Skipped 40uOUHpTkHs: an auto-generated two-voice podcast.

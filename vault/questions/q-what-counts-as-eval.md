@@ -19,8 +19,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 16** (score 14): 1 separate speaker answers it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-sallyann-delucia]].
+- **Rank 1st of 16** (score 16): 2 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-bogdan-kostic]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -30,6 +30,7 @@ question comes first.
 
 ### Agrees
 
+- [[v-bOj-au2u5D0-04]] A robustness check runs every model on both the original benchmark and meaning-preserving rewrites of it (synonym swaps and sentence restructuring), then measures how much scores move. (sp-bogdan-kostic)
 - [[v-gv4w23xYj-0-01]] Relying on gut-feel checks after prompt changes does not scale: without evals you cannot catch regressions, compare prompts or model versions objectively, or put quality gates into CI. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-03]] Evaluating agents requires observability: traces recording every step, tool call and model call the agent made are what an eval inspects. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-04]] In LLM-as-a-judge evals a second model grades one aspect of the agent and returns a label plus an explanation, and the explanation keeps you from taking the label on faith. (sp-sallyann-delucia)
