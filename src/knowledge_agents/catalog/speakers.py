@@ -69,11 +69,17 @@ NOT_A_PERSON = frozenset(
 # "this is <channel>", never after one of these, so this is also the check that a name is a person's.
 INTRODUCTIONS = ("i m", "im", "i am", "my name is", "my name s")
 
-# Words in the captions, title or description that mean a second voice is in the video. A video
-# with no speaker-change marks comes out as one turn whoever speaks, so one turn alone is no proof.
-SECOND_VOICE = ("my guest", "our guest", "joining me", "joining us", "joined by", "welcome to the show",
-                "thanks for having me", "thank you for having me", "great to be here", "interview",
-                "podcast", "in conversation", "conversation with", "episode")
+# Words in the captions, title, description or chapters that mean a second voice is in the video.
+# A video with no speaker-change marks comes out as one turn whoever speaks, so one turn alone is
+# no proof. Matched on folded text as whole words; the stems also catch "interviews", "guests".
+SECOND_VOICE = re.compile(
+    r"\b(?:guest\w*|interview\w*|podcast\w*|episode\w*|panels?|feat|ft|q a|qa|joining (?:me|us)|joined by"
+    r"|with me (?:today|is|here)|welcome to the show|thanks? (?:you )?for having me|great to be here"
+    r"|in conversation|conversation with|(?:talking|speaking|chatting|chat|sitting down) (?:with|to))\b")
+
+# The introduction must come in the turn's first words, as creators open a video; one heard later
+# may be a quoted clip or a sponsor read in a compilation.
+INTRO_WITHIN = 40
 
 
 def channel_speaker(name: str, batch: dict[str, Any], speakers: int) -> str | None:
@@ -84,9 +90,10 @@ def channel_speaker(name: str, batch: dict[str, Any], speakers: int) -> str | No
 
     - full personal name: 2 to 4 words, no digit, no word that marks a brand (NOT_A_PERSON);
     - one voice: one turn, one speaker listed, and no sign of a guest (SECOND_VOICE) in the
-      captions, title or description;
-    - says the name: the captions hold the whole name right after an introduction ("I'm ...",
-      "my name is ..."). That also keeps out a brand said as "this is <channel>".
+      captions, title, description or chapters;
+    - says the name: the captions open with the whole name right after an introduction ("I'm
+      ...", "my name is ...") within the first INTRO_WITHIN words. That also keeps out a brand
+      said as "this is <channel>".
     """
     details = batch.get("details") or {}
     channel = _fold(str(details.get("channel") or ""))
@@ -96,13 +103,20 @@ def channel_speaker(name: str, batch: dict[str, Any], speakers: int) -> str | No
     if not 2 <= len(words) <= 4 or any(w.isdigit() or w in NOT_A_PERSON for w in words):
         return "is the channel's name, but the channel is not a full personal name"
     turns = batch.get("turns") or []
-    said = f" {_fold(' '.join(str(t.get('text') or '') for t in turns))} "
-    written = f" {_fold(' '.join(str(details.get(k) or '') for k in ('title', 'description')))} "
-    if len(turns) != 1 or speakers != 1 or any(f" {p} " in said or f" {p} " in written for p in SECOND_VOICE):
+    said = _fold(' '.join(str(t.get('text') or '') for t in turns))
+    written = written_details(details)
+    if len(turns) != 1 or speakers != 1 or SECOND_VOICE.search(said) or SECOND_VOICE.search(written):
         return "is the channel's name, but the video has more than one voice"
-    if not any(f" {intro} {channel} " in said for intro in INTRODUCTIONS):
-        return "is the channel's name, but the speaker never introduces themselves by it in the captions"
+    opening = f" {' '.join(said.split()[:INTRO_WITHIN + len(words) + 3])} "
+    if not any(f" {intro} {channel} " in opening for intro in INTRODUCTIONS):
+        return "is the channel's name, but the speaker never introduces themselves by it at the start of the captions"
     return None
+
+
+def channel_spelling(channel: str) -> str:
+    """The channel's name as a person's name: its letters (accents kept), spaces, hyphens and
+    apostrophes, so a decorated channel ("Cara Quill ✨") is saved as "Cara Quill"."""
+    return " ".join(re.sub(r"[^\w\s'’-]|[\d_]", " ", channel).split())
 
 
 def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
@@ -123,7 +137,7 @@ def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
             if why:
                 out.refused.append(f"speaker {key} '{name}' {why}; leave them unattributed")
                 continue
-            name = str((batch.get("details") or {}).get("channel")).strip()  # the channel's spelling, not the model's
+            name = channel_spelling(str((batch.get("details") or {}).get("channel")))  # not the model's spelling
         same = s.get("same_as")
         if same is not None and same not in known:
             out.refused.append(f"speaker {key} same_as {same!r} is not one of the batch's known speakers")

@@ -18,8 +18,8 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
    guest, or someone saying who they are. The channel's name counts as a speaker's name only when
    all three hold: the channel is a full personal name (not a brand or show, such as "X AI" or
    "X Podcast"); the batch has a single turn, you name a single speaker, and nothing in the
-   captions, title or description points to a guest or an interview; and that speaker introduces
-   themselves by the whole name in the captions ("hi, I'm <name>", "my name is <name>"; "this is
+   captions, title, description or chapters points to a guest or an interview; and that speaker
+   introduces themselves by the whole name near the start of the captions ("hi, I'm <name>", "my name is <name>"; "this is
    <name>" does not count, since shows sign off that way). Otherwise a host who is never named is
    a speaker you can't name: leave their turns out.
 3. List each person you can name under `speakers`:

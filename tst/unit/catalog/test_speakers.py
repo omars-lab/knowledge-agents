@@ -87,12 +87,33 @@ def test_a_one_voice_video_names_its_speaker_from_a_personal_channel_they_say_al
     ({"turns": [{**SOLO["turns"][0], "text": "hi im cara quill and my guest today explains token costs"}]},
      "more than one voice"),
     ({"details": {**SOLO["details"], "title": "Token costs, an interview"}}, "more than one voice"),
+    ({"turns": [{**SOLO["turns"][0], "text": "hi im cara quill and today im talking with dee about tokens"}]},
+     "more than one voice"),
+    ({"details": {**SOLO["details"], "title": "Token costs: interviews with builders"}}, "more than one voice"),
+    ({"details": {**SOLO["details"], "chapters": [{"title": "Guest intro"}]}}, "more than one voice"),
+    # a compilation where the channel owner's own introduction is only heard far in
+    ({"turns": [{**SOLO["turns"][0], "text": " ".join(["tokens"] * 60) + " hi im cara quill"}]},
+     "at the start"),
 ])
 def test_a_channel_name_outside_the_limits_is_refused(change, why):
     batch = {**SOLO, **change}
     name = batch["details"]["channel"]
     got = check(batch, {"speakers": [{"key": "A", "name": name}], "turns": [{"n": 1, "speaker": "A"}]})
     assert why in got.refused[0] and got.speakers == {} and got.spans == []
+
+
+@pytest.mark.parametrize("text", ["a feature on cheaper tokens", "prices in qatar keep falling",
+                                  "the panelling of costs"])
+def test_ordinary_words_are_not_taken_for_a_second_voice(text):
+    batch = {**SOLO, "turns": [{**SOLO["turns"][0], "text": f"hi im cara quill and {text}"}]}
+    got = check(batch, {"speakers": [{"key": "A", "name": "Cara Quill"}], "turns": [{"n": 1, "speaker": "A"}]})
+    assert got.refused == [], got.refused
+
+
+def test_a_decorated_channel_is_saved_as_the_plain_name():
+    batch = {**SOLO, "details": {**SOLO["details"], "channel": "Cara Quill ✨."}}
+    got = check(batch, {"speakers": [{"key": "A", "name": "Cara Quill"}], "turns": [{"n": 1, "speaker": "A"}]})
+    assert got.speakers["sp-cara-quill"]["name"] == "Cara Quill"
 
 
 def test_the_channel_route_saves_the_channel_spelling_not_the_models():

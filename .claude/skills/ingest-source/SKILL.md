@@ -66,7 +66,8 @@ to read and follow it). It reads the batch and writes the answers file named in 
 
 **Naming speakers.** After `name_speakers.py --prepare`, start one agent per video that follows
 `.claude/agents/speaker-namer.md` (same new-session note as above). It names only people the
-written details spell, and leaves out turns it can't place. `merge_claims.py` keeps the saved spans
+written details spell (or, for a one-voice video, a channel that is a full personal name the
+speaker opens by introducing), and leaves out turns it can't place. `merge_claims.py` keeps the saved spans
 when it rewrites a video, so a re-merge never wipes the speakers. First run, 2026-11-29:
 `glttBBNorlQ`, an interview, named the guest on 21 of 51 turns (the host is never named) and on 8
 of its 12 claims. `0Iqqy3nCp54`, a satire channel, named the creator's own commentary on 12 of 57
