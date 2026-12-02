@@ -6,7 +6,7 @@ is never copied to the site.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Suggestions for the questions
 
-Say yes or no to each in the chat; Claude then runs `make organize-accept S=<id>` or `make organize-decline S=<id>`. A no is kept, so it is never suggested again.
+Say yes or no to each with the buttons on http://127.0.0.1:7140/decide (after `make site-serve`), or in the chat; Claude then runs `make organize-accept S=<id>` or `make organize-decline S=<id>`. A no is kept, so it is never suggested again.
 
 - `s-005` **Answer [[q-agent-reliability]] before [[q-share-of-jobs-agents-do]]**: whether an agent can do a job on its own rests on how long it can work before a person has to step in
 - `s-006` **Add a question** to [[t-adoption]]: Does AI-written code pile up technical debt that costs more later? (raised in a source; q-ai-changes-software-work asks how the engineer's job changes, not whether faster code output costs more to maintain later)

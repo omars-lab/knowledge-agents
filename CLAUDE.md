@@ -258,6 +258,8 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 27. **Away from home, `mac-studio.local` does not fail fast: it hangs ~5 s, then fails.** It is mDNS, which only works on the home network. The Makefile works out `STUDIO_HOST` once per run with `.claude/skills/deploy/scripts/studio_host.sh`: `mac-studio.local` when it answers within 1 s, else the Studio's `tailscale_ip` from the git-ignored `hosts.yml`, which is never written into tracked files. `STUDIO_HOST=<host>` overrides it, and `LMS_SSH_HOST` follows it. LM Studio on the Studio listens only on its own 127.0.0.1, so from the laptop no address reaches port 1234, at home or away; run `make lm-studio-tunnel` and set `LM_STUDIO_URL=http://localhost:1234` (checked 2026-11-30).
 
+28. **The comment server adds its script tag after the page's own scripts.** A page script that reads the token (`data-token` on the `/__page-comments/client.js` tag) at once finds nothing. Wait for `DOMContentLoaded` first, as `catalog/review_page.py` does. A page that posts comments itself signs them as Omar, so a test click stubs `fetch`, or its comment starts with `[enable check]` and is dismissed straight after.
+
 ## Testing Rules
 
 ### Never Remove or Skip Tests

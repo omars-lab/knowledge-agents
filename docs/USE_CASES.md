@@ -134,6 +134,16 @@ See `docs/issues/retire-openai-agent-path.md`.
 **Tests**: `tst/unit/catalog/test_suggestions.py` (made-up questions)
 **Docs**: `.claude/skills/organize-questions/SKILL.md`, `docs/CATALOG.md` ("Suggestions file")
 
+## UC-12a: Say Yes or No on a Page (NEW)
+
+**What**: http://127.0.0.1:7140/decide (local site only) shows every open suggestion and proposed question or concept as a card: what it is, why, what a yes and a no would do, a note box, and Yes and No buttons. A button leaves a page comment ("Yes to s-006: …"); the watcher hands it to Claude, who applies it and replies on the card. The page changes nothing itself
+**Commands**: `make site-build`, `make site-serve`
+**Code**:
+- Page: `src/knowledge_agents/catalog/review_page.py`
+- Added to the local build only: `add_local_pages` in `.claude/skills/publish-hub/scripts/site.py`
+**Tests**: `tst/unit/catalog/test_review_page.py` (made-up vault)
+**Docs**: `docs/issues/decisions-on-the-page.md`, `.claude/skills/organize-questions/SKILL.md` step 4
+
 ## UC-13: Claim Cards to Share (NEW)
 
 **What**: One card per public claim: the question, the paraphrased answer with its stance, who said it and on which channel, and the moment in the video with its link. Drawn as PNGs at 1080×1350, 1200×1200 and 1600×900 with alt text, and shown on the catalog site's Cards page. Built from public notes only; the build stops if a card holds private text or its text does not fit
