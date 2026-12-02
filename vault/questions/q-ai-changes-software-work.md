@@ -20,7 +20,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Rank 16th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-gabe-goodhart]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
@@ -35,6 +35,10 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-13]] One CTO of about 300 engineers splits vibe coding from AI coding: only AI coding, where the engineer owns the code and it passes normal checks, may reach production. (unattributed)
 - [[v-4kXxgpZo7lE-16]] Carefully documenting the critical parts of a codebase lets AI agents reinforce shared standards, which is helping one company make engineering more consistent across its teams. (unattributed)
 - [[v-4kXxgpZo7lE-18]] Engineers need training in judging the quality of AI output, not just prompting, and senior developers should act as coaches showing juniors what problems code may cause later. (unattributed)
+- [[v-MLSs8Asmthk-16]] AI coding makes prototyping dramatically faster and lets developers take on ambitious side projects they previously lacked the hours for. (unattributed)
+- [[v-MLSs8Asmthk-17]] A working first version that is about 70 percent good now takes minutes to an hour, and one person can build what used to need two or three, though mass layoffs are not warranted. (unattributed)
+- [[v-MLSs8Asmthk-18]] Where average results are acceptable, a developer can hand specialist work such as database administration to AI instead of relying on other experts. (unattributed)
+- [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
 
 ### Adds nuance
 
@@ -52,6 +56,22 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-14]] Vibe coding has proven excellent for prototypes and experiments, but code no one has properly reviewed, including by a second engineer, is barred from production. (unattributed)
 - [[v-4kXxgpZo7lE-15]] Firms need day-to-day operating rules for when AI coding is appropriate; Morgan Stanley uses AI to pay down legacy debt, but with close human oversight and custom models. (unattributed)
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+- [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)
+- [[v-MLSs8Asmthk-03]] In the DORA survey a few percent of developers felt AI lowered their productivity and over a fifth reported no effect at all. (unattributed)
+- [[v-MLSs8Asmthk-04]] Over 60 percent of DORA respondents put their gain in the slight-to-moderate band, while only about 10 percent even self-report extreme, tenfold-style gains. (unattributed)
+- [[v-MLSs8Asmthk-05]] A 25 percent rise in AI adoption moves job satisfaction, flow and felt productivity by only about 2 percent, which the speaker calls negligible against the billions invested. (unattributed)
+- [[v-MLSs8Asmthk-06]] DORA data links 25 percent more AI adoption to better documentation but roughly a 7 percent drop in delivery stability, meaning more bugs reaching production. (unattributed)
+- [[v-MLSs8Asmthk-07]] In METR's small randomized trial, experienced developers believed AI made them about 20 percent faster, yet measured task times showed them about 20 percent slower. (unattributed)
+- [[v-MLSs8Asmthk-08]] Listed causes of the slowdown include overoptimism about AI and experts holding high code standards without giving their agents guardrails to meet them. (unattributed)
+- [[v-MLSs8Asmthk-09]] Many developers feel more productive with AI, but unless they actually measure it they may well be losing time. (unattributed)
+- [[v-MLSs8Asmthk-10]] AI coding tools are easy to start with in minutes, but getting large gains from them demands substantial new skills, a low floor and a high ceiling. (unattributed)
+- [[v-MLSs8Asmthk-11]] A LeadDev survey of over 600 engineering leaders shows teams mostly use AI for code generation, refactoring and documentation, with a small share seeing losses and about 20 percent no net gain. (unattributed)
+- [[v-MLSs8Asmthk-12]] Counting accepted suggestions or lines of code is the wrong measure; a 30 to 40 percent speedup in writing code is offset by about 25 percent extra review and rework, netting 15 to 20 percent. (unattributed)
+- [[v-MLSs8Asmthk-13]] In GitHub's experiment Copilot halved the time to build a JavaScript web server, but coding is only a small part of an engineer's job. (unattributed)
+- [[v-MLSs8Asmthk-14]] If developers code only about two hours a day, halving coding time lifts overall productivity by only around 12 percent. (unattributed)
+- [[v-MLSs8Asmthk-15]] Arguing over productivity percentages misses the point, since lines shipped per day matter little next to the other things these tools make possible. (unattributed)
+- [[v-MLSs8Asmthk-19]] Whether AI makes coding fun is contested: some feel it takes away the hands-on part they enjoy, while others, the speaker included, find programming exciting again. (unattributed)
+- [[v-MLSs8Asmthk-21]] Tenfold gains exist only in narrow areas like rapid prototyping; for general programming the speaker sees a bit over 30 percent, which is still too much to ignore. (unattributed)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
 - [[v-sf5g7ebcW0Y-01]] Developers face a choice between using AI everywhere, which floods maintainers and costs money and energy, and using it sparingly, which brings back the careful engineering work AI was meant to remove. (sp-gabe-goodhart)
 

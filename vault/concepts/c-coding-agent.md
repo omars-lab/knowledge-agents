@@ -20,7 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-6hQL9dbnNqA-08]] (claim, as "coding agent")
 
 ## Narrower
 

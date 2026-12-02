@@ -20,7 +20,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 16** (score 16.5): 3 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 3rd of 16** (score 16.5): 3 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-geoffrey-hinton]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
@@ -33,6 +33,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
 - [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
+- [[v-MLSs8Asmthk-12]] Counting accepted suggestions or lines of code is the wrong measure; a 30 to 40 percent speedup in writing code is offset by about 25 percent extra review and rework, netting 15 to 20 percent. (unattributed)
 
 ### Adds nuance
 
@@ -43,6 +44,16 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
 - [[v-4kXxgpZo7lE-04]] An early warning sign of AI-driven debt is fragility: unexplained bugs that pull senior engineers into root-cause hunts, after an initial burst of speed turns into tangled code that slows everything. (unattributed)
 - [[v-4kXxgpZo7lE-11]] Cited data: Google's DevOps research found 25% more AI use improved documentation but cut delivery stability by 7.2%, and GitClear found code duplication rose eightfold over four years. (unattributed)
+- [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)
+- [[v-MLSs8Asmthk-02]] Developer productivity is notoriously hard to measure, and studies funded by vendors that invested billions in AI deserve heavy skepticism. (unattributed)
+- [[v-MLSs8Asmthk-04]] Over 60 percent of DORA respondents put their gain in the slight-to-moderate band, while only about 10 percent even self-report extreme, tenfold-style gains. (unattributed)
+- [[v-MLSs8Asmthk-05]] A 25 percent rise in AI adoption moves job satisfaction, flow and felt productivity by only about 2 percent, which the speaker calls negligible against the billions invested. (unattributed)
+- [[v-MLSs8Asmthk-06]] DORA data links 25 percent more AI adoption to better documentation but roughly a 7 percent drop in delivery stability, meaning more bugs reaching production. (unattributed)
+- [[v-MLSs8Asmthk-07]] In METR's small randomized trial, experienced developers believed AI made them about 20 percent faster, yet measured task times showed them about 20 percent slower. (unattributed)
+- [[v-MLSs8Asmthk-13]] In GitHub's experiment Copilot halved the time to build a JavaScript web server, but coding is only a small part of an engineer's job. (unattributed)
+- [[v-MLSs8Asmthk-14]] If developers code only about two hours a day, halving coding time lifts overall productivity by only around 12 percent. (unattributed)
+- [[v-MLSs8Asmthk-15]] Arguing over productivity percentages misses the point, since lines shipped per day matter little next to the other things these tools make possible. (unattributed)
+- [[v-MLSs8Asmthk-21]] Tenfold gains exist only in narrow areas like rapid prototyping; for general programming the speaker sees a bit over 30 percent, which is still too much to ignore. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
 - [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)

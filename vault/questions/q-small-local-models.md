@@ -19,8 +19,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-gabe-goodhart]].
+- **Rank 13th of 16** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-gabe-goodhart]], [[sp-maddy]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -32,12 +32,20 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 
 ### Agrees
 
+- [[v-6hQL9dbnNqA-01]] Running AI on your own machine is worth it less for saving money than for data control, working without the cloud, and better economics when an app makes thousands or millions of requests. (sp-maddy)
+- [[v-6hQL9dbnNqA-02]] Cloud APIs leave you exposed to per-token charges and provider price or policy changes, and in healthcare, finance or law sending data to an outside model brings privacy, residency and compliance burdens. (sp-maddy)
+- [[v-6hQL9dbnNqA-03]] API bills that seem trivial in a demo grow huge at scale, so a locally served model with near-zero marginal cost per request can decide whether a product is viable or loses money per call. (sp-maddy)
+- [[v-6hQL9dbnNqA-04]] Local AI is in demand now because open models became small yet capable; for example a 12-billion-parameter multimodal Gemma 4 model runs on laptops with about 16 GB of memory. (sp-maddy)
+- [[v-6hQL9dbnNqA-05]] Consumer hardware has caught up, with laptops offering up to 128 GB of unified memory and desktop GPUs 32 GB of VRAM, and setup has shrunk from dependency battles to a single command or download. (sp-maddy)
 - [[v-nT8pZWK8I4U-02]] With equal numeric precision, a model with fewer parameters needs less memory for its weights, which depending on setup can bring quicker replies and cheaper operation. (unattributed)
 - [[v-nT8pZWK8I4U-04]] Small models suit support teams with repetitive requests, offline mobile apps, field crews with patchy connectivity, and banks or hospitals processing sensitive documents in controlled settings. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
 
 ### Adds nuance
 
+- [[v-6hQL9dbnNqA-06]] At a similar memory budget, a bigger model that is moderately quantized often beats a smaller one kept at full precision; memory decides whether a model fits, while compute and bandwidth decide its speed. (sp-maddy)
+- [[v-6hQL9dbnNqA-07]] On a 16 GB machine a 12 to 14 billion parameter model is a sweet spot good enough for much everyday work, while 24 to 32 GB opens up quantized 20 to 30 billion parameter models. (sp-maddy)
+- [[v-6hQL9dbnNqA-09]] Home-run models generally fall short of frontier cloud models on the hardest problems and run slowly as they grow, so local AI suits private data, offline use, simple scripts and high-volume per-token work, not sprawling hard tasks. (sp-maddy)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-nT8pZWK8I4U-01]] A small language model is defined by having fewer learned parameters, not by giving shorter answers, and there is no agreed size threshold; some, like a few-billion-parameter model, are built to run on phones and laptops. (unattributed)
 - [[v-nT8pZWK8I4U-03]] Being small does not make a model specialized or accurate by default, so it must be tested on real inputs, including messy and confusing ones, before trusting it. (unattributed)

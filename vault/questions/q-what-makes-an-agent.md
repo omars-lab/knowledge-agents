@@ -19,8 +19,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 16** (score 14): 3 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 3 speakers: [[sp-ian-bremmer]], [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 5th of 16** (score 16): 4 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 4 speakers: [[sp-ian-bremmer]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -31,6 +31,7 @@ The other agent questions need a shared meaning first.
 ### Agrees
 
 - [[v-4LINhsEZEDI-01]] Every agentic loop follows one basic cycle: take a goal, act on it (edit a file, run a command), observe the outcome, adjust, and repeat until the job is done. (sp-martin-keen)
+- [[v-6hQL9dbnNqA-08]] To get a local coding agent, the model acts as the brain but needs a harness that lets it read files, write changes and run commands in your editor. (sp-maddy)
 - [[v-F8NKVhkZZWI-02]] Most retrieval-augmented systems follow a fixed path set by a human, so a query outside that path, like asking about weather, fails; who controls that path is what separates them from agents. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-04]] A system becomes agentic when a language model controls the program's logic, reasoning out a plan and deciding when and how to call external tools to act. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-05]] Besides reasoning and tools, agents need memory: stored records of their own step-by-step thinking and past conversations with the user, which make the experience more personal. (sp-maya-murad)

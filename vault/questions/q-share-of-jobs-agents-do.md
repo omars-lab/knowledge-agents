@@ -19,8 +19,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 16** (score 10): 1 separate speaker answers it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-geoffrey-hinton]].
+- **Rank 10th of 16** (score 12): 2 separate speakers answer it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-geoffrey-hinton]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -56,6 +56,8 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-08]] AI already handles simple jobs like generating images, basic audio edits and simple reports, but fails at complex multi-step work, tool use and detailed specs, still inventing 5 to 20 percent of complex outputs. (unattributed)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
+- [[v-aI7XknJJC5Q-05]] AI-written work often looks polished yet contains errors people miss; about half of CNET's first 75 AI-written articles had mistakes editors did not catch, the so-called workslop problem. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-19]] A recently reported study found AI systems could actually do only about 2.5 percent of the jobs people tried them on, far below the hopes driving chip demand. (sp-gary-marcus)
 
 ## Depended on by
 

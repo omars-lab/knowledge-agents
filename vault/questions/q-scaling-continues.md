@@ -18,8 +18,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 16** (score 10.5): 1 separate speaker answers it; 1 question depends on it; contested: 7 agree, 1 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
+- **Rank 1st of 16** (score 24.5): 2 separate speakers answer it; 1 question depends on it; contested: 7 agree, 8 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -40,6 +40,13 @@ More data and compute drove the last few years. Is that still true, or has the g
 ### Disagrees
 
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
+- [[v-aI7XknJJC5Q-03]] Projecting scaling laws forward to reach intelligence is naive, like assuming a baby that doubled its weight in a month will keep doubling until it weighs a trillion pounds. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-08]] Each GPT generation up to GPT-4 was obviously better after brief use, but GPT-5's gain over GPT-4 is subtle enough to need measurement, which is what diminishing returns looks like. (unattributed)
+- [[v-aI7XknJJC5Q-10]] GPT-5, sold as a leap toward AGI, was genuinely better with fewer errors, but still hallucinated and fell well short of the jump GPT-4 made over GPT-3. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-11]] Much of the recent improvement in frontier systems comes from quietly adding symbolic tools such as code interpreters, which run on CPUs, rather than from the language model itself. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-20]] Language models try to skip explicit world models and let everything emerge from data, which is why they hallucinate facts like a birthplace that ordinary software would simply look up. (unattributed)
+- [[v-aI7XknJJC5Q-21]] Despite training on countless chess games and the written rules, language models still make illegal moves, showing they never abstract a model of how the game works. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-22]] Simply making models bigger will not fix their core problems; foundational research is needed, a view Ilya Sutskever has now come to share. (sp-gary-marcus)
 
 ### Adds nuance
 

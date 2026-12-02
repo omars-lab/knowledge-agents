@@ -32,7 +32,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Metric
 
-- **[[c-cost-per-token|cost per token]]** (also price per token, price per million tokens): What a model charges, or costs to run, for each piece of text it reads or writes. Mentioned in 1 note.
+- **[[c-cost-per-token|cost per token]]** (also price per token, price per million tokens): What a model charges, or costs to run, for each piece of text it reads or writes. Mentioned in 2 notes.
 - **[[c-metr-time-horizon|METR time horizon]]** (also 50% time horizon, task-completion time horizon, Time Horizon 1.1): How long a task, measured in the time a skilled person needs, an AI agent can finish half the time; METR tracks how fast it grows. Mentioned in 0 notes.
 - **[[c-pass-k|pass^k]]** (also pass^8): The chance an agent succeeds on every one of k tries at the same task, a measure of reliability; not pass@k, which needs only one success. Mentioned in 0 notes.
 
@@ -41,11 +41,11 @@ links to its page, which lists every note that mentions it. Only accepted concep
 - **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 5 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 2 notes.
 - **[[c-benchmark-saturation|benchmark saturation]]** (also saturated benchmark, saturated benchmarks): When top models score near the ceiling of a benchmark, so it can no longer tell them apart. Mentioned in 0 notes.
-- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 0 notes.
+- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 1 note.
 - **[[c-context-window|context window]]** (also context length, long context): How much text a model can read at once, counted in tokens. Mentioned in 6 notes.
-- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 5 notes.
-- **[[c-reasoning-model|reasoning model]]** (also reasoning models, thinking model): A language model trained to work through a problem step by step before it gives its answer. Mentioned in 2 notes.
+- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 10 notes.
+- **[[c-reasoning-model|reasoning model]]** (also reasoning models, thinking model): A language model trained to work through a problem step by step before it gives its answer. Mentioned in 3 notes.
 - **[[c-reward-hacking|reward hacking]]** (also specification gaming): When an AI system gets a high score by exploiting how it is checked rather than doing the task. Mentioned in 0 notes.
-- **[[c-scaling-law|scaling law]]** (also scaling laws): A measured rule for how a model's quality grows as its size, data or compute grows. Mentioned in 3 notes.
+- **[[c-scaling-law|scaling law]]** (also scaling laws): A measured rule for how a model's quality grows as its size, data or compute grows. Mentioned in 4 notes.
 - **[[c-small-language-model|small language model]]** (also small model, small models, SLM): A language model small enough to run on one ordinary computer or phone. Mentioned in 4 notes.
 <!-- catalog:generated:end -->

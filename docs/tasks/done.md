@@ -98,3 +98,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   speaker, and layoffs and human-in-the-loop their second. The video's description misspells
   both names; the speaker notes were corrected by hand. Two new proposed questions: will AI
   create enough new jobs to replace the ones it removes, and when will superintelligence arrive.
+- Round 7 (2026-12-02): three more videos. Maddy Zhang on small local models (6hQL9dbnNqA, 9
+  claims, named "Maddy" because only her first name is in the description), Jo Van Eyck on AI
+  and developer productivity (MLSs8Asmthk, 20 new claims and 1 repeat; unnamed, his name is only
+  the channel's), and Gary Marcus with Steve Eisman on the limits of scaling (aI7XknJJC5Q, 22
+  claims, both named). Questions with two named speakers went from 10 to 14 of 16: small
+  models, scaling, the share of jobs and AGI. Six new proposed questions, among them why models
+  hallucinate, whether AI investment is a bubble, and how long it takes a developer to get
+  productive with AI tools. The channel-name rule went on the waiting list.
