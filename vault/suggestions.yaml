@@ -300,3 +300,70 @@ suggestions:
     at: 3227
   depends_on: []
   decided_at: '2026-12-02'
+- id: s-016
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Should an agent find what it needs by searching files directly, or through a prebuilt search index?
+  id_new: q-agent-file-search-or-index
+  theme: t-agents
+  why: raised in three sources; q-long-context-vs-retrieval asks whether to search at all, not how an
+    agent should search once it does
+  blurb: Some coding agents search the files fresh each session with plain text matching, while others
+    build an index that finds passages by meaning ahead of time. Builders argue over which is cheaper,
+    faster and more accurate as the pile of files grows.
+  search_terms:
+  - grep vs semantic search coding agent
+  - agent file system vs vector database
+  - codebase indexing vs agentic search
+  asked_by:
+  - source: v-RvkbPPZbPgc
+    at: 240
+  - source: v-RvkbPPZbPgc
+    at: 719
+  - source: v-UM6sFg_jdlE
+    at: 428
+  depends_on:
+  - id: q-long-context-vs-retrieval
+    reason: how an agent should search only matters once you know when searching beats putting everything
+      in the prompt
+- id: s-017
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Are the power and water costs of AI data centers worth what they deliver?
+  id_new: q-data-center-power-water
+  theme: t-adoption
+  why: raised in a source; q-cost-of-intelligence and q-ai-investment-bubble cover price and money, not
+    the energy and water the buildout uses
+  blurb: New AI data centers draw large amounts of electricity and water, and some towns are pushing back.
+    People ask whether that toll is large compared with other uses and whether the benefits justify it.
+  search_terms:
+  - ai data center energy use
+  - ai data center water use
+  - ai environmental impact
+  asked_by:
+  - source: v-CkA1zF6QB-s
+    at: 741
+  depends_on: []
+- id: s-018
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Do models learn to reason better when each step is judged, rather than only the final answer?
+  id_new: q-step-rewards-or-final-reward
+  theme: t-capabilities
+  why: raised in a source; q-rl-vs-fine-tuning-reasoning compares two ways of training, not whether rewards
+    should look at each step or only the end result
+  blurb: Most reward-based training only checks whether the final answer is right. Some researchers argue
+    that grading or self-reviewing each step of the work is the missing piece for better reasoning.
+  search_terms:
+  - process reward model vs outcome reward
+  - step level reward reasoning
+  - process supervision llm
+  asked_by:
+  - source: v-36OBX5lQjGc
+    at: 90
+  depends_on:
+  - id: q-rl-vs-fine-tuning-reasoning
+    reason: how to shape the reward only matters once you see what reward-based training does for reasoning
