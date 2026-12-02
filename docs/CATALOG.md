@@ -208,6 +208,13 @@ Text between these two markers is written by `make vault-build` and overwritten 
 - **`review.md`:** the open suggestions for the questions, one line each with its id, then
   proposed concepts grouped by type, with how many notes each would mark. This page stays in the
   vault and is never copied to the site.
+- **`/decide` on the local site** (`catalog/review_page.py`, added by `make site-build`, never by
+  `make site-publish`): one card per open suggestion and per proposed question or concept, each
+  saying what a yes and a no would do, with Yes and No buttons. A button leaves a page comment
+  ("Yes to s-006: …", plus any note); the watcher hands it to Claude, who replies on the card.
+  For a suggestion (`s-…`) Claude runs `make organize-accept` or `organize-decline`; for a
+  proposed question or term (`q-…`, `c-…`) Claude sets `state: accepted`, or deletes the note
+  (git keeps it). The page itself changes nothing. Open it at http://127.0.0.1:7140/decide after `make site-serve`.
 
 Everything generated is built from **public notes only**, so a private note never shows up in
 a public page. A concept marks notes and joins the glossary only once it is `state: accepted`

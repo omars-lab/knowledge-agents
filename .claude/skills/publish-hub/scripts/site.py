@@ -31,7 +31,7 @@ REPO = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml"
 sys.path.insert(0, str(REPO / "src"))
 
 from knowledge_agents.catalog.check import check_vault  # noqa: E402
-from knowledge_agents.catalog import graph  # noqa: E402
+from knowledge_agents.catalog import graph, review_page  # noqa: E402
 from knowledge_agents.catalog.cards import PICTURES_DIR, gallery_markdown  # noqa: E402
 from knowledge_agents.catalog.flow import flow_page  # noqa: E402
 from knowledge_agents.catalog.leaks import private_markers  # noqa: E402
@@ -258,6 +258,16 @@ def write_config(quartz: Path, base_url: str | None) -> None:
     (quartz / "quartz.config.yaml").write_text(text)
 
 
+def add_local_pages(vault: Vault, public: Path, base_url: str | None) -> bool:
+    """The yes/no page, on the local build only: its buttons post through this Mac's comment
+    server, so on the published site they could never work. Returns whether it was added."""
+    if base_url is not None:
+        return False
+    (public / review_page.PAGE).write_text(review_page.page_html(vault), encoding="utf-8")
+    log("site_review_page", waiting=len(review_page.items(vault)), page=review_page.PAGE)
+    return True
+
+
 def build(vault_dir: Path, out: Path, content: Path, base_url: str | None = None) -> int:
     if content.is_relative_to(REPO):
         raise SiteError(f"--content {content} is inside the repo, where Quartz skips git-ignored "
@@ -290,6 +300,7 @@ def build(vault_dir: Path, out: Path, content: Path, base_url: str | None = None
                         f"(first: {missing[0]}). Fix: run `npx quartz build --verbose` in build/quartz "
                         "and look for why those files were skipped")
 
+    add_local_pages(vault, public, base_url)
     markers = private_markers(vault)
     hits = scan_output(public, markers)
     if hits:

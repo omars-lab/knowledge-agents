@@ -37,8 +37,17 @@ written from public sources. The checker runs the same private-text rules on it 
    and follow `.claude/agents/question-organizer.md`.)
 3. **Merge.** `make organize-merge`, then `make vault-build` and `make vault-check`. Read every
    `ev=suggestion_refused` line; a refusal is the agent's mistake, not something to fix by hand.
-4. **Ask Omar.** Show the open rows (`make organize-list`), grouped by kind, and ask for a yes or
-   no on each. Never accept one he has not said yes to.
+4. **Ask Omar.** `make site-build` puts every open row on http://127.0.0.1:7140/decide (served
+   by `make site-serve`), one card each with Yes and No buttons; point him there. Each button
+   leaves a page comment ("Yes to s-006: …"); when the watcher prints it, follow
+   `development-manager:answer-page-comments`, run step 5 for that id, rebuild the site and reply
+   on the card naming the commit. He can also answer in the chat (`make organize-list` shows the
+   rows). Never accept one he has not said yes to: a "Yes to <id>" comment from him is that yes,
+   and only for that id. Any other comment on a card is a question or a note, not an answer.
+   The page also lists proposed questions and concepts, whose ref is the note id (`q-…`, `c-…`).
+   For "Yes to q-…/c-…", change only the note's `state: proposed` line to `state: accepted`; for
+   "No to q-…/c-…", `git rm` the note. Then `make vault-build` and `make vault-check` (a link to
+   the removed note fails here; drop that link and say so in the reply).
 5. **Apply.** For each yes: `make organize-accept S=<id>`. For each no: `make organize-decline S=<id>`.
    Then `make vault-build`, `make vault-check`, and commit the changed questions with
    `vault/suggestions.yaml` and `vault/review.md`, staged by name.
