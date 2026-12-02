@@ -19,7 +19,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 25th of 25** (score 0): no answers, dependents or weight yet.
+- **Rank 25th of 25** (score 0): 9 claims, none from a named speaker yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-why-models-make-things-up`.
 

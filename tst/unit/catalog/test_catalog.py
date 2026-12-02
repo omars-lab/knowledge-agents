@@ -233,6 +233,13 @@ def test_rank_with_nothing_says_so():
     assert r.score == 0 and r.reasons == ["no answers, dependents or weight yet"]
 
 
+def test_rank_says_when_claims_have_no_named_speaker():
+    answers = [Answer("unattributed", "agrees", None), Answer("unattributed", "nuance", None)]
+    r = rank_question(answers, dependents=0, weight=0, newest_source=None)
+    assert r.score == 0
+    assert r.reasons == ["2 claims, none from a named speaker yet"]
+
+
 def test_old_sources_get_no_recency_point():
     r = rank_question([Answer("sp-a", "agrees", date(2026, 1, 1))], 0, 0, newest_source=date(2026, 11, 1))
     assert r.score == 2

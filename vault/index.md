@@ -32,6 +32,6 @@ New questions start as drafts (`state: proposed`) and wait on the review page un
 | 21 | [[q-who-grades-evals]] When should an AI system be graded by another model, by a code check, or by a person? | 5 | 2 separate speakers answer it; answered by a source from the last 90 days of the catalog |
 | 22 | [[q-models-world-models]] Do language models build an inner model of the world, and do they need one? | 4 | 1 separate speaker answers it; contested: 9 agree, 1 disagree |
 | 23 | [[q-workflow-or-agent]] When should a task use a fixed, scripted workflow instead of an agent that decides its own steps? | 2 | 1 separate speaker answers it |
-| 24 | [[q-ai-code-technical-debt]] Does AI-written code pile up technical debt that costs more later? | 1 | answered by a source from the last 90 days of the catalog |
-| 25 | [[q-why-models-make-things-up]] Why do language models make things up, and can it be fixed? | 0 | no answers, dependents or weight yet |
+| 24 | [[q-ai-code-technical-debt]] Does AI-written code pile up technical debt that costs more later? | 1 | 29 claims, none from a named speaker yet; answered by a source from the last 90 days of the catalog |
+| 25 | [[q-why-models-make-things-up]] Why do language models make things up, and can it be fixed? | 0 | 9 claims, none from a named speaker yet |
 <!-- catalog:generated:end -->
