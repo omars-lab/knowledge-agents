@@ -153,3 +153,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   (RvkbPPZbPgc, 6 new claims and 1 repeat of Rogut's first). It now has 4 separate speakers.
   Three new proposed questions about how coding agents should find code: search fresh each
   session or use a prebuilt index, files and bash tools or a database, and when grep is enough.
+- The organizer's sixth round (2026-12-02) put three more new questions on the review page: should
+  an agent search files directly or use a prebuilt index (s-016, folding round 9's three), are the
+  power and water costs of AI data centers worth it (s-017), and does grading each reasoning step
+  beat grading only the final answer (s-018).
