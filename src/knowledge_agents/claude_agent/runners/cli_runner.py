@@ -49,6 +49,38 @@ def build_command(settings: ClaudeAgentSettings, folder: Path, session_id: str |
     return cmd
 
 
+# Seen from `claude -p` 2.1.332 with no login (2026-12-02): api_error "no_credential",
+# result "Not logged in · Please run /login", nothing on stderr.
+AUTH_ERRORS = {"no_credential", "authentication_failed"}
+AUTH_FIX = (
+    "the agent's Claude login is missing or expired: run "
+    "`make claude-agent-auth-seed` (for the Studio, "
+    "`make claude-agent-auth-seed-studio` from the laptop)"
+)
+
+
+def exit_error(code: int, stderr_tail: list[str], result: dict[str, Any] | None) -> str:
+    """Why `claude -p` failed: its stderr, and the error in its result line.
+
+    A missing or expired login prints nothing on stderr; the reason is only in the
+    result line (`api_error` and `result`).
+    """
+    parts = [f"claude -p exited {code}"]
+    if stderr_tail:
+        parts.append(" | ".join(stderr_tail[-5:]))
+    api_error = None
+    if result and result.get("is_error"):
+        api_error = result.get("api_error")
+        text = str(result.get("result") or "").strip() or "error result, no text"
+        parts.append(f"api_error={api_error}: {text}" if api_error else text)
+        if api_error in AUTH_ERRORS or "/login" in text:
+            parts.append(AUTH_FIX)
+    if len(parts) == 1:
+        parts.append("no stderr and no result line")
+    logger.error("ev=cli_failed code=%s api_error=%s", code, api_error or "none")
+    return ": ".join(parts[:2]) + "".join(f"; {p}" for p in parts[2:])
+
+
 async def _drain_stderr(stream: asyncio.StreamReader, tail: list[str]) -> None:
     async for raw in stream:
         line = raw.decode("utf-8", "replace").rstrip()
@@ -97,7 +129,7 @@ async def run(message: str, settings: ClaudeAgentSettings, session_id: str | Non
             await stderr_task
         logger.info("ev=cli_end code=%s secs=%.1f", code, time.monotonic() - started)
         if code != 0:
-            raise RunnerError(f"claude -p exited {code}: " + (" | ".join(tail[-5:]) or "no stderr"))
+            raise RunnerError(exit_error(code, tail, tr.result))
         if tr.init is None:
             check_init(None)
         if tr.result is None:
