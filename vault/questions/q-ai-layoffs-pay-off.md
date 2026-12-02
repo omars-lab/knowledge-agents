@@ -20,8 +20,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 16** (score 11): 1 separate speaker answers it; contested: 2 agree, 7 disagree; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-paul-brzozowski]].
+- **Rank 6th of 16** (score 13): 2 separate speakers answer it; contested: 2 agree, 7 disagree; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-geoffrey-hinton]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
 - **What the links do:** 0 ask it, 16 discuss it, 5 answer it.
@@ -46,6 +46,9 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 
 ### Adds nuance
 
+- [[v-7c1xhcV9QqU-02]] The replacement may come as fewer workers each paired with an AI assistant, so one person plus AI does what ten people used to. (unattributed)
+- [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
+- [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
 - [[v-Xx4pGPgTifc-01]] Snap's 16% workforce cut, justified by its CEO as AI efficiency, sent the stock up about 10%, showing Wall Street rewards layoffs framed as AI gains regardless of proof. (sp-paul-brzozowski)
 - [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-01]] US firms announced about 1.1 million job cuts from January to October, with October alone the worst month in two decades, yet the data does not support the headline that AI caused them. (unattributed)

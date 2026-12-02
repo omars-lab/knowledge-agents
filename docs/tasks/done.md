@@ -93,3 +93,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   only said aloud, so unnamed). Benchmark contamination now matches two claims through hidden
   aliases. One new proposed question: can models learn from reviewing each step of their own
   attempts, rather than from a single reward at the end?
+- Round 6 (2026-12-02): Geoffrey Hinton's clip on which jobs AI will take (7c1xhcV9QqU, 10
+  claims, named; Steven Bartlett named as host). It gives the jobs question its first named
+  speaker, and layoffs and human-in-the-loop their second. The video's description misspells
+  both names; the speaker notes were corrected by hand. Two new proposed questions: will AI
+  create enough new jobs to replace the ones it removes, and when will superintelligence arrive.
