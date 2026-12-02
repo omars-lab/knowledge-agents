@@ -19,8 +19,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 16** (score 12): 2 separate speakers answer it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-geoffrey-hinton]].
+- **Rank 9th of 16** (score 14): 3 separate speakers answer it; contested: 1 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -36,6 +36,9 @@ Studies built on US government job data give very different numbers. Some measur
 
 ### Disagrees
 
+- [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-10]] The speaker doubts AI will take millions of jobs; the bigger worry is misuse, such as AI seizing weapons or running cyberattacks, which needs guardrails and security safeguards. (sp-gagan-biyani)
 - [[v-YwVAutLjmxo-02]] In 2025 AI is not actually replacing workers; firms invoke AI to justify cuts while the technology still struggles with basic customer service calls, and the real change is people working alongside it. (unattributed)
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
 - [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)

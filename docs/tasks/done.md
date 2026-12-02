@@ -106,3 +106,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   models, scaling, the share of jobs and AGI. Six new proposed questions, among them why models
   hallucinate, whether AI investment is a bubble, and how long it takes a developer to get
   productive with AI tools. The channel-name rule went on the waiting list.
+- Round 8 (2026-12-02): three more videos, each with its speaker named. Gagan Biyani, CEO of
+  Maven, interviewed on AI and work (CkA1zF6QB-s, 11 claims), Percy Liang's CAIS 2026 keynote on
+  open models and scaling (m5pn6XH9rdM, 16 new claims and 1 repeat), and Sebastian Bordt's talk
+  on benchmark data contamination (T9Y5-rngOLg, 3 claims). Software work and trusting benchmarks
+  got their second named speaker. Skipped kwkdKirqi6s (a Percy Liang interview with no
+  speaker-change marks). Eight new proposed questions, among them whether a CS degree is still
+  worth it, what makes a model truly open source, and how long a model remembers data it saw
+  once.

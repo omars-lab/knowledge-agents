@@ -21,6 +21,8 @@ visibility: public
 ## Mentioned in
 
 - [[v-aI7XknJJC5Q-03]] (claim, as "scaling laws")
+- [[v-m5pn6XH9rdM-08]] (claim, as "scaling law")
+- [[v-m5pn6XH9rdM-17]] (claim, as "scaling laws")
 - [[v-xCRvOUykOX0-02]] (claim, as "scaling laws")
 - [[v-xCRvOUykOX0-13]] (claim, as "scaling laws")
 - [[sp-tatsunori-hashimoto]] (speaker, as "scaling laws")

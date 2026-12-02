@@ -19,8 +19,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 16** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-gabe-goodhart]], [[sp-gary-marcus]], [[sp-maddy]], [[sp-val-bercovici]].
+- **Rank 4th of 16** (score 17.5): 5 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -31,6 +31,7 @@ may not be now.
 ### Agrees
 
 - [[v-6hQL9dbnNqA-03]] API bills that seem trivial in a demo grow huge at scale, so a locally served model with near-zero marginal cost per request can decide whether a product is viable or loses money per call. (sp-maddy)
+- [[v-CkA1zF6QB-s-04]] Because building software is now cheaper than ever, a wave of new AI labs and fast-growing startups are fighting over engineers, so skilled, up-to-date engineers have plenty of options. (sp-gagan-biyani)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 - [[v-aI7XknJJC5Q-12]] Because every lab follows the same recipe, models became commodities and a price war cut the price per token by roughly a factor of 100. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)

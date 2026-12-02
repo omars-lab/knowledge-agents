@@ -29,6 +29,7 @@ visibility: public
 - [[v-aI7XknJJC5Q-09]] (claim, as "language models")
 - [[v-aI7XknJJC5Q-11]] (claim, as "language model")
 - [[v-aI7XknJJC5Q-21]] (claim, as "language models")
+- [[v-m5pn6XH9rdM-03]] (claim, as "language models")
 - [[sp-gary-marcus]] (speaker, as "language models")
 
 ## Narrower

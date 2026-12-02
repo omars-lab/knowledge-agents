@@ -19,8 +19,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 16** (score 16): 2 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-bogdan-kostic]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 16** (score 18): 3 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-bogdan-kostic]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -56,6 +56,8 @@ question comes first.
 - [[v-gv4w23xYj-0-05]] Different eval types suit different needs: cheap, fast decision models give a label without reasoning, code checks handle deterministic rules like JSON format, and agent-as-judge fits complex success criteria. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-11]] Judge labels need not be binary; options like partially correct or not applicable can capture useful distinctions in some use cases. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-14]] Metrics signal that something may be broken while evals reveal the specific failure mode, so both are needed to monitor an agent. (sp-sallyann-delucia)
+- [[v-m5pn6XH9rdM-01]] Judging a model by throwing hard tasks at it is a different goal from testing generalization, because the model's training data is often unknown, so a strong score does not show held-out generalization. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-09]] Predicted loss also carries over to downstream tasks: fitting a nonlinear mapping from loss to task scores let the team predict results like HumanEval pass rates reasonably well. (sp-percy-liang)
 
 ## Depended on by
 

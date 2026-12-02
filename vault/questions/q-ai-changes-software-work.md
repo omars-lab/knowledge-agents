@@ -20,8 +20,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-gabe-goodhart]].
+- **Rank 14th of 16** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
@@ -35,6 +35,11 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-13]] One CTO of about 300 engineers splits vibe coding from AI coding: only AI coding, where the engineer owns the code and it passes normal checks, may reach production. (unattributed)
 - [[v-4kXxgpZo7lE-16]] Carefully documenting the critical parts of a codebase lets AI agents reinforce shared standards, which is helping one company make engineering more consistent across its teams. (unattributed)
 - [[v-4kXxgpZo7lE-18]] Engineers need training in judging the quality of AI output, not just prompting, and senior developers should act as coaches showing juniors what problems code may cause later. (unattributed)
+- [[v-CkA1zF6QB-s-03]] Hand-crafting every line of a small, carefully written codebase is largely over, so coding in that old sense is dead even though software engineering continues. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-04]] Because building software is now cheaper than ever, a wave of new AI labs and fast-growing startups are fighting over engineers, so skilled, up-to-date engineers have plenty of options. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-05]] Employers increasingly expect engineers to build whole products end to end, widening the gap between theory-only new graduates and top engineers; students should ship real products while in school. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-08]] AI consulting for firms such as law and accounting practices, like the old website agencies, and architecting swarms of agents are emerging roles that amount to a new form of software engineering. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-11]] The engineer whose job was only turning a product manager's requirements into code is gone; engineers now need agent architecture skills and product taste to set requirements themselves. (sp-gagan-biyani)
 - [[v-MLSs8Asmthk-16]] AI coding makes prototyping dramatically faster and lets developers take on ambitious side projects they previously lacked the hours for. (unattributed)
 - [[v-MLSs8Asmthk-17]] A working first version that is about 70 percent good now takes minutes to an hour, and one person can build what used to need two or three, though mass layoffs are not warranted. (unattributed)
 - [[v-MLSs8Asmthk-18]] Where average results are acceptable, a developer can hand specialist work such as database administration to AI instead of relying on other experts. (unattributed)
@@ -56,6 +61,10 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-14]] Vibe coding has proven excellent for prototypes and experiments, but code no one has properly reviewed, including by a second engineer, is barred from production. (unattributed)
 - [[v-4kXxgpZo7lE-15]] Firms need day-to-day operating rules for when AI coding is appropriate; Morgan Stanley uses AI to pay down legacy debt, but with close human oversight and custom models. (unattributed)
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+- [[v-CkA1zF6QB-s-01]] The host cites over half a million software engineers laid off in recent years and big tech hiring 65% fewer new graduates than in 2019, with many firms pointing to AI. (unattributed)
+- [[v-CkA1zF6QB-s-02]] Recent tech layoffs mostly reflect a correction after a decade of near-zero interest rates fed a status-driven hiring race, a boom-and-bust cycle in headcount rather than AI replacing workers. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-06]] Interns at top Silicon Valley companies who can build anything are not struggling to find jobs, so new graduates who tackle the skills gap directly can still succeed. (sp-gagan-biyani)
+- [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
 - [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)
 - [[v-MLSs8Asmthk-03]] In the DORA survey a few percent of developers felt AI lowered their productivity and over a fifth reported no effect at all. (unattributed)
 - [[v-MLSs8Asmthk-04]] Over 60 percent of DORA respondents put their gain in the slight-to-moderate band, while only about 10 percent even self-report extreme, tenfold-style gains. (unattributed)
