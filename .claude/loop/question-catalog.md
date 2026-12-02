@@ -68,9 +68,12 @@ It prints, for example:
    y1cgKcpjWqI) and videos with no English caption track (0Wwn5IEqFcg, 0D-tUgE-pS0). Keep
    `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
    After round 5 (2026-12-02) every question has at least two videos, but the rank (and the goal)
-   counts only *named* speakers. Short of two after round 6, per `vault/index.md` (one each):
-   q-share-of-jobs-agents-do, q-scaling-continues, q-benchmarks-trusted,
-   q-ai-changes-software-work, q-small-local-models, q-what-counts-as-agi.
+   counts only *named* speakers. Short of two after round 7, per `vault/index.md` (one each):
+   q-benchmarks-trusted and q-ai-changes-software-work. Candidates: s8aY7rCEnOE (Demis
+   Hassabis and Lex Fridman on the limits of benchmarks) has no English auto captions, so it
+   needs Whisper or another video; for software work, look in
+   `vault/research/q-ai-changes-software-work.yaml` for a talk or interview titled with the
+   speaker's name.
    The speaker-namer copies a name exactly as the description spells it, typos included
    (round 6: "Geoffry Hinton", "Steven Bartlet"). Check new `vault/speakers/` notes and fix the
    spelling by hand; re-running `name_speakers.py --merge` brings the typo back.
@@ -122,5 +125,11 @@ catalog (see above), or deploying anything new. Page comments are requests to we
 
 - **Which NotePlan folders may be read.** None are named, so no notes are read in
   (`config/noteplan_sources.yaml` is empty). Holds up NotePlan as a source; videos go on meanwhile.
+- **Should a person's own channel name count as the speaker's name?** Today it never does (Omar,
+  2026-11-29, in `catalog/speakers.py` and `.claude/agents/speaker-namer.md`). Round 7 lost two
+  names to it: Jo Van Eyck's solo video stays unnamed and Maddy Zhang is named "Maddy" only.
+  A yes means a code and agent change in its own PR: allow the channel name when it is a full
+  personal name, the video has one voice, and the speaker says that name. Meanwhile the loop
+  picks videos whose title or description spells the name.
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.

@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v-aI7XknJJC5Q-12]] (claim, as "price per token")
 - [[v-nT8pZWK8I4U-06]] (claim, as "price per token")
 
 ## Narrower

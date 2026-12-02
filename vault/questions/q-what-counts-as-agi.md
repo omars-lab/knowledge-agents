@@ -20,8 +20,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 16** (score 7): 1 separate speaker answers it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-ian-bremmer]].
+- **Rank 14th of 16** (score 9): 2 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-ian-bremmer]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -55,6 +55,11 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-_P9UykEJ3eU-03]] Because many language models have arguably already passed the Turing test, that test no longer marks AGI and experts are proposing new benchmarks for human-level cognition. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-04]] Proposed practical tests for AGI include an AI independently growing $100,000 into a million dollars, and a robot managing to brew coffee in an unfamiliar person's kitchen. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-06]] AGI remains some way off because computers still struggle with spatial understanding and sensory perception, and the huge energy it would need also limits it. (sp-ian-bremmer)
+- [[v-aI7XknJJC5Q-01]] Neural networks will always be strong at pattern recognition and statistics but poorly suited to the abstraction humans use, such as reasoning about how a family tree works. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-04]] Language models act largely as memorization machines, for example finishing Harry Potter passages, which answers common questions well but does not yield abstract concepts. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-06]] Systems built on memorized training data fail when something falls far outside it, as when a summoned Tesla drove into a multimillion-dollar jet it had no category for. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-09]] An AAAI survey of mostly academic and industry researchers found about 85 percent believed large language models alone will not lead to artificial general intelligence. (sp-gary-marcus)
+- [[v-aI7XknJJC5Q-18]] Scaling LLMs produced useful but unreliable and very inefficient systems, needing the whole internet where a child needs far less data, and did not deliver general intelligence. (sp-gary-marcus)
 
 ## Depended on by
 

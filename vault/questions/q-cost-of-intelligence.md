@@ -19,8 +19,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 16** (score 11.5): 2 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gabe-goodhart]], [[sp-val-bercovici]].
+- **Rank 6th of 16** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-gabe-goodhart]], [[sp-gary-marcus]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -30,12 +30,16 @@ may not be now.
 
 ### Agrees
 
+- [[v-6hQL9dbnNqA-03]] API bills that seem trivial in a demo grow huge at scale, so a locally served model with near-zero marginal cost per request can decide whether a product is viable or loses money per call. (sp-maddy)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
+- [[v-aI7XknJJC5Q-12]] Because every lab follows the same recipe, models became commodities and a price war cut the price per token by roughly a factor of 100. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
 
 ### Adds nuance
 
 - [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
+- [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
+- [[v-aI7XknJJC5Q-13]] With Google, Anthropic and Chinese labs catching up, top models are converging into a commodity; falling prices help consumers but undermine the business case for huge GPU spending. (sp-gary-marcus)
 - [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (sp-val-bercovici)
 - [[v-glttBBNorlQ-03]] The economics of AI inference hinge on an old high-performance computing trade-off between spending compute and storing results in scarce fast memory. (sp-val-bercovici)
 - [[v-glttBBNorlQ-04]] Demand for tokens from heavy coding-agent users outstrips supply, with developers willing to pay far more for unlimited usage than is currently offered. (sp-val-bercovici)
