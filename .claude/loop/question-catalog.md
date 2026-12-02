@@ -68,12 +68,9 @@ It prints, for example:
    y1cgKcpjWqI) and videos with no English caption track (0Wwn5IEqFcg, 0D-tUgE-pS0). Keep
    `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
    After round 5 (2026-12-02) every question has at least two videos, but the rank (and the goal)
-   counts only *named* speakers. Short of two after round 7, per `vault/index.md` (one each):
-   q-benchmarks-trusted and q-ai-changes-software-work. Candidates: s8aY7rCEnOE (Demis
-   Hassabis and Lex Fridman on the limits of benchmarks) has no English auto captions, so it
-   needs Whisper or another video; for software work, look in
-   `vault/research/q-ai-changes-software-work.yaml` for a talk or interview titled with the
-   speaker's name.
+   counts only *named* speakers. After round 8 every question has two named speakers, so this
+   task now means a third voice for the questions most contested or most depended on (see
+   `vault/index.md`), and named speakers for the new questions once Omar accepts them.
    The speaker-namer copies a name exactly as the description spells it, typos included
    (round 6: "Geoffry Hinton", "Steven Bartlet"). Check new `vault/speakers/` notes and fix the
    spelling by hand; re-running `name_speakers.py --merge` brings the typo back.

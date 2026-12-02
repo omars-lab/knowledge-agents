@@ -19,8 +19,8 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 16** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-geoffrey-hinton]], [[sp-martin-keen]].
+- **Rank 12th of 16** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-martin-keen]].
 - **On the web** (checked 2026-11-28): 36 relevant links: Hacker News 19, arXiv 1, YouTube 16. First seen Aug 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (19), YouTube (9), arXiv cs.AI (1), Simon Scrapes (1).
 - **What the links do:** 0 ask it, 13 discuss it, 23 answer it.
@@ -32,6 +32,7 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 
 ### Agrees
 
+- [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-glttBBNorlQ-11]] The speaker lets agents draft email replies but keeps a person deciding whether they are sent, and says users must be trained up front to use agents properly and ethically. (unattributed)
 
 ### Adds nuance

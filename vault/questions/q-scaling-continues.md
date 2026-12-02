@@ -18,8 +18,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 16** (score 24.5): 2 separate speakers answer it; 1 question depends on it; contested: 7 agree, 8 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-nikita-namjoshi]].
+- **Rank 1st of 16** (score 28.5): 3 separate speakers answer it; 1 question depends on it; contested: 9 agree, 8 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-gary-marcus]], [[sp-nikita-namjoshi]], [[sp-percy-liang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -35,6 +35,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-Q15rhEWZPQ4-07]] Even large changes such as switching from SGD to Adam usually shift a scaling curve up or down without changing its slope, so scale stays the main lever on loss. (unattributed)
 - [[v-Q15rhEWZPQ4-09]] In mixture-of-experts models, adding more total parameters while keeping active parameters fixed still lowers loss, and this sparsity trade-off scales predictably. (unattributed)
 - [[v-Q15rhEWZPQ4-12]] Pouring huge amounts of data into a tiny model wastes compute because its loss flattens early; the same compute spent on a larger model gets much further. (unattributed)
+- [[v-m5pn6XH9rdM-08]] A loss publicly registered in advance on GitHub was hit closely by a run using 300 times more compute than the small models used to fit the scaling law, showing a good recipe extrapolates. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-09]] Predicted loss also carries over to downstream tasks: fitting a nonlinear mapping from loss to task scores let the team predict results like HumanEval pass rates reasonably well. (sp-percy-liang)
 - [[v-xCRvOUykOX0-02]] For transformers, scaling laws have held so far: adding training compute, data and parameters has kept producing more fluent, more capable models. (sp-nikita-namjoshi)
 
 ### Disagrees
@@ -58,6 +60,17 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-Q15rhEWZPQ4-10]] Perplexity tracks parameter count very cleanly, but the model with the best perplexity is not always best on downstream tasks, so transfer from scaling-law gains to real ability is uncertain. (unattributed)
 - [[v-Q15rhEWZPQ4-13]] Kaplan's laws drove the GPT-3 era toward giant models, but DeepMind's Chinchilla work showed those models were far too big for their compute and that roughly 20 training tokens per parameter is optimal. (unattributed)
 - [[v-Q15rhEWZPQ4-14]] The gap between Kaplan's and Chinchilla's prescriptions came from small choices: excluding output-layer parameters, poor learning-rate warm-up for small models and one fixed batch size; fixing them reproduces Chinchilla. (unattributed)
+- [[v-m5pn6XH9rdM-02]] Model quality comes from algorithmic efficiency multiplied by resources, so better results can come from smarter learning algorithms rather than only from more compute. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-03]] Algorithmic progress is real and underrated: image classifiers became about 44 times more efficient without extra compute, and language models need half the compute for the same result roughly every eight months. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-04]] Training choices matter enormously: in one experiment a merely suboptimal learning rate cost about a twofold difference in training speed. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-05]] Emergent abilities can sometimes be predicted from smooth metrics like loss, but optimizer gains shrink with size, from about 1.4x to 1.1x speedups, so small-scale academic results can overstate benefits. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-06]] Scaling laws are not physical laws; a smooth trend only appears when the training recipe is carefully built so that settings scale correctly, otherwise larger runs diverge. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-07]] Keeping weight norms fixed by projecting updates onto a sphere made the Muon optimizer about 20 percent faster and made its best hyperparameters stable across sizes, so recipes transfer more predictably. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-10]] Successful prediction over a 300x jump does not mean scaling continues forever; further out, numeric precision and instability are known to become problems. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-11]] Fitting the same compute-optimal curves for mixture-of-experts models showed about a fourfold efficiency gain over dense models at equal compute. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-13]] Scaling laws matter, but data is the main factor deciding whether a model is any good, and it is well suited to decentralized work by the open community. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-15]] Choosing the data mixture by fitting small-model results and optimizing it beats weighting domains by their token counts, so mixture choice has a significant effect on quality. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-17]] Good scaling laws are less about scaling up than scaling down: they let researchers test ideas cheaply at small scale and trust that results will hold for big models. (sp-percy-liang)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-13]] Earlier scaling laws imply that letting a model think longer, meaning more compute at answer time, should improve its correctness on complex tasks. (sp-nikita-namjoshi)
 

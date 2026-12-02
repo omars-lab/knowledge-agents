@@ -20,8 +20,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 16** (score 11): 3 separate speakers answer it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]].
+- **Rank 10th of 16** (score 13): 4 separate speakers answer it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -49,6 +49,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-04]] RL behaves like reverse KL and is mode seeking: the model is only pushed down where the reward-optimal policy disagrees, so it concentrates on high-reward modes, which is also why on-policy distillation fits the RL framing. (sp-nathan-lambert)
 - [[v-aI7XknJJC5Q-15]] Inference-time reasoning costs more GPU time and works best in closed domains like math and coding, where formally correct, checkable training data can be generated automatically. (sp-gary-marcus)
+- [[v-m5pn6XH9rdM-14]] Training stages blur: adding post-training data earlier primes a model to reason more deeply about it, and mixing pre-training data into fine-tuning regularizes it, so stage mixtures are best left to optimization. (sp-percy-liang)
+- [[v-m5pn6XH9rdM-16]] Reinforcement learning works much better on some base models, such as Qwen, than on others, which suggests what goes into pre-training decides how much RL can add. (sp-percy-liang)
 
 ## Depended on by
 
