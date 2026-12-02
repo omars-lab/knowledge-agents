@@ -125,3 +125,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - Drawing every card no longer loses the set to one Chrome crash: a failed draw is tried once
   more, only the failed card is deleted, unchanged cards are reused and four are drawn at a time
   (`docs/issues/card-drawing-crash.md`).
+- A local review page, `/decide` on the comment server (port 7140), with a Yes and a No button
+  for each open suggestion and each proposed question or term; a press arrives as a page comment
+  and the loop makes it (PR #33). Never in the public build.
+- Omar's first answers from that page (2026-12-02): yes to s-005 and to nine new questions
+  (s-006 to s-008, s-010 to s-015), no to s-009 on when AGI arrives (PR #35).

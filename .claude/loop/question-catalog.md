@@ -44,7 +44,7 @@ make loop-score ITEM=<what this round did> USED=yes|no EVAL="studio=7/7" COST=<u
 | **Questions answered by two named speakers** (the main number) | `named_two` in the loop line | every accepted question | 16 of 16 |
 | Questions answered at all | `answered` / `questions` | every accepted question | 16 of 16 |
 | Sources read in | `videos`, `claims` | grows toward the thinnest questions | 27 videos, 288 claims |
-| Nothing waits unseen | `waiting_review` (proposed questions and concepts, plus open suggestions) | 0, or all of it on the review page | 11 |
+| Nothing waits unseen | `waiting_review` (proposed questions and concepts, plus open suggestions) | 0, or all of it on the review page | 9, all on the review page |
 | Nothing private is public | `make public-check`, `make vault-check`, `make site-build` (`leaks=0`) | pass every round | pass |
 | Nothing broke | `make unit-tests` (read the `passed`/`failed` line) | 0 failed, no new skips | pass |
 | Claims can be trusted | every video claim has `verified_at`; reading a video twice adds 0 claims | 100%; 0 | met |
@@ -79,19 +79,12 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 
 ## Open tasks (highest value for the effort first)
 
-1. **A review page for decisions (Omar, 2026-12-02: "this should be part of our user journey").**
-   Today Omar answers suggestions in chat ("yes to 6, 8, 13"). Build a local-only page on the
-   catalog site, served by the comment server on port 7140, with one card per open suggestion
-   and per proposed question: what it is, why it was suggested, what accepting it changes, and
-   Yes and No buttons. Each card has `data-comment-id="suggestion-<id>"`. A button posts a page
-   comment ("yes" or "no") through the comment server's API, with the token from the page's
-   `/__page-comments/client.js` script tag. The watcher hears it; the loop runs
-   `make organize-accept S=<id>` (tried on a copy of the vault first) or
-   `make organize-decline S=<id>`, commits, replies on the page and closes the thread.
-   The page must never reach the public build: add a test that `site-publish`'s output has no
-   review page. Write the why in `docs/issues/decisions-on-the-page.md`; update `docs/CATALOG.md`
-   and the organize-questions skill. Check it at 1280 and 390 px with chrome-devtools.
-   Then tell Omar the address: the 11 open suggestions (s-005 to s-015) wait there.
+1. **Answer what Omar decides on the review page** (`http://127.0.0.1:7140/decide`, local only).
+   Each button press arrives as a page comment signed `omar`: "Yes to s-NNN" or "No to s-NNN"
+   for a suggestion, or the same for a proposed question or term. Make it (`make organize-accept`
+   / `organize-decline`, or `state: accepted` / remove the note), commit, reply naming the commit
+   and close the thread. The nine questions accepted as suggestions on 2026-12-02 wait there now
+   as proposed questions.
 2. **Count a channel name as the speaker's name, with limits (Omar, 2026-12-02: yes).** Only when
    the channel is a full personal name, the video has one voice, and the speaker says that name
    in the captions. Change `catalog/speakers.py` and `.claude/agents/speaker-namer.md`, with unit
@@ -118,7 +111,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
-   review page from task 1, and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
+   review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
 7. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
    names such as SWE-bench, GAIA and OSWorld, plus saturation, reward hacking, pass@k and coding
    agent). Add the words notes use to their `aliases` once videos that name them are read in, or
