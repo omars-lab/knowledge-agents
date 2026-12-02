@@ -17,6 +17,8 @@ import os
 import sys
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parent.parent
 VAULT = ROOT / "vault"
 EXPORT = ROOT / "build" / "catalog" / "export.json"
@@ -29,6 +31,14 @@ def _count_state(folder: Path, state: str) -> int:
         for note in folder.glob("*.md")
         if f"\nstate: {state}\n" in note.read_text(encoding="utf-8")
     )
+
+
+def _count_open_suggestions(path: Path) -> int:
+    """Suggestions in vault/suggestions.yaml still waiting for Omar's yes or no."""
+    if not path.exists():
+        return 0
+    rows = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("suggestions") or []
+    return sum(1 for row in rows if row.get("decision") == "open")
 
 
 def measure() -> dict[str, str]:
@@ -49,7 +59,9 @@ def measure() -> dict[str, str]:
         "claims": str(len(export["claims"])),
         "concepts": str(len(export.get("concepts", []))),
         "waiting_review": str(
-            _count_state(VAULT / "questions", "proposed") + _count_state(VAULT / "concepts", "proposed")
+            _count_state(VAULT / "questions", "proposed")
+            + _count_state(VAULT / "concepts", "proposed")
+            + _count_open_suggestions(VAULT / "suggestions.yaml")
         ),
     }
 

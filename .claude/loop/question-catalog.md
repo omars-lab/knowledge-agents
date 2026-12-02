@@ -43,7 +43,7 @@ It prints, for example:
 | Nothing broke | `make unit-tests` | 0 failed, no new skips | pass |
 | Claims can be trusted | every video claim has `verified_at`; reading a video twice adds 0 claims | 100%; 0 | met |
 | The agent answers from the catalog | `make claude-agent-eval-catalog URL=http://<studio>:8004` | every case passes | 7 of 7 |
-| Nothing waits on Omar unseen | `waiting_review` | 0 at the end of a stretch, or asked in one batch | 0 |
+| Nothing waits on Omar unseen | `waiting_review` (proposed questions and concepts, plus open rows in `vault/suggestions.yaml`) | 0 at the end of a stretch, or asked in one batch | 0 |
 | Nothing is wasted | `cost_usd`, `minutes`, `used` | rounds ending `used=no` are rare and named | — |
 
 ## Each round
