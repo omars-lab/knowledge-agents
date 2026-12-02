@@ -18,3 +18,7 @@ visibility: public
 # Larger models may have memorized the exact wording of MMLU questions, which would explain why they lose more accuracy when that wording changes.
 
 [At 11:20 in the video](https://www.youtube.com/watch?v=bOj-au2u5D0&t=680s)
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+**Concepts:** [[c-benchmark-contamination|memorized the exact wording]] (term)
+<!-- catalog:generated:end -->

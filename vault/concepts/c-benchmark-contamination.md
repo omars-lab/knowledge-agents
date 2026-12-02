@@ -3,7 +3,7 @@ id: c-benchmark-contamination
 name: benchmark contamination
 type: term
 aliases: [data contamination, test set leakage]
-hidden_aliases: []
+hidden_aliases: [leak into undisclosed training data, memorized the exact wording]
 match_case: exact
 ambiguous: []
 definition: When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill.
@@ -20,7 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-bOj-au2u5D0-01]] (claim, as "leak into undisclosed training data")
+- [[v-bOj-au2u5D0-09]] (claim, as "memorized the exact wording")
 
 ## Narrower
 

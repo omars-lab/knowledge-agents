@@ -43,6 +43,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Adds nuance
 
+- [[v-36OBX5lQjGc-06]] The speaker expects a major change in LLM training algorithms built on reflection and review, and thinks several more such breakthroughs are still needed. (unattributed)
 - [[v-Q15rhEWZPQ4-04]] Neural language models improve with data at exponents around -0.1 to -0.3, far slower than the 1/n rate of classical estimators, so gains from scale are steady but costly. (unattributed)
 - [[v-Q15rhEWZPQ4-05]] Compute keeps growing but usable text does not; repeating data up to about four epochs costs little, but beyond that the realized scaling curve falls well short of fresh-data projections. (unattributed)
 - [[v-Q15rhEWZPQ4-06]] Given unlimited compute but fixed data, endlessly repeating passes and enlarging models both hit diminishing returns, pushing researchers toward tricks like ensembling and regularization. (unattributed)
