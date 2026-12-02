@@ -3,8 +3,9 @@ id: q-ai-investment-bubble
 question: Is the money pouring into AI a bubble that will burst?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on:
   - {id: q-cost-of-intelligence, reason: whether the spending pays off rests on how cheap each answer becomes and what new uses that opens}
 asked_by:
@@ -20,7 +21,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 25** (score 5): 1 separate speaker answers it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 20th of 31** (score 5): 1 separate speaker answers it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 1 speaker: [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-investment-bubble`.
 

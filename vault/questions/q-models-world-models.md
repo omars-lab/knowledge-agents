@@ -3,8 +3,9 @@ id: q-models-world-models
 question: Do language models build an inner model of the world, and do they need one?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by:
   - {source: v-aI7XknJJC5Q, at: 3227}
@@ -19,7 +20,7 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 25** (score 4): 1 separate speaker answers it; contested: 9 agree, 1 disagree.
+- **Rank 22nd of 31** (score 4): 1 separate speaker answers it; contested: 9 agree, 1 disagree.
 - **Answered here by** 1 speaker: [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-models-world-models`.
 

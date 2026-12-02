@@ -3,8 +3,9 @@ id: q-ai-entry-level-hiring
 question: Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on: []
 asked_by:
   - {source: v-YwVAutLjmxo, at: 661}
@@ -19,7 +20,7 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 25** (score 6): 2 separate speakers answer it; contested: 9 agree, 1 disagree.
+- **Rank 18th of 31** (score 6): 2 separate speakers answer it; contested: 9 agree, 1 disagree.
 - **Answered here by** 2 speakers: [[sp-avi-goldfarb]], [[sp-jon-krohn]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-entry-level-hiring`.
 

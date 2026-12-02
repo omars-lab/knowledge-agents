@@ -3,8 +3,9 @@ id: q-workflow-or-agent
 question: When should a task use a fixed, scripted workflow instead of an agent that decides its own steps?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-what-makes-an-agent, reason: the choice only makes sense once you know what separates an agent from a fixed chain of calls}
   - {id: q-agent-reliability, reason: picking an agent over set steps depends on how far agents can be trusted}
@@ -21,7 +22,7 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 25** (score 2): 1 separate speaker answers it.
+- **Rank 23rd of 31** (score 2): 1 separate speaker answers it.
 - **Answered here by** 1 speaker: [[sp-sam-bhagwat]].
 - **On the web:** not researched yet. Run `/research-questions q-workflow-or-agent`.
 

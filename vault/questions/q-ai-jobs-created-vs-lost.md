@@ -3,8 +3,9 @@ id: q-ai-jobs-created-vs-lost
 question: Does AI create more jobs than it removes, and where do displaced workers go?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on:
   - {id: q-share-of-jobs-agents-do, reason: how many jobs are lost starts from how much of the work AI can do on its own}
 asked_by:
@@ -20,7 +21,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 17th of 25** (score 9): 3 separate speakers answer it; contested: 4 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 15th of 31** (score 10.5): 3 separate speakers answer it; 1 question depends on it; contested: 4 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
@@ -66,5 +67,5 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-ai-income-inequality]]
 <!-- catalog:generated:end -->

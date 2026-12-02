@@ -3,8 +3,9 @@ id: q-system-or-fine-tune
 question: When is building a system around a model better than fine-tuning the model itself?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by:
   - {source: v-F8NKVhkZZWI, at: 180}
@@ -19,7 +20,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 25** (score 6): 3 separate speakers answer it.
+- **Rank 19th of 31** (score 6): 3 separate speakers answer it.
 - **Answered here by** 3 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
