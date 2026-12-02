@@ -20,8 +20,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 16** (score 14.5): 2 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-paul-brzozowski]], [[sp-val-bercovici]].
+- **Rank 2nd of 16** (score 16.5): 3 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-geoffrey-hinton]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
@@ -32,6 +32,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 ### Agrees
 
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+- [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
 
 ### Adds nuance
 

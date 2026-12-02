@@ -40,6 +40,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Adds nuance
 
+- [[v-7c1xhcV9QqU-08]] Superintelligence means machines that outdo humans at everything, leaving perhaps only some creativity for a while and eventually nothing people do better. (unattributed)
+- [[v-7c1xhcV9QqU-10]] Superintelligence is hard to forecast but could plausibly arrive within about 20 years, possibly sooner. (unattributed)
 - [[v-BTQhhj0NLe0-01]] Intelligence is a many-dimensional mix of skills plus the ability to pick up new ones efficiently, so two systems cannot simply be ranked as more or less intelligent. (unattributed)
 - [[v-BTQhhj0NLe0-04]] Today's AI is powerful but narrow: it works within set boundaries, never picks which problems matter and only responds rather than initiating, which is why it beats humans at some tasks yet fails trivial ones. (unattributed)
 - [[v-BTQhhj0NLe0-07]] AGI is a slope rather than a switch, so depending on where one draws the line we are either nowhere near it or already partway there, which explains wildly varying timelines. (unattributed)

@@ -19,8 +19,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 16** (score 8): contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 11th of 16** (score 10): 1 separate speaker answers it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-geoffrey-hinton]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -43,6 +43,12 @@ Studies built on US government job data give very different numbers. Some measur
 
 ### Adds nuance
 
+- [[v-7c1xhcV9QqU-01]] Unlike ATMs, which freed bank tellers for other tasks, AI resembles industrial machinery: it will take over essentially all routine intellectual work, much as machines took over digging ditches. (unattributed)
+- [[v-7c1xhcV9QqU-02]] The replacement may come as fewer workers each paired with an AI assistant, so one person plus AI does what ten people used to. (unattributed)
+- [[v-7c1xhcV9QqU-03]] The usual argument that new technology creates new jobs fails here, because a system that can do all routine mental work leaves only highly skilled jobs it cannot do. (sp-geoffrey-hinton)
+- [[v-7c1xhcV9QqU-04]] Saying a human using AI will take your job is true, but in many roles it simply means employers need far fewer people. (unattributed)
+- [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
+- [[v-7c1xhcV9QqU-07]] The industrial revolution made physical strength cheap; AI is doing the same to routine thinking, so ordinary intellectual labor loses most of its value. (unattributed)
 - [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
 - [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)

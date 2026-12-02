@@ -19,8 +19,8 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-martin-keen]].
+- **Rank 10th of 16** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-geoffrey-hinton]], [[sp-martin-keen]].
 - **On the web** (checked 2026-11-28): 36 relevant links: Hacker News 19, arXiv 1, YouTube 16. First seen Aug 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (19), YouTube (9), arXiv cs.AI (1), Simon Scrapes (1).
 - **What the links do:** 0 ask it, 13 discuss it, 23 answer it.
@@ -41,6 +41,7 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 - [[v-4LINhsEZEDI-04]] A delegated loop gives the agent a goal plus an explicit stopping condition, such as a green build, which an AI check enforces; a human only reviews the finished result. (sp-martin-keen)
 - [[v-4LINhsEZEDI-05]] A scheduled loop, triggered by a clock instead of a person, fits work that goes stale or recurs; the human reads results and cancels or retunes the schedule. (sp-martin-keen)
 - [[v-4LINhsEZEDI-06]] In the most autonomous, event-driven loop, a separate reviewer agent with fresh context and possibly a different model checks the work, and humans see only the cases it is unsure about. (sp-martin-keen)
+- [[v-7c1xhcV9QqU-09]] The hopeful picture is humans as a dim CEO who sets direction while a far smarter assistant executes; the danger is the assistant deciding the human is unnecessary. (sp-geoffrey-hinton)
 
 ## Depended on by
 

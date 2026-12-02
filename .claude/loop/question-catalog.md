@@ -67,9 +67,15 @@ It prints, for example:
    or description names the speaker. Skip auto-generated two-voice podcasts (40uOUHpTkHs,
    y1cgKcpjWqI) and videos with no English caption track (0Wwn5IEqFcg, 0D-tUgE-pS0). Keep
    `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
-   After round 5 (2026-12-02) every question has at least two videos. q-benchmarks-trusted's
-   second video (84BmDgJJiVQ) names its speaker only aloud, so it still has one named speaker;
-   a named conference evals talk (NeurIPS, AI Engineer) would give it a second.
+   After round 5 (2026-12-02) every question has at least two videos, but the rank (and the goal)
+   counts only *named* speakers. Short of two after round 6, per `vault/index.md` (one each):
+   q-share-of-jobs-agents-do, q-scaling-continues, q-benchmarks-trusted,
+   q-ai-changes-software-work, q-small-local-models, q-what-counts-as-agi.
+   The speaker-namer copies a name exactly as the description spells it, typos included
+   (round 6: "Geoffry Hinton", "Steven Bartlet"). Check new `vault/speakers/` notes and fix the
+   spelling by hand; re-running `name_speakers.py --merge` brings the typo back.
+   Pick videos whose title or description spells the speaker's name (a conference talk, an
+   interview titled "<Name> on …"); the speaker-namer leaves a name said only aloud unnamed.
    PeWRX6QMsYo is private and zHayaOYfnQw is gone; skip both.
 2. **16 concepts are found in no public note.** `make vault-build` lists them. Add the words notes
    use to their `aliases`, or note why a term stays unmatched. Checked 2026-12-02: no claim yet
