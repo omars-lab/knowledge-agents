@@ -19,8 +19,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 25** (score 17.5): 4 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 4 speakers: [[sp-ian-bremmer]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 4th of 25** (score 19.5): 5 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 5 speakers: [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -42,6 +42,7 @@ The other agent questions need a shared meaning first.
 
 - [[v-F8NKVhkZZWI-07]] Because an agent can explore many paths to a solution, it can take on far more complex multi-step problems, and compound AI systems are expected to grow steadily more agentic. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)
+- [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)
 
 ## Depended on by
 

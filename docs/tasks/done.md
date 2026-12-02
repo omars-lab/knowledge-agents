@@ -145,3 +145,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Omar to merge): `make ai-catalog [Q=<id>]` there lists questions by rank and each video claim
   with its timestamped link and card, and stops with `make catalog-export` as the fix when the
   file is missing or its format changes. Tried on the real file: 25 questions, 288 claims.
+- The chat agent's error now carries the reason `claude -p` gave when it exits with no stderr
+  (PR #38, waiting for Omar because it touches the agent server).
+- Round 9 (2026-12-02): two more named voices for "when does a long context window replace
+  searching for the right documents?", the most contested question. Kuba Rogut of Turbopuffer on
+  whether RAG is dead (UM6sFg_jdlE, 10 claims) and Jeff Huber of Chroma on context and search
+  (RvkbPPZbPgc, 6 new claims and 1 repeat of Rogut's first). It now has 4 separate speakers.
+  Three new proposed questions about how coding agents should find code: search fresh each
+  session or use a prebuilt index, files and bash tools or a database, and when grep is enough.

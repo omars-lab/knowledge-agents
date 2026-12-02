@@ -20,7 +20,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 17th of 25** (score 0): no answers, dependents or weight yet.
+- **Rank 18th of 25** (score 0): no answers, dependents or weight yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-ai-code-technical-debt`.
 
