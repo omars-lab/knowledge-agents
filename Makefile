@@ -429,7 +429,7 @@ lm-studio-ls: ## List all downloaded models
 LMS_TUNNEL_PORT ?= 1234
 lm-studio-tunnel: ## Forward localhost:LMS_TUNNEL_PORT to LM Studio on the Studio (it listens only on its own 127.0.0.1); Ctrl-C closes it
 	@echo "LM Studio at http://localhost:$(LMS_TUNNEL_PORT)/v1 via $(LMS_SSH_HOST); e.g. LM_STUDIO_URL=http://localhost:$(LMS_TUNNEL_PORT) make batch-prepare URL=…"
-	ssh -o ExitOnForwardFailure=yes -N -L $(LMS_TUNNEL_PORT):127.0.0.1:1234 $(LMS_SSH_HOST)
+	ssh -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=3 -N -L $(LMS_TUNNEL_PORT):127.0.0.1:1234 $(LMS_SSH_HOST)
 
 claude-agent-graph: ## Render knowledge graph as SVG (usage: make claude-agent-graph QUERY="entity name" or CYPHER="match query")
 	@mkdir -p build/graphs
