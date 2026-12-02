@@ -86,4 +86,10 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   sources for two more questions: Paul Brzozowski on whether AI layoffs pay off (Xx4pGPgTifc, 7
   new claims and 1 repeat of the Klarna story) and Gabe Goodhart's All Things Open keynote on
   local vs frontier models (sf5g7ebcW0Y, 5 claims). Skipped PeWRX6QMsYo (private) and
-  zHayaOYfnQw (unavailable).
+  zHayaOYfnQw (unavailable) (PR #24).
+- Round 5 (2026-12-02): the last two single-video questions got a second video. Andrej Karpathy
+  on why reinforcement learning is weak (36OBX5lQjGc, 6 claims, named) for RL vs fine-tuning, and
+  a video on whether LLM benchmarks are reliable (84BmDgJJiVQ, 7 claims; the speaker's name is
+  only said aloud, so unnamed). Benchmark contamination now matches two claims through hidden
+  aliases. One new proposed question: can models learn from reviewing each step of their own
+  attempts, rather than from a single reward at the end?

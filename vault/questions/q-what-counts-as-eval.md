@@ -30,6 +30,9 @@ question comes first.
 
 ### Agrees
 
+- [[v-84BmDgJJiVQ-03]] A sound benchmark should broadly agree with other benchmarks in its domain on model ranking, show meaningful score gaps between models, and rarely let a smaller model of the same family beat a larger one. (unattributed)
+- [[v-84BmDgJJiVQ-05]] Keeping only questions that separate models and respect capability order shrinks benchmarks to about 35% of their size while leaving model rankings almost unchanged, giving more stable signal for less compute. (unattributed)
+- [[v-84BmDgJJiVQ-06]] When evaluating models, do not rely on one benchmark score; check whether the benchmark separates models and whether stronger models actually score as stronger. (unattributed)
 - [[v-bOj-au2u5D0-04]] A robustness check runs every model on both the original benchmark and meaning-preserving rewrites of it (synonym swaps and sentence restructuring), then measures how much scores move. (sp-bogdan-kostic)
 - [[v-gv4w23xYj-0-01]] Relying on gut-feel checks after prompt changes does not scale: without evals you cannot catch regressions, compare prompts or model versions objectively, or put quality gates into CI. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-03]] Evaluating agents requires observability: traces recording every step, tool call and model call the agent made are what an eval inspects. (sp-sallyann-delucia)
@@ -45,6 +48,8 @@ question comes first.
 
 ### Adds nuance
 
+- [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
+- [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-gv4w23xYj-0-02]] An agent eval is not just a unit test: agent logic cannot be read in code, there are many valid outputs, and quality must be judged on several criteria at once. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-05]] Different eval types suit different needs: cheap, fast decision models give a label without reasoning, code checks handle deterministic rules like JSON format, and agent-as-judge fits complex success criteria. (sp-sallyann-delucia)

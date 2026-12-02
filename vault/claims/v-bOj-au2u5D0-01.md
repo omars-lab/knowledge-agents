@@ -18,3 +18,7 @@ visibility: public
 # Leaderboards now steer model choice, research and funding, yet their scores may overstate real generalization, partly because test sets can leak into undisclosed training data.
 
 [At 0:20 in the video](https://www.youtube.com/watch?v=bOj-au2u5D0&t=20s)
+
+<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
+**Concepts:** [[c-benchmark-contamination|leak into undisclosed training data]] (term)
+<!-- catalog:generated:end -->
