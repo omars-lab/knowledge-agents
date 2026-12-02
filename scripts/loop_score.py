@@ -41,6 +41,19 @@ def _count_open_suggestions(path: Path) -> int:
     return sum(1 for row in rows if row.get("decision") == "open")
 
 
+def count_named_two(questions: list[dict], claims: list[dict]) -> int:
+    """Accepted questions answered by claims from two or more different named speakers."""
+    speaker_of = {c["id"]: (c.get("speaker") or {}).get("id") for c in claims}
+    count = 0
+    for q in questions:
+        if q.get("state") != "accepted":
+            continue
+        ids = [cid for group in (q.get("answers") or {}).values() for cid in group]
+        if len({speaker_of.get(cid) for cid in ids} - {None}) >= 2:
+            count += 1
+    return count
+
+
 def measure() -> dict[str, str]:
     if not EXPORT.exists():
         sys.exit(
@@ -54,6 +67,7 @@ def measure() -> dict[str, str]:
         "questions": str(len(questions)),
         "answered": str(answered),
         "unanswered": str(len(questions) - answered),
+        "named_two": str(count_named_two(questions, export["claims"])),
         "researched": str(len(list(research.glob("q-*.yaml")))) if research.is_dir() else "unknown",
         "videos": str(len(list((VAULT / "sources" / "videos").glob("v-*.md")))),
         "claims": str(len(export["claims"])),

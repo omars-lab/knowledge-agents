@@ -117,4 +117,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - The organizer's fifth round (2026-12-02) put three more new questions on the review page:
   why models make things up (s-013), whether AI investment is a bubble (s-014), and whether
   models build an inner model of the world (s-015). It skipped the rest of rounds 7 and 8's
-  raised questions as already covered, too narrow or passing remarks.
+  raised questions as already covered, too narrow or passing remarks (PR #29).
+- The loop prompt rewritten as the one place for the goal, the open tasks, the measures, what the
+  loop may do alone and when it stops (PR #31).
+- The main number measured directly: `make loop-score` now writes `named_two`, the accepted
+  questions answered by two or more named speakers (16 of 16).
+- Drawing every card no longer loses the set to one Chrome crash: a failed draw is tried once
+  more, only the failed card is deleted, unchanged cards are reused and four are drawn at a time
+  (`docs/issues/card-drawing-crash.md`).
