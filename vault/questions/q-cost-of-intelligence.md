@@ -19,7 +19,7 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 16** (score 9.5): 1 separate speaker answers it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 8th of 16** (score 9.5): 1 separate speaker answers it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
@@ -34,6 +34,7 @@ may not be now.
 
 ### Adds nuance
 
+- [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
 - [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (sp-val-bercovici)
 - [[v-glttBBNorlQ-03]] The economics of AI inference hinge on an old high-performance computing trade-off between spending compute and storing results in scarce fast memory. (sp-val-bercovici)
 - [[v-glttBBNorlQ-04]] Demand for tokens from heavy coding-agent users outstrips supply, with developers willing to pay far more for unlimited usage than is currently offered. (sp-val-bercovici)

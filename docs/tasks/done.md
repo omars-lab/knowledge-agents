@@ -72,3 +72,12 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   speakers stay unnamed (no name in the video's details). Skipped y1cgKcpjWqI (an auto-generated
   podcast) and 0Wwn5IEqFcg and 0D-tUgE-pS0 (no English captions). Seven new questions were
   raised; they go to the review page through the organizer.
+- The organizer's third round put six suggestions on the review page (PR #22): one "answer this
+  first" link and five new questions.
+- A second source for four single-source questions (2026-12-02): IBM on whether RAG is still
+  needed (UabBYexBD4k, 10 claims), Stanford CS336's scaling-laws lecture (Q15rhEWZPQ4, 14 new
+  and 1 repeat), a video on four kinds of agent loop (4LINhsEZEDI, 6) and an AGI explainer
+  without hype (BTQhhj0NLe0, 13). They add second sources for long context vs retrieval,
+  scaling, human in the loop and what counts as AGI. Martin Keen is named on the IBM and agent
+  loop videos. The Stanford lecturer is Tatsunori Hashimoto, but his claims stay unnamed because
+  students' questions are mixed into the one caption turn. The AGI explainer names no one.

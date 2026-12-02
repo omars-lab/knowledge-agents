@@ -22,6 +22,7 @@ visibility: public
 
 - [[v-xCRvOUykOX0-02]] (claim, as "scaling laws")
 - [[v-xCRvOUykOX0-13]] (claim, as "scaling laws")
+- [[sp-tatsunori-hashimoto]] (speaker, as "scaling laws")
 
 ## Narrower
 
