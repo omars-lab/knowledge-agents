@@ -52,6 +52,20 @@ def test_open_suggestions_and_proposed_questions_are_listed(root):
     assert items[0]["what"] == "Answer “What is a widget?” before “Who sells widgets?”."
 
 
+def test_the_why_line_is_written_text_never_the_generated_links(root):
+    block = f"{generate.START}\n## Mentioned in\n\n- [[q-base]] (question, as \"gizmo\")\n{generate.END}"
+    concept = ("---\nid: c-gizmo\nname: gizmo\ntype: method\naliases: []\ndefinition: A made-up part of a widget.\n"
+               f"state: proposed\nvisibility: public\n---\n\n# gizmo\n\n{block}\n")
+    (root / "concepts").mkdir()
+    (root / "concepts/c-gizmo.md").write_text(concept, encoding="utf-8")
+    question = (root / "questions/q-new.md").read_text(encoding="utf-8").replace(
+        "A made-up blurb.", f"{block}\n\nA made-up blurb.")
+    (root / "questions/q-new.md").write_text(question, encoding="utf-8")
+    why = {i["ref"]: i["why"] for i in review_page.items(load_vault(root))}
+    assert why["c-gizmo"] == "A made-up part of a widget."
+    assert why["q-new"] == "A made-up blurb."
+
+
 def test_each_card_has_its_comment_id_and_both_buttons(root):
     page = review_page.page_html(load_vault(root))
     assert 'data-comment-id="suggestion-s-001"' in page

@@ -1,8 +1,10 @@
 """The "Waiting for your yes or no" page: every open suggestion and proposed question, with buttons.
 
 It goes only into the local site (`make site-serve`), never the published one: the buttons post a
-page comment through the comment server on this Mac, and the watcher hands each answer to Claude,
-who runs `make organize-accept` or `make organize-decline`. The page itself changes nothing.
+page comment through the comment server on this Mac, and the watcher hands each answer to Claude.
+For a suggestion (`s-…`) Claude runs `make organize-accept` or `make organize-decline`; for a
+proposed question or term (`q-…`, `c-…`) Claude sets `state: accepted`, or deletes the note. The
+page itself changes nothing.
 """
 
 from __future__ import annotations
@@ -11,6 +13,7 @@ import html
 from typing import Any
 
 from knowledge_agents.catalog import suggestions
+from knowledge_agents.catalog.generate import END, START
 from knowledge_agents.catalog.vault import Vault
 
 PAGE = "decide.html"  # served at /decide; no folder may share the name (CLAUDE.md gotcha 23)
@@ -62,8 +65,16 @@ def suggestion_item(vault: Vault, s: dict[str, Any]) -> dict[str, str]:
             "no": "Recorded as a no, so the organizer never suggests this split again."}
 
 
+def _first_paragraph(body: str) -> str:
+    """The first written paragraph, skipping headings and the generated block (its links are not a reason)."""
+    if START in body and END in body:
+        body = body[: body.index(START)] + body[body.index(END) + len(END):]
+    return next((p.strip() for p in body.split("\n\n") if p.strip() and not p.lstrip().startswith(("#", "<!--"))), "")
+
+
 def proposed_item(vault: Vault, note) -> dict[str, str]:
-    first = next((p.strip() for p in note.body.split("\n\n") if p.strip() and not p.lstrip().startswith(("#", "<!--"))), "")
+    first = str(note.meta.get("definition") or "") if note.kind == "concept" else ""
+    first = first or _first_paragraph(note.body)
     if note.kind == "question":
         return {"id": f"question-{note.id}", "ref": note.id, "title": "Keep this question",
                 "what": _label(vault, note.id), "why": _text(first),
@@ -153,13 +164,22 @@ addEventListener('DOMContentLoaded', () => {
     show(card, last.author === 'claude' ? `You said ${said}. Claude: ${last.body}`
                                         : `You said ${said}. Waiting for Claude to make it.`);
   };
+  // Until the earlier answers load, no button may be pressed: a card may already have one.
+  cards.forEach(c => c.querySelectorAll('button').forEach(b => b.disabled = true));
   fetch('/__page-comments/threads?page=' + encodeURIComponent(location.pathname), { headers })
-    .then(r => r.json()).then(data => {
+    .then(r => { if (!r.ok) throw new Error(`the comment server answered ${r.status}`); return r.json(); })
+    .then(data => {
+      cards.forEach(c => c.querySelectorAll('button').forEach(b => b.disabled = false));
       for (const t of data.threads || []) {
         const card = cards.find(c => c.dataset.commentId === (t.anchor && t.anchor.commentId));
         if (card && !t.resolved && answerIn(card, t.messages[0] && t.messages[0].body)) answered(card, t);
       }
-    }).catch(() => {});
+    }).catch(err => {
+      const banner = document.querySelector('.banner');
+      banner.textContent = `Could not load the answers you already gave (${err.message}), so the buttons are off. Reload the page.`;
+      banner.style.display = 'block';
+      console.error('decide: loading threads failed', err);
+    });
   cards.forEach(card => card.querySelectorAll('button').forEach(button => {
     button.addEventListener('click', async () => {
       const answer = button.dataset.answer, ref = card.dataset.ref;
@@ -172,7 +192,7 @@ addEventListener('DOMContentLoaded', () => {
         anchor: { type: 'element', commentId: card.dataset.commentId,
                   css: `[data-comment-id="${card.dataset.commentId}"]`, tag: 'article', label: card.dataset.title },
         page: { url: location.href, path: location.pathname, title: document.title },
-        viewport: { width: innerWidth, height: innerHeight, dpr: devicePixelRatio },
+        viewport: { w: innerWidth, h: innerHeight, dpr: devicePixelRatio },
         body }) }).catch(() => null);
       if (res && res.status === 201) answered(card, { messages: [{ author: 'you', body }] });
       else { show(card, `Not sent (${res ? res.status : 'no answer from the comment server'}). Try again.`);
@@ -194,7 +214,7 @@ def page_html(vault: Vault) -> str:
 <p><a href="/">← The AI questions catalog</a></p>
 <h1>Waiting for your yes or no</h1>
 <p class="lead">Suggestions for the questions, and new questions, {count}. Each button leaves a comment that
-Claude picks up and makes; nothing changes until then. A no is kept, so it is not suggested again.</p>
+Claude picks up and makes; nothing changes until then. A no to a suggestion is kept, so it is not suggested again.</p>
 <p class="banner">The buttons only work on this Mac, through the comment server: run <code>make site-serve</code>
 and open <a href="http://127.0.0.1:7140/decide">127.0.0.1:7140/decide</a>.</p>
 {body}
