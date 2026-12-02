@@ -41,7 +41,7 @@ make loop-score ITEM=<what this round did> USED=yes|no EVAL="studio=7/7" COST=<u
 
 | What | Measured by | Target | 2026-12-02 |
 |---|---|---|---|
-| **Questions answered by two named speakers** (the main number) | `vault/index.md` ("N separate speakers"); `named_two` in the loop line once task 3 lands | every accepted question | 16 of 16 |
+| **Questions answered by two named speakers** (the main number) | `named_two` in the loop line | every accepted question | 16 of 16 |
 | Questions answered at all | `answered` / `questions` | every accepted question | 16 of 16 |
 | Sources read in | `videos`, `claims` | grows toward the thinnest questions | 27 videos, 288 claims |
 | Nothing waits unseen | `waiting_review` (proposed questions and concepts, plus open suggestions) | 0, or all of it on the review page | 11 |
@@ -97,14 +97,12 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    in the captions. Change `catalog/speakers.py` and `.claude/agents/speaker-namer.md`, with unit
    tests on made-up data. Then re-run the speaker step on Jo Van Eyck's video (MLSs8Asmthk) and
    Maddy Zhang's (6hQL9dbnNqA), and fix the spelling of any new speaker note by hand.
-3. **Measure the main number directly.** Add `named_two` (accepted questions with claims from two
-   or more named speakers) to `scripts/loop_score.py`, so the table reads it from the loop line.
-4. **Deploy the current vault to the Studio and run the catalog evals** (Omar, 2026-12-02: yes, at
+3. **Deploy the current vault to the Studio and run the catalog evals** (Omar, 2026-12-02: yes, at
    the end of each stretch). The Studio still reads the vault from before rounds 1 to 8.
-5. **The social hub reads `build/catalog/export.json`** (Omar, 2026-12-02: open the PR, he merges).
+4. **The social hub reads `build/catalog/export.json`** (Omar, 2026-12-02: open the PR, he merges).
    Check first whether that repo already reads it. Work in its own worktree, under its own
    CLAUDE.md; never merge there.
-6. **A third named voice for the questions most contested or most depended on** (top of
+5. **A third named voice for the questions most contested or most depended on** (top of
    `vault/index.md`), and two named speakers for each new question once Omar accepts it.
    `/ingest-source <url>`, picking videos from each question's "Answered" web links in
    `vault/research/<id>.yaml`. Prefer videos whose title or description spells the speaker's name
@@ -115,21 +113,21 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    re-running `name_speakers.py --merge` brings the typo back. Skip: auto-generated two-voice
    podcasts (40uOUHpTkHs, y1cgKcpjWqI), videos with no English captions (0Wwn5IEqFcg,
    0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks).
-7. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
+6. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
    noteplan, we can read"). Add folders that hold notes about AI to
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page from task 1, and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-8. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
+7. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
    names such as SWE-bench, GAIA and OSWorld, plus saturation, reward hacking, pass@k and coding
    agent). Add the words notes use to their `aliases` once videos that name them are read in, or
    note why a term stays unmatched.
-9. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
+8. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
    way in that keeps to the site's terms (its JSON search with a proper user agent, or an API
    key), or leave it saying "couldn't check".
-10. **Trends over time.** Store several research runs side by side so a question page can say
-    whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
+9. **Trends over time.** Store several research runs side by side so a question page can say
+   whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
 
 ## What the loop may do alone (Omar, 2026-12-01 and 2026-12-02)
 
@@ -146,7 +144,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 - **Fix an expired Studio login** with `make claude-agent-auth-seed-studio`; never print it.
 - **Put claims from public YouTube videos into the public vault** straight away, after the
   privacy gates. Questions a video raises arrive as `proposed` and go on the review page.
-- **Read NotePlan folders about AI**, read only, into `vault/private/` (task 7).
+- **Read NotePlan folders about AI**, read only, into `vault/private/` (task 6).
 - **Open a PR in the social hub repo**, never merge it.
 
 ## Never without Omar's Yes
@@ -176,7 +174,7 @@ or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
 
-- **Merge the social hub PR** once task 5 opens it.
+- **Merge the social hub PR** once task 4 opens it.
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.
 - **Check the Studio address picker at home**: `.claude/skills/deploy/scripts/studio_host.sh`
