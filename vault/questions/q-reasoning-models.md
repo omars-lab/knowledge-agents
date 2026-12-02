@@ -19,8 +19,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
+- **Rank 4th of 16** (score 10.5): 2 separate speakers answer it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-maya-murad]], [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
 - **What the links do:** 0 ask it, 6 discuss it, 47 answer it.
@@ -32,6 +32,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 
 ### Agrees
 
+- [[v-F8NKVhkZZWI-03]] Letting a language model plan and break a hard problem into parts, adjusting the plan when stuck, gives better odds of success than taking its first quick answer. (sp-maya-murad)
 - [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-04]] Prompting a model to write out intermediate steps before its final answer, as in the original chain-of-thought work, makes a correct answer more likely on reasoning problems. (sp-nikita-namjoshi)

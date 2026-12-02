@@ -19,8 +19,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 16** (score 11): 4 questions depend on it; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 2nd of 16** (score 14): 1 separate speaker answers it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -28,7 +28,25 @@ question comes first.
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-gv4w23xYj-0-01]] Relying on gut-feel checks after prompt changes does not scale: without evals you cannot catch regressions, compare prompts or model versions objectively, or put quality gates into CI. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-03]] Evaluating agents requires observability: traces recording every step, tool call and model call the agent made are what an eval inspects. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-04]] In LLM-as-a-judge evals a second model grades one aspect of the agent and returns a label plus an explanation, and the explanation keeps you from taking the label on faith. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-06]] Evals should be usable in both development and production so they evolve with the application instead of being thrown away after development. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-07]] Good eval criteria are concrete rather than vague, such as matching the requested number of days and staying within budget instead of simply being helpful or accurate. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-08]] An LLM judge should assess one quality per eval, since research suggests it handles a single criterion well, though decision models and agent judges can cope with several. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-09]] Eval suites should start small and grow from production data; the speaker's in-product agent went from a handful of evals to 32. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-10]] Pass and fail conditions should be spelled out in specific bullets, as you would explain success to a coworker, because they become the prompt the judge model follows. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-12]] An LLM judge should be aligned by annotating examples by hand and checking that its labels match human judgment, then run continuously on live traces. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-13]] Every stakeholder, from product and engineering to support, experts and security, should help define what success for the agent means according to their own outcomes. (sp-sallyann-delucia)
+
+### Adds nuance
+
+- [[v-gv4w23xYj-0-02]] An agent eval is not just a unit test: agent logic cannot be read in code, there are many valid outputs, and quality must be judged on several criteria at once. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-05]] Different eval types suit different needs: cheap, fast decision models give a label without reasoning, code checks handle deterministic rules like JSON format, and agent-as-judge fits complex success criteria. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-11]] Judge labels need not be binary; options like partially correct or not applicable can capture useful distinctions in some use cases. (sp-sallyann-delucia)
+- [[v-gv4w23xYj-0-14]] Metrics signal that something may be broken while evals reveal the specific failure mode, so both are needed to monitor an agent. (sp-sallyann-delucia)
 
 ## Depended on by
 

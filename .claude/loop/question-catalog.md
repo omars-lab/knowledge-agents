@@ -60,10 +60,12 @@ It prints, for example:
 
 ## Open tasks (highest value for the effort first)
 
-1. **Read in videos that answer the 10 unanswered questions.** `/ingest-source <url>`. Pick videos
+1. **Read in videos that answer the 7 unanswered questions.** `/ingest-source <url>`. Pick videos
    from each question's "Answered" web links in its research file (`vault/research/<id>.yaml`),
-   starting with the top-ranked unanswered questions: q-what-counts-as-eval, q-what-makes-an-agent,
-   q-benchmarks-trusted, q-ai-changes-software-work. Each video moves `answered` directly.
+   starting with the top-ranked unanswered questions: q-benchmarks-trusted (bOj-au2u5D0 or
+   40uOUHpTkHs), q-ai-changes-software-work. Each video moves `answered` directly. Done so far:
+   q-what-counts-as-eval (gv4w23xYj-0) and q-what-makes-an-agent (F8NKVhkZZWI), 2026-12-01.
+   Keep `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
 2. **Give a second speaker to the 6 questions answered by one.** Same skill; the rank counts
    separate speakers, so this also reorders the site.
 3. **20 concepts are found in no public note.** `make vault-build` lists them. Add the words notes

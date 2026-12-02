@@ -19,8 +19,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 16** (score 7): 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 5th of 16** (score 9): 1 separate speaker answers it; 2 questions depend on it; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 1 speaker: [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -28,7 +28,17 @@ The other agent questions need a shared meaning first.
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-F8NKVhkZZWI-02]] Most retrieval-augmented systems follow a fixed path set by a human, so a query outside that path, like asking about weather, fails; who controls that path is what separates them from agents. (sp-maya-murad)
+- [[v-F8NKVhkZZWI-04]] A system becomes agentic when a language model controls the program's logic, reasoning out a plan and deciding when and how to call external tools to act. (sp-maya-murad)
+- [[v-F8NKVhkZZWI-05]] Besides reasoning and tools, agents need memory: stored records of their own step-by-step thinking and past conversations with the user, which make the experience more personal. (sp-maya-murad)
+- [[v-F8NKVhkZZWI-06]] A popular agent design, ReAct, prompts the model to plan, act through tools, observe the result or error, and iterate on its plan until it reaches a final answer. (sp-maya-murad)
+
+### Adds nuance
+
+- [[v-F8NKVhkZZWI-07]] Because an agent can explore many paths to a solution, it can take on far more complex multi-step problems, and compound AI systems are expected to grow steadily more agentic. (sp-maya-murad)
+- [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)
 
 ## Depended on by
 
