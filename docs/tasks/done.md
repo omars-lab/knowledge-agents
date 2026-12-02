@@ -64,3 +64,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   speaker named) and MIT Sloan on AI coding and technical debt (4kXxgpZo7lE, 18 claims; its
   speakers' names are only in the captions, so they stay unnamed). Answered went from 9 to 11.
   Skipped 40uOUHpTkHs: an auto-generated two-voice podcast.
+- Read in five more, one per question still unanswered (2026-12-02): Nathan Lambert's
+  post-training lecture on RL vs fine-tuning (IwpYxANrpUs, 8 claims), a video on the data behind
+  AI layoffs (YwVAutLjmxo, 15), Ian Bremmer on what AGI means (_P9UykEJ3eU, 6), small language
+  models explained (nT8pZWK8I4U, 9) and a notebook walk-through on which jobs AI transforms
+  (RlTgexaFKF8, 4). Answered went from 11 to 16 of 16, so loop task 1 is done. Three of the
+  speakers stay unnamed (no name in the video's details). Skipped y1cgKcpjWqI (an auto-generated
+  podcast) and 0Wwn5IEqFcg and 0D-tUgE-pS0 (no English captions). Seven new questions were
+  raised; they go to the review page through the organizer.

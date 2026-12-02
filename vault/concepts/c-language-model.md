@@ -22,6 +22,8 @@ visibility: public
 
 - [[v-F8NKVhkZZWI-03]] (claim, as "language model")
 - [[v-F8NKVhkZZWI-04]] (claim, as "language model")
+- [[v-_P9UykEJ3eU-02]] (claim, as "language models")
+- [[v-_P9UykEJ3eU-03]] (claim, as "language models")
 
 ## Narrower
 

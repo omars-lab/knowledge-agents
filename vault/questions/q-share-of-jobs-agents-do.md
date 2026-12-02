@@ -19,7 +19,7 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 16** (score 5): discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 9th of 16** (score 8): contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
@@ -30,7 +30,26 @@ Studies built on US government job data give very different numbers. Some measur
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-YwVAutLjmxo-10]] MIT's Iceberg Index puts 2.2 percent of the US workforce at immediate visible AI risk, but 11.7 percent of workers, about $1.2 trillion in wages, are technically replaceable with today's AI. (unattributed)
+
+### Disagrees
+
+- [[v-YwVAutLjmxo-02]] In 2025 AI is not actually replacing workers; firms invoke AI to justify cuts while the technology still struggles with basic customer service calls, and the real change is people working alongside it. (unattributed)
+- [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
+- [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)
+- [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
+
+### Adds nuance
+
+- [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
+- [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
+- [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
+- [[v-RlTgexaFKF8-04]] Job transformation scores built from keyword-matched tasks are rough research heuristics, not forecasts of which jobs AI will displace, and employment also moves with demand and regulation. (unattributed)
+- [[v-YwVAutLjmxo-08]] AI already handles simple jobs like generating images, basic audio edits and simple reports, but fails at complex multi-step work, tool use and detailed specs, still inventing 5 to 20 percent of complex outputs. (unattributed)
+- [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
+- [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
 
 ## Depended on by
 

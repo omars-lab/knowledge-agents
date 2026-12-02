@@ -20,7 +20,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 16** (score 5): discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Rank 15th of 16** (score 5): discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
@@ -52,6 +52,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-14]] Vibe coding has proven excellent for prototypes and experiments, but code no one has properly reviewed, including by a second engineer, is barred from production. (unattributed)
 - [[v-4kXxgpZo7lE-15]] Firms need day-to-day operating rules for when AI coding is appropriate; Morgan Stanley uses AI to pay down legacy debt, but with close human oversight and custom models. (unattributed)
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+- [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
 
 ## Depended on by
 

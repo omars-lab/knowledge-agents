@@ -60,28 +60,25 @@ It prints, for example:
 
 ## Open tasks (highest value for the effort first)
 
-1. **Read in videos that answer the 5 unanswered questions.** `/ingest-source <url>`. Pick videos
-   from each question's "Answered" web links in its research file (`vault/research/<id>.yaml`),
-   starting with the top-ranked unanswered ones. Each video moves `answered` directly. To list
-   the unanswered: `grep -rhoE "question: q-[a-z0-9-]+" vault/claims/ | sort | uniq -c` and
-   compare with `vault/questions/`. Done so far (2026-12-01): q-what-counts-as-eval
-   (gv4w23xYj-0), q-what-makes-an-agent (F8NKVhkZZWI), q-benchmarks-trusted (bOj-au2u5D0),
-   q-ai-changes-software-work (4kXxgpZo7lE). Skip auto-generated podcasts (40uOUHpTkHs).
-   Keep `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
-2. **Give a second speaker to the 6 questions answered by one.** Same skill; the rank counts
-   separate speakers, so this also reorders the site.
-3. **20 concepts are found in no public note.** `make vault-build` lists them. Add the words notes
+1. **Give a second speaker to the questions answered by one.** `/ingest-source <url>`, picking
+   videos from each question's "Answered" web links in `vault/research/<id>.yaml`. The rank counts
+   separate speakers, so this also reorders the site. Many claims have no named speaker (the
+   name is only said aloud, never written in the video's details), so prefer videos whose title
+   or description names the speaker. Skip auto-generated two-voice podcasts (40uOUHpTkHs,
+   y1cgKcpjWqI) and videos with no English caption track (0Wwn5IEqFcg, 0D-tUgE-pS0). Keep
+   `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
+2. **17 concepts are found in no public note.** `make vault-build` lists them. Add the words notes
    use to their `aliases`, or note why a term stays unmatched (most are the new benchmark names, which
-   should start matching once videos about benchmarks are read in, so do this after task 1).
-4. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
+   should start matching once more videos about benchmarks are read in).
+3. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
    way in that keeps to the site's terms (its JSON search with a proper user agent, or an API key),
    or leave it saying "couldn't check".
-5. **Trends over time.** Store several research runs side by side so a question page can say
+4. **Trends over time.** Store several research runs side by side so a question page can say
    whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
-6. **The social hub reads `build/catalog/export.json`.** That is a PR in the social hub repo, under
+5. **The social hub reads `build/catalog/export.json`.** That is a PR in the social hub repo, under
    its own rules; check whether it exists before starting.
-7. **Republish the site** after a stretch of new claims (`make site-publish`, Omar's OK first).
-8. **Check the Studio address picker at home.** `.claude/skills/deploy/scripts/studio_host.sh`
+6. **Republish the site** after a stretch of new claims (`make site-publish`, Omar's OK first).
+7. **Check the Studio address picker at home.** `.claude/skills/deploy/scripts/studio_host.sh`
    should print `via=lan` there; only the Tailscale path has been tried.
 
 ## Decided, so the loop does not stop to ask (Omar, 2026-12-01)

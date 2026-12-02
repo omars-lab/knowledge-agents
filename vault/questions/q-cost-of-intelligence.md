@@ -19,7 +19,7 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 6th of 16** (score 9.5): 1 separate speaker answers it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
@@ -27,6 +27,10 @@ may not be now.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
+
+### Agrees
+
+- [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 
 ### Adds nuance
 
@@ -37,6 +41,8 @@ may not be now.
 - [[v-glttBBNorlQ-06]] For a major model lab the binding constraint is not what it charges per token but access to GPUs and the energy to run them. (unattributed)
 - [[v-glttBBNorlQ-07]] The prefill step, processing the prompt before generating output, is described as the core bottleneck in inference, serious enough that Nvidia announced a chip dedicated to it well ahead of release. (sp-val-bercovici)
 - [[v-glttBBNorlQ-08]] Even leading labs struggle to fund their ambitious plans month to month, and ordinary enterprises find it hard just to pay for consuming AI, let alone hosting it. (sp-val-bercovici)
+- [[v-nT8pZWK8I4U-06]] Switching to a smaller model usually cuts cost by lowering the price per token, not the number of tokens used, so in a worked example a tenth of the rate gives a ninety percent cheaper bill. (unattributed)
+- [[v-nT8pZWK8I4U-07]] Savings from a cheaper model are not guaranteed: retries, longer answers, escalations and self-hosting hardware all add cost, so the measure to track is cost per task completed successfully. (unattributed)
 
 ## Depended on by
 

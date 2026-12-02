@@ -20,8 +20,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 16** (score 5): discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 12th of 16** (score 7): 1 separate speaker answers it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-nathan-lambert]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -29,7 +29,19 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-IwpYxANrpUs-05]] The 'SFT memorizes, RL generalizes' study found RL on simple tasks transfers well out of distribution, while SFT on a narrow distribution makes generalization collapse. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-06]] The intuition that mass-covering SFT should keep every existing mode and so prevent forgetting is backwards, partly because the technical vocabulary is misleading. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-07]] When a new target mode must be learned, SFT stretches its distribution wide to avoid zero probability anywhere and can steal mass from existing behaviour, whereas RL can shift mass over to the new mode more cleanly. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-08]] The RL's Razor work reports that when RL and SFT reach similar task performance, the RL model has moved less in KL from the start and forgets less out-of-domain knowledge. (sp-nathan-lambert)
+
+### Adds nuance
+
+- [[v-IwpYxANrpUs-01]] Supervised fine-tuning, which learns from a fixed dataset or teacher, amounts to minimizing forward KL, while KL-penalized RL that samples from the model itself amounts to minimizing reverse KL toward a reward-tilted reference. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-02]] Because the data entropy term is constant, the next-token SFT loss is proportional to forward KL, so SFT and RL are two directions of the same divergence aimed at different problems. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)
+- [[v-IwpYxANrpUs-04]] RL behaves like reverse KL and is mode seeking: the model is only pushed down where the reward-optimal policy disagrees, so it concentrates on high-reward modes, which is also why on-policy distillation fits the RL framing. (sp-nathan-lambert)
 
 ## Depended on by
 

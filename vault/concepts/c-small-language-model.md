@@ -21,6 +21,8 @@ visibility: public
 ## Mentioned in
 
 - [[q-small-local-models]] (question, as "small model")
+- [[v-nT8pZWK8I4U-01]] (claim, as "small language model")
+- [[v-nT8pZWK8I4U-08]] (claim, as "small model")
 
 ## Narrower
 

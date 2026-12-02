@@ -19,7 +19,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 16** (score 5): discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 14th of 16** (score 6): answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
@@ -30,7 +30,20 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-nT8pZWK8I4U-02]] With equal numeric precision, a model with fewer parameters needs less memory for its weights, which depending on setup can bring quicker replies and cheaper operation. (unattributed)
+- [[v-nT8pZWK8I4U-04]] Small models suit support teams with repetitive requests, offline mobile apps, field crews with patchy connectivity, and banks or hospitals processing sensitive documents in controlled settings. (unattributed)
+
+### Adds nuance
+
+- [[v-nT8pZWK8I4U-01]] A small language model is defined by having fewer learned parameters, not by giving shorter answers, and there is no agreed size threshold; some, like a few-billion-parameter model, are built to run on phones and laptops. (unattributed)
+- [[v-nT8pZWK8I4U-03]] Being small does not make a model specialized or accurate by default, so it must be tested on real inputs, including messy and confusing ones, before trusting it. (unattributed)
+- [[v-nT8pZWK8I4U-05]] A smaller model is not inherently more secure: security comes from how it is deployed, access controls and data handling, and small size only makes running it locally more practical. (unattributed)
+- [[v-nT8pZWK8I4U-06]] Switching to a smaller model usually cuts cost by lowering the price per token, not the number of tokens used, so in a worked example a tenth of the rate gives a ninety percent cheaper bill. (unattributed)
+- [[v-nT8pZWK8I4U-07]] Savings from a cheaper model are not guaranteed: retries, longer answers, escalations and self-hosting hardware all add cost, so the measure to track is cost per task completed successfully. (unattributed)
+- [[v-nT8pZWK8I4U-08]] A practical setup sends routine requests to a small model and escalates hard, tangled cases to a stronger model or a human, but the routing itself needs careful testing. (unattributed)
+- [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
 
 ## Depended on by
 
