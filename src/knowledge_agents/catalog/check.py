@@ -19,6 +19,8 @@ from knowledge_agents.catalog.vault import Note, Vault
 
 QUESTION_STATUS = {"open", "partly-answered", "contested", "settled"}
 QUESTION_STATE = {"proposed", "accepted"}
+# Who a question is for, as a `role/<name>` tag; the site makes a page per tag.
+QUESTION_ROLES = {"architect", "philosopher", "practitioner"}
 MAX_QUOTE_WORDS = 14  # "under 15 words"
 MAX_TRANSCRIPT_LINES = 4  # five or more transcript-looking lines means a pasted transcript
 YOUTUBE_ID_RE = re.compile(r"^https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})$")
@@ -97,6 +99,10 @@ class _Checker:
         if not isinstance(w, int) or isinstance(w, bool) or not 0 <= w <= 3:
             self.add(n.path, "field", f"weight is '{w}'", "use a whole number from 0 to 3")
         self.ref(n, m.get("theme"), {"theme"}, "theme")
+        for tag in m.get("tags") or []:
+            if str(tag).startswith("role/") and str(tag)[5:] not in QUESTION_ROLES:
+                self.add(n.path, "field", f"tag '{tag}' names no known role",
+                         f"use one of {sorted('role/' + r for r in QUESTION_ROLES)}")
         for item in m.get("depends_on") or []:
             if not isinstance(item, dict) or not item.get("id") or not str(item.get("reason", "")).strip():
                 self.add(n.path, "field", f"depends_on entry {item!r} needs an id and a reason", "write - {id: <question>, reason: <one line>}")

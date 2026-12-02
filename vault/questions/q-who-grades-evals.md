@@ -3,8 +3,9 @@ id: q-who-grades-evals
 question: When should an AI system be graded by another model, by a code check, or by a person?
 theme: t-evals
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-what-counts-as-eval, reason: 'the grader is one part of an eval, so the general question comes first'}
 asked_by:
@@ -20,7 +21,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 25** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 21st of 31** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-avi-goldfarb]], [[sp-fernando-rejon-barrera]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 

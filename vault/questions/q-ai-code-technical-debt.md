@@ -3,8 +3,9 @@ id: q-ai-code-technical-debt
 question: Does AI-written code pile up technical debt that costs more later?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-measure-real-work, reason: a hidden cost later only shows up if work is measured past the first ship}
 asked_by:
@@ -20,7 +21,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 25** (score 1): 29 claims, none from a named speaker yet; answered by a source from the last 90 days of the catalog.
+- **Rank 24th of 31** (score 1): 29 claims, none from a named speaker yet; answered by a source from the last 90 days of the catalog.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-ai-code-technical-debt`.
 

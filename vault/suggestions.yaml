@@ -302,7 +302,7 @@ suggestions:
   decided_at: '2026-12-02'
 - id: s-016
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Should an agent find what it needs by searching files directly, or through a prebuilt search index?
   id_new: q-agent-file-search-or-index
@@ -327,9 +327,10 @@ suggestions:
   - id: q-long-context-vs-retrieval
     reason: how an agent should search only matters once you know when searching beats putting everything
       in the prompt
+  decided_at: '2026-12-02'
 - id: s-017
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Are the power and water costs of AI data centers worth what they deliver?
   id_new: q-data-center-power-water
@@ -346,9 +347,10 @@ suggestions:
   - source: v-CkA1zF6QB-s
     at: 741
   depends_on: []
+  decided_at: '2026-12-02'
 - id: s-018
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Do models learn to reason better when each step is judged, rather than only the final answer?
   id_new: q-step-rewards-or-final-reward
@@ -367,9 +369,10 @@ suggestions:
   depends_on:
   - id: q-rl-vs-fine-tuning-reasoning
     reason: how to shape the reward only matters once you see what reward-based training does for reasoning
+  decided_at: '2026-12-02'
 - id: s-019
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Will AI widen or narrow the gap between high and low earners?
   id_new: q-ai-income-inequality
@@ -389,9 +392,10 @@ suggestions:
   depends_on:
   - id: q-ai-jobs-created-vs-lost
     reason: who gains or loses income starts from which jobs go away and which new ones appear
+  decided_at: '2026-12-02'
 - id: s-020
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: What skills should people build to stay useful at work as AI spreads?
   id_new: q-skills-to-build-with-ai
@@ -413,9 +417,10 @@ suggestions:
   depends_on:
   - id: q-share-of-jobs-agents-do
     reason: which skills are worth building depends on which work AI can already do on its own
+  decided_at: '2026-12-02'
 - id: s-021
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Can openly released models catch up with the best closed ones?
   id_new: q-open-models-catch-up
@@ -433,3 +438,4 @@ suggestions:
   - source: v-m5pn6XH9rdM
     at: 3510
   depends_on: []
+  decided_at: '2026-12-02'

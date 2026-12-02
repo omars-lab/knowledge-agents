@@ -3,8 +3,9 @@ id: q-why-models-make-things-up
 question: Why do language models make things up, and can it be fixed?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by:
   - {source: v-aI7XknJJC5Q, at: 901}
@@ -19,7 +20,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 25th of 25** (score 0): 9 claims, none from a named speaker yet.
+- **Rank 31st of 31** (score 0): 9 claims, none from a named speaker yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-why-models-make-things-up`.
 

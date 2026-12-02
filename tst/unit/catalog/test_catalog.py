@@ -121,6 +121,14 @@ def test_dependency_cycle_is_reported_and_build_refuses(tmp_path, capsys):
     assert main(["build", "--vault", str(root)]) == 1
 
 
+def test_role_tags_must_name_a_known_role(tmp_path):
+    q = FILES["questions/q-what-is-eval.md"]
+    good = make_vault(tmp_path / "good", {"questions/q-what-is-eval.md": q.replace("weight: 1\n", "weight: 1\ntags: [role/architect, other]\n")})
+    assert rules(good) == set()
+    bad = make_vault(tmp_path / "bad", {"questions/q-what-is-eval.md": q.replace("weight: 1\n", "weight: 1\ntags: [role/archtect]\n")})
+    assert "field" in rules(bad)
+
+
 def test_claim_must_answer_a_question(tmp_path):
     orphan = FILES["claims/v-panel-01.md"].replace("answers:\n  - {question: q-evals-trusted, stance: disagrees}\n", "")
     root = make_vault(tmp_path, {"claims/v-panel-01.md": orphan})

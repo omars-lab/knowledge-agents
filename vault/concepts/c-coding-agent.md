@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[q-agent-file-search-or-index]] (question, as "coding agents")
 - [[v-6hQL9dbnNqA-08]] (claim, as "coding agent")
 
 ## Narrower

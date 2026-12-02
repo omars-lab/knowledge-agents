@@ -41,7 +41,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 - **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 6 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 2 notes.
 - **[[c-benchmark-saturation|benchmark saturation]]** (also saturated benchmark, saturated benchmarks): When top models score near the ceiling of a benchmark, so it can no longer tell them apart. Mentioned in 0 notes.
-- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 1 note.
+- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 2 notes.
 - **[[c-context-window|context window]]** (also context length, long context): How much text a model can read at once, counted in tokens. Mentioned in 9 notes.
 - **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 15 notes.
 - **[[c-reasoning-model|reasoning model]]** (also reasoning models, thinking model): A language model trained to work through a problem step by step before it gives its answer. Mentioned in 4 notes.
