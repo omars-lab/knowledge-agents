@@ -73,3 +73,115 @@ suggestions:
   - id: q-reasoning-models
     reason: you need to know what reasoning at answer time buys before asking how to train it
   decided_at: '2026-11-29'
+- id: s-005
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-02'
+  question: q-share-of-jobs-agents-do
+  'on': q-agent-reliability
+  reason: whether an agent can do a job on its own rests on how long it can work before a person has to
+    step in
+- id: s-006
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Does AI-written code pile up technical debt that costs more later?
+  id_new: q-ai-code-technical-debt
+  theme: t-adoption
+  why: raised in a source; q-ai-changes-software-work asks how the engineer's job changes, not whether
+    faster code output costs more to maintain later
+  blurb: AI tools let teams ship code faster. The open question is whether that code is harder to understand
+    and fix later, so the time saved now is paid back with interest.
+  search_terms:
+  - ai generated code technical debt
+  - ai coding maintenance cost
+  - ai code quality long term
+  asked_by:
+  - source: v-4kXxgpZo7lE
+    at: 60
+  depends_on:
+  - id: q-measure-real-work
+    reason: a hidden cost later only shows up if work is measured past the first ship
+- id: s-007
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: When should a task use a fixed, scripted workflow instead of an agent that decides its own steps?
+  id_new: q-workflow-or-agent
+  theme: t-agents
+  why: raised in a source; q-what-makes-an-agent defines the term but does not ask when an agent is the
+    right choice over set steps
+  blurb: A scripted chain of model calls is cheaper and more predictable; an agent that plans its own
+    steps copes with wider problems. Builders keep asking where the line falls.
+  search_terms:
+  - workflow vs agent
+  - when to use ai agents vs workflows
+  - agentic workflow vs autonomous agent
+  asked_by:
+  - source: v-F8NKVhkZZWI
+    at: 662
+  depends_on:
+  - id: q-what-makes-an-agent
+    reason: the choice only makes sense once you know what separates an agent from a fixed chain of calls
+  - id: q-agent-reliability
+    reason: picking an agent over set steps depends on how far agents can be trusted
+- id: s-008
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
+  id_new: q-ai-entry-level-hiring
+  theme: t-adoption
+  why: raised in a source; q-share-of-jobs-agents-do and q-ai-layoffs-pay-off ask what AI can do and whether
+    cuts pay, not whether junior roles are drying up
+  blurb: Some figures show fewer graduate and junior roles as firms lean on AI. If juniors are not hired,
+    it is unclear who grows into the next senior staff.
+  search_terms:
+  - ai entry level jobs decline
+  - ai graduate hiring
+  - ai junior developer hiring talent pipeline
+  asked_by:
+  - source: v-YwVAutLjmxo
+    at: 661
+  depends_on: []
+- id: s-009
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: How soon will artificial general intelligence arrive?
+  id_new: q-agi-timeline
+  theme: t-evals
+  why: raised in a source; q-what-counts-as-agi asks what the milestone is, not when it might be reached
+  blurb: Experts give dates for AGI ranging from a couple of years to decades. What are those guesses
+    based on, and how much should they be trusted?
+  search_terms:
+  - agi timeline
+  - when will agi arrive
+  - agi predictions experts
+  asked_by:
+  - source: v-_P9UykEJ3eU
+    at: 145
+  depends_on:
+  - id: q-what-counts-as-agi
+    reason: a date for AGI means nothing until you agree on what would count as reaching it
+- id: s-010
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: When should an AI system be graded by another model, by a code check, or by a person?
+  id_new: q-who-grades-evals
+  theme: t-evals
+  why: raised in a source; q-what-counts-as-eval asks what makes a good eval overall, not how to choose
+    the grader
+  blurb: 'Evals need something to mark each answer: a fixed code check, another model acting as judge,
+    or a person. Each is cheaper or more trustworthy for different tasks.'
+  search_terms:
+  - llm as a judge
+  - llm judge vs human evaluation
+  - code based evals vs llm judge
+  asked_by:
+  - source: v-gv4w23xYj-0
+    at: 362
+  depends_on:
+  - id: q-what-counts-as-eval
+    reason: the grader is one part of an eval, so the general question comes first
