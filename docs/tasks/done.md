@@ -113,4 +113,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   got their second named speaker. Skipped kwkdKirqi6s (a Percy Liang interview with no
   speaker-change marks). Eight new proposed questions, among them whether a CS degree is still
   worth it, what makes a model truly open source, and how long a model remembers data it saw
-  once.
+  once (PR #28).
+- The organizer's fifth round (2026-12-02) put three more new questions on the review page:
+  why models make things up (s-013), whether AI investment is a bubble (s-014), and whether
+  models build an inner model of the world (s-015). It skipped the rest of rounds 7 and 8's
+  raised questions as already covered, too narrow or passing remarks.
