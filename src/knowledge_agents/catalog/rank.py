@@ -80,6 +80,10 @@ def rank_question(
         score += 2 * len(speakers)
         n = len(speakers)
         reasons.append(f"{n} separate speaker{'s answer' if n != 1 else ' answers'} it")
+    elif answers:
+        # Claims count for nothing until a speaker is named, but the reader should see they exist.
+        n = len(answers)
+        reasons.append(f"{n} claim{'s' if n != 1 else ''}, none from a named speaker yet")
 
     if dependents:
         score += 1.5 * dependents
