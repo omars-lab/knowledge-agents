@@ -20,8 +20,8 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 16** (score 6.5): 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 6th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-bogdan-kostic]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
 - **What the links do:** 2 ask it, 20 discuss it, 23 answer it.
@@ -29,7 +29,20 @@ the headline numbers still tell us?
 
 ## Answers
 
-_No claims answer this yet._
+### Disagrees
+
+- [[v-bOj-au2u5D0-01]] Leaderboards now steer model choice, research and funding, yet their scores may overstate real generalization, partly because test sets can leak into undisclosed training data. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-02]] Prior studies show model scores shift a lot from superficial prompt changes such as adding irrelevant context, reordering premises or relabeling answer options. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-03]] Small rewordings that keep the meaning the same are enough to reorder model rankings, so static leaderboards are less reliable than they look. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-05]] Across 23 models, swapping words for synonyms cut MMLU accuracy by about 7.7 points on average, while restructuring sentences with the same words cut it by only about 1.6. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-06]] Because synonym changes hurt far more than grammatical rearrangement, the authors conclude current models lean on word-level pattern matching rather than abstract understanding of structure. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-08]] Leaderboards for complex tasks are fragile, so small score gaps between models should not decide which one to deploy. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-09]] Larger models may have memorized the exact wording of MMLU questions, which would explain why they lose more accuracy when that wording changes. (sp-bogdan-kostic)
+
+### Adds nuance
+
+- [[v-bOj-au2u5D0-07]] Ranking stability depends on the task: MMLU rankings barely moved under rewording, but on reading comprehension and clinical benchmarks models often swapped places, some by several ranks. (sp-bogdan-kostic)
+- [[v-bOj-au2u5D0-10]] Benchmark leaderboards can be brittle and should be one input among several when picking a model, not the only one. (sp-bogdan-kostic)
 
 ## Depended on by
 
