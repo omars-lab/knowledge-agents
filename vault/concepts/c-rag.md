@@ -21,6 +21,8 @@ visibility: public
 ## Mentioned in
 
 - [[q-long-context-vs-retrieval]] (question, as "search-then-answer")
+- [[sp-martin-keen]] (speaker, as "RAG")
+- [[v-UabBYexBD4k]] (video, as "RAG")
 
 ## Narrower
 

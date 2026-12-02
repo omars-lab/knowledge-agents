@@ -20,7 +20,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 16** (score 7): 1 separate speaker answers it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Rank 14th of 16** (score 7): 1 separate speaker answers it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-ian-bremmer]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
@@ -31,10 +31,23 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Agrees
 
+- [[v-BTQhhj0NLe0-02]] The 'general' in AGI means broad, not conscious, emotional, self-aware or humanlike. (unattributed)
+- [[v-BTQhhj0NLe0-03]] In its original sense AGI is a general problem solver that learns across many domains, transfers knowledge between tasks and adapts to new problems without retraining from scratch. (unattributed)
+- [[v-BTQhhj0NLe0-05]] As researchers use the term, reaching AGI means closing the gap between narrow skill and flexibility, not becoming human. (unattributed)
+- [[v-BTQhhj0NLe0-06]] Inside AI labs AGI usually names a capability threshold: quickly learning new domains, chaining reasoning across fields, working autonomously for long stretches and improving from feedback instead of retraining. (unattributed)
+- [[v-BTQhhj0NLe0-08]] Humans can learn to drive in a new place, fly a plane or pilot a boat with little training, and AI is still very far from that, so far from AGI as first envisioned. (unattributed)
 - [[v-_P9UykEJ3eU-05]] Unlike a search engine that returns links or a chatbot that writes text, an AGI would carry a goal through to the end by itself, such as ordering food, hiring a cook and having dinner ready. (sp-ian-bremmer)
 
 ### Adds nuance
 
+- [[v-BTQhhj0NLe0-01]] Intelligence is a many-dimensional mix of skills plus the ability to pick up new ones efficiently, so two systems cannot simply be ranked as more or less intelligent. (unattributed)
+- [[v-BTQhhj0NLe0-04]] Today's AI is powerful but narrow: it works within set boundaries, never picks which problems matter and only responds rather than initiating, which is why it beats humans at some tasks yet fails trivial ones. (unattributed)
+- [[v-BTQhhj0NLe0-07]] AGI is a slope rather than a switch, so depending on where one draws the line we are either nowhere near it or already partway there, which explains wildly varying timelines. (unattributed)
+- [[v-BTQhhj0NLe0-09]] Forecasts of AGI ranging from a few years to decades don't really conflict, because forecasters use different definitions, benchmarks and priorities such as reliability versus raw capability. (unattributed)
+- [[v-BTQhhj0NLe0-10]] The world changes not when something is declared AGI but when AI becomes cheap, integrated and invisible inside how work and creativity happen. (unattributed)
+- [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
+- [[v-BTQhhj0NLe0-12]] Building systems with humanlike hierarchical planning and representations that adapt to many situations will take at least a decade, likely more, because unseen problems remain. (unattributed)
+- [[v-BTQhhj0NLe0-13]] 2026 matters not because AGI appears but because AI may shift from tool to infrastructure, so the label matters less than a gradual change in capability. (unattributed)
 - [[v-_P9UykEJ3eU-01]] Experts disagree on what AGI means: some define it as a machine able to do any intellectual task a person can, others as transfer learning, carrying knowledge into new situations. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-02]] Today's large language models are not general intelligence: they are skilled but narrow pattern matchers, while AGI would understand, learn and adapt as well as or better than people. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-03]] Because many language models have arguably already passed the Turing test, that test no longer marks AGI and experts are proposing new benchmarks for human-level cognition. (sp-ian-bremmer)

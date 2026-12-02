@@ -18,7 +18,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 7th of 16** (score 10.5): 1 separate speaker answers it; 1 question depends on it; contested: 7 agree, 1 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-nikita-namjoshi]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
@@ -29,10 +29,27 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Agrees
 
+- [[v-Q15rhEWZPQ4-01]] Older NLP work, including machine translation studies, found system performance improved predictably as training data grew, suggesting collecting more data can beat spending on new algorithms. (unattributed)
+- [[v-Q15rhEWZPQ4-02]] A 2017 study already implied that if models improve predictably with data, compute becomes central and faster systems turn directly into accuracy, while accuracy can jump abruptly even when loss falls smoothly. (unattributed)
+- [[v-Q15rhEWZPQ4-03]] Test loss falls along a straight line on log-log plots against compute, dataset size and parameter count alike, so more of each resource reliably lowers loss. (unattributed)
+- [[v-Q15rhEWZPQ4-07]] Even large changes such as switching from SGD to Adam usually shift a scaling curve up or down without changing its slope, so scale stays the main lever on loss. (unattributed)
+- [[v-Q15rhEWZPQ4-09]] In mixture-of-experts models, adding more total parameters while keeping active parameters fixed still lowers loss, and this sparsity trade-off scales predictably. (unattributed)
+- [[v-Q15rhEWZPQ4-12]] Pouring huge amounts of data into a tiny model wastes compute because its loss flattens early; the same compute spent on a larger model gets much further. (unattributed)
 - [[v-xCRvOUykOX0-02]] For transformers, scaling laws have held so far: adding training compute, data and parameters has kept producing more fluent, more capable models. (sp-nikita-namjoshi)
+
+### Disagrees
+
+- [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 
 ### Adds nuance
 
+- [[v-Q15rhEWZPQ4-04]] Neural language models improve with data at exponents around -0.1 to -0.3, far slower than the 1/n rate of classical estimators, so gains from scale are steady but costly. (unattributed)
+- [[v-Q15rhEWZPQ4-05]] Compute keeps growing but usable text does not; repeating data up to about four epochs costs little, but beyond that the realized scaling curve falls well short of fresh-data projections. (unattributed)
+- [[v-Q15rhEWZPQ4-06]] Given unlimited compute but fixed data, endlessly repeating passes and enlarging models both hit diminishing returns, pushing researchers toward tricks like ensembling and regularization. (unattributed)
+- [[v-Q15rhEWZPQ4-08]] Predictable scaling is not automatic: it only appears when the right axes, parameter counts and hyperparameters are chosen, so researchers engineer the conditions for it. (unattributed)
+- [[v-Q15rhEWZPQ4-10]] Perplexity tracks parameter count very cleanly, but the model with the best perplexity is not always best on downstream tasks, so transfer from scaling-law gains to real ability is uncertain. (unattributed)
+- [[v-Q15rhEWZPQ4-13]] Kaplan's laws drove the GPT-3 era toward giant models, but DeepMind's Chinchilla work showed those models were far too big for their compute and that roughly 20 training tokens per parameter is optimal. (unattributed)
+- [[v-Q15rhEWZPQ4-14]] The gap between Kaplan's and Chinchilla's prescriptions came from small choices: excluding output-layer parameters, poor learning-rate warm-up for small models and one fixed batch size; fixing them reproduces Chinchilla. (unattributed)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-13]] Earlier scaling laws imply that letting a model think longer, meaning more compute at answer time, should improve its correctness on complex tasks. (sp-nikita-namjoshi)
 

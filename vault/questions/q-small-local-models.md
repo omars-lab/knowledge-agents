@@ -19,7 +19,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 16** (score 6): answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 15th of 16** (score 6): answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
@@ -37,6 +37,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 
 ### Adds nuance
 
+- [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-nT8pZWK8I4U-01]] A small language model is defined by having fewer learned parameters, not by giving shorter answers, and there is no agreed size threshold; some, like a few-billion-parameter model, are built to run on phones and laptops. (unattributed)
 - [[v-nT8pZWK8I4U-03]] Being small does not make a model specialized or accurate by default, so it must be tested on real inputs, including messy and confusing ones, before trusting it. (unattributed)
 - [[v-nT8pZWK8I4U-05]] A smaller model is not inherently more secure: security comes from how it is deployed, access controls and data handling, and small size only makes running it locally more practical. (unattributed)
