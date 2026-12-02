@@ -9,8 +9,9 @@ marks (number, times, words) and the speakers already in the vault. It is a sepa
 the claims batch on purpose: the claim reader never sees the title.
 
 --merge reads the speaker-namer agent's BATCHES/<id>.speakers.answers.json and checks it
-(knowledge_agents.catalog.speakers): a name must be spelled in the written details, a same_as must
-point at a listed speaker. Then it writes new vault/speakers/sp-<name>.md notes, saves the speaker
+(knowledge_agents.catalog.speakers): a name must be spelled in the written details, or be the
+channel's name within the limits of speakers.channel_speaker (a full personal name, one voice, and
+the speaker introducing themselves by it); a same_as must point at a listed speaker. Then it writes new vault/speakers/sp-<name>.md notes, saves the speaker
 spans on the video note, and re-runs the claim merge so each claim's speaker is worked out from
 them. The description never enters the vault.
 """

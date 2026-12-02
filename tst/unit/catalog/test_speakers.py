@@ -78,13 +78,36 @@ def test_a_one_voice_video_names_its_speaker_from_a_personal_channel_they_say_al
     ({"turns": SOLO["turns"] + [{"n": 2, "start_seconds": 60.0, "end_seconds": 70.0,
                                  "text": "thanks cara"}]}, "more than one voice"),
     ({"turns": [{**SOLO["turns"][0], "text": "hi everyone today the cost of tokens keeps falling"}]},
-     "never says it"),
+     "never introduces themselves"),
+    # a brand channel that looks like a name, said as a sign-off rather than an introduction
+    ({"details": {**SOLO["details"], "channel": "Two Minute Papers"},
+      "turns": [{**SOLO["turns"][0], "text": "this is two minute papers and tokens keep getting cheaper"}]},
+     "never introduces themselves"),
+    # an interview with no speaker-change marks comes out as one turn
+    ({"turns": [{**SOLO["turns"][0], "text": "hi im cara quill and my guest today explains token costs"}]},
+     "more than one voice"),
+    ({"details": {**SOLO["details"], "title": "Token costs, an interview"}}, "more than one voice"),
 ])
 def test_a_channel_name_outside_the_limits_is_refused(change, why):
     batch = {**SOLO, **change}
     name = batch["details"]["channel"]
     got = check(batch, {"speakers": [{"key": "A", "name": name}], "turns": [{"n": 1, "speaker": "A"}]})
     assert why in got.refused[0] and got.speakers == {} and got.spans == []
+
+
+def test_the_channel_route_saves_the_channel_spelling_not_the_models():
+    batch = {**SOLO, "details": {**SOLO["details"], "channel": "Zoë Quill"},
+             "turns": [{**SOLO["turns"][0], "text": "hi i m zoe quill and tokens keep getting cheaper"}]}
+    got = check(batch, {"speakers": [{"key": "A", "name": "zoe quill"}], "turns": [{"n": 1, "speaker": "A"}]})
+    assert got.refused == []
+    assert got.speakers == {"sp-zoe-quill": {"name": "Zoë Quill", "role": "", "new": True}}
+
+
+def test_a_repeated_or_empty_speaker_entry_does_not_count_as_a_second_voice():
+    got = check(SOLO, {"speakers": [{"key": "A", "name": "Cara Quill"}, {"key": "A", "name": "cara quill"},
+                                    {"key": "", "name": ""}],
+                       "turns": [{"n": 1, "speaker": "A"}]})
+    assert "sp-cara-quill" in got.speakers and got.spans
 
 
 def test_a_second_listed_speaker_means_the_channel_does_not_count():

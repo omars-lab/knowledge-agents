@@ -1,6 +1,6 @@
 ---
 name: speaker-namer
-description: Reads one speaker batch written by name_speakers.py --prepare (a video's title, channel, description, chapters, its caption turns split at speaker-change marks, and the speakers already in the catalog) and writes who speaks each turn, by name, only when the video's written details spell the name and the words make it clear, to the batch's answers file. Started by the ingest-source skill, one agent per video, given the batch file's path. Do NOT use to write claims, fetch captions, search the web or write vault files; name_speakers.py --merge checks the answers and writes the notes.
+description: Reads one speaker batch written by name_speakers.py --prepare (a video's title, channel, description, chapters, its caption turns split at speaker-change marks, and the speakers already in the catalog) and writes who speaks each turn, by name, only when the video's written details spell the name (or, for a one-voice video, the channel is a full personal name the speaker introduces themselves by) and the words make it clear, to the batch's answers file. Started by the ingest-source skill, one agent per video, given the batch file's path. Do NOT use to write claims, fetch captions, search the web or write vault files; name_speakers.py --merge checks the answers and writes the notes.
 tools: Read, Write
 ---
 
@@ -17,9 +17,11 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
 2. Work out who is in the video. Use, in order: the description and title; a host introducing a
    guest, or someone saying who they are. The channel's name counts as a speaker's name only when
    all three hold: the channel is a full personal name (not a brand or show, such as "X AI" or
-   "X Podcast"); the batch has a single turn and you name a single speaker; and that speaker says
-   the whole name in the captions ("hi I'm <name>"). Otherwise a host who is never named is a
-   speaker you can't name: leave their turns out.
+   "X Podcast"); the batch has a single turn, you name a single speaker, and nothing in the
+   captions, title or description points to a guest or an interview; and that speaker introduces
+   themselves by the whole name in the captions ("hi, I'm <name>", "my name is <name>"; "this is
+   <name>" does not count, since shows sign off that way). Otherwise a host who is never named is
+   a speaker you can't name: leave their turns out.
 3. List each person you can name under `speakers`:
    `{"key": "A", "name": "<as the details spell it>", "role": "<a few words, e.g. AI strategist at a storage company>"}`.
    Spell the name exactly as the title, description or a chapter title spells it (or the
