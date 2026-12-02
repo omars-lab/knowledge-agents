@@ -6,7 +6,14 @@ is never copied to the site.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Suggestions for the questions
 
-_Nothing waiting._
+Say yes or no to each in the chat; Claude then runs `make organize-accept S=<id>` or `make organize-decline S=<id>`. A no is kept, so it is never suggested again.
+
+- `s-005` **Answer [[q-agent-reliability]] before [[q-share-of-jobs-agents-do]]**: whether an agent can do a job on its own rests on how long it can work before a person has to step in
+- `s-006` **Add a question** to [[t-adoption]]: Does AI-written code pile up technical debt that costs more later? (raised in a source; q-ai-changes-software-work asks how the engineer's job changes, not whether faster code output costs more to maintain later)
+- `s-007` **Add a question** to [[t-agents]]: When should a task use a fixed, scripted workflow instead of an agent that decides its own steps? (raised in a source; q-what-makes-an-agent defines the term but does not ask when an agent is the right choice over set steps)
+- `s-008` **Add a question** to [[t-adoption]]: Is AI shrinking entry-level hiring, and what does that mean for where senior people come from? (raised in a source; q-share-of-jobs-agents-do and q-ai-layoffs-pay-off ask what AI can do and whether cuts pay, not whether junior roles are drying up)
+- `s-009` **Add a question** to [[t-evals]]: How soon will artificial general intelligence arrive? (raised in a source; q-what-counts-as-agi asks what the milestone is, not when it might be reached)
+- `s-010` **Add a question** to [[t-evals]]: When should an AI system be graded by another model, by a code check, or by a person? (raised in a source; q-what-counts-as-eval asks what makes a good eval overall, not how to choose the grader)
 
 ## Concepts waiting for review
 
