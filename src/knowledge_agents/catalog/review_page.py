@@ -159,10 +159,12 @@ addEventListener('DOMContentLoaded', () => {
   const answered = (card, thread) => {
     const last = thread.messages[thread.messages.length - 1];
     const said = answerIn(card, thread.messages[0].body);
-    card.classList.add('done');
-    card.querySelectorAll('button').forEach(b => b.disabled = true);
-    show(card, last.author === 'claude' ? `You said ${said}. Claude: ${last.body}`
-                                        : `You said ${said}. Waiting for Claude to make it.`);
+    // Claude's reply on a still-open answer means it could not be made as asked: let Omar answer again.
+    const reopened = last.author === 'claude';
+    card.classList.toggle('done', !reopened);
+    card.querySelectorAll('button').forEach(b => b.disabled = !reopened);
+    show(card, reopened ? `You said ${said}. Claude: ${last.body} You can answer again.`
+                        : `You said ${said}. Waiting for Claude to make it.`);
   };
   // Until the earlier answers load, no button may be pressed: a card may already have one.
   cards.forEach(c => c.querySelectorAll('button').forEach(b => b.disabled = true));
