@@ -15,11 +15,9 @@ from __future__ import annotations
 import argparse
 import asyncio
 import hashlib
-import json
 import logging
 import sys
 import time
-from datetime import datetime, timezone
 from pathlib import Path
 
 # Add src to path
@@ -40,12 +38,8 @@ from knowledge_agents.services.summarizer import (
     summarize_sections_batch,
 )
 from knowledge_agents.types.section import PipelineStats, SectionData
-from knowledge_agents.utils.delta_tracker import compute_delta, get_indexed_hashes
-from knowledge_agents.utils.graph_utils import (
-    create_section_nodes,
-    link_section_entities,
-    setup_graph_schema,
-)
+from knowledge_agents.utils.delta_tracker import get_indexed_hashes
+from knowledge_agents.utils.graph_utils import create_section_nodes, setup_graph_schema
 from knowledge_agents.utils.text_splitters import split_content_into_sections
 from knowledge_agents.utils.vector_store_utils import estimate_tokens
 
@@ -180,6 +174,7 @@ async def phase_store(
     stats: PipelineStats,
     qdrant: QdrantClient,
     neo4j_driver,
+    noteplan_dir: Path,
     graphiti=None,
 ) -> None:
     """Store sections in Qdrant and Neo4j."""
@@ -187,15 +182,6 @@ async def phase_store(
     by_file: dict[str, list[SectionData]] = {}
     for s in sections:
         by_file.setdefault(s.file_path, []).append(s)
-
-    # Get all entity names for linking
-    entity_names: list[str] = []
-    try:
-        with neo4j_driver.session(database=NEO4J_DB) as session:
-            result = session.run("MATCH (e:Entity) RETURN e.name AS name")
-            entity_names = [r["name"] for r in result]
-    except Exception as e:
-        logger.warning("Failed to fetch entity names: %s", e)
 
     for file_path, file_sections in by_file.items():
         # ── Qdrant: upsert section vectors ──
@@ -231,7 +217,7 @@ async def phase_store(
         if graphiti:
             for s in file_sections:
                 try:
-                    ref_time = derive_reference_time(s.file_path, Path(noteplan_dir) if 'noteplan_dir' in dir() else None)
+                    ref_time = derive_reference_time(s.file_path, noteplan_dir)
                     await graphiti.add_episode(
                         name=s.heading or f"Section {s.section_index}",
                         episode_body=s.raw_text,
@@ -396,7 +382,7 @@ async def seed_sections(
 
     # ── Phase D: Store ──
     print("💾 Phase D: Storing...")
-    await phase_store(all_sections, stats, qdrant, neo4j_driver, graphiti)
+    await phase_store(all_sections, stats, qdrant, neo4j_driver, noteplan_dir, graphiti)
     print(f"  Qdrant: {stats.sections_embedded} points → {SECTIONS_COLLECTION}")
     graphiti_status = f", {stats.entities_linked} Graphiti episodes" if graphiti else f", {stats.entities_linked} entity links"
     print(f"  Neo4j: {stats.sections_total} sections{graphiti_status}\n")
