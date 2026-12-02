@@ -46,7 +46,7 @@ def count_named_two(questions: list[dict], claims: list[dict]) -> int:
     speaker_of = {c["id"]: (c.get("speaker") or {}).get("id") for c in claims}
     count = 0
     for q in questions:
-        if q.get("state", "accepted") != "accepted":
+        if q.get("state") != "accepted":
             continue
         ids = [cid for group in (q.get("answers") or {}).values() for cid in group]
         if len({speaker_of.get(cid) for cid in ids} - {None}) >= 2:

@@ -1,9 +1,12 @@
 """Tests for the make-cards script's drawing loop: retry, reuse and cleanup (made-up cards, Chrome faked)."""
 
 import importlib.util
+import json
 import struct
 import subprocess
 import sys
+import threading
+import time
 from pathlib import Path
 
 import pytest
@@ -90,14 +93,113 @@ def test_a_changed_card_is_drawn_again(chrome, tmp_path):
 
 
 @pytest.mark.unit
-def test_stale_folders_go_unless_only_some_cards_are_drawn(chrome, tmp_path, monkeypatch):
-    chrome(FakeChrome())
+def test_a_crash_after_the_png_is_written_still_counts(chrome, tmp_path):
+    def crash_on_close(html_path, png, width, height):
+        fake_png(png, width, height)
+        return subprocess.CompletedProcess([], 2, stdout='<div data-fit="ok"></div>',
+                                           stderr=f"12 bytes written to file {png}\nTeardown watchdog expired")
+    calls = []
+    chrome(lambda *a: calls.append(1) or crash_on_close(*a))
+    row = script.draw_card(made_up_card(), tmp_path, {})
+    assert len(calls) == len(script.SIZES)  # no retry needed
+    assert len(row["files"]) == len(script.SIZES)
+
+
+@pytest.mark.unit
+def test_a_crash_with_a_wrong_size_png_is_not_trusted(chrome, tmp_path):
+    def crash_with_bad_png(html_path, png, width, height):
+        fake_png(png, width + 1, height)
+        return subprocess.CompletedProcess([], 2, stdout='<div data-fit="ok"></div>',
+                                           stderr=f"12 bytes written to file {png}")
+    chrome(crash_with_bad_png)
+    with pytest.raises(script.CardsError, match="twice"):
+        script.draw_card(made_up_card(), tmp_path, {})
+    assert not (tmp_path / "v-test-01").exists()
+
+
+@pytest.fixture
+def two_cards(monkeypatch):
     monkeypatch.setattr(script, "load_vault", lambda _: None)
     monkeypatch.setattr(script, "private_markers", lambda _: {})
     monkeypatch.setattr(script, "cards", lambda _: ([made_up_card("v-test-01"), made_up_card("v-test-02")], []))
+
+
+def manifest_ids(folder):
+    return sorted(r["id"] for r in json.loads((folder / "manifest.json").read_text())["cards"])
+
+
+@pytest.mark.unit
+def test_stale_folders_go_unless_only_some_cards_are_drawn(chrome, tmp_path, two_cards):
+    chrome(FakeChrome())
     (tmp_path / "v-gone-01").mkdir()
     script.build(tmp_path, tmp_path, only=["v-test-01"])
     assert (tmp_path / "v-gone-01").exists()
     script.build(tmp_path, tmp_path, only=[])
     assert not (tmp_path / "v-gone-01").exists()
-    assert (tmp_path / "manifest.json").exists()
+    assert manifest_ids(tmp_path) == ["v-test-01", "v-test-02"]
+
+
+@pytest.mark.unit
+def test_drawing_only_some_cards_keeps_the_rest_in_the_manifest(chrome, tmp_path, two_cards):
+    chrome(FakeChrome())
+    script.build(tmp_path, tmp_path, only=[])
+    script.build(tmp_path, tmp_path, only=["v-test-02"])
+    assert manifest_ids(tmp_path) == ["v-test-01", "v-test-02"]
+
+
+@pytest.mark.unit
+def test_a_card_that_turned_private_is_deleted(chrome, tmp_path):
+    chrome(FakeChrome())
+    script.draw_card(made_up_card(), tmp_path, {})
+    with pytest.raises(script.CardsError, match="private"):
+        script.draw_card(made_up_card(), tmp_path, {"Example Channel": "a private note's title"})
+    assert not (tmp_path / "v-test-01").exists()
+
+
+@pytest.mark.unit
+def test_a_failed_card_stops_the_run_without_a_manifest(chrome, tmp_path, two_cards, monkeypatch):
+    chrome(FakeChrome(fail={1, 2}))
+    monkeypatch.setenv("CARD_WORKERS", "1")
+    with pytest.raises(script.CardsError, match="failed"):
+        script.build(tmp_path, tmp_path, only=[])
+    assert not (tmp_path / "manifest.json").exists()
+
+
+class SlowAfterFirstCard(FakeChrome):
+    """The first card fails at once; later draws are slow, so cards are still queued when it fails."""
+
+    def __call__(self, html_path, png, width, height):
+        if self.calls >= 2:
+            time.sleep(0.2)
+        return super().__call__(html_path, png, width, height)
+
+
+@pytest.mark.unit
+def test_a_failed_card_with_cards_still_queued_ends_the_run(chrome, tmp_path, monkeypatch):
+    # 2026-12-02: cancelling the queued cards inside the as_completed loop left the run waiting forever.
+    monkeypatch.setattr(script, "load_vault", lambda _: None)
+    monkeypatch.setattr(script, "private_markers", lambda _: {})
+    monkeypatch.setattr(script, "cards", lambda _: ([made_up_card(f"v-test-{n:02d}") for n in range(1, 7)], []))
+    monkeypatch.setenv("CARD_WORKERS", "1")
+    chrome(SlowAfterFirstCard(fail={1, 2}))
+    raised = []
+
+    def run():
+        try:
+            script.build(tmp_path, tmp_path, only=[])
+        except script.CardsError as exc:
+            raised.append(exc)
+
+    runner = threading.Thread(target=run, daemon=True)
+    runner.start()
+    runner.join(timeout=20)
+    assert not runner.is_alive(), "the run hung after the first failed card"
+    assert raised and "failed" in str(raised[0])
+    assert not (tmp_path / "manifest.json").exists()
+
+
+@pytest.mark.unit
+def test_a_bad_worker_count_says_how_to_fix_it(tmp_path, two_cards, monkeypatch):
+    monkeypatch.setenv("CARD_WORKERS", "four")
+    with pytest.raises(script.CardsError, match="CARD_WORKERS"):
+        script.build(tmp_path, tmp_path, only=[])
