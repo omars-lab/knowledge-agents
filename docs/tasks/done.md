@@ -133,5 +133,6 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - A channel name now counts as the speaker's name within Omar's limits (2026-12-02): a full
   personal name, one voice (one turn, one speaker, no sign of a guest or interview), and the
   speaker introducing themselves by it in the captions; the channel's spelling is saved (PR #34).
-  Jo Van Eyck's (MLSs8Asmthk) and Maddy Zhang's (6hQL9dbnNqA) videos stay unnamed: neither says
-  their full name in the captions, so the rule does not reach them.
+  It does not reach the two videos it was meant for: neither speaker says their full name in the
+  captions. Jo Van Eyck's (MLSs8Asmthk) stays unnamed; Maddy Zhang's (6hQL9dbnNqA) keeps "Maddy",
+  the first name its description spells.
