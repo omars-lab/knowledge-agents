@@ -22,6 +22,7 @@ visibility: public
 
 - [[q-long-context-vs-retrieval]] (question, as "search-then-answer")
 - [[v-UM6sFg_jdlE-02]] (claim, as "retrieval-augmented generation")
+- [[v-kIvjiH8yJoU-11]] (claim, as "RAG")
 - [[sp-martin-keen]] (speaker, as "RAG")
 - [[v-RvkbPPZbPgc]] (video, as "RAG")
 - [[v-UM6sFg_jdlE]] (video, as "RAG")

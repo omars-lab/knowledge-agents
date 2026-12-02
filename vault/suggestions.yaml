@@ -367,3 +367,69 @@ suggestions:
   depends_on:
   - id: q-rl-vs-fine-tuning-reasoning
     reason: how to shape the reward only matters once you see what reward-based training does for reasoning
+- id: s-019
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Will AI widen or narrow the gap between high and low earners?
+  id_new: q-ai-income-inequality
+  theme: t-adoption
+  why: raised in a source; q-ai-jobs-created-vs-lost asks whether jobs disappear, not who gains or loses
+    income as the work shifts
+  blurb: Earlier computer waves helped well-paid workers most. Some economists see early signs that AI
+    hits high earners first and helps middle and lower earners instead, so the question is which way the
+    gap will move.
+  search_terms:
+  - ai income inequality
+  - ai effect on wages
+  - ai wage gap high earners
+  asked_by:
+  - source: v-SHiZJf6hfjk
+    at: 820
+  depends_on:
+  - id: q-ai-jobs-created-vs-lost
+    reason: who gains or loses income starts from which jobs go away and which new ones appear
+- id: s-020
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: What skills should people build to stay useful at work as AI spreads?
+  id_new: q-skills-to-build-with-ai
+  theme: t-adoption
+  why: raised in two sources; q-ai-changes-software-work asks how one job changes and q-ai-entry-level-hiring
+    asks whether junior roles shrink, but none asks what a student or early-career worker should learn
+  blurb: Students and people starting out ask what to learn when AI can do more of the routine work. Advice
+    ranges from getting good with AI tools, to going deep in one field, to judgment and working well with
+    people.
+  search_terms:
+  - skills to learn in the age of ai
+  - future proof skills ai
+  - what should students learn because of ai
+  asked_by:
+  - source: v-IhizZJBfJCY
+    at: 240
+  - source: v-SHiZJf6hfjk
+    at: 4650
+  depends_on:
+  - id: q-share-of-jobs-agents-do
+    reason: which skills are worth building depends on which work AI can already do on its own
+- id: s-021
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Can openly released models catch up with the best closed ones?
+  id_new: q-open-models-catch-up
+  theme: t-capabilities
+  why: raised in a source; no question asks whether models anyone can download and run keep pace with
+    the big labs' closed models
+  blurb: The strongest models are mostly kept behind company services, while others publish their weights
+    for anyone to use. People ask whether the open ones close the gap, and whether closed, paid development
+    was needed to get this far.
+  search_terms:
+  - open source vs closed ai models
+  - open weights models catching up
+  - open models gap frontier
+  asked_by:
+  - source: v-m5pn6XH9rdM
+    at: 3510
+  depends_on: []

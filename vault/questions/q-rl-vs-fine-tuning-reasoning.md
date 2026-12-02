@@ -20,8 +20,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 25** (score 13): 4 separate speakers answer it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]].
+- **Rank 10th of 25** (score 15): 5 separate speakers answer it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -44,6 +44,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-36OBX5lQjGc-03]] RL squeezes one final reward number across a long rollout, whereas a person reviews which steps went well or badly; current LLM training has no equivalent of that reflection, though papers are starting to try. (sp-andrej-karpathy)
 - [[v-36OBX5lQjGc-04]] Fine-tuning a pretrained autocomplete model on conversation-style text quickly turned it into an assistant while keeping its pretrained knowledge, which the speaker found surprising. (sp-andrej-karpathy)
 - [[v-36OBX5lQjGc-06]] The speaker expects a major change in LLM training algorithms built on reflection and review, and thinks several more such breakthroughs are still needed. (unattributed)
+- [[v-72Xj8k5WQX4-26]] Reinforcement learning is so sample-inefficient that it should be a last resort, applied only on top of good representations learned mostly by observation. (sp-yann-lecun)
 - [[v-IwpYxANrpUs-01]] Supervised fine-tuning, which learns from a fixed dataset or teacher, amounts to minimizing forward KL, while KL-penalized RL that samples from the model itself amounts to minimizing reverse KL toward a reward-tilted reference. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-02]] Because the data entropy term is constant, the next-token SFT loss is proportional to forward KL, so SFT and RL are two directions of the same divergence aimed at different problems. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)

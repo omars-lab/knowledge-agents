@@ -20,8 +20,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 25** (score 9): 2 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gary-marcus]], [[sp-ian-bremmer]].
+- **Rank 14th of 25** (score 11): 3 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -40,6 +40,9 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Adds nuance
 
+- [[v-72Xj8k5WQX4-05]] Intelligence is neither a store of declarative knowledge, which is mainly what makes LLMs useful, nor a set of skills, since any one task can be cracked with enough resources. (sp-yann-lecun)
+- [[v-72Xj8k5WQX4-06]] Intelligence is fast adaptation, learning new tasks with little training or none; human intelligence is specialized, so 'general' intelligence is a meaningless label and no simple test can measure it. (sp-yann-lecun)
+- [[v-72Xj8k5WQX4-09]] Reaching human-level intelligence by scaling LLMs, adding synthetic data or post-training tricks such as reinforcement learning is impossible, in the speaker's view. (sp-yann-lecun)
 - [[v-7c1xhcV9QqU-08]] Superintelligence means machines that outdo humans at everything, leaving perhaps only some creativity for a while and eventually nothing people do better. (unattributed)
 - [[v-7c1xhcV9QqU-10]] Superintelligence is hard to forecast but could plausibly arrive within about 20 years, possibly sooner. (unattributed)
 - [[v-BTQhhj0NLe0-01]] Intelligence is a many-dimensional mix of skills plus the ability to pick up new ones efficiently, so two systems cannot simply be ranked as more or less intelligent. (unattributed)

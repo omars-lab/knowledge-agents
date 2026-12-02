@@ -19,8 +19,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 25** (score 19): 5 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-maddy]], [[sp-val-bercovici]].
+- **Rank 6th of 25** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -38,6 +38,7 @@ may not be now.
 
 ### Adds nuance
 
+- [[v-4e3Gd7CruCU-10]] Robots differ from software because building, maintaining and replacing them has real costs, so robotics will take longer to move GDP than people expect. (sp-lyn-alden)
 - [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
 - [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
 - [[v-aI7XknJJC5Q-13]] With Google, Anthropic and Chinese labs catching up, top models are converging into a commodity; falling prices help consumers but undermine the business case for huge GPU spending. (sp-gary-marcus)

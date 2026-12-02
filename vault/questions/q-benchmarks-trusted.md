@@ -20,7 +20,7 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 25** (score 10.5): 2 separate speakers answer it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Rank 15th of 25** (score 10.5): 2 separate speakers answer it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-bogdan-kostic]], [[sp-sebastian-bordt]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
@@ -52,6 +52,7 @@ the headline numbers still tell us?
 - [[v-T9Y5-rngOLg-03]] After deliberately overfitting a model on benchmark questions and then pre-training long enough without them, its accuracy gain on those questions vanishes, and the same forgetting shows when starting from public OLMo checkpoints. (sp-sebastian-bordt)
 - [[v-bOj-au2u5D0-07]] Ranking stability depends on the task: MMLU rankings barely moved under rewording, but on reading comprehension and clinical benchmarks models often swapped places, some by several ranks. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-10]] Benchmark leaderboards can be brittle and should be one input among several when picking a model, not the only one. (sp-bogdan-kostic)
+- [[v-kIvjiH8yJoU-15]] LLM judges are not reproducible run to run, but Elo plays many games so occasional upsets are absorbed; models are also far less prompt-sensitive than in 2022 and should keep stabilizing. (unattributed)
 
 ## Depended on by
 
