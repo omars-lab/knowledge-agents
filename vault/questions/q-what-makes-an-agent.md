@@ -19,7 +19,7 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 16** (score 16): 4 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Rank 6th of 25** (score 17.5): 4 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
 - **Answered here by** 4 speakers: [[sp-ian-bremmer]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
@@ -47,6 +47,7 @@ The other agent questions need a shared meaning first.
 
 - [[q-agent-reliability]]
 - [[q-what-counts-as-agi]]
+- [[q-workflow-or-agent]]
 
 ## Where it's discussed on the web
 

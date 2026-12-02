@@ -75,15 +75,16 @@ suggestions:
   decided_at: '2026-11-29'
 - id: s-005
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   question: q-share-of-jobs-agents-do
   'on': q-agent-reliability
   reason: whether an agent can do a job on its own rests on how long it can work before a person has to
     step in
+  decided_at: '2026-12-02'
 - id: s-006
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Does AI-written code pile up technical debt that costs more later?
   id_new: q-ai-code-technical-debt
@@ -102,9 +103,10 @@ suggestions:
   depends_on:
   - id: q-measure-real-work
     reason: a hidden cost later only shows up if work is measured past the first ship
+  decided_at: '2026-12-02'
 - id: s-007
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: When should a task use a fixed, scripted workflow instead of an agent that decides its own steps?
   id_new: q-workflow-or-agent
@@ -125,9 +127,10 @@ suggestions:
     reason: the choice only makes sense once you know what separates an agent from a fixed chain of calls
   - id: q-agent-reliability
     reason: picking an agent over set steps depends on how far agents can be trusted
+  decided_at: '2026-12-02'
 - id: s-008
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
   id_new: q-ai-entry-level-hiring
@@ -144,9 +147,10 @@ suggestions:
   - source: v-YwVAutLjmxo
     at: 661
   depends_on: []
+  decided_at: '2026-12-02'
 - id: s-009
   kind: new-question
-  decision: open
+  decision: declined
   suggested_at: '2026-12-02'
   text: How soon will artificial general intelligence arrive?
   id_new: q-agi-timeline
@@ -164,9 +168,10 @@ suggestions:
   depends_on:
   - id: q-what-counts-as-agi
     reason: a date for AGI means nothing until you agree on what would count as reaching it
+  decided_at: '2026-12-02'
 - id: s-010
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: When should an AI system be graded by another model, by a code check, or by a person?
   id_new: q-who-grades-evals
@@ -185,9 +190,10 @@ suggestions:
   depends_on:
   - id: q-what-counts-as-eval
     reason: the grader is one part of an eval, so the general question comes first
+  decided_at: '2026-12-02'
 - id: s-011
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Does AI create more jobs than it removes, and where do displaced workers go?
   id_new: q-ai-jobs-created-vs-lost
@@ -208,9 +214,10 @@ suggestions:
   depends_on:
   - id: q-share-of-jobs-agents-do
     reason: how many jobs are lost starts from how much of the work AI can do on its own
+  decided_at: '2026-12-02'
 - id: s-012
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: When is building a system around a model better than fine-tuning the model itself?
   id_new: q-system-or-fine-tune
@@ -228,9 +235,10 @@ suggestions:
   - source: v-F8NKVhkZZWI
     at: 180
   depends_on: []
+  decided_at: '2026-12-02'
 - id: s-013
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Why do language models make things up, and can it be fixed?
   id_new: q-why-models-make-things-up
@@ -247,9 +255,10 @@ suggestions:
   - source: v-aI7XknJJC5Q
     at: 901
   depends_on: []
+  decided_at: '2026-12-02'
 - id: s-014
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Is the money pouring into AI a bubble that will burst?
   id_new: q-ai-investment-bubble
@@ -269,9 +278,10 @@ suggestions:
   - id: q-cost-of-intelligence
     reason: whether the spending pays off rests on how cheap each answer becomes and what new uses that
       opens
+  decided_at: '2026-12-02'
 - id: s-015
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Do language models build an inner model of the world, and do they need one?
   id_new: q-models-world-models
@@ -289,3 +299,4 @@ suggestions:
   - source: v-aI7XknJJC5Q
     at: 3227
   depends_on: []
+  decided_at: '2026-12-02'
