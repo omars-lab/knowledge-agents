@@ -68,16 +68,17 @@ def exit_error(code: int, stderr_tail: list[str], result: dict[str, Any] | None)
     parts = [f"claude -p exited {code}"]
     if stderr_tail:
         parts.append(" | ".join(stderr_tail[-5:]))
-    api_error = None
+    api_error = ""
     if result and result.get("is_error"):
-        api_error = result.get("api_error")
+        raw = result.get("api_error")
+        api_error = raw if isinstance(raw, str) else json.dumps(raw) if raw else ""
         text = str(result.get("result") or "").strip() or "error result, no text"
         parts.append(f"api_error={api_error}: {text}" if api_error else text)
-        if api_error in AUTH_ERRORS or "/login" in text:
+        if api_error in AUTH_ERRORS or (not api_error and "Please run /login" in text):
             parts.append(AUTH_FIX)
     if len(parts) == 1:
         parts.append("no stderr and no result line")
-    logger.error("ev=cli_failed code=%s api_error=%s", code, api_error or "none")
+    logger.error('ev=cli_failed code=%s api_error="%s"', code, api_error or "none")
     return ": ".join(parts[:2]) + "".join(f"; {p}" for p in parts[2:])
 
 
@@ -119,7 +120,10 @@ async def run(message: str, settings: ClaudeAgentSettings, session_id: str | Non
                 events = list(tr.feed(line))
                 if line.get("type") == "system" and line.get("subtype") == "init":
                     check_init(tr.init)
+                failed = line.get("type") == "result" and line.get("is_error")
                 for event in events:
+                    if failed and event.get("type") == "result":
+                        continue  # raised below, not sent as a finish
                     yield event
             code = await proc.wait()
         finally:
@@ -128,7 +132,7 @@ async def run(message: str, settings: ClaudeAgentSettings, session_id: str | Non
                 await proc.wait()
             await stderr_task
         logger.info("ev=cli_end code=%s secs=%.1f", code, time.monotonic() - started)
-        if code != 0:
+        if code != 0 or (tr.result and tr.result.get("is_error")):
             raise RunnerError(exit_error(code, tail, tr.result))
         if tr.init is None:
             check_init(None)

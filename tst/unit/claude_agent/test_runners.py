@@ -167,6 +167,28 @@ async def test_a_missing_login_names_the_reason_and_the_fix(tmp_path):
         await _collect(cli_runner.run("q", settings))
 
 
+@pytest.mark.asyncio
+async def test_an_error_result_with_exit_0_fails_and_is_not_sent_as_a_finish(tmp_path):
+    stream = _stream()[:2] + [
+        {"type": "result", "subtype": "error_max_turns", "is_error": True,
+         "session_id": SID, "uuid": "u", "result": "",
+         "num_turns": 9, "total_cost_usd": 0, "duration_ms": 10},
+    ]
+    settings, _ = _fake_claude(tmp_path, stream, code=0)
+    seen: list[dict] = []
+    expected = r"claude -p exited 0: .*error result, no text"
+    with pytest.raises(RunnerError, match=expected):
+        async for event in cli_runner.run("q", settings):
+            seen.append(event)
+    assert not [e for e in seen if e.get("type") == "result"]
+
+
+def test_an_api_error_that_is_not_a_string_is_quoted_not_crashed_on():
+    result = {"is_error": True, "api_error": {"type": "x"}, "result": "boom"}
+    message = cli_runner.exit_error(1, [], result)
+    assert message == 'claude -p exited 1: api_error={"type": "x"}: boom'
+
+
 def test_an_exit_with_nothing_to_quote_says_so():
     message = cli_runner.exit_error(1, [], None)
     assert message == "claude -p exited 1: no stderr and no result line"
