@@ -19,8 +19,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 16** (score 5): discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 8th of 16** (score 7): 1 separate speaker answers it; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-maya-murad]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -30,7 +30,9 @@ Models can now read whole books at once. Is search-then-answer still worth build
 
 ## Answers
 
-_No claims answer this yet._
+### Adds nuance
+
+- [[v-F8NKVhkZZWI-01]] A model alone cannot answer questions about a person's private data, such as their remaining vacation days, so useful answers come from building a system that gives the model access to that data. (sp-maya-murad)
 
 ## Depended on by
 

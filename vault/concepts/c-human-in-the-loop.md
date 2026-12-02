@@ -21,6 +21,7 @@ visibility: public
 ## Mentioned in
 
 - [[q-human-in-the-loop]] (question, as "in the loop")
+- [[v-F8NKVhkZZWI-09]] (claim, as "in the loop")
 
 ## Narrower
 

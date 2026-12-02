@@ -56,3 +56,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - The GitHub Support purge of old PRs #1–#3 added to the waiting list.
 - The loop prompt moved to `.claude/loop/question-catalog.md`, with `make loop-score` to measure
   each round.
+
+## The loop, first rounds (2026-12-01)
+- Read in two videos: an AI evals talk (gv4w23xYj-0, 14 claims) and IBM on AI agents
+  (F8NKVhkZZWI, 9 claims), each with its speaker named. Answered questions went from 6 to 9 of 16.
