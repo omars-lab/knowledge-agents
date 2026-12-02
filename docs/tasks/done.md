@@ -81,3 +81,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   scaling, human in the loop and what counts as AGI. Martin Keen is named on the IBM and agent
   loop videos. The Stanford lecturer is Tatsunori Hashimoto, but his claims stay unnamed because
   students' questions are mixed into the one caption turn. The AGI explainer names no one.
+- Round 4 (2026-12-02): the organizer put two more new questions on the review page (s-011, AI
+  jobs created vs lost; s-012, building a system around a model vs fine-tuning it). Second
+  sources for two more questions: Paul Brzozowski on whether AI layoffs pay off (Xx4pGPgTifc, 7
+  new claims and 1 repeat of the Klarna story) and Gabe Goodhart's All Things Open keynote on
+  local vs frontier models (sf5g7ebcW0Y, 5 claims). Skipped PeWRX6QMsYo (private) and
+  zHayaOYfnQw (unavailable).

@@ -67,10 +67,10 @@ It prints, for example:
    or description names the speaker. Skip auto-generated two-voice podcasts (40uOUHpTkHs,
    y1cgKcpjWqI) and videos with no English caption track (0Wwn5IEqFcg, 0D-tUgE-pS0). Keep
    `make lm-studio-tunnel` fresh: a half-dead tunnel hangs `batch-prepare` with no error.
-   Still on one video (2026-12-02): q-rl-vs-fine-tuning-reasoning (candidates are paper
-   explainers, likely unnamed), q-ai-layoffs-pay-off (PeWRX6QMsYo, Xx4pGPgTifc, zHayaOYfnQw),
-   q-small-local-models and q-benchmarks-trusted (no usable candidate in their research files;
-   search for one).
+   Still on one video (2026-12-02, after round 4): q-rl-vs-fine-tuning-reasoning (candidates are
+   paper explainers, likely unnamed) and q-benchmarks-trusted (a YouTube search found only papers
+   and one Short; try a named conference talk, such as a NeurIPS or AI Engineer evals session).
+   PeWRX6QMsYo is private and zHayaOYfnQw is gone; skip both.
 2. **17 concepts are found in no public note.** `make vault-build` lists them. Add the words notes
    use to their `aliases`, or note why a term stays unmatched (most are the new benchmark names, which
    should start matching once more videos about benchmarks are read in).

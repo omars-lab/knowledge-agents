@@ -20,7 +20,7 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Rank 10th of 16** (score 8.5): 1 separate speaker answers it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-bogdan-kostic]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).

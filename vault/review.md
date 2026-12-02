@@ -14,6 +14,8 @@ Say yes or no to each in the chat; Claude then runs `make organize-accept S=<id>
 - `s-008` **Add a question** to [[t-adoption]]: Is AI shrinking entry-level hiring, and what does that mean for where senior people come from? (raised in a source; q-share-of-jobs-agents-do and q-ai-layoffs-pay-off ask what AI can do and whether cuts pay, not whether junior roles are drying up)
 - `s-009` **Add a question** to [[t-evals]]: How soon will artificial general intelligence arrive? (raised in a source; q-what-counts-as-agi asks what the milestone is, not when it might be reached)
 - `s-010` **Add a question** to [[t-evals]]: When should an AI system be graded by another model, by a code check, or by a person? (raised in a source; q-what-counts-as-eval asks what makes a good eval overall, not how to choose the grader)
+- `s-011` **Add a question** to [[t-adoption]]: Does AI create more jobs than it removes, and where do displaced workers go? (raised in a source; q-share-of-jobs-agents-do asks how much work AI can do and q-ai-layoffs-pay-off asks whether cuts save money, but neither asks what happens to the people afterwards or whether new work appears)
+- `s-012` **Add a question** to [[t-capabilities]]: When is building a system around a model better than fine-tuning the model itself? (raised in a source; q-rl-vs-fine-tuning-reasoning compares two ways of training, not whether to train at all versus adding tools, checkers and search around an unchanged model)
 
 ## Concepts waiting for review
 

@@ -19,8 +19,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 16** (score 6): answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 14th of 16** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-gabe-goodhart]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -34,6 +34,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 
 - [[v-nT8pZWK8I4U-02]] With equal numeric precision, a model with fewer parameters needs less memory for its weights, which depending on setup can bring quicker replies and cheaper operation. (unattributed)
 - [[v-nT8pZWK8I4U-04]] Small models suit support teams with repetitive requests, offline mobile apps, field crews with patchy connectivity, and banks or hospitals processing sensitive documents in controlled settings. (unattributed)
+- [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
 
 ### Adds nuance
 
@@ -45,6 +46,9 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-nT8pZWK8I4U-07]] Savings from a cheaper model are not guaranteed: retries, longer answers, escalations and self-hosting hardware all add cost, so the measure to track is cost per task completed successfully. (unattributed)
 - [[v-nT8pZWK8I4U-08]] A practical setup sends routine requests to a small model and escalates hard, tangled cases to a stronger model or a human, but the routing itself needs careful testing. (unattributed)
 - [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
+- [[v-sf5g7ebcW0Y-03]] Small open models on commodity hardware work well until they fail: quantization can trap them in reasoning loops, they run out of context, or they are simply too small for the task, so validation and orchestration guardrails are needed. (sp-gabe-goodhart)
+- [[v-sf5g7ebcW0Y-04]] Even with guardrails, some jobs still need a very large frontier model too big to run yourself, so the aim is to offload those tasks to it while keeping the rest on smaller models without heavy configuration work. (sp-gabe-goodhart)
+- [[v-sf5g7ebcW0Y-05]] A hybrid setup can let a frontier model drive the main agent while local models handle speech-to-text on the device and a private workflow, so audio and private data never reach the frontier model. (sp-gabe-goodhart)
 
 ## Depended on by
 
