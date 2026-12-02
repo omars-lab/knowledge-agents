@@ -130,3 +130,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   and the loop makes it (PR #33). Never in the public build.
 - Omar's first answers from that page (2026-12-02): yes to s-005 and to nine new questions
   (s-006 to s-008, s-010 to s-015), no to s-009 on when AGI arrives (PR #35).
+- A channel name now counts as the speaker's name within Omar's limits (2026-12-02): a full
+  personal name, one voice (one turn, one speaker, no sign of a guest or interview), and the
+  speaker introducing themselves by it in the captions; the channel's spelling is saved (PR #34).
+  It does not reach the two videos it was meant for: neither speaker says their full name in the
+  captions. Jo Van Eyck's (MLSs8Asmthk) stays unnamed; Maddy Zhang's (6hQL9dbnNqA) keeps "Maddy",
+  the first name its description spells.
