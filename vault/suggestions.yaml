@@ -185,3 +185,46 @@ suggestions:
   depends_on:
   - id: q-what-counts-as-eval
     reason: the grader is one part of an eval, so the general question comes first
+- id: s-011
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Does AI create more jobs than it removes, and where do displaced workers go?
+  id_new: q-ai-jobs-created-vs-lost
+  theme: t-adoption
+  why: raised in a source; q-share-of-jobs-agents-do asks how much work AI can do and q-ai-layoffs-pay-off
+    asks whether cuts save money, but neither asks what happens to the people afterwards or whether new
+    work appears
+  blurb: Past waves of automation removed some jobs and created others. With AI, it is unclear whether
+    new work will appear fast enough, and there is little data on where people who lose their jobs end
+    up.
+  search_terms:
+  - does ai create more jobs than it destroys
+  - ai job displacement where workers go
+  - ai net job creation
+  asked_by:
+  - source: v-YwVAutLjmxo
+    at: 541
+  depends_on:
+  - id: q-share-of-jobs-agents-do
+    reason: how many jobs are lost starts from how much of the work AI can do on its own
+- id: s-012
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: When is building a system around a model better than fine-tuning the model itself?
+  id_new: q-system-or-fine-tune
+  theme: t-capabilities
+  why: raised in a source; q-rl-vs-fine-tuning-reasoning compares two ways of training, not whether to
+    train at all versus adding tools, checkers and search around an unchanged model
+  blurb: A team can improve results by retraining a model on its own data, or by wrapping a stock model
+    with tools, answer checkers and search. Builders weigh which is faster, cheaper and easier to change
+    later.
+  search_terms:
+  - compound ai systems vs fine-tuning
+  - fine-tuning vs rag and tools
+  - when to fine-tune an llm
+  asked_by:
+  - source: v-F8NKVhkZZWI
+    at: 180
+  depends_on: []

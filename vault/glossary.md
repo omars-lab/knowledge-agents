@@ -7,7 +7,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 ## Method
 
 - **[[c-human-in-the-loop|human in the loop]]** (also human-in-the-loop, human approval): Having a person check or approve some of a system's steps before they take effect. Mentioned in 2 notes.
-- **[[c-local-inference|local inference]]** (also on-device inference, running models locally): Running a model on your own machine instead of calling a hosted service. Mentioned in 1 note.
+- **[[c-local-inference|local inference]]** (also on-device inference, running models locally): Running a model on your own machine instead of calling a hosted service. Mentioned in 2 notes.
 - **[[c-rag|retrieval-augmented generation]]** (also RAG): Searching a store of documents for the passages that fit a question, and giving them to the model with it. Mentioned in 3 notes.
 - **[[c-test-time-compute|test-time compute]]** (also inference-time compute): Spending more computing while answering, such as thinking longer or trying several answers, to get a better one. Mentioned in 4 notes.
 
@@ -38,7 +38,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Term
 
-- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 4 notes.
+- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 5 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 0 notes.
 - **[[c-benchmark-saturation|benchmark saturation]]** (also saturated benchmark, saturated benchmarks): When top models score near the ceiling of a benchmark, so it can no longer tell them apart. Mentioned in 0 notes.
 - **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 0 notes.

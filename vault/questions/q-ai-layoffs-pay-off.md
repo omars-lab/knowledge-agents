@@ -20,8 +20,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 16** (score 7): contested: 2 agree, 1 disagree; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 7th of 16** (score 11): 1 separate speaker answers it; contested: 2 agree, 7 disagree; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
 - **What the links do:** 0 ask it, 16 discuss it, 5 answer it.
@@ -36,10 +36,18 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 
 ### Disagrees
 
+- [[v-Xx4pGPgTifc-02]] Snap's cuts look driven by an activist investor holding about 22.5% who pushed to divest or wind down its costly AI glasses unit, not by a genuine AI strategy. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-03]] Snap's $500 million savings goal equals the glasses unit's yearly cash burn the activist wanted offset, so AI is the story told while plain cost cutting is what happens. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-04]] Snap is restructuring around AI just as its anchor AI deal, a $400 million Perplexity search partnership worth about 7% of revenue, collapsed before launch. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-05]] Snap has cut staff in three major rounds over four years, each with a different stated reason, with AI efficiency only the latest label. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-06]] Cutting staff for AI, then rehiring, then cutting again is a recurring pattern seen at Meta, Google, IBM and Klarna, and is the default result rather than an exception. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-07]] Klarna swapped 700 support agents for AI in 2023 but was rehiring humans by 2025 after customer satisfaction fell. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-06]] An MIT survey found 95 percent of enterprise AI projects gave no return within six months, and 55 percent of firms that cut staff for AI regret it, yet 80 percent of them are raising AI spending. (unattributed)
 
 ### Adds nuance
 
+- [[v-Xx4pGPgTifc-01]] Snap's 16% workforce cut, justified by its CEO as AI efficiency, sent the stock up about 10%, showing Wall Street rewards layoffs framed as AI gains regardless of proof. (sp-paul-brzozowski)
+- [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-01]] US firms announced about 1.1 million job cuts from January to October, with October alone the worst month in two decades, yet the data does not support the headline that AI caused them. (unattributed)
 - [[v-YwVAutLjmxo-02]] In 2025 AI is not actually replacing workers; firms invoke AI to justify cuts while the technology still struggles with basic customer service calls, and the real change is people working alongside it. (unattributed)
 - [[v-YwVAutLjmxo-03]] Challenger, Gray and Christmas attributes about 48,000 US layoffs through October 2025 to AI, roughly 4.4 percent of 1.1 million total cuts, so AI explains only a small slice. (unattributed)

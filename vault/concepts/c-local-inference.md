@@ -21,6 +21,7 @@ visibility: public
 ## Mentioned in
 
 - [[q-small-local-models]] (question, as "run on your own machine")
+- [[v-sf5g7ebcW0Y-05]] (claim, as "local models")
 
 ## Narrower
 
