@@ -136,3 +136,12 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   It does not reach the two videos it was meant for: neither speaker says their full name in the
   captions. Jo Van Eyck's (MLSs8Asmthk) stays unnamed; Maddy Zhang's (6hQL9dbnNqA) keeps "Maddy",
   the first name its description spells.
+- The Studio runs the current vault (main at e7d97b7, 2026-12-02): `make verify` passed 10 of 10
+  and the catalog evals passed 7 of 7 ($0.92). The first try failed every case with HTTP 500;
+  the agent's log said only `claude -p exited 1: no stderr`, and copying this Mac's login over
+  (`make claude-agent-auth-seed-studio`) fixed it. The end-of-stretch step now says to point the
+  evals at the Studio's Tailscale name, since their default address is this laptop.
+- The social hub can read the catalog export (social-presence-hub #295, opened 2026-12-02 for
+  Omar to merge): `make ai-catalog [Q=<id>]` there lists questions by rank and each video claim
+  with its timestamped link and card, and stops with `make catalog-export` as the fix when the
+  file is missing or its format changes. Tried on the real file: 25 questions, 288 claims.
