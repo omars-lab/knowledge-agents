@@ -72,8 +72,11 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 
 1. `make cards`, then `make site-publish` (cards first, or the site shows the old set). Say what
    changed since the last publish.
-2. `make deploy`, then `make verify`, then the catalog evals. If they say "OAuth session expired",
-   run `make claude-agent-auth-seed-studio` and run them again.
+2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
+   `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
+   URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
+   the name). If every case fails with HTTP 500 and the agent's log says `claude -p exited 1: no
+   stderr`, its login has run out: run `make claude-agent-auth-seed-studio` and run them again.
 3. One `make loop-score` line for the stretch, then one message to Omar: what moved, and the
    asks ordered by how much work each frees (an empty list is fine).
 
@@ -85,12 +88,10 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    / `organize-decline`, or `state: accepted` / remove the note), commit, reply naming the commit
    and close the thread. The nine questions accepted as suggestions on 2026-12-02 wait there now
    as proposed questions.
-2. **Deploy the current vault to the Studio and run the catalog evals** (Omar, 2026-12-02: yes, at
-   the end of each stretch). The Studio still reads the vault from before rounds 1 to 8.
-3. **The social hub reads `build/catalog/export.json`** (Omar, 2026-12-02: open the PR, he merges).
-   Check first whether that repo already reads it. Work in its own worktree, under its own
+2. **The social hub reads `build/catalog/export.json`** (Omar, 2026-12-02: open the PR, he merges).
+   Checked 2026-12-02: it does not read it yet. Work in its own worktree, under its own
    CLAUDE.md; never merge there.
-4. **A third named voice for the questions most contested or most depended on** (top of
+3. **A third named voice for the questions most contested or most depended on** (top of
    `vault/index.md`), and two named speakers for each new question once Omar accepts it.
    `/ingest-source <url>`, picking videos from each question's "Answered" web links in
    `vault/research/<id>.yaml`. Prefer videos whose title or description spells the speaker's name
@@ -101,20 +102,20 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    re-running `name_speakers.py --merge` brings the typo back. Skip: auto-generated two-voice
    podcasts (40uOUHpTkHs, y1cgKcpjWqI), videos with no English captions (0Wwn5IEqFcg,
    0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks).
-5. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
+4. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
    noteplan, we can read"). Add folders that hold notes about AI to
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-6. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
+5. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
    names such as SWE-bench, GAIA and OSWorld, plus saturation, reward hacking, pass@k and coding
    agent). Add the words notes use to their `aliases` once videos that name them are read in, or
    note why a term stays unmatched.
-7. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
+6. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
    way in that keeps to the site's terms (its JSON search with a proper user agent, or an API
    key), or leave it saying "couldn't check".
-8. **Trends over time.** Store several research runs side by side so a question page can say
+7. **Trends over time.** Store several research runs side by side so a question page can say
    whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
 
 ## What the loop may do alone (Omar, 2026-12-01 and 2026-12-02)
@@ -132,7 +133,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 - **Fix an expired Studio login** with `make claude-agent-auth-seed-studio`; never print it.
 - **Put claims from public YouTube videos into the public vault** straight away, after the
   privacy gates. Questions a video raises arrive as `proposed` and go on the review page.
-- **Read NotePlan folders about AI**, read only, into `vault/private/` (task 5).
+- **Read NotePlan folders about AI**, read only, into `vault/private/` (task 4).
 - **Open a PR in the social hub repo**, never merge it.
 
 ## Never without Omar's Yes
@@ -162,7 +163,7 @@ or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
 
-- **Merge the social hub PR** once task 3 opens it.
+- **Merge the social hub PR** once task 2 opens it.
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.
 - **Check the Studio address picker at home**: `.claude/skills/deploy/scripts/studio_host.sh`
