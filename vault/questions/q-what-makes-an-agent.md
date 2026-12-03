@@ -19,8 +19,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 31** (score 21.5): 6 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 6 speakers: [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-sam-bhagwat]].
+- **Rank 7th of 31** (score 23.5): 7 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 7 speakers: [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-richard-sutton]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -41,6 +41,8 @@ The other agent questions need a shared meaning first.
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-11]] Having goals is the core of intelligence, following McCarthy's view that intelligence is the computational part of achieving goals; a system without goals merely behaves. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-29]] A basic agent has four parts: a policy choosing actions, a value function learned by TD that scores how things are going, a perception component building state, and a transition model of the world. (sp-richard-sutton)
 - [[v-8SUJEqQNClw-02]] The field still lacks a shared, accepted vocabulary for agentic and agentic-workflow patterns, much as software lacked one before the design patterns movement. (sp-sam-bhagwat)
 - [[v-F8NKVhkZZWI-07]] Because an agent can explore many paths to a solution, it can take on far more complex multi-step problems, and compound AI systems are expected to grow steadily more agentic. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)

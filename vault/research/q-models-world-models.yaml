@@ -1,0 +1,188 @@
+# Written by research.py merge on 2026-12-02 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-models-world-models
+researched_at: '2026-12-02'
+search_terms:
+- do llms have world models
+- llm world model debate
+- language models understanding vs pattern matching
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 101
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50685928
+  title: 'Ask HN: LeCunian vs. Hintonian schools of thought in AI?'
+  where: Hacker News
+  date: '2026-11-29'
+  role: asks
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46511704
+  title: 'Beyond 1s and 0s: Can AI Reason Without the Ability to Ask "Why?"'
+  where: Hacker News
+  date: '2026-01-06'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=25LlL8vY_Hg
+  title: The Next Evolution of AI — From LLMs to World Models
+  where: Engineering Visualized
+  date: null
+  role: discusses
+  engagement: 2311
+- site: youtube
+  url: https://www.youtube.com/watch?v=4u-0A7lG0Gs
+  title: 'Yann LeCun''s bet against LLMs: world models explained'
+  where: Neural Activation
+  date: null
+  role: discusses
+  engagement: 53
+- site: youtube
+  url: https://www.youtube.com/watch?v=cxldzpvfOEk
+  title: 'World Models vs LLMs: The Future of Spatial AI Intelligence'
+  where: 'Enkay Studio '
+  date: null
+  role: discusses
+  engagement: 107
+- site: youtube
+  url: https://www.youtube.com/watch?v=kYkIdXwW2AE
+  title: Yann LeCun's $1B Bet Against LLMs [Part 1]
+  where: Welch Labs
+  date: null
+  role: discusses
+  engagement: 1341570
+- site: youtube
+  url: https://www.youtube.com/watch?v=KArPutZ6wCY
+  title: 'World Models: The Next AI Revolution After LLMs?'
+  where: The Construct Robotics Institute
+  date: null
+  role: discusses
+  engagement: 1883
+- site: youtube
+  url: https://www.youtube.com/watch?v=U_TsDqL_Bs4
+  title: 'One Model to Rule Them All: Folding World Models into LLMs'
+  where: Discover AI
+  date: null
+  role: discusses
+  engagement: 3184
+- site: youtube
+  url: https://www.youtube.com/watch?v=2phgXyYhlAk
+  title: 'Beyond LLMs: Why World Models Are the ONLY Way to Unlock Real AGI!'
+  where: Little Code Hero
+  date: null
+  role: discusses
+  engagement: 520
+- site: youtube
+  url: https://www.youtube.com/watch?v=6iO8TtCs_Cw
+  title: Can LLMs Understand Meaning?
+  where: Quanta Magazine
+  date: null
+  role: discusses
+  engagement: 60223
+- site: youtube
+  url: https://www.youtube.com/watch?v=HjKRaty1dU4
+  title: AI Memorized the Internet. That's Not Intelligence. | Yann LeCun
+  where: Futurology and Berggruen Institute
+  date: null
+  role: discusses
+  engagement: 189353
+- site: youtube
+  url: https://www.youtube.com/watch?v=ykfQD1_WPBQ
+  title: Do LLMs Understand? AI Pioneer Yann LeCun Spars with DeepMind’s Adam Brown.
+  where: Pioneer Works
+  date: null
+  role: discusses
+  engagement: 144866
+- site: youtube
+  url: https://www.youtube.com/watch?v=MKNbDYlFCFA
+  title: Understanding AI World Models with AMI’s Alex LeBrun
+  where: Agents of Tech
+  date: null
+  role: discusses
+  engagement: 39197
+- site: youtube
+  url: https://www.youtube.com/watch?v=4__gg83s_Do
+  title: 'Yann LeCun: We Won''t Reach AGI By Scaling Up LLMS'
+  where: Alex Kantrowitz
+  date: null
+  role: discusses
+  engagement: 509179
+- site: youtube
+  url: https://www.youtube.com/watch?v=Yr0vGBx-2Q8
+  title: 'LLM World Models: When adding a planet destroys the system'
+  where: Dominic Ligot
+  date: null
+  role: answers
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=21EYKqUsPfg
+  title: Richard Sutton – Father of RL thinks LLMs are a dead end
+  where: Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 813182
+- site: youtube
+  url: https://www.youtube.com/watch?v=m7ywFu3Yqh8
+  title: 'World Models: Post-LLM AI, explained by Yann LeCun'
+  where: À la French
+  date: null
+  role: discusses
+  engagement: 134551
+- site: youtube
+  url: https://www.youtube.com/watch?v=B4jIzFjYrlk
+  title: AI Pattern Matching vs Real Intelligence — The Difference
+  where: In Simple Terms with Satish
+  date: null
+  role: discusses
+  engagement: 163
+- site: youtube
+  url: https://www.youtube.com/watch?v=Zh_FaZTznnY
+  title: LLMs Pattern Match Code
+  where: Theos Theory — AI & Science Counter-Perspectives and 3 more
+  date: null
+  role: discusses
+  engagement: 7312
+- site: youtube
+  url: https://www.youtube.com/watch?v=dxrxcJwfFJQ
+  title: 'The Illusion of Thought: Inside Large Language Models'
+  where: Arc Genesis
+  date: null
+  role: discusses
+  engagement: 36
+- site: youtube
+  url: https://www.youtube.com/watch?v=1vNIsDkBxsU
+  title: AI Isn't Reasoning, It's Pattern Matching
+  where: MetaLogic Labs
+  date: null
+  role: discusses
+  engagement: 108
+- site: youtube
+  url: https://www.youtube.com/watch?v=-ovM0daP6bw
+  title: 'AI vs Human Thinking: How Large Language Models Really Work'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 107294
+- site: youtube
+  url: https://www.youtube.com/watch?v=HBWrvm_lIQY
+  title: 'Uncovers the Truth: Large Language Models'' Shocking Reasoning Flaws!'
+  where: All Things Awesome
+  date: null
+  role: discusses
+  engagement: 5

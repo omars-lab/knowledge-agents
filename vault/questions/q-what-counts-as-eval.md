@@ -19,8 +19,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 31** (score 23.5): 5 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-bogdan-kostic]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 31** (score 29.5): 8 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -51,9 +51,15 @@ question comes first.
 
 ### Adds nuance
 
+- [[v-0dRouBLcvMs-18]] Human side-by-side preference ratings also reward hallucination, because raters cannot tell a fabricated, nicely bulleted answer is false and prefer it over a plain admission of not knowing. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-20]] Rather than adding one hallucination benchmark beside hundreds that reward guessing, the grading of all existing evaluations should change to reward appropriately expressed uncertainty. (sp-adam-kalai)
 - [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
 - [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
+- [[v-GY5YyPLfqp0-01]] Given only a house's plans, a frontier model ran a first-principles heat-load analysis for about $100 of tokens, landing within 5% of the paid engineering spec and cross-checking itself with the compressor maker's free software. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-06]] Back-testing on early-2000s card lenders with known fates, using data from years before the collapse, he never found a prompt that separated the doomed Metris from the thriving Capital One. (sp-john-hempton)
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
+- [[v-Iif64GuH5m4-05]] An open-source hallucination evaluation model checks a model's response against a given set of facts, and its leaderboard shows that language models differ in how often they hallucinate. (sp-ofer-mendelevitch)
+- [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-aI7XknJJC5Q-07]] Unlike a calculator, a language model can be asked anything, so claims that one model beats another mostly mean it does better on the speaker's own tasks, judged by intuition rather than data. (unattributed)
 - [[v-gv4w23xYj-0-02]] An agent eval is not just a unit test: agent logic cannot be read in code, there are many valid outputs, and quality must be judged on several criteria at once. (sp-sallyann-delucia)

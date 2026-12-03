@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 31** (score 6): 3 separate speakers answer it.
-- **Answered here by** 3 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-yann-lecun]].
+- **Rank 23rd of 31** (score 8): 4 separate speakers answer it.
+- **Answered here by** 4 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -32,6 +32,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-33]] Deep learning generalizes badly: training on something new often catastrophically interferes with what the network already knew. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-28]] A constraint or task cost in a learned representation space can be added by training a tiny projection head on top, which needs only a few samples. (sp-yann-lecun)
 - [[v-RvkbPPZbPgc-04]] Following the bitter lesson, builders should give agents good tools and guidance and let them work it out, since context engineering itself will be absorbed into the models. (sp-jeff-huber)
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)

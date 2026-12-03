@@ -22,9 +22,12 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 31** (score 2): 1 separate speaker answers it.
-- **Answered here by** 1 speaker: [[sp-sam-bhagwat]].
-- **On the web:** not researched yet. Run `/research-questions q-workflow-or-agent`.
+- **Rank 22nd of 31** (score 9): 2 separate speakers answer it; discussed in 22 web links (YouTube 11, Hacker News 10, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]].
+- **On the web** (checked 2026-12-02): 22 relevant links: Hacker News 10, arXiv 1, YouTube 11. First seen Oct 2024, last seen Jul 2026.
+- **Where it comes up most:** Hacker News (10), IBM Technology (2), arXiv cs.SE (1), KodeKloud (1).
+- **What the links do:** 1 ask it, 8 discuss it, 13 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -39,8 +42,46 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 - [[v-8SUJEqQNClw-03]] An agent works like a turn-based game, trading turns with the user and sometimes calling tools, while a workflow is a dependency chain where each step must finish before the next can run. (sp-sam-bhagwat)
 - [[v-8SUJEqQNClw-05]] Choosing between agents and workflows is a trade-off of power against control: start with an agent's freedom and add fixed structure wherever it goes off the rails. (sp-sam-bhagwat)
 - [[v-8SUJEqQNClw-07]] Agents and workflows are not rivals but composable: an agent can be a workflow step, a workflow can be an agent's tool, and the real gains come from combining them. (sp-sam-bhagwat)
+- [[v-xqcl9dAAkC0-01]] Hardcoded multi-step automations, whether called RPA in enterprises or workflow automation in small firms, are slow to build, fragile, and need lots of repeated logic to cover every edge case. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-02]] With an agent you connect tools once and state the goal in plain language; it plans which actions to take and in what order, and recovers from errors without every case being coded by hand. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-03]] In the speaker's support setup, cancelling a Stripe subscription and refunding the last charge took one natural-language call to an agent, where a traditional workflow needs several chained steps. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-04]] Because an API like Stripe's allows many combinations of actions, fixed workflows force developers to hardcode each path and handle edge cases manually, a weakness that grows with every new combination. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-05]] Once a set of API tools is attached, a single agent covered all three support cases that needed separate hardcoded workflows, plus other requests those same tools make possible. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-06]] Given a task and a toolset, the agent itself chose which steps made sense and used only the relevant tools, so the builder no longer had to stitch together branching paths by hand. (sp-sabrina-ramonov)
+- [[v-xqcl9dAAkC0-13]] The more business services and API endpoints an agent can use, the more action combinations exist, which makes an agent that picks among them more valuable than building every path by hand. (sp-sabrina-ramonov)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-02 for: "workflow vs agent", "when to use ai agents vs workflows", "agentic workflow vs autonomous agent".
+
+### Asked
+
+- [Ask HN: Workflow Automation vs AI Agents?](https://news.ycombinator.com/item?id=48943616) (Hacker News, Jul 2026, 2 points)
+
+### Discussed
+
+- [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (YouTube, Jeff Su, 5,883,815 views)
+- [Agentic AI Frameworks Explained: Workflows, Multi-Agent, & Production](https://www.youtube.com/watch?v=ZVPlLaehjLk) (YouTube, IBM Technology, 161,205 views)
+- [4 Types of AI Agent Loops: From Human-Led to Autonomous](https://www.youtube.com/watch?v=4LINhsEZEDI) (YouTube, IBM Technology, 86,279 views)
+- [AI Agents vs Workflows: What Changed (2026)](https://www.youtube.com/watch?v=BrLU6BS_JFo) (YouTube, KodeKloud, 8,565 views)
+- [AI Agents vs Workflows (Why Prompts Aren’t Enough) | Intellipaat](https://www.youtube.com/watch?v=elJZVER0Mrs) (YouTube, Intellipaat, 3,039 views)
+- [Should I Use a Framework to Build an Agent? Code vs. LangGraph vs. Workflows](https://news.ycombinator.com/item?id=41722243) (Hacker News, Oct 2024, 21 points)
+- [AI Agents ≠ Zapier–A Better Mental Model](https://news.ycombinator.com/item?id=44513372) (Hacker News, Jul 2025, 4 points)
+- [The Spectrum Between AI Agents and Workflows](https://news.ycombinator.com/item?id=46645515) (Hacker News, Jan 2026, 2 points)
+
+### Answered
+
+- [Agentic AI: Workflows vs. agents](https://www.youtube.com/watch?v=Qd6anWv0mv0) (YouTube, Google Cloud Tech, 141,097 views)
+- [When to use the New Agents vs A workflow with AI](https://www.youtube.com/watch?v=P5x0nsY8hCg) (YouTube, n8n, 39,477 views)
+- [AI Agents vs. workflows, clearly explained with realistic examples](https://www.youtube.com/watch?v=0jg2g3sNvgw) (YouTube, Mastra, 18,877 views)
+- [(EXPLAINED🍄) AI Agents vs. Workflows](https://www.youtube.com/watch?v=xqcl9dAAkC0) (YouTube, Sabrina Ramonov 🍄, 11,308 views)
+- [What is the difference between an AI Agent and a workflow or automation?](https://www.youtube.com/watch?v=oljMLkNcWvY) (YouTube, CharlieCowanAI, 3,191 views)
+- [AI Agents vs Workflows: Which One Should You Actually USE?](https://www.youtube.com/watch?v=6uHEmk3VaQQ) (YouTube, TechyTacos, 619 views)
+- [Building an internal agent: Code-driven vs. LLM-driven workflows](https://news.ycombinator.com/item?id=46456682) (Hacker News, Jan 2026, 75 points)
+- [Agents vs. Workflows: The Framework Founders Need](https://news.ycombinator.com/item?id=46949001) (Hacker News, Feb 2026, 4 points)
+- and 5 more in `vault/research/q-workflow-or-agent.yaml`
 <!-- catalog:generated:end -->

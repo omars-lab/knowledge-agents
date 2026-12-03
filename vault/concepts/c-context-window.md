@@ -21,6 +21,7 @@ visibility: public
 ## Mentioned in
 
 - [[q-long-context-vs-retrieval]] (question, as "context window")
+- [[v-21EYKqUsPfg-28]] (claim, as "context window")
 - [[v-RvkbPPZbPgc-02]] (claim, as "context window")
 - [[v-UM6sFg_jdlE-08]] (claim, as "context window")
 - [[v-UM6sFg_jdlE-10]] (claim, as "context window")

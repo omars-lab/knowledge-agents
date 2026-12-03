@@ -20,8 +20,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 31** (score 23): 6 separate speakers answer it; 2 questions depend on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 5th of 31** (score 29): 9 separate speakers answer it; 2 questions depend on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 9 speakers: [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]], [[sp-sabrina-ramonov]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -56,12 +56,21 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-4e3Gd7CruCU-13]] Over 5 to 10 years robotics is unlikely to be a massive game changer since hardware moves slower than people think; only around 20 years out does widespread automation become plausible. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-16]] Data suggests AI-forward companies end up hiring more than laggards: rather than cutting headcount, they use AI to become efficient, win market share, then hire because AI cannot do everything. (sp-lyn-alden)
+- [[v-4gBGRsR7d48-08]] AI has improved more than the guest expected and agents partly work, but they remain unreliable and nowhere near the autonomous intelligence that was promised. (sp-ed-zitron)
+- [[v-4gBGRsR7d48-50]] Today's browsing agents mostly fill in forms or watch websites for changes, little more than a better alert service, and are not real businesses. (sp-ed-zitron)
 - [[v-7c1xhcV9QqU-01]] Unlike ATMs, which freed bank tellers for other tasks, AI resembles industrial machinery: it will take over essentially all routine intellectual work, much as machines took over digging ditches. (unattributed)
 - [[v-7c1xhcV9QqU-02]] The replacement may come as fewer workers each paired with an AI assistant, so one person plus AI does what ten people used to. (unattributed)
 - [[v-7c1xhcV9QqU-03]] The usual argument that new technology creates new jobs fails here, because a system that can do all routine mental work leaves only highly skilled jobs it cannot do. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-04]] Saying a human using AI will take your job is true, but in many roles it simply means employers need far fewer people. (unattributed)
 - [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-07]] The industrial revolution made physical strength cheap; AI is doing the same to routine thinking, so ordinary intellectual labor loses most of its value. (unattributed)
+- [[v-GY5YyPLfqp0-02]] A heat-load calculation that would take a good engineering graduate several days to a week was done by the AI for roughly $100. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-04]] After validating a prompt on banks with known answers, running it as an agent over every listed bank above $100 million costs about $30,000 and does work a 12-person firm could never staff. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-07]] AI cannot yet see through loan books that hide trouble by extending credit, partly because models are reluctant to call anything deceptive and safety training gets in the way. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-09]] Like chess in the decade after computers first won, a very good stock analyst working with AI clearly beats AI alone, and the analyst alone is probably still better than the AI. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-10]] AI still fails at much analyst work where the numbers carry real uncertainty, and short selling depends on on-the-ground research that cannot be done from a computer. (unattributed)
+- [[v-GY5YyPLfqp0-11]] He would not yet entrust money to a fund with no humans in the loop and distrusts heavily AI-driven firms, because an agent is only as good as whoever trained it. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
 - [[v-IhizZJBfJCY-10]] Only about 10,000 of nearly 300,000 firms studied had hired staff to integrate generative AI, so most companies are still far from real AI adoption. (sp-jon-krohn)
 - [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
 - [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
@@ -74,6 +83,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
 - [[v-aI7XknJJC5Q-05]] AI-written work often looks polished yet contains errors people miss; about half of CNET's first 75 AI-written articles had mistakes editors did not catch, the so-called workslop problem. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-19]] A recently reported study found AI systems could actually do only about 2.5 percent of the jobs people tried them on, far below the hopes driving chip demand. (sp-gary-marcus)
+- [[v-xqcl9dAAkC0-09]] It is still early for agents in production: few companies beyond big tech and top startups have deployed them successfully at scale. (sp-sabrina-ramonov)
 
 ## Depended on by
 

@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v-GY5YyPLfqp0-30]] (claim, as "scaling laws")
 - [[v-aI7XknJJC5Q-03]] (claim, as "scaling laws")
 - [[v-m5pn6XH9rdM-08]] (claim, as "scaling law")
 - [[v-m5pn6XH9rdM-17]] (claim, as "scaling laws")

@@ -19,8 +19,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 31** (score 22.5): 5 separate speakers answer it; 1 question depends on it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]].
+- **Rank 6th of 31** (score 24.5): 6 separate speakers answer it; 1 question depends on it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -55,7 +55,10 @@ Models can now read whole books at once. Is search-then-answer still worth build
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-28]] In an LLM, information picked up on the job has to sit in the context window, whereas a continual learner would absorb it into its weights as a policy fitted to its environment. (unattributed)
 - [[v-F8NKVhkZZWI-01]] A model alone cannot answer questions about a person's private data, such as their remaining vacation days, so useful answers come from building a system that gives the model access to that data. (sp-maya-murad)
+- [[v-Iif64GuH5m4-02]] Retrieval-augmented generation pauses the model to fetch relevant chunks from your own, often private, data so it answers from those facts rather than only its internal knowledge. (sp-ofer-mendelevitch)
+- [[v-Iif64GuH5m4-04]] Retrieval needs no training step, so private data never leaks into future models, and the retriever can filter documents per user so answers respect each person's access rights. (sp-ofer-mendelevitch)
 - [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)
 - [[v-UM6sFg_jdlE-06]] Claude Code's early versions tried retrieval over a local vector database but dropped it because it did not work well for them, relying on file search instead. (sp-kuba-rogut)
 - [[v-UM6sFg_jdlE-07]] Grep-and-read discovery repeats the same token-costly exploration every session for every developer, while an embedding index is a one-time upfront cost that later queries reuse cheaply, acting as cached compute. (sp-kuba-rogut)

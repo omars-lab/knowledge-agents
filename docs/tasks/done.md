@@ -169,3 +169,18 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   to the organizer. Then two one-voice talks on technical debt from AI-written code
   (S5kQRgJ-iug, 13 claims; HA81b7XgmRw, 19), so that question has its first answers; neither
   speaker could be named (the channel name was never said aloud, or was a brand).
+- Round 11 (2026-12-02): a second named voice for the five accepted questions that had fewer than
+  two. Web research first for all five (23 to 47 links each), then nine videos whose title or
+  personal channel names the speaker: Ed Zitron (4gBGRsR7d48, 75 claims) and John Hempton
+  (GY5YyPLfqp0, 51) on the investment bubble; Richard Sutton (21EYKqUsPfg, 35) and Alex LeBrun with
+  three news hosts (MKNbDYlFCFA, 21) on world models; Margaret-Anne Storey (WJ-GMcvg1fs, 39) and
+  Bill Harding (AHajtuV2h8k, 23) on technical debt; Adam Kalai (0dRouBLcvMs, 29) and Ofer
+  Mendelevitch (Iif64GuH5m4, 6) on why models make things up; Sabrina Ramonov (xqcl9dAAkC0, 13) on
+  workflows vs agents. All five now have 2 to 4 named speakers. Twelve new speakers; Zitron's
+  host was left unnamed because the details give only a first name. Two claims refused (a time
+  outside its passage, a repeat of a claim the batch had not offered). 23 new questions raised.
+- The organizer's seventh round (2026-12-02) put four suggestions on the review page: read
+  entry-level hiring after the share of jobs agents can do (s-022), and three new questions: how
+  much access to company systems an agent should get (s-023), whether leaning on AI weakens
+  people's own thinking (s-024), and whether AI must keep learning after deployment (s-025). Six
+  raised questions on AI safety were left out because no theme fits them yet.

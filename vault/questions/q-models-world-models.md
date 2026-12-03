@@ -20,9 +20,12 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 31** (score 4): 1 separate speaker answers it; contested: 9 agree, 1 disagree.
-- **Answered here by** 1 speaker: [[sp-yann-lecun]].
-- **On the web:** not researched yet. Run `/research-questions q-models-world-models`.
+- **Rank 8th of 31** (score 23): 3 separate speakers answer it; contested: 20 agree, 6 disagree; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
+- **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 **Concepts:** [[c-language-model|language models]] (term)
 
@@ -30,6 +33,8 @@ Some researchers say models already hold a working picture of how the world beha
 
 ### Agrees
 
+- [[v-21EYKqUsPfg-02]] The interviewer argues that predicting trillions of tokens of internet text forces a model to build a world model, and that LLMs hold the strongest world models AI has produced so far. (unattributed)
+- [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-04]] The speaker holds that intelligence requires grounding in the physical world, against philosophers and language researchers who think text alone can suffice. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-09]] Reaching human-level intelligence by scaling LLMs, adding synthetic data or post-training tricks such as reinforcement learning is impossible, in the speaker's view. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-10]] An LLM's training text is about 10^14 bytes, some 400,000 years of reading, roughly what a four-year-old takes in through vision, so training only on text will not yield humanlike intelligence. (sp-yann-lecun)
@@ -39,13 +44,28 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-72Xj8k5WQX4-23]] V-JEPA's internal prediction error jumps when it is shown physically impossible events, such as a thrown ball vanishing, showing a self-supervised system picked up some common sense. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-24]] A small head trained on V-JEPA representations estimates depth from one image very well, suggesting filling in masked video in representation space teaches a system that the world is three-dimensional. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-27]] LLMs are helpless on high-dimensional, continuous, noisy problems such as robotics and industrial process control, so physical AI needs approaches other than LLMs or generative models. (sp-yann-lecun)
+- [[v-MKNbDYlFCFA-02]] LLMs excel at language-first, discrete tasks like maths, coding and information retrieval, but do poorly whenever a task is not language-first, as in robotics, healthcare or industry. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-03]] A world model learns straight from sensor data about the real world, as a baby does by seeing and touching, instead of from tens of trillions of text tokens. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-04]] Language models alone will not reach general intelligence; to be truly useful they need real-world experience, just as doctors need years of residency beyond book learning. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-05]] World models do not replace LLMs but complement them; being very smart takes both language learning and learning from the world. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-06]] LLMs only repeat words about the physical world, a weak proxy for experience, as shown when many advised walking to a car wash 100 metres away instead of driving the car there. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-09]] Video is extremely dense data: a four-year-old's eyes take in about 10^15 bytes over 16,000 waking hours, more than all LLM training text, so world models are trained mainly on video. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-11]] Because a world model builds a more deterministic internal picture of the world, it should allow accurate longer-term planning and unlock agent automation in industries that cannot tolerate mistakes. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-12]] World models are a decade-old idea that began working about a year ago with JEPA self-supervised training, putting them roughly where transformers stood in 2018 before being scaled. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-16]] World models and LLMs will work in tandem like brain regions: language areas handle speech while the prefrontal cortex models the world, and people with damaged language areas still act intelligently. (sp-alex-lebrun)
 
 ### Disagrees
 
+- [[v-21EYKqUsPfg-01]] Reinforcement learning is the basic form of AI because it is about understanding one's world, whereas large language models copy what people do instead of working out what to do. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-03]] Imitating what people say does not amount to modelling the world; LLMs copy beings that have world models without having one themselves, since a world model would let you predict outcomes. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-04]] LLMs can forecast what a person would say but not what will actually happen; following Turing, the goal should be a machine that learns from the experience of acting and seeing results. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-08]] World modelling has ground truth because you forecast an outcome and then observe it, but LLMs make no real forecast of how a conversation partner or the world will respond. (unattributed)
+- [[v-21EYKqUsPfg-10]] Next-token prediction forecasts the model's own output, not what the world will return in response, so LLMs are never surprised by events and do not change when something unexpected happens. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-16]] Video generators need only output one plausible clip rather than represent every possible future, and the evidence suggests they do not actually understand the world. (sp-yann-lecun)
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-13]] Math is unlike the physical world: proving theorems is computation close to planning, so a proof goal works, whereas empirical consequences in the world must be learned. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-01]] Today's machine learning falls far short of humans and animals, who pick up new tasks from a handful of trials, handle unseen tasks zero-shot and have physical common sense. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-02]] Per Moravec's paradox, language is easy compared with the messy, continuous, high-dimensional, noisy data of the real world, which current AI techniques handle poorly. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-03]] Teenagers learn to drive in hours, yet millions of hours of human driving data have not let imitation-trained cars reach level 5; consumer cars sit at level 2 or 3 and robotaxis are heavily engineered. (sp-yann-lecun)
@@ -59,8 +79,34 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-72Xj8k5WQX4-19]] World models should work in an abstract space, not act as simulators, digital twins or generative video systems; video generators labelled world models are not world models. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-21]] Action-conditioned world models trained with SIGReg on a single GPU already plan simple simulated robot tasks decently, though the method still needs scaling up. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-25]] Researchers, especially in academia, should drop generative models and LLM work in favor of joint embedding architectures and energy-based models if they care about intelligence. (sp-yann-lecun)
+- [[v-MKNbDYlFCFA-01]] Framing LLMs against world models is a false contest staged for drama; the two can coexist, cooperate, and either might eventually grow out of the other. (unattributed)
+- [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-02 for: "do llms have world models", "llm world model debate", "language models understanding vs pattern matching".
+
+### Asked
+
+- [Ask HN: LeCunian vs. Hintonian schools of thought in AI?](https://news.ycombinator.com/item?id=50685928) (Hacker News, Nov 2026, 1 points)
+
+### Discussed
+
+- [Yann LeCun's $1B Bet Against LLMs (Part 1)](https://www.youtube.com/watch?v=kYkIdXwW2AE) (YouTube, Welch Labs, 1,341,570 views)
+- [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.youtube.com/watch?v=21EYKqUsPfg) (YouTube, Dwarkesh Patel, 813,182 views)
+- [Yann LeCun: We Won't Reach AGI By Scaling Up LLMS](https://www.youtube.com/watch?v=4__gg83s_Do) (YouTube, Alex Kantrowitz, 509,179 views)
+- [AI Memorized the Internet. That's Not Intelligence. | Yann LeCun](https://www.youtube.com/watch?v=HjKRaty1dU4) (YouTube, Futurology and Berggruen Institute, 189,353 views)
+- [Do LLMs Understand? AI Pioneer Yann LeCun Spars with DeepMind’s Adam Brown.](https://www.youtube.com/watch?v=ykfQD1_WPBQ) (YouTube, Pioneer Works, 144,866 views)
+- [World Models: Post-LLM AI, explained by Yann LeCun](https://www.youtube.com/watch?v=m7ywFu3Yqh8) (YouTube, À la French, 134,551 views)
+- [AI vs Human Thinking: How Large Language Models Really Work](https://www.youtube.com/watch?v=-ovM0daP6bw) (YouTube, IBM Technology, 107,294 views)
+- [Can LLMs Understand Meaning?](https://www.youtube.com/watch?v=6iO8TtCs_Cw) (YouTube, Quanta Magazine, 60,223 views)
+- and 13 more in `vault/research/q-models-world-models.yaml`
+
+### Answered
+
+- [LLM World Models: When adding a planet destroys the system](https://www.youtube.com/watch?v=Yr0vGBx-2Q8) (YouTube, Dominic Ligot, 16 views)
 <!-- catalog:generated:end -->

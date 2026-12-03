@@ -21,8 +21,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 31** (score 10.5): 3 separate speakers answer it; 1 question depends on it; contested: 4 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 11th of 31** (score 20.5): 5 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
@@ -33,9 +33,13 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-SHiZJf6hfjk-17]] Under Baumol's cost disease, as one sector gets efficient, workers move to sectors that did not: farming fell from about half of workers to under 10 percent, then manufacturing shrank and services grew. (unattributed)
 - [[v-SHiZJf6hfjk-21]] Likely homes for future human work include caring professions, competitions people enjoy watching, the arts, and status-seeking work, since scarce things persist even amid abundance. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-35]] The view that AI automation will destroy its own consumer base needs a knife-edge case: every job automated, nothing left for humans, and wants fully satisfied, which the economist finds unlikely. (sp-avi-goldfarb)
+- [[v-WJ-GMcvg1fs-32]] Like the industrial revolution, AI will shift roles, but she expects demand for software engineers to grow rather than shrink because more software capacity fuels appetite for more software. (unattributed)
 
 ### Disagrees
 
+- [[v-GY5YyPLfqp0-03]] Once AI is hooked up to robots, the speaker expects not only accountants and financial analysts but tradespeople such as carpenters to lose their job security. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-35]] Earning back $7 trillion needs about $1.2-1.5 trillion of yearly operating profit, roughly $2 trillion of revenue, which businesses can only find by cutting staff. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-41]] Eventually AI will displace more than a tenth of jobs, and if it can do nearly everything he cannot see how a capitalist economy would be organized. (sp-john-hempton)
 - [[v-SHiZJf6hfjk-01]] A clip argues AI will push millions of white-collar workers out of work within about 18 months, hollowing out local spending and entry-level hiring and leaving most of the population behind. (unattributed)
 
 ### Adds nuance
@@ -43,9 +47,12 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-4e3Gd7CruCU-09]] The speaker rejects the view that AI will replace all humans within five years and expects physical robotics to take longer than most forecasts, because hardware in the real world is much harder. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-13]] Over 5 to 10 years robotics is unlikely to be a massive game changer since hardware moves slower than people think; only around 20 years out does widespread automation become plausible. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
+- [[v-4gBGRsR7d48-17]] Despite the threats, AI is not actually replacing many people's jobs, and the guest sees improved models as a different thing from meeting the industry's economic promises. (unattributed)
+- [[v-GY5YyPLfqp0-40]] Middle managers won't train AI to replace themselves, so incumbent firms will lag, newcomers without that staff will displace them, and returns needing a tenth of Western jobs cut look out of reach. (sp-john-hempton)
 - [[v-IhizZJBfJCY-01]] Aggregate US data shows no AI job shock: the share of white-collar jobs most exposed to automation held steady, and Yale's Budget Lab found no big change in the mix of occupations since ChatGPT launched. (sp-jon-krohn)
 - [[v-IhizZJBfJCY-08]] Entry-level workers with AI skills saw pay rise 12% in a year, splitting young workers into those who leverage AI and gain and those competing with it who get displaced. (sp-jon-krohn)
 - [[v-IhizZJBfJCY-09]] There is no AI jobs apocalypse in aggregate data, but several studies show a small, measurable hit to entry-level hiring that could grow as more firms adopt AI. (sp-jon-krohn)
+- [[v-MKNbDYlFCFA-18]] Fears that AI will dull people are too pessimistic; children growing up with AI will know its limits and be augmented by it rather than replaced. (sp-alex-lebrun)
 - [[v-SHiZJf6hfjk-02]] If AI really can replace lawyers, accountants and coders, it must be much better at that work, so everyone else gains cheap access to those services and can produce and consume more. (unattributed)
 - [[v-SHiZJf6hfjk-03]] Many jobs cited as threatened by AI, such as lawyers and coders, belong to the top fifth of earners, not the bottom 80 percent, which undercuts the winner-take-all story. (unattributed)
 - [[v-SHiZJf6hfjk-04]] The Canaries in the Coal Mine paper finds 22 to 25 year olds in AI-exposed jobs faring worse, while workers outside that narrow group are doing better. (sp-avi-goldfarb)
@@ -64,6 +71,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-SHiZJf6hfjk-33]] Augmenting rather than automating cannot avoid job loss, since augmenting some automates others, as word processors made typists obsolete; better to weigh who is vulnerable when choosing what to automate. (unattributed)
 - [[v-SHiZJf6hfjk-34]] The best task-exposure papers repeatedly state that exposure does not mean substitution and may mean complement; headlines and social media wrongly read them as disaster. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-38]] The transition will likely be slower than expected because industries must redesign their business models, as electricity took about 40 years and computers 30 to 40 to pay off. (sp-avi-goldfarb)
+- [[v-WJ-GMcvg1fs-33]] New human roles will open in talking to users, making trade-offs and judging solutions, though she cannot say whether total jobs will fall. (unattributed)
+- [[v-WJ-GMcvg1fs-34]] Some current developer layoffs are a correction for over-hiring after COVID rather than AI replacement, and promised automation, like the paperless office, tends to take far longer than predicted. (unattributed)
 
 ## Depended on by
 

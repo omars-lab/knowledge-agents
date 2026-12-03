@@ -22,13 +22,16 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 31** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 27th of 31** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 2 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
 ## Answers
 
-_No claims answer this yet._
+### Adds nuance
+
+- [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
+- [[v-MKNbDYlFCFA-18]] Fears that AI will dull people are too pessimistic; children growing up with AI will know its limits and be augmented by it rather than replaced. (sp-alex-lebrun)
 
 ## Depended on by
 
