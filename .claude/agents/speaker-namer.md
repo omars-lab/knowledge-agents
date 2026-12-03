@@ -26,7 +26,8 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
    `{"key": "A", "name": "<as the details spell it>", "role": "<a few words, e.g. AI strategist at a storage company>"}`.
    Spell the name exactly as the title, description or a chapter title spells it (or the
    channel, within the limits in step 2); name_speakers.py refuses any other spelling. When the person is in `known_speakers`, add
-   `"same_as": <their id>`.
+   `"same_as": <their id>`. A new speaker needs at least a first and last name: when the details
+   give only a first name ("Dan"), leave that person out, as name_speakers.py refuses one name.
 4. Under `turns`, list `{"n": <turn>, "speaker": "<key>"}` only for turns where the words make it
    clear who is talking: answering the question the host just asked, talking about "our" company
    when that is the guest's, the host's introduction. Leave out short replies ("Yeah.", "Right")
