@@ -142,6 +142,11 @@ def check(batch: dict[str, Any], answers: dict[str, Any]) -> Named:
         if same is not None and same not in known:
             out.refused.append(f"speaker {key} same_as {same!r} is not one of the batch's known speakers")
             continue
+        if same is None and len(name.split()) < 2:
+            # A first name alone ("Dan") would make an id that any later Dan collides with.
+            out.refused.append(f"speaker {key} '{name}' is only one name; a new speaker needs "
+                               "the full name the details spell, else leave them unattributed")
+            continue
         sid = same or speaker_id(name)
         keys[key] = sid
         out.speakers[sid] = {"name": known.get(sid, name), "role": str(s.get("role") or "").strip(),
