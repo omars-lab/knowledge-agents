@@ -20,7 +20,7 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 31** (score 29): 9 separate speakers answer it; 2 questions depend on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 3rd of 34** (score 30.5): 9 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 9 speakers: [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]], [[sp-sabrina-ramonov]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
@@ -87,6 +87,7 @@ Studies built on US government job data give very different numbers. Some measur
 
 ## Depended on by
 
+- [[q-ai-entry-level-hiring]]
 - [[q-ai-jobs-created-vs-lost]]
 - [[q-skills-to-build-with-ai]]
 

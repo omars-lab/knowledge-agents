@@ -20,7 +20,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 31** (score 18.5): 6 separate speakers answer it; 1 question depends on it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 13th of 34** (score 18.5): 6 separate speakers answer it; 1 question depends on it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).

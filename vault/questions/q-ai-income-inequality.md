@@ -3,7 +3,7 @@ id: q-ai-income-inequality
 question: Will AI widen or narrow the gap between high and low earners?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 tags: [role/philosopher]
 depends_on:
@@ -21,7 +21,7 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 31** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
+- **Rank 28th of 34** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 1 speaker: [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-income-inequality`.
 
