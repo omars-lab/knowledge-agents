@@ -439,3 +439,72 @@ suggestions:
     at: 3510
   depends_on: []
   decided_at: '2026-12-02'
+- id: s-022
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-02'
+  question: q-ai-entry-level-hiring
+  'on': q-share-of-jobs-agents-do
+  reason: whether firms stop hiring juniors because of AI rests on how much of the junior work AI can
+    already do on its own
+- id: s-023
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: How much access to a company's systems and data should an AI agent be given?
+  id_new: q-agent-access-limits
+  theme: t-agents
+  why: raised in a source; q-human-in-the-loop asks when a person checks an agent's steps, not what the
+    agent is allowed to reach in the first place
+  blurb: Agents that act for a business need logins, keys and permissions to its tools and data. Builders
+    ask how little access an agent can get by with, and how to keep its credentials safe if it is tricked
+    or goes wrong.
+  search_terms:
+  - ai agent permissions least privilege
+  - ai agent credentials security
+  - agent access control production
+  asked_by:
+  - source: v-xqcl9dAAkC0
+    at: 842
+  depends_on:
+  - id: q-agent-reliability
+    reason: how much an agent can safely be allowed to touch depends on how often it gets things wrong
+- id: s-024
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Does leaning on AI weaken people's own understanding and ability to learn?
+  id_new: q-ai-weakens-own-thinking
+  theme: t-adoption
+  why: raised in a source; q-skills-to-build-with-ai asks what to learn, not whether handing thinking
+    to AI makes people worse at it
+  blurb: Handing routine thinking to a tool can free time, or it can mean people stop understanding the
+    work themselves. Teachers, managers and researchers ask which one is happening and how to tell.
+  search_terms:
+  - ai cognitive offloading
+  - does ai make us worse at thinking
+  - ai reliance critical thinking study
+  asked_by:
+  - source: v-WJ-GMcvg1fs
+    at: 2109
+  depends_on: []
+- id: s-025
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-02'
+  text: Do AI systems need to keep learning after they are deployed to be useful in real jobs?
+  id_new: q-learning-after-deployment
+  theme: t-capabilities
+  why: raised in a source; q-scaling-continues and q-reasoning-models ask where gains come from in training
+    and at answer time, not whether a model must keep learning on the job
+  blurb: Today's models stop learning once training ends, while people improve at a job week by week.
+    Some researchers argue that learning on the job is the missing piece before AI can take over real
+    work.
+  search_terms:
+  - continual learning llm
+  - ai learning on the job after deployment
+  - continual learning agi bottleneck
+  asked_by:
+  - source: v-21EYKqUsPfg
+    at: 1832
+  depends_on: []

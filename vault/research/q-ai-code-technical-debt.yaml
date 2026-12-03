@@ -1,0 +1,202 @@
+# Written by research.py merge on 2026-12-02 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-code-technical-debt
+researched_at: '2026-12-02'
+search_terms:
+- ai generated code technical debt
+- ai coding maintenance cost
+- ai code quality long term
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 84
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43100633
+  title: AI generated code accelerates technical debt
+  where: Hacker News
+  date: '2025-02-19'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43127686
+  title: AI generated code compounds technical debt
+  where: Hacker News
+  date: '2025-02-21'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50508896
+  title: 'Ask HN: Tips for maintainability of large software projects using agents?'
+  where: Hacker News
+  date: '2026-11-15'
+  role: asks
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46705588
+  title: 'Ask HN: What are the metrics for "AI-generated technical debt"?'
+  where: Hacker News
+  date: '2026-01-21'
+  role: asks
+  engagement: 3
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46375226
+  title: Building a "Socratic Interceptor" to prevent AI technical debt
+  where: Hacker News
+  date: '2025-12-24'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48199169
+  title: 'Ask HN: How are agentic workflows meant to offset AI debt?'
+  where: Hacker News
+  date: '2026-05-19'
+  role: asks
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48089289
+  title: An AI coding agent, used to write code, needs to reduce your maintenance costs
+  where: Hacker News
+  date: '2026-05-10'
+  role: discusses
+  engagement: 380
+  comments: 108
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47532254
+  title: 'Ask HN: What is your take on the importance of code quality when coding with AI?'
+  where: Hacker News
+  date: '2026-03-26'
+  role: asks
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46600376
+  title: Code Is Cheap. Coherence Is the New Bottleneck
+  where: Hacker News
+  date: '2026-01-13'
+  role: discusses
+  engagement: 2
+  comments: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=S5kQRgJ-iug
+  title: AI-Generated Code Is Creating a New Kind of Technical Debt
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=lQ78pT9lix8
+  title: 'The Silent AI Technical Debt Crisis: How GIST Debt Breaks Your Codebase (2026)'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=aKx7NLp6dnE
+  title: How to Vibe Code in 2026. Stop Creating Tech Debt with AI
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=5cFwH4eppJQ
+  title: 'DeepSeek AI Coding Creates Technical Debt. Repository Pattern #aicoding #deepseek #technicaldebt'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=2JJ3ZhEB4wA
+  title: AI Generated Code Is Creating a New Kind of Technical Debt
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=fdvOPvuctb8
+  title: 'Sonar''s Approach: Catch AI Slop, Eliminate Technical Debt, Build Resilient Dev Teams'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=YGbVeQ5qYoQ
+  title: 'The AI Code Trap: Why Merging Without a Quality Gate Will Break Your Team | #NEWIT'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=WJ-GMcvg1fs
+  title: 'From Technical Debt to Triple Debt: The Hidden Cost of AI-Generated Code - Margaret-Anne Storey'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=3o2SlgX9BhE
+  title: The Hidden Cost of AI Coding That's Destroying Engineering Teams
+  where: The Serious CTO
+  date: null
+  role: discusses
+  engagement: 219792
+- site: youtube
+  url: https://www.youtube.com/watch?v=97BwdxAeFHU
+  title: The Hidden Cost of AI Coding
+  where: Dev Tools Made Simple
+  date: null
+  role: discusses
+  engagement: 51108
+- site: youtube
+  url: https://www.youtube.com/watch?v=gb6qTTeLJUQ
+  title: 'When AI Writes the Code: Quality and long-term cost | Ep. 12'
+  where: Florida Data Science for Social Good (FL-DSSG)
+  date: null
+  role: discusses
+  engagement: 60
+- site: youtube
+  url: https://www.youtube.com/watch?v=GRYZR2R20FI
+  title: 'Code Quality in the Age of AI: Why Great Code Isn''t Enough'
+  where: IBM Technology and IBM Developer
+  date: null
+  role: discusses
+  engagement: 42175
+- site: youtube
+  url: https://www.youtube.com/watch?v=AHajtuV2h8k
+  title: 3 data-backed ideas to deter AI code quality problems | Bill Harding | LeadDev New York 2025
+  where: LeadDev
+  date: null
+  role: answers
+  engagement: 204
+- site: youtube
+  url: https://www.youtube.com/watch?v=ya6520zh4pQ
+  title: Vibe Coding is a Trap (What Senior Devs See That You Don't)
+  where: DevForge
+  date: null
+  role: discusses
+  engagement: 509423
+- site: youtube
+  url: https://www.youtube.com/watch?v=VLonoD9m4VY
+  title: Why Opus Medium Beats X-High at Writing Maintainable Code
+  where: Boundary and HumanLayer
+  date: null
+  role: discusses
+  engagement: 20495

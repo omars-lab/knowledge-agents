@@ -21,8 +21,8 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 31** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 2 speakers: [[sp-avi-goldfarb]], [[sp-fernando-rejon-barrera]].
+- **Rank 24th of 31** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 3 speakers: [[sp-adam-kalai]], [[sp-avi-goldfarb]], [[sp-fernando-rejon-barrera]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 
 ## Answers
@@ -33,6 +33,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 
 ### Adds nuance
 
+- [[v-0dRouBLcvMs-18]] Human side-by-side preference ratings also reward hallucination, because raters cannot tell a fabricated, nicely bulleted answer is false and prefer it over a plain admission of not knowing. (sp-adam-kalai)
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
 - [[v-HA81b7XgmRw-14]] Scoring the same snippet 50 times gave widely varying results, and 15% of runs missed an obvious five-level nested loop because comments claimed it was optimised; deterministic syntax-tree checks should gate quality, not an LLM alone. (unattributed)
 - [[v-S5kQRgJ-iug-03]] Passing automated checks is not enough to judge AI code: a senior engineer approved a PR full of suppressed errors because every automated gate was green. (unattributed)

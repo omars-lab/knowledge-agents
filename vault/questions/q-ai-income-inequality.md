@@ -21,13 +21,15 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 31** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 28th of 31** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 1 speaker: [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-income-inequality`.
 
 ## Answers
 
-_No claims answer this yet._
+### Adds nuance
+
+- [[v-GY5YyPLfqp0-37]] For now AI is aimed more at higher-paid workers than at lower-paid ones. (sp-john-hempton)
 
 ## Depended on by
 

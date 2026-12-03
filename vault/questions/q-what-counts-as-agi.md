@@ -20,8 +20,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 31** (score 11): 3 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-yann-lecun]].
+- **Rank 15th of 31** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -40,6 +40,12 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-04]] LLMs can forecast what a person would say but not what will actually happen; following Turing, the goal should be a machine that learns from the experience of acting and seeing results. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-11]] Having goals is the core of intelligence, following McCarthy's view that intelligence is the computational part of achieving goals; a system without goals merely behaves. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-22]] Understanding how a squirrel learns would get us most of the way to human intelligence; language is only a thin layer on top of what we share with animals. (unattributed)
+- [[v-21EYKqUsPfg-23]] Continual learning is something all mammals have and current AI lacks, while solving hard math is something AI does that almost no animal can, showing what is easy and hard is reversed. (unattributed)
+- [[v-21EYKqUsPfg-25]] A general agent's reward would be task-specific, like pleasure and pain for animals, plus an intrinsic drive to understand its environment better. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-31]] The RL idea is fully general: like a person, an agent lives in one world where chess or Atari are just different states, so transfer should be thought of between states, not tasks. (unattributed)
 - [[v-72Xj8k5WQX4-05]] Intelligence is neither a store of declarative knowledge, which is mainly what makes LLMs useful, nor a set of skills, since any one task can be cracked with enough resources. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-06]] Intelligence is fast adaptation, learning new tasks with little training or none; human intelligence is specialized, so 'general' intelligence is a meaningless label and no simple test can measure it. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-09]] Reaching human-level intelligence by scaling LLMs, adding synthetic data or post-training tricks such as reinforcement learning is impossible, in the speaker's view. (sp-yann-lecun)
@@ -53,6 +59,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
 - [[v-BTQhhj0NLe0-12]] Building systems with humanlike hierarchical planning and representations that adapt to many situations will take at least a decade, likely more, because unseen problems remain. (unattributed)
 - [[v-BTQhhj0NLe0-13]] 2026 matters not because AGI appears but because AI may shift from tool to infrastructure, so the label matters less than a gradual change in capability. (unattributed)
+- [[v-MKNbDYlFCFA-17]] The speaker rejects the widely held view that today's LLM-based AI will lead to artificial general intelligence. (sp-alex-lebrun)
 - [[v-_P9UykEJ3eU-01]] Experts disagree on what AGI means: some define it as a machine able to do any intellectual task a person can, others as transfer learning, carrying knowledge into new situations. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-02]] Today's large language models are not general intelligence: they are skilled but narrow pattern matchers, while AGI would understand, learn and adapt as well as or better than people. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-03]] Because many language models have arguably already passed the Turing test, that test no longer marks AGI and experts are proposing new benchmarks for human-level cognition. (sp-ian-bremmer)

@@ -1,0 +1,385 @@
+# Written by research.py merge on 2026-12-02 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-investment-bubble
+researched_at: '2026-12-02'
+search_terms:
+- ai bubble
+- is ai a bubble
+- ai investment returns data centers
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 1029
+  arxiv:
+    status: ok
+    searched: 3
+    found: 6
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50418975
+  title: I'm not convinced the AI bubble exists
+  where: Hacker News
+  date: '2026-11-08'
+  role: discusses
+  engagement: 581
+  comments: 975
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47573420
+  title: How the AI Bubble Bursts
+  where: Hacker News
+  date: '2026-03-30'
+  role: discusses
+  engagement: 372
+  comments: 523
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49070427
+  title: Apple Will 'Watch Everything Burn' When the AI Bubble Bursts
+  where: Hacker News
+  date: '2026-07-27'
+  role: discusses
+  engagement: 254
+  comments: 356
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45493287
+  title: The AI bubble is 17 times the size of the dot-com frenzy and four times subprime
+  where: Hacker News
+  date: '2025-10-06'
+  role: discusses
+  engagement: 235
+  comments: 244
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44645391
+  title: The Hater's Guide to the AI Bubble
+  where: Hacker News
+  date: '2025-07-22'
+  role: discusses
+  engagement: 219
+  comments: 163
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45448199
+  title: How the AI Bubble Will Pop
+  where: Hacker News
+  date: '2025-10-02'
+  role: discusses
+  engagement: 214
+  comments: 511
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45426205
+  title: How the AI bubble ate Y Combinator
+  where: Hacker News
+  date: '2025-09-30'
+  role: discusses
+  engagement: 206
+  comments: 223
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50457164
+  title: Retirement Savings Are Fueling the AI Bubble
+  where: Hacker News
+  date: '2026-11-11'
+  role: discusses
+  engagement: 165
+  comments: 198
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=20301935
+  title: Learning to Love the AI Bubble
+  where: Hacker News
+  date: '2019-06-28'
+  role: discusses
+  engagement: 147
+  comments: 56
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43470786
+  title: An AI bubble threatens Silicon Valley, and all of us
+  where: Hacker News
+  date: '2025-03-25'
+  role: discusses
+  engagement: 143
+  comments: 131
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35091237
+  title: The AI hype bubble is the new crypto hype bubble
+  where: Hacker News
+  date: '2023-03-10'
+  role: discusses
+  engagement: 126
+  comments: 150
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44964548
+  title: Say farewell to the AI bubble, and get ready for the crash
+  where: Hacker News
+  date: '2025-08-20'
+  role: discusses
+  engagement: 122
+  comments: 104
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39520343
+  title: Apollo calls AI a 'bubble' worse than even the dotcom era
+  where: Hacker News
+  date: '2024-02-27'
+  role: discusses
+  engagement: 116
+  comments: 158
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44591768
+  title: The AI bubble today is bigger than the IT bubble in the 1990s
+  where: Hacker News
+  date: '2025-07-17'
+  role: discusses
+  engagement: 115
+  comments: 164
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45677201
+  title: Is AI a Bubble? I Didn't Think So Until I Heard of SDD
+  where: Hacker News
+  date: '2025-10-23'
+  role: discusses
+  engagement: 26
+  comments: 53
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49185880
+  title: AI is a bubble, just like dot-com
+  where: Hacker News
+  date: '2026-08-05'
+  role: discusses
+  engagement: 26
+  comments: 36
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45382469
+  title: AI is a bubble, just admit it
+  where: Hacker News
+  date: '2025-09-26'
+  role: discusses
+  engagement: 19
+  comments: 32
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45281070
+  title: Is AI a Bubble? [Exponential View]
+  where: Hacker News
+  date: '2025-09-17'
+  role: discusses
+  engagement: 14
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48637534
+  title: Why AI Is a Bubble
+  where: Hacker News
+  date: '2026-06-22'
+  role: discusses
+  engagement: 6
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45554986
+  title: Is AI a bubble? Maybe, maybe not. Who cares
+  where: Hacker News
+  date: '2025-10-12'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48677088
+  title: Maybe "is AI a bubble?" is the wrong question
+  where: Hacker News
+  date: '2026-06-25'
+  role: discusses
+  engagement: 3
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46256759
+  title: Is AI actually a Bubble?
+  where: Hacker News
+  date: '2025-12-13'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45982921
+  title: Is AI a Bubble? Not So Fast
+  where: Hacker News
+  date: '2025-11-19'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=34924823
+  title: Economist Says AI Is a Doomed Bubble
+  where: Hacker News
+  date: '2023-02-24'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47453966
+  title: '''Yes, AI Is a Bubble. There Is No Question.'''
+  where: Hacker News
+  date: '2026-03-20'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47049331
+  title: Why I don't think AI is a bubble
+  where: Hacker News
+  date: '2026-02-17'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45922936
+  title: What If AI Is a Bubble?
+  where: Hacker News
+  date: '2025-11-14'
+  role: discusses
+  engagement: 2
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49385635
+  title: I don't think AI is a bubble
+  where: Hacker News
+  date: '2026-08-21'
+  role: discusses
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48543734
+  title: 'IBM and Norway''s sovereign fund CEO: Is AI a bubble?'
+  where: Hacker News
+  date: '2026-06-15'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46226513
+  title: Is AI a Bubble? Why We're Betting on the Installation Phase
+  where: Hacker News
+  date: '2025-12-11'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2604.12062v2
+  title: Is There an AI Bubble? Robust Date-Stamping for Periods of Exuberance
+  where: arXiv stat.ME
+  date: '2026-04-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2509.11982v2
+  title: 'Examining the Relationship between Scientific Publishing Activity and Hype-Driven Financial Bubbles: A Comparison
+    of the Dot-Com and AI Eras'
+  where: arXiv cs.LG
+  date: '2025-09-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2408.08778v1
+  title: Watching the Generative AI Hype Bubble Deflate
+  where: arXiv cs.CY
+  date: '2024-08-16'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=bHxz39GafO0
+  title: If YOU Think AI Is a Bubble, You NEED to See This
+  where: The Iced Coffee Hour Clips
+  date: null
+  role: discusses
+  engagement: 82147
+- site: youtube
+  url: https://www.youtube.com/watch?v=-_3ezKQsYAc
+  title: The AI Bubble Has Popped, and It's Worse Than We Thought
+  where: Economy Media
+  date: null
+  role: discusses
+  engagement: 384132
+- site: youtube
+  url: https://www.youtube.com/watch?v=juvOMKXIK80
+  title: Credit Markets Are Telling Us the AI Party is Over | Ed Dowd
+  where: Nobody Special
+  date: null
+  role: discusses
+  engagement: 110778
+- site: youtube
+  url: https://www.youtube.com/watch?v=k3GzvoF2FMs
+  title: Tomorrow Will Be Insane For The AI Bubble…
+  where: StockedUp
+  date: null
+  role: discusses
+  engagement: 4988
+- site: youtube
+  url: https://www.youtube.com/watch?v=4gBGRsR7d48
+  title: 'Ed Zitron: The AI Bubble Is Way Worse Than Dot-Com'
+  where: RiskReversal Media
+  date: null
+  role: discusses
+  engagement: 41020
+- site: youtube
+  url: https://www.youtube.com/watch?v=jqO-yUgLLIs
+  title: Bank Failures, Bankruptcies and the AI Bubble... It's All Connected
+  where: Eurodollar Clips
+  date: null
+  role: discusses
+  engagement: 15889
+- site: youtube
+  url: https://www.youtube.com/watch?v=8zEGNmuE4rA
+  title: This is How The AI Bubble Will Pop
+  where: The Infographics Show
+  date: null
+  role: discusses
+  engagement: 26616
+- site: youtube
+  url: https://www.youtube.com/watch?v=TanTBwYA0co
+  title: The AI Bubble Explained with Bananas
+  where: Primate Economics
+  date: null
+  role: discusses
+  engagement: 201967
+- site: youtube
+  url: https://www.youtube.com/watch?v=dF3hfxgFqrg
+  title: Is AI a Bubble? History Offers Some Clues
+  where: Bloomberg Television
+  date: null
+  role: discusses
+  engagement: 63942
+- site: youtube
+  url: https://www.youtube.com/watch?v=7rtn4doHIuY
+  title: Why Hasn't The AI Bubble Popped (Yet)?
+  where: MonkeyExplains
+  date: null
+  role: discusses
+  engagement: 2724168
+- site: youtube
+  url: https://www.youtube.com/watch?v=nw_xhJ2Mq9Q
+  title: Who's Actually Paying For The AI Bubble?
+  where: MonkeyExplains
+  date: null
+  role: discusses
+  engagement: 298245
+- site: youtube
+  url: https://www.youtube.com/watch?v=VuT5eXM3OQI
+  title: Is the AI Bubble About to Burst on You? w/ Tiffany Cianci
+  where: The Jimmy Dore Show
+  date: null
+  role: discusses
+  engagement: 29091
+- site: youtube
+  url: https://www.youtube.com/watch?v=iI3tT6CCVH8
+  title: Almost No One Realizes This About AI Data Centers
+  where: Economics Explained
+  date: null
+  role: discusses
+  engagement: 592138
+- site: youtube
+  url: https://www.youtube.com/watch?v=GY5YyPLfqp0
+  title: Why Data Centres Will Change the World and Bankrupt Their Builders — John Hempton
+  where: Joseph Noel Walker
+  date: null
+  role: discusses
+  engagement: 116785

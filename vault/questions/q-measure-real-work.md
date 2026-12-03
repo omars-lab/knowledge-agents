@@ -20,8 +20,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 31** (score 18): 3 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-geoffrey-hinton]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
+- **Rank 10th of 31** (score 22): 5 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
@@ -33,7 +33,14 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
 - [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
+- [[v-AHajtuV2h8k-03]] Data is the only real antidote to AI hype; the speaker thinks the hype is largely warranted but only measurement shows how much developers' roles will actually change. (sp-bill-harding)
+- [[v-AHajtuV2h8k-04]] Combining code-duplication and durable-change metrics with tens of millions of developer-years of GitHub commit counts shows productivity rising, correlationally, over the years since 2020. (sp-bill-harding)
+- [[v-AHajtuV2h8k-05]] GitHub commit data suggests developer velocity has risen roughly 5 to 45 percent since before AI, while the code review load on lead developers has grown too, by 10 to 20 percent or more. (sp-bill-harding)
+- [[v-AHajtuV2h8k-08]] Among GitHub developers with 500+ commits every year from 2022 to 2025, the median developer's productivity rose only about 9%, close to Pichai's roughly 10% estimate for Google despite 30% AI-written code. (unattributed)
+- [[v-AHajtuV2h8k-12]] Vendor claims that competitors doubled productivity may be true only for metrics AI inflates, such as net added lines or fewer moved lines, which says nothing about whether that code is wanted. (unattributed)
+- [[v-AHajtuV2h8k-22]] Google's CEO putting net AI productivity gains near 10% deserves belief, since after spending billions on GPUs he has no incentive to understate them. (sp-bill-harding)
 - [[v-MLSs8Asmthk-12]] Counting accepted suggestions or lines of code is the wrong measure; a 30 to 40 percent speedup in writing code is offset by about 25 percent extra review and rework, netting 15 to 20 percent. (unattributed)
+- [[v-WJ-GMcvg1fs-37]] Many activity metrics are rising without better outcomes for users; changing one metric and watching others is not enough without a theory and hypothesis for each intervention. (sp-margaret-anne-storey)
 
 ### Adds nuance
 
@@ -44,6 +51,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
 - [[v-4kXxgpZo7lE-04]] An early warning sign of AI-driven debt is fragility: unexplained bugs that pull senior engineers into root-cause hunts, after an initial burst of speed turns into tangled code that slows everything. (unattributed)
 - [[v-4kXxgpZo7lE-11]] Cited data: Google's DevOps research found 25% more AI use improved documentation but cut delivery stability by 7.2%, and GitClear found code duplication rose eightfold over four years. (unattributed)
+- [[v-AHajtuV2h8k-23]] Managers should prove AI's benefits to developers not yet using it daily, use the most effective AI users as role models, and set realistic goals for the tools available now. (sp-bill-harding)
 - [[v-HA81b7XgmRw-16]] Teams should track lines added against logic density versus a pre-AI baseline; when output grows while functional density falls, the apparent AI productivity gain is really technical debt. (unattributed)
 - [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)
 - [[v-MLSs8Asmthk-02]] Developer productivity is notoriously hard to measure, and studies funded by vendors that invested billions in AI deserve heavy skepticism. (unattributed)
@@ -56,6 +64,9 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-MLSs8Asmthk-15]] Arguing over productivity percentages misses the point, since lines shipped per day matter little next to the other things these tools make possible. (unattributed)
 - [[v-MLSs8Asmthk-21]] Tenfold gains exist only in narrow areas like rapid prototyping; for general programming the speaker sees a bit over 30 percent, which is still too much to ignore. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
+- [[v-WJ-GMcvg1fs-35]] The five SPACE productivity dimensions still hold up with AI, but what is measured under each, such as tokens or PR counts as activity, has shifted. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-36]] Measuring AI's impact must include developer well-being, since satisfied developers are more productive and creative, yet survey answers may be unreliable because developers fear speaking honestly. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-38]] Metrics are only proxies for what leaders want to know about AI's effect, so leaders should stay close to developers; informal lunches taught her more than surveys or interviews. (sp-margaret-anne-storey)
 - [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
 - [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)

@@ -20,13 +20,15 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 31** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 29th of 31** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 1 speaker: [[sp-ed-zitron]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 
 ## Answers
 
-_No claims answer this yet._
+### Disagrees
+
+- [[v-4gBGRsR7d48-14]] Open models improve mainly by distilling from OpenAI and Anthropic models, which both labs have now blocked, and open models still need data centers that are economically viable, which remains unproven. (sp-ed-zitron)
 
 ## Depended on by
 

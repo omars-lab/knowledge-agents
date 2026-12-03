@@ -20,8 +20,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 31** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-avi-goldfarb]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]].
+- **Rank 14th of 31** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
@@ -35,6 +35,11 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-13]] One CTO of about 300 engineers splits vibe coding from AI coding: only AI coding, where the engineer owns the code and it passes normal checks, may reach production. (unattributed)
 - [[v-4kXxgpZo7lE-16]] Carefully documenting the critical parts of a codebase lets AI agents reinforce shared standards, which is helping one company make engineering more consistent across its teams. (unattributed)
 - [[v-4kXxgpZo7lE-18]] Engineers need training in judging the quality of AI output, not just prompting, and senior developers should act as coaches showing juniors what problems code may cause later. (unattributed)
+- [[v-AHajtuV2h8k-04]] Combining code-duplication and durable-change metrics with tens of millions of developer-years of GitHub commit counts shows productivity rising, correlationally, over the years since 2020. (sp-bill-harding)
+- [[v-AHajtuV2h8k-05]] GitHub commit data suggests developer velocity has risen roughly 5 to 45 percent since before AI, while the code review load on lead developers has grown too, by 10 to 20 percent or more. (sp-bill-harding)
+- [[v-AHajtuV2h8k-07]] Teams must use AI despite its dangers, because not adopting it means missing significant, measurable gains in what developers get done. (sp-bill-harding)
+- [[v-AHajtuV2h8k-16]] When duplicate AI-made methods pile up, the next developer is pulled out of writing code to work out which version to use and whether to consolidate them, becoming a reviewer instead. (unattributed)
+- [[v-AHajtuV2h8k-18]] Avoiding duplicated code means reviewing more, including code from AI agents, and every hour spent reviewing is an hour not spent writing code. (sp-bill-harding)
 - [[v-CkA1zF6QB-s-03]] Hand-crafting every line of a small, carefully written codebase is largely over, so coding in that old sense is dead even though software engineering continues. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-04]] Because building software is now cheaper than ever, a wave of new AI labs and fast-growing startups are fighting over engineers, so skilled, up-to-date engineers have plenty of options. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-05]] Employers increasingly expect engineers to build whole products end to end, widening the gap between theory-only new graduates and top engineers; students should ship real products while in school. (sp-gagan-biyani)
@@ -47,6 +52,14 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-MLSs8Asmthk-17]] A working first version that is about 70 percent good now takes minutes to an hour, and one person can build what used to need two or three, though mass layoffs are not warranted. (unattributed)
 - [[v-MLSs8Asmthk-18]] Where average results are acceptable, a developer can hand specialist work such as database administration to AI instead of relying on other experts. (unattributed)
 - [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
+- [[v-WJ-GMcvg1fs-02]] Having studied how social media, Stack Overflow and GitHub reshaped developer work, she ranks generative AI as the largest disruption to software engineering she has seen. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-03]] A teaching assistant who had spent a whole term building a startup product showed in September 2025 that he could rebuild it with AI in minutes. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-04]] Student startup teams leaning on AI reached a first MVP within a few weeks, faster than she had ever seen, and business students began vibe coding features themselves. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-18]] Developer experience is suffering from fear of layoffs combined with pressure to adopt AI and go faster without time to learn the tools, fail with them and share lessons. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-21]] She hypothesizes, without data yet, that developers now ask chatbots instead of teammates, working solo and meeting only through PRs, which weakens team relationships. (unattributed)
+- [[v-WJ-GMcvg1fs-23]] Relying on tools is old, as with maps and calculators; with AI, developers' mental work shifts from writing code toward specifying requirements and verification. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-32]] Like the industrial revolution, AI will shift roles, but she expects demand for software engineers to grow rather than shrink because more software capacity fuels appetite for more software. (unattributed)
+- [[v-WJ-GMcvg1fs-39]] A software system includes what its people know, not just the code, and AI is blurring the boundaries between program manager, developer and designer roles. (sp-margaret-anne-storey)
 
 ### Adds nuance
 
@@ -64,6 +77,12 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-4kXxgpZo7lE-14]] Vibe coding has proven excellent for prototypes and experiments, but code no one has properly reviewed, including by a second engineer, is barred from production. (unattributed)
 - [[v-4kXxgpZo7lE-15]] Firms need day-to-day operating rules for when AI coding is appropriate; Morgan Stanley uses AI to pay down legacy debt, but with close human oversight and custom models. (unattributed)
 - [[v-4kXxgpZo7lE-17]] Technical debt should be tracked as a core metric alongside productivity, since economic modeling suggests ignoring it eventually wipes out the speed gains from AI. (unattributed)
+- [[v-AHajtuV2h8k-01]] AI clearly lets development teams get more done, but becoming AI-first brings trade-offs whose downstream consequences may not show up until months or years after the code is written. (sp-bill-harding)
+- [[v-AHajtuV2h8k-02]] Tech leaders' claims about AI coding vary widely in plausibility: Nadella's estimate that 30% of Microsoft code is AI-generated seems believable, while Altman's tenfold programmer productivity claim seems far less so. (sp-bill-harding)
+- [[v-AHajtuV2h8k-08]] Among GitHub developers with 500+ commits every year from 2022 to 2025, the median developer's productivity rose only about 9%, close to Pichai's roughly 10% estimate for Google despite 30% AI-written code. (unattributed)
+- [[v-AHajtuV2h8k-09]] The average developer's productivity gain since AI is much larger than the median's, suggesting most developers still underuse AI's potential benefits. (unattributed)
+- [[v-AHajtuV2h8k-10]] Developers remain wary of handing certain tasks to AI when stakes are high, so managers still need to show their teams where AI helps most and harms least. (unattributed)
+- [[v-AHajtuV2h8k-19]] In the speaker's test, an AI agent asked to build an API client from a template ignored the linked docs and needed four review rounds and about 90 minutes, no faster than doing it by hand. (sp-bill-harding)
 - [[v-CkA1zF6QB-s-01]] The host cites over half a million software engineers laid off in recent years and big tech hiring 65% fewer new graduates than in 2019, with many firms pointing to AI. (unattributed)
 - [[v-CkA1zF6QB-s-02]] Recent tech layoffs mostly reflect a correction after a decade of near-zero interest rates fed a status-driven hiring race, a boom-and-bust cycle in headcount rather than AI replacing workers. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-06]] Interns at top Silicon Valley companies who can build anything are not struggling to find jobs, so new graduates who tackle the skills gap directly can still succeed. (sp-gagan-biyani)
@@ -93,6 +112,9 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-SHiZJf6hfjk-24]] Software graduates still earn well compared with other 22-year-olds, though openings at the wages they expected are fewer and they are doing worse than before. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-25]] As no-code tools did for web design, AI coding will mean more code and many more people writing it who don't call themselves software engineers, reshaping the profession. (unattributed)
 - [[v-SHiZJf6hfjk-26]] The host expects the top of software engineering to become more complex system architecture work, while a larger group builds simple things themselves. (unattributed)
+- [[v-WJ-GMcvg1fs-01]] When Copilot arrived, nearly every testing technique in her university course could be automated, yet students still need the fundamentals to judge whether generated tests are complete. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-14]] AI can both amplify and erode understanding: with habits like pausing to read code, asking an assistant to explain unclear parts helps repair cognitive debt and can flag areas teammates have neglected. (sp-margaret-anne-storey)
+- [[v-WJ-GMcvg1fs-25]] Using token consumption as a performance metric repeats the lines-of-code mistake in worse form, especially when firms skip giving teams time, safety and cross-team sharing to learn the tools. (sp-margaret-anne-storey)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
 - [[v-sf5g7ebcW0Y-01]] Developers face a choice between using AI everywhere, which floods maintainers and costs money and energy, and using it sparingly, which brings back the careful engineering work AI was meant to remove. (sp-gabe-goodhart)
 

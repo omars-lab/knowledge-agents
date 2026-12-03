@@ -21,13 +21,21 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 31** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 30th of 31** (score 2): 1 separate speaker answers it.
+- **Answered here by** 1 speaker: [[sp-richard-sutton]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-21EYKqUsPfg-26]] Temporal difference learning handles distant rewards: a value function predicts the long-run outcome, and any rise in that prediction immediately reinforces the step that caused it. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-34]] AlphaGo learned only from final game outcomes, while AlphaZero used temporal difference learning, dropped human knowledge, and played chess and other games extremely well. (sp-richard-sutton)
+
+### Adds nuance
+
+- [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 
 ## Depended on by
 

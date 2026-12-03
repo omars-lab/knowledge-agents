@@ -20,9 +20,12 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 31** (score 0): 9 claims, none from a named speaker yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-why-models-make-things-up`.
+- **Rank 19th of 31** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-adam-kalai]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
+- **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
+- **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
+- **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 **Concepts:** [[c-language-model|language models]] (term)
 
@@ -30,6 +33,11 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 
 ### Agrees
 
+- [[v-0dRouBLcvMs-03]] Avoiding hallucination does not require a huge model, since knowing what you don't know is easier than knowing answers; a small academic model that never hallucinates would be a valuable proof of concept. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-04]] Some questions will always lack an answer, so accuracy will never hit 100%, yet hallucination is not inevitable because the model can say it doesn't know. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-05]] Hallucinations are neither solved nor permanent: models already hallucinate less over time, and the speaker expects them to eventually reach a very low rate comparable to people. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-21]] State the penalty for wrong answers inside the question itself, such as minus three for errors and zero for abstaining, so the model knows its confidence threshold and models can be compared fairly. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-28]] Asking the same question several times and treating disagreeing answers as a warning sign is one of the published approaches that does reduce hallucinations. (unattributed)
 - [[v-lcl0eYM0w_w-01]] Models confidently invent answers instead of admitting they are unsure because the way they are trained and evaluated rewards guessing over expressing uncertainty. (unattributed)
 - [[v-lcl0eYM0w_w-02]] Incomplete training data is another source of false outputs: a cancer-detection model never shown healthy tissue may label healthy tissue as cancerous. (unattributed)
 - [[v-lcl0eYM0w_w-03]] Hallucinations are especially dangerous because they are usually plausible, and every major chatbot, including ChatGPT, Grok, Gemini and DeepSeek, produces them. (unattributed)
@@ -40,10 +48,68 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 
 ### Adds nuance
 
+- [[v-0dRouBLcvMs-01]] People asked about an obscure acronym stay quiet, but chatbots from several companies confidently invented expansions of PGGB that appear nowhere online, so humans do not simply hallucinate the way models do. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-02]] Hallucination should be measured by the error rate rather than accuracy, because a model can also abstain; 80% accuracy could mean 20% wrong answers or 20% honest admissions of not knowing. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-06]] Clean training data yields models free of spelling and grammar mistakes because those follow learnable rules, but facts with no pattern, like individual birthdays, cannot be learned and get hallucinated. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-07]] Even when explicitly allowed to say it didn't know, chatbots guessed several different wrong birthdays; only a thinking mode that searched for over a minute finally admitted it did not know. (unattributed)
+- [[v-0dRouBLcvMs-08]] Pretraining, which approximates the distribution of language, should be expected to produce hallucinations; post-training is the stage meant to remove them, yet it currently fails to. (unattributed)
+- [[v-0dRouBLcvMs-09]] Hallucination appears even in an idealized setup where every training example is valid; real data full of noise and ambiguous edge cases should make it worse. (unattributed)
+- [[v-0dRouBLcvMs-10]] The core theorem reduces generation to classification: learning to produce valid text from only positive examples is harder than learning to label statements valid or invalid from both kinds. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-11]] Formally, if training data is all valid, a model's chance of generating an error is at least twice the error rate of a classifier made by thresholding its probabilities, minus small terms. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-12]] When telling right from wrong is essentially a coin flip, as with birthdays absent from the data, the bound implies the pretrained model will hallucinate on nearly every such query. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-13]] Minimizing the usual pretraining loss yields calibrated models, which rules out trivial non-hallucinating strategies such as always abstaining, so some hallucination follows statistically from pretraining itself. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-14]] The argument covers any language model trained with a reasonable loss, not only neural networks; post-training usually makes models miscalibrated but does lower, without removing, hallucinations. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-15]] Every known cause of classification errors carries over to hallucination, including a poor model class: because tokens hide individual letters, counting letters in a word is a hard task for models. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-16]] Borrowing Turing's estimate of unseen species, the hallucination rate on pattern-free facts is at least the share of facts that occur exactly once in the training data. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-17]] Paper titles usually appear many times online, so their hallucination comes from bad representation instead; storing titles in a database or list and drawing from it would avoid inventing them. (unattributed)
+- [[v-0dRouBLcvMs-19]] Research methods that cut hallucinations are mostly unused in industry because popular benchmarks such as GPQA, AIME and coding tests treat an abstention exactly like a wrong answer. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-22]] In the speaker's experiments, models abstained more as the stated penalty rose, but their penalized scores fell below simply always abstaining, showing current models are overconfident. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-24]] Models score better when told an exaggerated penalty, like a person setting a watch ahead; ideally they should be behaviorally calibrated, adjusting how often they guess to whatever stakes they are told. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-25]] Better than a bare "I don't know" would be explaining uncertainty, such as reporting which sources were searched without result, or offering a reasoned guess with its basis. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-26]] People learn not to make things up because doing so makes them look foolish in daily life, feedback that comes from outside any test, unlike models. (unattributed)
+- [[v-0dRouBLcvMs-27]] Pretraining is the wrong place to remove hallucination because invention is sometimes wanted, as in stories or recipes; teaching when to guess and when to be careful belongs to an instructive stage. (sp-adam-kalai)
+- [[v-0dRouBLcvMs-29]] Labs weigh hallucination against many safety concerns and accuracy goals; rising accuracy used to cut hallucinations on its own, and the speaker hopes attention shifts to them once accuracy plateaus. (sp-adam-kalai)
+- [[v-GY5YyPLfqp0-08]] Models are misled because they take companies' own deceptive statements at face value and lack the instinct for spotting deception that experienced analysts build up. (sp-john-hempton)
+- [[v-Iif64GuH5m4-01]] Current language models still hallucinate: they give answers that sound authentic and convincing but are false, as when GPT-3.5 denied Will Smith ever hit anyone despite the Oscars incident. (sp-ofer-mendelevitch)
+- [[v-Iif64GuH5m4-03]] Grounding the model in retrieved facts lowers how often it hallucinates, which the speaker gives as a main reason to use retrieval alongside reaching private data the model never saw. (sp-ofer-mendelevitch)
+- [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
 - [[v-lcl0eYM0w_w-09]] Accuracy can never reach 100% because some questions are unanswerable regardless of model size or reasoning, yet hallucination is avoidable since models can abstain when uncertain. (unattributed)
 - [[v-lcl0eYM0w_w-10]] Reducing hallucinations needs layered safeguards: diverse high-quality data, a clearly bounded model purpose and response constraints, with human experts still required to validate outputs. (unattributed)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-02 for: "why do llms hallucinate", "can ai hallucinations be fixed", "llm hallucination rate".
+
+### Asked
+
+- [AI hallucinates. How do you keep it from fucking up automations?](https://news.ycombinator.com/item?id=46763092) (Hacker News, Jan 2026, 4 points)
+- [Ask HN: GPT-4 usually hallucinates when a prompt starts with "Do you know", why?](https://news.ycombinator.com/item?id=41635760) (Hacker News, Sep 2024, 1 points)
+
+### Discussed
+
+- [They solved AI hallucinations!](https://www.youtube.com/watch?v=1ONwQzauqkc) (YouTube, AI Search, 350,542 views)
+- [Did OpenAI just solve hallucinations?](https://www.youtube.com/watch?v=xGO5Q94XXf0) (YouTube, Matthew Berman, 133,763 views)
+- [The AI Hallucination Problem (Why It's Not Fixed)](https://www.youtube.com/watch?v=JTO05qkG_fo) (YouTube, Parthknowsai, 33,031 views)
+- [Measuring hallucinations in RAG | Ofer Mendelevitch | Conf42 LLMs 2024](https://www.youtube.com/watch?v=Iif64GuH5m4) (YouTube, Conf42, 693 views)
+- [Hallucination Rate Explained in AI Testing | LLM Evaluation Metrics](https://www.youtube.com/watch?v=nWJC6a72uHg) (YouTube, CodeCraft Academy, 576 views)
+- [LLMs by Hallucination Rate](https://news.ycombinator.com/item?id=38286761) (Hacker News, Nov 2023, 107 points)
+- [Experts starting to doubt AI ‘hallucinations’ will go away: ‘This isn’t fixable’](https://news.ycombinator.com/item?id=36977096) (Hacker News, Aug 2023, 24 points)
+- [ChatGPT and A.I. ‘hallucinations’ will ever go away: ‘This isn’t fixable’](https://news.ycombinator.com/item?id=36982775) (Hacker News, Aug 2023, 3 points)
+- and 2 more in `vault/research/q-why-models-make-things-up.yaml`
+
+### Answered
+
+- [Why do AI models hallucinate?](https://www.youtube.com/watch?v=005JLRt3gXI) (YouTube, Claude and Anthropic, 402,283 views)
+- [Why Large Language Models Hallucinate](https://www.youtube.com/watch?v=cfqtFvWOfg0) (YouTube, IBM Technology, 384,392 views)
+- [AI Hallucinations Explained](https://www.youtube.com/watch?v=nLbaUhEAx5c) (YouTube, Moveworks, 78,213 views)
+- [What Is LLM HAllucination And How to Reduce It?](https://www.youtube.com/watch?v=r0q1n8BJ0QI) (YouTube, Krish Naik, 50,855 views)
+- [How to Solve the Biggest Problem with AI](https://www.youtube.com/watch?v=KorBeo5Od8U) (YouTube, Futurepedia, 29,101 views)
+- [LLM Chronicles #6.6: Hallucination Detection and Evaluation for RAG systems (RAGAS, Lynx)](https://www.youtube.com/watch?v=xsDNArrmyuo) (YouTube, Donato Capitella, 26,961 views)
+- [Why LLMs hallucinate | Yann LeCun and Lex Fridman](https://www.youtube.com/watch?v=gn6v2q443Ew) (YouTube, Lex Clips, 21,588 views)
+- [Why Language Models Hallucinate - Adam Kalai](https://www.youtube.com/watch?v=0dRouBLcvMs) (YouTube, Institute for Advanced Study, 13,032 views)
+- and 10 more in `vault/research/q-why-models-make-things-up.yaml`
 <!-- catalog:generated:end -->

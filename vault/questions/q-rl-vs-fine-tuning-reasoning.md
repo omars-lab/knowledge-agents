@@ -20,8 +20,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 31** (score 16.5): 5 separate speakers answer it; 1 question depends on it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-yann-lecun]].
+- **Rank 13th of 31** (score 18.5): 6 separate speakers answer it; 1 question depends on it; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -31,6 +31,16 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 
 ### Agrees
 
+- [[v-21EYKqUsPfg-01]] Reinforcement learning is the basic form of AI because it is about understanding one's world, whereas large language models copy what people do instead of working out what to do. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-06]] Imitation cannot be a real prior, because the LLM framework has no notion of actual knowledge or of what makes an action good, which continual learning during interaction requires. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-12]] The interviewer argues RL on top of LLMs already gives them real goals, since the model that won IMO gold was aiming to get math problems right, and asks why this can't extend elsewhere. (unattributed)
+- [[v-21EYKqUsPfg-15]] The guest expects systems that learn from experience to perform far better and scale further than LLMs, making them another case of human-knowledge methods being overtaken by experience and compute. (unattributed)
+- [[v-21EYKqUsPfg-18]] The scalable method is learning from experience toward a goal, trying things and seeing what works; LLMs try to do without a goal or sense of better and worse, which starts in the wrong place. (unattributed)
+- [[v-21EYKqUsPfg-21]] Supervised learning does not occur in animals: they learn from what follows what and from consequences of their actions, never from examples of desired behavior, and squirrels learn the world without school. (unattributed)
+- [[v-21EYKqUsPfg-24]] In the experiential view, knowledge consists of statements about the stream of sensation, action and reward, so it can be tested against that stream and learned continually. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-34]] AlphaGo learned only from final game outcomes, while AlphaZero used temporal difference learning, dropped human knowledge, and played chess and other games extremely well. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-35]] AlphaZero improved on AlphaGo by dropping human knowledge and learning purely from experience, showing self-play experience can surpass knowledge-seeded systems. (unattributed)
 - [[v-36OBX5lQjGc-05]] RL goes beyond imitation because it can hill-climb on a reward for problems with checkable answers, without needing expert demonstrations, and can find solutions humans might never produce. (sp-andrej-karpathy)
 - [[v-IwpYxANrpUs-05]] The 'SFT memorizes, RL generalizes' study found RL on simple tasks transfers well out of distribution, while SFT on a narrow distribution makes generalization collapse. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-06]] The intuition that mass-covering SFT should keep every existing mode and so prevent forgetting is backwards, partly because the technical vocabulary is misleading. (sp-nathan-lambert)
@@ -39,6 +49,10 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-05]] A common view, put to the guest, is that imitation learning gives models a sensible prior that gets answers right sometimes, which later training from experience can then build on. (unattributed)
+- [[v-21EYKqUsPfg-16]] The interviewer notes that LLM proponents also expect most future compute to go to learning from experience, but see LLMs as the base on which that learning will start. (unattributed)
+- [[v-21EYKqUsPfg-19]] The interviewer argues that children learn a great deal by imitation, from copying mouth sounds as infants to copying hunting skills later, before shifting into trial-and-error learning. (unattributed)
+- [[v-21EYKqUsPfg-20]] The interviewer suggests that early next-token training resembles very short-horizon reinforcement learning: the model guesses a token, sees the real one, and corrects, like a child mispronouncing a word. (unattributed)
 - [[v-36OBX5lQjGc-01]] Reinforcement learning is much weaker than most people assume; it only looks good because the earlier approach, pure imitation of human data, had even bigger problems. (sp-andrej-karpathy)
 - [[v-36OBX5lQjGc-02]] Outcome-based RL rewards every token of a trajectory that reached the right answer, including dead ends along the way, so its learning signal is very noisy. (sp-andrej-karpathy)
 - [[v-36OBX5lQjGc-03]] RL squeezes one final reward number across a long rollout, whereas a person reviews which steps went well or badly; current LLM training has no equivalent of that reflection, though papers are starting to try. (sp-andrej-karpathy)

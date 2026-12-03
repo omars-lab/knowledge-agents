@@ -1,0 +1,245 @@
+# Written by research.py merge on 2026-12-02 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-why-models-make-things-up
+researched_at: '2026-12-02'
+search_terms:
+- why do llms hallucinate
+- can ai hallucinations be fixed
+- llm hallucination rate
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 52
+  arxiv:
+    status: ok
+    searched: 3
+    found: 2
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=37222277
+  title: What does it mean when an LLM “hallucinates” & why do LLMs hallucinate?
+  where: Hacker News
+  date: '2023-08-22'
+  role: answers
+  engagement: 9
+  comments: 22
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47102455
+  title: Why Do LLMs Hallucinate?
+  where: Hacker News
+  date: '2026-02-21'
+  role: answers
+  engagement: 3
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43897507
+  title: Why do all LLMs, even the most recent ones, hallucinate so often?
+  where: Hacker News
+  date: '2025-05-05'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41635760
+  title: 'Ask HN: GPT-4 usually hallucinates when a prompt starts with "Do you know", why?'
+  where: Hacker News
+  date: '2024-09-24'
+  role: asks
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46763092
+  title: AI hallucinates. How do you keep it from fucking up automations?
+  where: Hacker News
+  date: '2026-01-26'
+  role: asks
+  engagement: 4
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36977096
+  title: 'Experts starting to doubt AI ‘hallucinations’ will go away: ‘This isn’t fixable’'
+  where: Hacker News
+  date: '2023-08-02'
+  role: discusses
+  engagement: 24
+  comments: 37
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36982775
+  title: 'ChatGPT and A.I. ‘hallucinations’ will ever go away: ‘This isn’t fixable’'
+  where: Hacker News
+  date: '2023-08-03'
+  role: discusses
+  engagement: 3
+  comments: 9
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38286761
+  title: LLMs by Hallucination Rate
+  where: Hacker News
+  date: '2023-11-16'
+  role: discusses
+  engagement: 107
+  comments: 132
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45029448
+  title: High rate of LLM (GPT5) hallucinations in dense stats domains (cricket)
+  where: Hacker News
+  date: '2025-08-26'
+  role: discusses
+  engagement: 3
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44294446
+  title: Think Before You Speak – Exploratory Forced Hallucination Study [pdf]
+  where: Hacker News
+  date: '2025-06-16'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2401.03205v1
+  title: 'The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models'
+  where: arXiv cs.CL
+  date: '2024-01-06'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2511.06700v1
+  title: 'Place Matters: Comparing LLM Hallucination Rates for Place-Based Legal Queries'
+  where: arXiv cs.CY
+  date: '2025-11-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2606.00898v2
+  title: 'Citation Grounding Measures the Oracle: Graph Coverage Determines Reported LLM Hallucination Rates in Law'
+  where: arXiv cs.CL
+  date: '2026-05-30'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=cfqtFvWOfg0
+  title: Why Large Language Models Hallucinate
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 384392
+- site: youtube
+  url: https://www.youtube.com/watch?v=005JLRt3gXI
+  title: Why do AI models hallucinate?
+  where: Claude and Anthropic
+  date: null
+  role: answers
+  engagement: 402283
+- site: youtube
+  url: https://www.youtube.com/watch?v=gn6v2q443Ew
+  title: Why LLMs hallucinate | Yann LeCun and Lex Fridman
+  where: Lex Clips
+  date: null
+  role: answers
+  engagement: 21588
+- site: youtube
+  url: https://www.youtube.com/watch?v=nLbaUhEAx5c
+  title: AI Hallucinations Explained
+  where: Moveworks
+  date: null
+  role: answers
+  engagement: 78213
+- site: youtube
+  url: https://www.youtube.com/watch?v=0dq5iJ17TZs
+  title: 'Why LLMs Hallucinate: The Shocking Truth Behind AI''s Lies'
+  where: Dr. Know-it-all Knows it all
+  date: null
+  role: answers
+  engagement: 4395
+- site: youtube
+  url: https://www.youtube.com/watch?v=0dRouBLcvMs
+  title: Why Language Models Hallucinate - Adam Kalai
+  where: Institute for Advanced Study
+  date: null
+  role: answers
+  engagement: 13032
+- site: youtube
+  url: https://www.youtube.com/watch?v=UToP5wfXXjs
+  title: 'AI Hallucinations Explained: Why They Happen & How to Stop Them'
+  where: Kyle Balmer | AI with Kyle
+  date: null
+  role: answers
+  engagement: 1980
+- site: youtube
+  url: https://www.youtube.com/watch?v=IQD9c_dHO8E
+  title: Why Do LLMs Hallucinate? The Real Reason Will Change How You Prompt
+  where: Engineering Animated
+  date: null
+  role: answers
+  engagement: 3982
+- site: youtube
+  url: https://www.youtube.com/watch?v=KorBeo5Od8U
+  title: How to Solve the Biggest Problem with AI
+  where: Futurepedia
+  date: null
+  role: answers
+  engagement: 29101
+- site: youtube
+  url: https://www.youtube.com/watch?v=JTO05qkG_fo
+  title: The AI Hallucination Problem (Why It's Not Fixed)
+  where: Parthknowsai
+  date: null
+  role: discusses
+  engagement: 33031
+- site: youtube
+  url: https://www.youtube.com/watch?v=xGO5Q94XXf0
+  title: Did OpenAI just solve hallucinations?
+  where: Matthew Berman
+  date: null
+  role: discusses
+  engagement: 133763
+- site: youtube
+  url: https://www.youtube.com/watch?v=3WPSTvYRM2Y
+  title: How AI Hallucinates (& Why ChatGPT, Gemini & Claude Get Things Wrong) | AI Hallucination Explained
+  where: Learn with Whiteboard
+  date: null
+  role: answers
+  engagement: 6066
+- site: youtube
+  url: https://www.youtube.com/watch?v=1ONwQzauqkc
+  title: They solved AI hallucinations!
+  where: AI Search
+  date: null
+  role: discusses
+  engagement: 350542
+- site: youtube
+  url: https://www.youtube.com/watch?v=nWJC6a72uHg
+  title: Hallucination Rate Explained in AI Testing | LLM Evaluation Metrics
+  where: CodeCraft Academy
+  date: null
+  role: discusses
+  engagement: 576
+- site: youtube
+  url: https://www.youtube.com/watch?v=r0q1n8BJ0QI
+  title: What Is LLM HAllucination And How to Reduce It?
+  where: Krish Naik
+  date: null
+  role: answers
+  engagement: 50855
+- site: youtube
+  url: https://www.youtube.com/watch?v=Iif64GuH5m4
+  title: Measuring hallucinations in RAG | Ofer Mendelevitch | Conf42 LLMs 2024
+  where: Conf42
+  date: null
+  role: discusses
+  engagement: 693
+- site: youtube
+  url: https://www.youtube.com/watch?v=xsDNArrmyuo
+  title: 'LLM Chronicles #6.6: Hallucination Detection and Evaluation for RAG systems (RAGAS, Lynx)'
+  where: Donato Capitella
+  date: null
+  role: answers
+  engagement: 26961

@@ -1,0 +1,189 @@
+# Written by research.py merge on 2026-12-02 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-workflow-or-agent
+researched_at: '2026-12-02'
+search_terms:
+- workflow vs agent
+- when to use ai agents vs workflows
+- agentic workflow vs autonomous agent
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 192
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48943616
+  title: 'Ask HN: Workflow Automation vs AI Agents?'
+  where: Hacker News
+  date: '2026-07-17'
+  role: asks
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47372454
+  title: 'Agentic AI: Workflows vs. Agents'
+  where: Hacker News
+  date: '2026-03-14'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44121448
+  title: Comparing traditional workflow automation vs. agentic automation
+  where: Hacker News
+  date: '2025-05-28'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46949001
+  title: 'Agents vs. Workflows: The Framework Founders Need'
+  where: Hacker News
+  date: '2026-02-09'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44266817
+  title: Agent or Workflow? (Interactive Quiz)
+  where: Hacker News
+  date: '2025-06-13'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46645515
+  title: The Spectrum Between AI Agents and Workflows
+  where: Hacker News
+  date: '2026-01-16'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47865478
+  title: 'Apps vs. Agents vs. Workflows: A Practical Guide'
+  where: Hacker News
+  date: '2026-04-22'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46456682
+  title: 'Building an internal agent: Code-driven vs. LLM-driven workflows'
+  where: Hacker News
+  date: '2026-01-01'
+  role: answers
+  engagement: 75
+  comments: 34
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41722243
+  title: Should I Use a Framework to Build an Agent? Code vs. LangGraph vs. Workflows
+  where: Hacker News
+  date: '2024-10-02'
+  role: discusses
+  engagement: 21
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44513372
+  title: AI Agents ≠ Zapier–A Better Mental Model
+  where: Hacker News
+  date: '2025-07-09'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2512.14762v1
+  title: Workflows vs Agents for Code Translation
+  where: arXiv cs.SE
+  date: '2025-12-15'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=BrLU6BS_JFo
+  title: 'AI Agents vs Workflows: What Changed (2026)'
+  where: KodeKloud
+  date: null
+  role: discusses
+  engagement: 8565
+- site: youtube
+  url: https://www.youtube.com/watch?v=0jg2g3sNvgw
+  title: AI Agents vs. workflows, clearly explained with realistic examples
+  where: Mastra
+  date: null
+  role: answers
+  engagement: 18877
+- site: youtube
+  url: https://www.youtube.com/watch?v=P5x0nsY8hCg
+  title: When to use the New Agents vs A workflow with AI
+  where: n8n
+  date: null
+  role: answers
+  engagement: 39477
+- site: youtube
+  url: https://www.youtube.com/watch?v=Qd6anWv0mv0
+  title: 'Agentic AI: Workflows vs. agents'
+  where: Google Cloud Tech
+  date: null
+  role: answers
+  engagement: 141097
+- site: youtube
+  url: https://www.youtube.com/watch?v=xqcl9dAAkC0
+  title: '[EXPLAINED🍄] AI Agents vs. Workflows'
+  where: Sabrina Ramonov 🍄
+  date: null
+  role: answers
+  engagement: 11308
+- site: youtube
+  url: https://www.youtube.com/watch?v=FwOTs4UxQS4
+  title: AI Agents, Clearly Explained
+  where: Jeff Su
+  date: null
+  role: discusses
+  engagement: 5883815
+- site: youtube
+  url: https://www.youtube.com/watch?v=6uHEmk3VaQQ
+  title: 'AI Agents vs Workflows: Which One Should You Actually USE?'
+  where: TechyTacos
+  date: null
+  role: answers
+  engagement: 619
+- site: youtube
+  url: https://www.youtube.com/watch?v=oljMLkNcWvY
+  title: What is the difference between an AI Agent and a workflow or automation?
+  where: CharlieCowanAI
+  date: null
+  role: answers
+  engagement: 3191
+- site: youtube
+  url: https://www.youtube.com/watch?v=elJZVER0Mrs
+  title: AI Agents vs Workflows (Why Prompts Aren’t Enough) | Intellipaat
+  where: Intellipaat
+  date: null
+  role: discusses
+  engagement: 3039
+- site: youtube
+  url: https://www.youtube.com/watch?v=ZVPlLaehjLk
+  title: 'Agentic AI Frameworks Explained: Workflows, Multi-Agent, & Production'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 161205
+- site: youtube
+  url: https://www.youtube.com/watch?v=4LINhsEZEDI
+  title: '4 Types of AI Agent Loops: From Human-Led to Autonomous'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 86279

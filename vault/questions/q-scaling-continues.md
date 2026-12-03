@@ -18,8 +18,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 31** (score 28.5): 3 separate speakers answer it; 1 question depends on it; contested: 9 agree, 8 disagree; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gary-marcus]], [[sp-nikita-namjoshi]], [[sp-percy-liang]].
+- **Rank 2nd of 31** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 10 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -29,6 +29,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Agrees
 
+- [[v-GY5YyPLfqp0-30]] Anthropic's S-1 shows the lab fully committed to scaling laws, believing a model costing trillions of dollars would outthink Einstein. (sp-john-hempton)
 - [[v-Q15rhEWZPQ4-01]] Older NLP work, including machine translation studies, found system performance improved predictably as training data grew, suggesting collecting more data can beat spending on new algorithms. (unattributed)
 - [[v-Q15rhEWZPQ4-02]] A 2017 study already implied that if models improve predictably with data, compute becomes central and faster systems turn directly into accuracy, while accuracy can jump abruptly even when loss falls smoothly. (unattributed)
 - [[v-Q15rhEWZPQ4-03]] Test loss falls along a straight line on log-log plots against compute, dataset size and parameter count alike, so more of each resource reliably lowers loss. (unattributed)
@@ -52,7 +53,13 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Adds nuance
 
+- [[v-21EYKqUsPfg-14]] LLMs both scale with compute and pack in human knowledge, so whether they fit the bitter lesson is open; they may hit the limits of internet data and be overtaken by systems that learn from experience. (unattributed)
+- [[v-21EYKqUsPfg-17]] Starting from human knowledge and adding scalable methods later is fine in principle, but historically researchers get stuck in the human-knowledge approach and lose out. (sp-richard-sutton)
+- [[v-21EYKqUsPfg-18]] The scalable method is learning from experience toward a goal, trying things and seeing what works; LLMs try to do without a goal or sense of better and worse, which starts in the wrong place. (unattributed)
+- [[v-21EYKqUsPfg-32]] Where deep models generalize well, researchers shaped that by hand; gradient descent only finds a solution to the training problems and does nothing to make generalization good. (unattributed)
 - [[v-36OBX5lQjGc-06]] The speaker expects a major change in LLM training algorithms built on reflection and review, and thinks several more such breakthroughs are still needed. (unattributed)
+- [[v-MKNbDYlFCFA-13]] Old ideas can suddenly work once given enough data and compute, as deep learning did in 2012, and world models are argued to be at that same turning point. (sp-alex-lebrun)
+- [[v-MKNbDYlFCFA-15]] Scaling world models mainly means collecting more real-world data, which is harder than for LLMs because internet text cannot simply be reused. (sp-alex-lebrun)
 - [[v-Q15rhEWZPQ4-04]] Neural language models improve with data at exponents around -0.1 to -0.3, far slower than the 1/n rate of classical estimators, so gains from scale are steady but costly. (unattributed)
 - [[v-Q15rhEWZPQ4-05]] Compute keeps growing but usable text does not; repeating data up to about four epochs costs little, but beyond that the realized scaling curve falls well short of fresh-data projections. (unattributed)
 - [[v-Q15rhEWZPQ4-06]] Given unlimited compute but fixed data, endlessly repeating passes and enlarging models both hit diminishing returns, pushing researchers toward tricks like ensembling and regularization. (unattributed)

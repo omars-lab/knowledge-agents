@@ -19,8 +19,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 31** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
+- **Rank 4th of 31** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -36,10 +36,26 @@ may not be now.
 - [[v-aI7XknJJC5Q-12]] Because every lab follows the same recipe, models became commodities and a price war cut the price per token by roughly a factor of 100. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
 
+### Disagrees
+
+- [[v-4gBGRsR7d48-13]] The guest suggests the sustainable future of AI, if any, means users paying per-token rates or roughly $500 a month, not today's cheap subscriptions. (sp-ed-zitron)
+- [[v-WJ-GMcvg1fs-26]] The host expects the push to maximize token use to fade because token prices have recently been rising. (unattributed)
+
 ### Adds nuance
 
 - [[v-4e3Gd7CruCU-10]] Robots differ from software because building, maintaining and replacing them has real costs, so robotics will take longer to move GDP than people expect. (sp-lyn-alden)
+- [[v-4gBGRsR7d48-14]] Open models improve mainly by distilling from OpenAI and Anthropic models, which both labs have now blocked, and open models still need data centers that are economically viable, which remains unproven. (sp-ed-zitron)
+- [[v-4gBGRsR7d48-16]] Agentic products add cost on top of already expensive GPU compute, since each needs its own virtual machine and memory, while bringing in little revenue and seeing little use for things like shopping. (unattributed)
+- [[v-4gBGRsR7d48-49]] Anyone who truly believes in language models should want to slow down and make them far cheaper before promising the world; instead the industry spends maximally, risking a blowup. (sp-ed-zitron)
 - [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
+- [[v-GY5YyPLfqp0-13]] When a capital-heavy, competitive industry with cheap marginal output gains 5 to 20 percent in efficiency yearly, each better plant brings excess supply and dooms incumbents, as solar panels falling from $5 to 15 cents a watt showed. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-15]] Frontier AI has the ruinous shape of solar and textiles: training costs climbing from billions toward a trillion, inference far cheaper at the margin, and open competition. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-18]] Sending many laser colors down one fiber raised capacity about fiftyfold, so much costly cable was never lit; fast efficiency gains can strand expensive infrastructure. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-20]] By his reading of Anthropic's S-1, the lab spent only about $6 billion on training before building its leading model, against roughly $45-60 billion of compute at OpenAI and Google. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-22]] He reads the S-1 as showing Anthropic about five times more compute-efficient than Google and OpenAI, and believes it because the filing stresses its work on using compute efficiently. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-25]] The likeliest outcome is that any efficiency edge Anthropic has gets copied by rivals, returning frontier AI to capital-heavy, low-marginal-cost price competition. (sp-john-hempton)
+- [[v-GY5YyPLfqp0-28]] If Anthropic has failed by 2030, the likeliest reason is that every frontier lab failed because frontier AI became a commodity competing only on price. (unattributed)
+- [[v-GY5YyPLfqp0-34]] Because newer chips keep improving and compute prices fall within months, an AI chip earns most of its value early and should be depreciated over about five years, not eight. (sp-john-hempton)
 - [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
 - [[v-aI7XknJJC5Q-13]] With Google, Anthropic and Chinese labs catching up, top models are converging into a commodity; falling prices help consumers but undermine the business case for huge GPU spending. (sp-gary-marcus)
 - [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (sp-val-bercovici)
