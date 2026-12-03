@@ -3,7 +3,7 @@ id: q-agent-file-search-or-index
 question: Should an agent find what it needs by searching files directly, or through a prebuilt search index?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
 tags: [role/architect]
 depends_on:
@@ -23,7 +23,7 @@ Some coding agents search the files fresh each session with plain text matching,
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 31** (score 0): no answers, dependents or weight yet.
+- **Rank 32nd of 34** (score 0): no answers, dependents or weight yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-agent-file-search-or-index`.
 

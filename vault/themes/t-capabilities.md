@@ -20,6 +20,7 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 7. [[q-system-or-fine-tune]] When is building a system around a model better than fine-tuning the model itself?
 8. [[q-open-models-catch-up]] Can openly released models catch up with the best closed ones?
 9. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
+10. [[q-learning-after-deployment]] Do AI systems need to keep learning after they are deployed to be useful in real jobs?
 
 ## How they depend on each other
 
@@ -34,6 +35,7 @@ graph TD
   q_system_or_fine_tune["q-system-or-fine-tune"]
   q_open_models_catch_up["q-open-models-catch-up"]
   q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
+  q_learning_after_deployment["q-learning-after-deployment"]
   q_scaling_continues --> q_reasoning_models
   q_reasoning_models --> q_rl_vs_fine_tuning_reasoning
   q_rl_vs_fine_tuning_reasoning --> q_step_rewards_or_final_reward

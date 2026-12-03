@@ -441,15 +441,16 @@ suggestions:
   decided_at: '2026-12-02'
 - id: s-022
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   question: q-ai-entry-level-hiring
   'on': q-share-of-jobs-agents-do
   reason: whether firms stop hiring juniors because of AI rests on how much of the junior work AI can
     already do on its own
+  decided_at: '2026-12-03'
 - id: s-023
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: How much access to a company's systems and data should an AI agent be given?
   id_new: q-agent-access-limits
@@ -469,9 +470,10 @@ suggestions:
   depends_on:
   - id: q-agent-reliability
     reason: how much an agent can safely be allowed to touch depends on how often it gets things wrong
+  decided_at: '2026-12-03'
 - id: s-024
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Does leaning on AI weaken people's own understanding and ability to learn?
   id_new: q-ai-weakens-own-thinking
@@ -488,9 +490,10 @@ suggestions:
   - source: v-WJ-GMcvg1fs
     at: 2109
   depends_on: []
+  decided_at: '2026-12-03'
 - id: s-025
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-02'
   text: Do AI systems need to keep learning after they are deployed to be useful in real jobs?
   id_new: q-learning-after-deployment
@@ -508,3 +511,4 @@ suggestions:
   - source: v-21EYKqUsPfg
     at: 1832
   depends_on: []
+  decided_at: '2026-12-03'

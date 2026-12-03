@@ -20,7 +20,7 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 31** (score 23): 3 separate speakers answer it; contested: 20 agree, 6 disagree; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Rank 8th of 34** (score 23): 3 separate speakers answer it; contested: 20 agree, 6 disagree; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).

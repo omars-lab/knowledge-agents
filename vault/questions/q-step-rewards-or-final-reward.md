@@ -3,7 +3,7 @@ id: q-step-rewards-or-final-reward
 question: Do models learn to reason better when each step is judged, rather than only the final answer?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 tags: [role/architect]
 depends_on:
@@ -21,7 +21,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 31** (score 2): 1 separate speaker answers it.
+- **Rank 30th of 34** (score 2): 1 separate speaker answers it.
 - **Answered here by** 1 speaker: [[sp-richard-sutton]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 

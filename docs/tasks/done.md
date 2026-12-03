@@ -184,3 +184,6 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   much access to company systems an agent should get (s-023), whether leaning on AI weakens
   people's own thinking (s-024), and whether AI must keep learning after deployment (s-025). Six
   raised questions on AI safety were left out because no theme fits them yet.
+- Omar's yes (2026-12-03, decide page) to s-022..s-025 and to the six proposed questions: agent
+  file search or index, income inequality, data-center power and water, open models catching up,
+  skills to build, and step rewards. The three new questions from s-023..s-025 start as proposed.

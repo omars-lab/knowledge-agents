@@ -3,7 +3,7 @@ id: q-open-models-catch-up
 question: Can openly released models catch up with the best closed ones?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
 tags: [role/practitioner]
 depends_on: []
@@ -20,7 +20,7 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 31** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
+- **Rank 29th of 34** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 1 speaker: [[sp-ed-zitron]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 

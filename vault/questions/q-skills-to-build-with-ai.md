@@ -3,7 +3,7 @@ id: q-skills-to-build-with-ai
 question: What skills should people build to stay useful at work as AI spreads?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
 tags: [role/practitioner]
 depends_on:
@@ -22,7 +22,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 27th of 31** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 27th of 34** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
