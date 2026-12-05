@@ -23,7 +23,7 @@ Some coding agents search the files fresh each session with plain text matching,
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 38th of 38** (score 0): no answers, dependents or weight yet.
+- **Rank 38th of 42** (score 0): no answers, dependents or weight yet.
 - **Answered here by** nobody yet: no claim in our sources answers it.
 - **On the web:** not researched yet. Run `/research-questions q-agent-file-search-or-index`.
 

@@ -20,7 +20,7 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 35th of 42** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-ed-zitron]], [[sp-ilija-lichkovski]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 

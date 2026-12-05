@@ -22,7 +22,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 36th of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 36th of 42** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 

@@ -17,6 +17,7 @@ What an agent is, how far it can be trusted on its own, and where people stay in
 4. [[q-agent-access-limits]] How much access to a company's systems and data should an AI agent be given?
 5. [[q-workflow-or-agent]] When should a task use a fixed, scripted workflow instead of an agent that decides its own steps?
 6. [[q-agent-file-search-or-index]] Should an agent find what it needs by searching files directly, or through a prebuilt search index?
+7. [[q-agent-hidden-instructions]] Can an AI agent be stopped from following instructions hidden in the pages, emails or files it reads?
 
 ## How they depend on each other
 
@@ -28,6 +29,7 @@ graph TD
   q_agent_access_limits["q-agent-access-limits"]
   q_workflow_or_agent["q-workflow-or-agent"]
   q_agent_file_search_or_index["q-agent-file-search-or-index"]
+  q_agent_hidden_instructions["q-agent-hidden-instructions"]
   q_what_makes_an_agent --> q_agent_reliability
   q_agent_reliability --> q_human_in_the_loop
   q_agent_reliability --> q_agent_access_limits

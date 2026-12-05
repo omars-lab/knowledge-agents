@@ -22,7 +22,7 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 38** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 22 web links (YouTube 11, Hacker News 10, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 26th of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 22 web links (YouTube 11, Hacker News 10, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-alexander-darby]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-12-02): 22 relevant links: Hacker News 10, arXiv 1, YouTube 11. First seen Oct 2024, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (10), IBM Technology (2), arXiv cs.SE (1), KodeKloud (1).
