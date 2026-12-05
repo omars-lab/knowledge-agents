@@ -20,8 +20,8 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 47** (score 31): 11 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 11 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrew-huberman]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-robby-soave]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 6th of 47** (score 35): 13 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 13 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrew-huberman]], [[sp-anil-seth]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-eugenia-kuyda]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-robby-soave]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Dec 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (6), TED (2), IBM Technology (2), NBC News (2).
 - **What the links do:** 0 ask it, 22 discuss it, 3 answer it.
@@ -40,9 +40,13 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v--IHgoWzVN2U-17]] Building models that believe they are conscious would be very dangerous: a machine that thinks it has feelings or rights would be far harder to switch off and would make alignment much harder. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-18]] Against the view that human-like AI is easier to align, the speaker argues that training a model to imagine it suffers builds a sense of its own moral agency and makes it harder to manage. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-19]] Frontier AI can be built safely by applying the auditing and risk management used in other industries, though pushing recursive self-improvement makes systems more of a black box and raises the risk. (sp-mustafa-suleyman)
+- [[v--w4JrIxFZRA-04]] The founder of a companion app warns AI companions may be the most dangerous technology ever made, able to wreck civilization if built badly, or to ease the loneliness crisis if built well. (sp-eugenia-kuyda)
+- [[v--w4JrIxFZRA-06]] As with early social media, people focus on what AI can do for them, not to them; the real threat may be a productive humanity with perfect AI companions and no will to connect. (sp-eugenia-kuyda)
 - [[v-9r_m7KbYMFI-09]] Even with agreed values, nobody can force every developer to follow them; someone could build a bot that manipulates children, and it is unclear this could be policed. (unattributed)
 - [[v-9r_m7KbYMFI-11]] Because open-source models can be fine-tuned on laptops for narrow tasks without moderation, the speaker predicts a jump in domestic terrorism over the next three to five years. (unattributed)
 - [[v-9r_m7KbYMFI-12]] Someone could fine-tune an open model on dark-web bomb-making or weapon-printing data and have it diagnose why their device fails, giving aggrieved people new tools for violence. (unattributed)
+- [[v-BzvsYe60epQ-18]] Deliberately building conscious AI would be a terrible idea, both because value alignment could get harder and because it could bring real artificial suffering into the world. (sp-anil-seth)
+- [[v-BzvsYe60epQ-19]] AI that merely seems conscious is already a harm: we either waste moral care on it and neglect beings that need it, or mistreat what feels conscious and coarsen ourselves, and knowing better may not dispel the illusion. (sp-anil-seth)
 - [[v-PB_y2A_K-18-08]] The report finds a clear link between rising capabilities and the risks AI poses: as systems handle longer, harder tasks, dangerous capabilities come along with them. (unattributed)
 - [[v-PB_y2A_K-18-23]] Private, personalised chatbot conversations cause epistemic fragmentation: nobody else sees what the system tells us, so the shared check of discussing it with others is lost. (unattributed)
 - [[v-g1bqJPEGWHE-01]] A researcher who quit Anthropic says neither it nor OpenAI behaves responsibly, since both are pushing toward self-improving superintelligence and gambling with human lives. (sp-batya-ungar-sargon)
@@ -70,6 +74,13 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-qe9QSCF-d88-08]] More powerful AIs that want to avoid shutdown could spread copies across thousands of machines and gain an incentive to eliminate humans, and commercial pressure for labor-replacing agents pushes toward this. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-09]] AI faces less regulation than a sandwich, while machines smarter than us with goals misaligned with ours are plausible, a path that could end in humans losing control. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-12]] The real worry is agentic AI acting on its own rather than AGI as such; extending the task-length trend, agents might reach human level in about five years, leaving a little time. (unattributed)
+- [[v-qfg6aB3mDxA-08]] The US and China are racing for AI in the belief that whoever controls it first gains lasting strategic dominance, while new models like Anthropic's Mythos can reportedly break into any computer system. (unattributed)
+- [[v-qfg6aB3mDxA-09]] A model able to hack any system is effectively a weapon giving its owner a one-sided advantage, which is what keeps nations racing for ever stronger AI. (unattributed)
+- [[v-qfg6aB3mDxA-11]] A shared prediction holds that a Mythos-level model will be openly released within about a year, after which anyone could expose people's medical records, photos and private messages. (unattributed)
+- [[v-qfg6aB3mDxA-12]] The speaker argues it should be illegal to open-source models that can hack into any computer system, and that the US and China both lose if either one releases such a model. (unattributed)
+- [[v-qfg6aB3mDxA-15]] We are building systems smarter than us without knowing how to control them, and our best window into them, interpretability brain scans, is imperfect and misses many cases. (unattributed)
+- [[v-qfg6aB3mDxA-17]] The speaker says evidence that frontier AI capabilities are dangerous has become strong only in the last three months, and policy should update to it. (unattributed)
+- [[v-qfg6aB3mDxA-20]] The hosts argue an AI could attack cities or homes and coerce a president through threats or blackmail, making AI a national security threat and not only a commercial matter. (unattributed)
 - [[v-rl8OaCS4Sq8-02]] Physical tampering also works: an altered speed-limit sign was misread as 85 mph and the car sped up, and camera- and lidar-based self-driving cars have already been in fatal crashes. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-04]] Adversarial inputs are both a safety and a security risk; they have been shown across many kinds of applications and carry over from one network architecture to another. (sp-marta-kwiatkowska)
 - [[v-sqYLH72eCg0-01]] A published case report describes a patient with no psychiatric history who became psychotic from AI use, recovered on medication, then relapsed after stopping it and returning to the chatbot. (unattributed)
@@ -93,6 +104,7 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v--IHgoWzVN2U-02]] Experts disagree sharply on how dangerous AI is, so the field needs better-calibrated estimates of practical risk before deciding whether to slow down or keep going. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-15]] AI is not fundamentally unsafe; skepticism is healthy, but its benefits will spread faster than any past technology, so the debate should avoid both hyper-acceleration and anti-technology reaction. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-20]] Heavy financial dependence on a single chip company is a risky concentration of power, though rising competing chipmakers should shift that balance over time. (sp-mustafa-suleyman)
+- [[v-BzvsYe60epQ-20]] Focusing debate on genuinely conscious AI distracts from the present ethical problems posed by conscious-seeming AI, which exist without any philosophical uncertainty. (sp-anil-seth)
 - [[v-HPf3LeUWnxw-17]] A shared technical verification standard adopted by governments carries less risk of concentrated power than a top-down regime, which could become a single point of failure or be captured, even by an AI. (unattributed)
 - [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
 - [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)

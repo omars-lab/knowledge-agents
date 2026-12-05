@@ -20,7 +20,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 47** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
+- **Rank 25th of 47** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
@@ -42,6 +42,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v-qVET1vD3NtQ-05]] Personalized phishing is far more effective: a 2021 AAG study found success rose from 18% to 51% when attacks were tailored, and AI-made content is increasingly hard to tell from real. (sp-adi-irani)
 - [[v-qe9QSCF-d88-03]] Security agencies worldwide fear the scientific knowledge inside these models could help terrorists build dangerous weapons. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-04]] An evaluation of OpenAI's o1 raised its weapons-misuse risk rating from low to medium, one step below the unacceptable level. (sp-yoshua-bengio)
+- [[v-qfg6aB3mDxA-13]] Mythos reportedly found a 27-year-old FreeBSD vulnerability no human had spotted, so AI can uncover flaws beyond human reach and undercuts the idea that open code is safe because many people review it. (unattributed)
+- [[v-qfg6aB3mDxA-20]] The hosts argue an AI could attack cities or homes and coerce a president through threats or blackmail, making AI a national security threat and not only a commercial matter. (unattributed)
 - [[v-rl8OaCS4Sq8-01]] A tool built by the speaker's student finds a single pixel whose change flips a dashboard-camera network's reading of a traffic light from red to green, which an attacker could exploit. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-02]] Physical tampering also works: an altered speed-limit sign was misread as 85 mph and the car sped up, and camera- and lidar-based self-driving cars have already been in fatal crashes. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-03]] A network reported as 99.9 percent accurate can still be fooled, since adding a tiny amount of noise to an image, known since about 2013, makes it pick a completely different label. (sp-marta-kwiatkowska)

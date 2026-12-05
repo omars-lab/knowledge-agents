@@ -21,8 +21,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 47** (score 22): 6 separate speakers answer it; contested: 2 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
+- **Rank 13th of 47** (score 24): 7 separate speakers answer it; contested: 2 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
 - **What the links do:** 0 ask it, 16 discuss it, 5 answer it.
@@ -37,6 +37,7 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 
 ### Disagrees
 
+- [[v-9CX6Sx_Z3ow-05]] Firms that want to replace their staff with AI undercut themselves, since people without jobs that support their lives cannot buy the products those firms sell. (sp-adam-savage)
 - [[v-Xx4pGPgTifc-02]] Snap's cuts look driven by an activist investor holding about 22.5% who pushed to divest or wind down its costly AI glasses unit, not by a genuine AI strategy. (sp-paul-brzozowski)
 - [[v-Xx4pGPgTifc-03]] Snap's $500 million savings goal equals the glasses unit's yearly cash burn the activist wanted offset, so AI is the story told while plain cost cutting is what happens. (sp-paul-brzozowski)
 - [[v-Xx4pGPgTifc-04]] Snap is restructuring around AI just as its anchor AI deal, a $400 million Perplexity search partnership worth about 7% of revenue, collapsed before launch. (sp-paul-brzozowski)

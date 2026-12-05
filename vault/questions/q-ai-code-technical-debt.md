@@ -21,8 +21,8 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 27th of 47** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
+- **Rank 24th of 47** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-luke-alvoeiro]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).
 - **What the links do:** 4 ask it, 17 discuss it, 3 answer it.
@@ -98,6 +98,8 @@ AI tools let teams ship code faster. The open question is whether that code is h
 - [[v-WJ-GMcvg1fs-28]] She is building cognitive tours: shareable paths of annotated waypoints through code, commits, requirements and decisions that record why and how a feature was built, to rebuild understanding later. (unattributed)
 - [[v-WJ-GMcvg1fs-29]] AI should remove needless friction but keep necessary friction: working slowly enough to understand decisions, user insights, abstractions and dependencies, for example by documenting them by hand as you build. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-30]] Teams can add friction through inspection meetings where authors explain how they built something, since a review checkbox does not show anyone actually understood the code. (sp-margaret-anne-storey)
+- [[v-ow1we5PzK-o-06]] Tests an agent writes after building a feature mirror the code rather than the intent, so they confirm choices instead of catching bugs; correctness criteria should be fixed before any code is written. (sp-luke-alvoeiro)
+- [[v-ow1we5PzK-o-15]] In building a Slack clone, validation never passed on the first attempt and follow-up features were almost always needed; half of the final code was tests, covering about 90% of it. (sp-luke-alvoeiro)
 
 ## Depended on by
 

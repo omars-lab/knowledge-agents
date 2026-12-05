@@ -20,8 +20,8 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 47** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-advait-sarkar]], [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-carina-prunkl]], [[sp-charlie-gedeon]], [[sp-robby-soave]].
+- **Rank 19th of 47** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-advait-sarkar]], [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-carina-prunkl]], [[sp-charlie-gedeon]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Jan 2025, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (6), TEDx Talks (3), Steve Adams (1), Katie Keene-Montgomery, Ph.D. (1).
 - **What the links do:** 1 ask it, 17 discuss it, 7 answer it.
@@ -62,6 +62,8 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 - [[v-3lPnN8omdPA-10]] Studies of tools built around AI provocations show that critical thinking can be measurably brought back into AI-assisted work while users still work faster. (sp-advait-sarkar)
 - [[v-3lPnN8omdPA-11]] Designed around preserving hands-on engagement, adding productive resistance and scaffolding metacognition, AI tools can enhance creativity and memory instead of eroding them, at work, at home and in education. (sp-advait-sarkar)
 - [[v-3lPnN8omdPA-12]] Human thinking is worth protecting even if AI out-thinks us, because humans may keep unrecognized unique strengths and thinking well underpins human agency and flourishing. (sp-advait-sarkar)
+- [[v-9CX6Sx_Z3ow-03]] AI already beats human readers at spotting lung cancer in scans, but it cannot say what it noticed, so we get good predictions without understanding why. (sp-adam-savage)
+- [[v-9CX6Sx_Z3ow-04]] When AI cracks a math problem without showing how, it breaks the way math builds shared understanding on earlier work; mathematicians must still work out the how and why before the field truly advances. (sp-adam-savage)
 - [[v-H3_6sRXr16M-04]] LLM help makes brainstormed ideas look more creative to raters, but it narrows the range of ideas, so the creativity boost may fade as outputs converge on the same things. (unattributed)
 - [[v-H3_6sRXr16M-06]] Earlier warnings that TV, games or the internet would ruin intelligence proved overblown, yet AI may differ because it uniquely spares us the effort of thinking, which people readily accept. (unattributed)
 - [[v-PB_y2A_K-18-19]] Losing a narrow skill to a dependable tool may be fine, but dependence raises vulnerability if the technology fails or is withdrawn, so backups or guaranteed availability are needed. (unattributed)

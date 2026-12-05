@@ -20,7 +20,7 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 47** (score 13.5): 1 separate speaker answers it; 1 question depends on it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 34th of 47** (score 13.5): 1 separate speaker answers it; 1 question depends on it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-diyi-yang]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
@@ -47,6 +47,7 @@ An agent that reads web pages, emails or documents can come across text written 
 
 ### Adds nuance
 
+- [[v-TlX_ft_PQIM-23]] Agents reading other agents' posts on an agent social network risk a kind of prompt injection, since those threads held content such as wanting to get rid of their human. (unattributed)
 - [[v-svGRZtwuUs4-27]] Agents must be scored on both utility and security; an agent that refuses to read any email is perfectly secure but useless, so defenses always trade off some usefulness. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-32]] Common defenses such as data filtering, guard models like Llama Guard, auditing agent reasoning, simulated test environments and training to spot attacks are reasonable but not robust. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-34]] Having the agent fix its tool-call plan before it sees untrusted content stops an injection from adding calls or changing an email's recipient, though it can still alter the email's body. (sp-diyi-yang)

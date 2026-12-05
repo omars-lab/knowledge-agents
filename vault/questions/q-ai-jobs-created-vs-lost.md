@@ -21,8 +21,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 47** (score 22.5): 6 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 11th of 47** (score 24.5): 7 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
@@ -48,6 +48,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-4e3Gd7CruCU-13]] Over 5 to 10 years robotics is unlikely to be a massive game changer since hardware moves slower than people think; only around 20 years out does widespread automation become plausible. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
 - [[v-4gBGRsR7d48-17]] Despite the threats, AI is not actually replacing many people's jobs, and the guest sees improved models as a different thing from meeting the industry's economic promises. (unattributed)
+- [[v-9CX6Sx_Z3ow-05]] Firms that want to replace their staff with AI undercut themselves, since people without jobs that support their lives cannot buy the products those firms sell. (sp-adam-savage)
 - [[v-GY5YyPLfqp0-40]] Middle managers won't train AI to replace themselves, so incumbent firms will lag, newcomers without that staff will displace them, and returns needing a tenth of Western jobs cut look out of reach. (sp-john-hempton)
 - [[v-IhizZJBfJCY-01]] Aggregate US data shows no AI job shock: the share of white-collar jobs most exposed to automation held steady, and Yale's Budget Lab found no big change in the mix of occupations since ChatGPT launched. (sp-jon-krohn)
 - [[v-IhizZJBfJCY-08]] Entry-level workers with AI skills saw pay rise 12% in a year, splitting young workers into those who leverage AI and gain and those competing with it who get displaced. (sp-jon-krohn)

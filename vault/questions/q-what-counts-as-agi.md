@@ -21,7 +21,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 47** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Rank 32nd of 47** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
@@ -41,6 +41,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Adds nuance
 
+- [[v--BcuCmf00_Y-03]] Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI. (unattributed)
+- [[v--BcuCmf00_Y-07]] Language models show early domain-general intelligence, doing reasonably across math, science, literature and programming, and are closer to passing the Turing test than anyone expected. (unattributed)
 - [[v-21EYKqUsPfg-04]] LLMs can forecast what a person would say but not what will actually happen; following Turing, the goal should be a machine that learns from the experience of acting and seeing results. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-11]] Having goals is the core of intelligence, following McCarthy's view that intelligence is the computational part of achieving goals; a system without goals merely behaves. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-22]] Understanding how a squirrel learns would get us most of the way to human intelligence; language is only a thin layer on top of what we share with animals. (unattributed)
@@ -65,6 +67,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-MKNbDYlFCFA-17]] The speaker rejects the widely held view that today's LLM-based AI will lead to artificial general intelligence. (sp-alex-lebrun)
 - [[v-PB_y2A_K-18-01]] Frontier AI capabilities are jagged: systems reach olympiad-gold maths and pass bar exams yet still fail basic tasks like counting objects in an image or letters in a word. (unattributed)
 - [[v-PB_y2A_K-18-02]] Unlike a human who passes the bar, an AI that aces the exam cannot simply be dropped into a law firm to replace a lawyer, because AI ability is not one ladder where hard skills imply easy ones. (unattributed)
+- [[v-Rh9vBczqMk0-01]] Ada Lovelace held in 1843 that a machine doing only what people deliberately programmed could not count as intelligent; it would have to originate ideas of its own. (unattributed)
 - [[v-_P9UykEJ3eU-01]] Experts disagree on what AGI means: some define it as a machine able to do any intellectual task a person can, others as transfer learning, carrying knowledge into new situations. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-02]] Today's large language models are not general intelligence: they are skilled but narrow pattern matchers, while AGI would understand, learn and adapt as well as or better than people. (sp-ian-bremmer)
 - [[v-_P9UykEJ3eU-03]] Because many language models have arguably already passed the Turing test, that test no longer marks AGI and experts are proposing new benchmarks for human-level cognition. (sp-ian-bremmer)

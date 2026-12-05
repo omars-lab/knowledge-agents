@@ -17,8 +17,8 @@ What an agent is, how far it can be trusted on its own, and where people stay in
 4. [[q-human-in-the-loop]] Where should a person stay in the loop when an agent acts?
 5. [[q-agent-hidden-instructions]] Can an AI agent be stopped from following instructions hidden in the pages, emails or files it reads?
 6. [[q-agent-access-limits]] How much access to a company's systems and data should an AI agent be given?
-7. [[q-agent-file-search-or-index]] Should an agent find what it needs by searching files directly, or through a prebuilt search index?
-8. [[q-many-agents-together]] Can many AI agents working together do what one model alone cannot?
+7. [[q-many-agents-together]] Can many AI agents working together do what one model alone cannot?
+8. [[q-agent-file-search-or-index]] Should an agent find what it needs by searching files directly, or through a prebuilt search index?
 
 ## How they depend on each other
 
@@ -30,8 +30,8 @@ graph TD
   q_human_in_the_loop["q-human-in-the-loop"]
   q_agent_hidden_instructions["q-agent-hidden-instructions"]
   q_agent_access_limits["q-agent-access-limits"]
-  q_agent_file_search_or_index["q-agent-file-search-or-index"]
   q_many_agents_together["q-many-agents-together"]
+  q_agent_file_search_or_index["q-agent-file-search-or-index"]
   q_what_makes_an_agent --> q_agent_reliability
   q_what_makes_an_agent --> q_workflow_or_agent
   q_agent_reliability --> q_workflow_or_agent
