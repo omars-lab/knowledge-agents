@@ -23,7 +23,9 @@ visibility: public
 - [[q-human-in-the-loop]] (question, as "in the loop")
 - [[v-F8NKVhkZZWI-09]] (claim, as "in the loop")
 - [[v-GY5YyPLfqp0-11]] (claim, as "in the loop")
+- [[v-HPf3LeUWnxw-02]] (claim, as "in the loop")
 - [[v-kIvjiH8yJoU-10]] (claim, as "human in the loop")
+- [[v-svGRZtwuUs4-16]] (claim, as "in the loop")
 
 ## Narrower
 

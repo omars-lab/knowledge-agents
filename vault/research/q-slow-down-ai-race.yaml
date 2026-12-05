@@ -1,0 +1,266 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-slow-down-ai-race
+researched_at: '2026-12-05'
+search_terms:
+- pause ai development
+- slow down ai race
+- international ai coordination agreement
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 67
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36271120
+  title: Palantir CEO Rejects Calls to Pause AI Development
+  where: Hacker News
+  date: '2023-06-10'
+  role: discusses
+  engagement: 93
+  comments: 191
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48403827
+  title: Anthropic Urges Global Pause in AI Development, Flags 'Self-Improvement' Risk
+  where: Hacker News
+  date: '2026-06-04'
+  role: discusses
+  engagement: 23
+  comments: 7
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49553675
+  title: Pause AI Development Now
+  where: Hacker News
+  date: '2026-09-03'
+  role: discusses
+  engagement: 12
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48406873
+  title: Anthropic calls for global pause in AI development before humans lose control
+  where: Hacker News
+  date: '2026-06-05'
+  role: discusses
+  engagement: 5
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49260243
+  title: Bernie Sanders calls on Silicon Valley to 'pause AI development'
+  where: Hacker News
+  date: '2026-08-11'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48411191
+  title: Anthropic urges pause in AI development, says industry needs 'brake pedal'
+  where: Hacker News
+  date: '2026-06-05'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49795193
+  title: What We Should Do During a Pause on AI Development
+  where: Hacker News
+  date: '2026-09-22'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40371234
+  title: Why Protesters Are Demanding Pause on AI Development
+  where: Hacker News
+  date: '2024-05-15'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35370985
+  title: Should we at some point pause AI development?
+  where: Hacker News
+  date: '2023-03-30'
+  role: asks
+  engagement: 1
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35357222
+  title: Why we shouldn’t pause AI development
+  where: Hacker News
+  date: '2023-03-29'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49553463
+  title: Sanders introduces bill to ban artificial superintelligence and pause AI
+  where: Hacker News
+  date: '2026-09-03'
+  role: discusses
+  engagement: 62
+  comments: 83
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49243219
+  title: Sanders urges OpenAI, Anthropic, Meta to pause AI develpmnt amid regulatory push
+  where: Hacker News
+  date: '2026-08-10'
+  role: discusses
+  engagement: 11
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49336393
+  title: The People Building a Way to Slow Down the AI Race
+  where: Hacker News
+  date: '2026-08-17'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49741892
+  title: 'Nobody Is Driving: The AI Race Nobody Can Slow Down'
+  where: Hacker News
+  date: '2026-09-17'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35551164
+  title: 'State of AI co-author: we must slow down the race to god-like AI'
+  where: Hacker News
+  date: '2023-04-13'
+  role: discusses
+  engagement: 21
+  comments: 49
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35565972
+  title: We must slow down the race to God-like AI
+  where: Hacker News
+  date: '2023-04-14'
+  role: discusses
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44018725
+  title: Tech giants honestly admit they'll unleash AGI even if it kills us all
+  where: Hacker News
+  date: '2025-05-18'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=BwKGHjo7dxM
+  title: We Must PAUSE AI Development
+  where: Senator Bernie Sanders
+  date: null
+  role: discusses
+  engagement: 99366
+- site: youtube
+  url: https://www.youtube.com/watch?v=nVhr0FHOWn8
+  title: Pause AI Development NOW
+  where: Senator Bernie Sanders
+  date: null
+  role: discusses
+  engagement: 414398
+- site: youtube
+  url: https://www.youtube.com/watch?v=TGGjXr3yFFs
+  title: 'PauseAI CEO: “We Have 6 Months Left” | How Close Is AGI? S1E01'
+  where: Julien de Waal
+  date: null
+  role: discusses
+  engagement: 26481
+- site: youtube
+  url: https://www.youtube.com/watch?v=b8uS-yjc-3Q
+  title: Top AI CEOs calling for pause in development
+  where: CBS 8 San Diego
+  date: null
+  role: discusses
+  engagement: 18407
+- site: youtube
+  url: https://www.youtube.com/watch?v=ogSAL1IFHRk
+  title: What could a global pause on AI look like?
+  where: CBS News
+  date: null
+  role: discusses
+  engagement: 9178
+- site: youtube
+  url: https://www.youtube.com/watch?v=eXDVmCQj1Vo
+  title: Tech Leaders Call for Slowdown in the AI Race
+  where: TODAY
+  date: null
+  role: discusses
+  engagement: 5672
+- site: youtube
+  url: https://www.youtube.com/watch?v=H427s1MydlU
+  title: Tech CEOs urge slowdown of AI race amid safety concerns
+  where: ABC News
+  date: null
+  role: discusses
+  engagement: 331276
+- site: youtube
+  url: https://www.youtube.com/watch?v=H5ChGKcL4zI
+  title: AI CEOs Want to Slow Down. The AI Race Won't.
+  where: The Daily Carnage
+  date: null
+  role: discusses
+  engagement: 3914
+- site: youtube
+  url: https://www.youtube.com/watch?v=kSuPA_BjJN8
+  title: Pressure on AI Industry to Slow the Race
+  where: Bloomberg Podcasts
+  date: null
+  role: discusses
+  engagement: 5920
+- site: youtube
+  url: https://www.youtube.com/watch?v=bbnLEUoqUfc
+  title: Can Anyone Slow Down the AI Race?
+  where: The Science?
+  date: null
+  role: asks
+  engagement: 911
+- site: youtube
+  url: https://www.youtube.com/watch?v=g1bqJPEGWHE
+  title: Should the U.S. slow down the AI race? Debate with Robby Soave and Batya Ungar-Sargon | Prove It!
+  where: NewsNation
+  date: null
+  role: discusses
+  engagement: 11449
+- site: youtube
+  url: https://www.youtube.com/watch?v=MYIK3CiyKuQ
+  title: 'The AI Race, Explained: 4 of 5 CEOs Say ''Slow Down.'' Here''s the Bill.'
+  where: Follow That Bee
+  date: null
+  role: discusses
+  engagement: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=vBoKkUQuNJ8
+  title: Anthropic CEO Dario Amodei says U.S.-China AI race poses "toughest dilemma"
+  where: Face the Nation and CBS News
+  date: null
+  role: discusses
+  engagement: 73855
+- site: youtube
+  url: https://www.youtube.com/watch?v=4jYdhEpmIQs
+  title: AI Rivals Sued for Coordinating a Slowdown Agreement [Model Behavior]
+  where: Neural Newscast
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=gx6KcMLC5-o
+  title: What’s the Endgame of the AI Race?
+  where: Late Stage
+  date: null
+  role: discusses
+  engagement: 9383

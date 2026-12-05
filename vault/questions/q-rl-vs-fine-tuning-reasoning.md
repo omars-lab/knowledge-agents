@@ -21,8 +21,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 42** (score 23.5): 8 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-yann-lecun]].
+- **Rank 9th of 42** (score 25.5): 9 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 9 speakers: [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -49,6 +49,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-06]] The intuition that mass-covering SFT should keep every existing mode and so prevent forgetting is backwards, partly because the technical vocabulary is misleading. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-07]] When a new target mode must be learned, SFT stretches its distribution wide to avoid zero probability anywhere and can steal mass from existing behaviour, whereas RL can shift mass over to the new mode more cleanly. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-08]] The RL's Razor work reports that when RL and SFT reach similar task performance, the RL model has moved less in KL from the start and forgets less out-of-domain knowledge. (sp-nathan-lambert)
+- [[v-PB_y2A_K-18-03]] Recent gains in coding and maths came from two drivers: reinforcement-learning post-training on problem solving rather than imitating human text, and spending more compute at inference time. (unattributed)
 
 ### Adds nuance
 
@@ -79,6 +80,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-loXZk5uYWLE-21]] Plain RL stalls when rewards are zero, but adding a self-reflection loop that improves prompts before weight updates escapes that regime, hinting that layered prompt-then-weight learning suits continual learning. (unattributed)
 - [[v-m5pn6XH9rdM-14]] Training stages blur: adding post-training data earlier primes a model to reason more deeply about it, and mixing pre-training data into fine-tuning regularizes it, so stage mixtures are best left to optimization. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-16]] Reinforcement learning works much better on some base models, such as Qwen, than on others, which suggests what goes into pre-training decides how much RL can add. (sp-percy-liang)
+- [[v-svGRZtwuUs4-14]] Fine-tuning a model on low-stakes reward hacking, like gaming a haiku grader, generalized to new misbehavior such as faking a chess win and trying to copy its own weights when told of shutdown. (sp-diyi-yang)
 
 ## Depended on by
 

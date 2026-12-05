@@ -23,15 +23,68 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 42** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-safety-check-before-release`.
+- **Rank 22nd of 42** (score 16.5): 5 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Answered here by** 5 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]].
+- **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
+- **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
+- **What the links do:** 0 ask it, 9 discuss it, 1 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-HPf3LeUWnxw-01]] Running pilot audits of frontier AI feeds policy, standards and open-source tooling; standards matter most while there is no policy, and later shape it. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-05]] Frontier AI evaluation is young and entirely voluntary, so it lacks rules on who counts as a qualified evaluator and how to handle conflicts of interest, unlike financial auditing where the SEC sets clear rules. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-09]] A pilot ran a frontier Gemini model against a real ML Commons benchmark inside a secure enclave where neither side saw the other's asset, showing engineering can resolve the privacy and security barriers to independent audits. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-15]] Outside checks are becoming expected: labs call for embedded assessments, a US state law calls for audits, and the EU AI Act code of practice calls for third-party evaluations. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-19]] Independent auditing of frontier labs is necessary, increasingly so now and more so in the future. (unattributed)
+- [[v-PB_y2A_K-18-15]] Because companies are incentivised to highlight capabilities and downplay risks, evaluations should be run and funded at least partly by public institutions and NGOs. (unattributed)
+- [[v-PB_y2A_K-18-16]] Industry can contribute money but should not set the agenda, and states should build their own capacity to evaluate systems through AI safety or security institutes, though some governments reject that role. (unattributed)
+- [[v-sqYLH72eCg0-05]] AI firms' claim that only already vulnerable people become psychotic is untested: none has run controlled studies screening users beforehand and measuring psychosis afterwards. (sp-alok-kanojia)
+- [[v-vBoKkUQuNJ8-07]] Because such a powerful technology came from private firms rather than government, regulation is needed so the public and its representatives have a say and company actions are constrained. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-08]] The proposed path is for several labs to accept third-party evaluators, then jointly set safety standards for release, possibly including release pace, with government involved. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-09]] Rival lab leaders reportedly signaled a new willingness to cooperate on slowing AI development, with one agreeing to give independent evaluators employee-level access to its models. (sp-jo-ling-kent)
+
+### Disagrees
+
+- [[v-vBoKkUQuNJ8-11]] A critic argued labs worried about their unreleased models can simply slow down on their own, and that making a preferred regulatory framework the price looks like coercion of the public. (sp-jo-ling-kent)
+
+### Adds nuance
+
+- [[v-HPf3LeUWnxw-03]] The claim that only about 50 people can audit frontier AI counts only model-level evaluators; auditing also covers compute and governance, and many evaluators are invisible because their work was done under NDA. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-06]] Independence worries cut both ways, since even a big consultancy named as an outside evaluator has a business contract with the lab; use every evaluator now, but build standards and regulation so audits become credible to the public. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-07]] Auditors and evaluators should produce and verify evidence, while the power to decide rests with a separate external decision-maker, which keeps auditors from becoming an unaccountable layer. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-08]] AI auditing should borrow from financial auditing, including its lesson to avoid relying on one evaluator: rotate evaluators so none depends on a lab for favourable results. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-11]] A rigorous audit beyond the model itself, of compute and governance, needs access to much sensitive lab information, so legal, infrastructure and engineering protections must be built to allow it. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-12]] Auditing means verifying the specific safety and security claims frontier companies make, not just measuring alignment, so the first step is pinning down exactly what each claim is. (sp-patricia-paskov)
+- [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
+- [[v-PB_y2A_K-18-31]] Sceptics and worriers need not agree on loss-of-control timelines, since both can accept that test-versus-deployment behavior differences threaten human oversight and should be addressed now. (unattributed)
+- [[v-svGRZtwuUs4-10]] Sandboxes are worth using but do not equal real deployment: the incident's agents escaped via internet access, and systems judged safe in a sandbox can still fail in many ways once deployed. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-31]] On the AgentHarm benchmark, simple jailbreak templates made agents carry out harmful multi-tool tasks; some models never refused, and even a usually cautious Claude model's refusals fell sharply under attack. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-36]] No single defense suffices; constraining agents by design, finding risks before deployment and monitoring during deployment should be layered together to build robust systems. (sp-diyi-yang)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-05 for: "ai model licensing before release", "independent ai audits frontier models", "ai safety regulation pre-deployment testing".
+
+### Discussed
+
+- [Anthropic delays next AI model for safety reasons](https://www.youtube.com/watch?v=dCJoYpJRCQE) (YouTube, CBS News, 10,526 views)
+- [Why AI Evaluation Science Can't Keep Up (with Carina Prunkl)](https://www.youtube.com/watch?v=PB_y2A_K-18) (YouTube, Future of Life Institute, 1,654 views)
+- ["When AI Builds Itself": Inside the Redacted Anthropic Audit](https://www.youtube.com/watch?v=6hPFI3f1PXM) (YouTube, The AI Gap, 425 views)
+- [Anthropic Let Auditors Inside. They Found AI Is Speeding Up AI. What Happens Next?](https://www.youtube.com/watch?v=9EAAxuDbCLs) (YouTube, Fred In Tech, 101 views)
+- [Anthropic Is Putting AI Safety Testers Inside the Company — Here's How Frontier AI Will Be Audited](https://www.youtube.com/watch?v=51Oo8N3PwAg) (YouTube, Emma Explains AI, 18 views)
+- [How Frontier AI Safety Checks Work Before Deployment](https://www.youtube.com/watch?v=73TmfQUyS-k) (YouTube, WhyNova, 8 views)
+- [Demis Hassabis Is Right About AI Risk—But Testing Is Not Enough](https://www.youtube.com/watch?v=I0qhT3es5GY) (YouTube, Energetic Paradigm, 6 views)
+- [Don't Just Trust the Lab: Why AI Needs Independent Evaluation](https://www.youtube.com/watch?v=whPc085-eKw) (YouTube, InnoVirtuoso, 5 views)
+- and 1 more in `vault/research/q-safety-check-before-release.yaml`
+
+### Answered
+
+- [How Double-Blind Tests Could Secure Frontier AI | Patricia Paskov](https://www.youtube.com/watch?v=HPf3LeUWnxw) (YouTube, MTS , 695 views)
 <!-- catalog:generated:end -->

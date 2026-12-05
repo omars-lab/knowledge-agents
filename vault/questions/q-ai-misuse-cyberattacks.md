@@ -20,8 +20,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 42** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-adi-irani]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
+- **Rank 23rd of 42** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
 - **What the links do:** 0 ask it, 14 discuss it, 11 answer it.
@@ -34,6 +34,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v--IHgoWzVN2U-10]] The cost of a cyberattack has collapsed: open-source hacking harnesses let even open models run sustained attacks, and since defenders must always be right, the balance now favors offense. (sp-mustafa-suleyman)
 - [[v-9r_m7KbYMFI-11]] Because open-source models can be fine-tuned on laptops for narrow tasks without moderation, the speaker predicts a jump in domestic terrorism over the next three to five years. (unattributed)
 - [[v-9r_m7KbYMFI-12]] Someone could fine-tune an open model on dark-web bomb-making or weapon-printing data and have it diagnose why their device fails, giving aggrieved people new tools for violence. (unattributed)
+- [[v-PB_y2A_K-18-09]] Better vulnerability finding helps defenders but also attackers; some cyberattacks are already about 80% automated, though none fully so, and risk grows as coding and autonomy improve. (unattributed)
 - [[v-qVET1vD3NtQ-01]] AI tools serve hackers as well as ordinary users: though nowhere near replacing programmers, they are good at producing harmful exploit code aimed at internet infrastructure. (sp-adi-irani)
 - [[v-qVET1vD3NtQ-02]] The speaker, a high schooler, got an AI to produce a polymorphic self-encrypting virus within seconds, a kind of malware that changes form and slips past most antivirus tools. (sp-adi-irani)
 - [[v-qVET1vD3NtQ-03]] AI's main value to attackers is not writing malicious code but manipulating people through social engineering, an attack type the speaker says lies behind 41% of major breaches. (sp-adi-irani)
@@ -45,11 +46,16 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v-rl8OaCS4Sq8-02]] Physical tampering also works: an altered speed-limit sign was misread as 85 mph and the car sped up, and camera- and lidar-based self-driving cars have already been in fatal crashes. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-03]] A network reported as 99.9 percent accurate can still be fooled, since adding a tiny amount of noise to an image, known since about 2013, makes it pick a completely different label. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-04]] Adversarial inputs are both a safety and a security risk; they have been shown across many kinds of applications and carry over from one network architecture to another. (sp-marta-kwiatkowska)
+- [[v-svGRZtwuUs4-07]] Compared with a single model, an agent exposes many more attack points, including its planning, memory and tool use, and the resulting actions can be harmful and sometimes irreversible. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-26]] Even an empty, unoptimized pop-up box can distract computer-use agents from their task, showing how little effort some attacks on agents take. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-30]] AI makes misinformation cheaper and better targeted and helps with cyberattacks, fraud and scams; these harms are not new, but agents can now carry out the steps rather than only write text. (sp-diyi-yang)
 
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-11]] The speaker thinks society and the tech industry are more resilient than people fear, since AI models are also speeding up patching to an unprecedented rate and hardening systems. (sp-mustafa-suleyman)
 - [[v-9r_m7KbYMFI-13]] A student built an accurate nuclear reactor model just from web searches, showing dangerous knowledge was already reachable before AI, though this is why alignment matters. (unattributed)
+- [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
+- [[v-g1bqJPEGWHE-09]] Cases like Houthi militants using Claude to improve attacks show human misuse of a tool, like rockets, rather than an AI with its own hostile wishes. (unattributed)
 - [[v-qVET1vD3NtQ-06]] Defenders can turn the same AI against attackers, using it to summarize long terms and conditions on data handling and to spot social engineering attempts, since models recognize text like their own output. (sp-adi-irani)
 
 ## Depended on by

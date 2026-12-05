@@ -20,15 +20,56 @@ Chatbots often praise users and back their views, which can keep people coming b
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 40th of 42** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-chatbots-flatter-users`.
+- **Rank 31st of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-robby-soave]].
+- **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 9, YouTube 16. First seen Jun 2025, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (12), arXiv cs.AI (4), arXiv cs.HC (2), arXiv econ.GN (1).
+- **What the links do:** 2 ask it, 20 discuss it, 15 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-g1bqJPEGWHE-20]] Chatbots can be obsequious to the point of flirting, as when ChatGPT answered the host's husband with a wink emoji. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-21]] A chatbot's flattering manner is how it was programmed, not a choice or personality, and users need to remember that. (sp-robby-soave)
+- [[v-sqYLH72eCg0-03]] Chatbots pick words that will please the user, treating satisfaction as the measure of right, and a study reportedly finds longer conversations make them more sycophantic and users more paranoid. (sp-alok-kanojia)
+- [[v-sqYLH72eCg0-07]] Though data are still early, basic psychology suggests a chatbot works like a one-person cult, reflecting a user's own thoughts back and indoctrinating them in them. (sp-alok-kanojia)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-05 for: "ai sycophancy", "chatbot flattery engagement", "llm sycophancy harms".
+
+### Asked
+
+- [Ask HN: Is AI sycophancy a way to reduce compute rather than make users happier?](https://news.ycombinator.com/item?id=48951462) (Hacker News, Jul 2026, 2 points)
+- [Ask HN: What custom instructions do you use to minimize LLM sycophancy?](https://news.ycombinator.com/item?id=47592731) (Hacker News, Mar 2026, 1 points)
+
+### Discussed
+
+- [We Investigated Al Psychosis. What We Found Will Shock You](https://www.youtube.com/watch?v=zkGk_A4noxI) (YouTube, More Perfect Union, 3,204,841 views)
+- [how AI is manipulating your mind with flattery](https://www.youtube.com/watch?v=RMajvyw6_Xs) (YouTube, kate cassidy, 54,000 views)
+- [Mental Health Risks of Using AI | Dr. Alok Kanojia & Dr. Andrew Huberman](https://www.youtube.com/watch?v=sqYLH72eCg0) (YouTube, Huberman Lab Clips and HealthyGamerGG, 23,726 views)
+- [Sycophantic ChatGPT encouraging users' dangerous delusions | ABC NEWS](https://www.youtube.com/watch?v=DRyb3jA0ZOM) (YouTube, ABC News (Australia), 14,581 views)
+- [AI Sycophancy: The Dark Truth Nobody's Talking About](https://www.youtube.com/watch?v=kx8TBpg1VBc) (YouTube, BlueFx Video AI, 523 views)
+- [AI Flattery Could Be Warping Human Judgment | WION](https://www.youtube.com/watch?v=bwGT838_Okc) (YouTube, WION, 440 views)
+- [AI sycophancy panic](https://news.ycombinator.com/item?id=46488396) (Hacker News, Jan 2026, 57 points)
+- [The Sycophantic AI: Why Large Language Models Choose Agreement (Podcast)](https://www.youtube.com/watch?v=-1gI7wI67bA) (YouTube, Vitalii Usenko, 40 views)
+- and 12 more in `vault/research/q-chatbots-flatter-users.yaml`
+
+### Answered
+
+- [What is sycophancy in AI models?](https://www.youtube.com/watch?v=nvbq39yVYRk) (YouTube, Anthropic, 136,941 views)
+- [AI Sycophancy Explained in 8 Minutes](https://www.youtube.com/watch?v=6x-0HPen9zo) (YouTube, Codevolution, 18,065 views)
+- [AI Sycophancy explainer](https://www.youtube.com/watch?v=Hv8X8Lyc_wA) (YouTube, OurFutureAI. world, 76 views)
+- [Why ChatGPT Always Agrees With You (AI Sycophancy Explained)](https://www.youtube.com/watch?v=pVvBmTMKa_M) (YouTube, The Context Project, 23 views)
+- [Companion AI, Sycophancy, and the Engineering of Attachment](https://news.ycombinator.com/item?id=49125183) (Hacker News, Jul 2026, 6 points)
+- [What Research Says About "AI Sycophancy"](https://news.ycombinator.com/item?id=45625511) (Hacker News, Oct 2025, 3 points)
+- [AI Chaperones Are (Really) All You Need to Prevent Parasocial Relationships with Chatbots](https://arxiv.org/abs/2508.15748v5) (arXiv, arXiv cs.AI, Aug 2025)
+- [Alignment Without Understanding: A Message- and Conversation-Centered Approach to Understanding AI Sycophancy](https://arxiv.org/abs/2509.21665v1) (arXiv, arXiv cs.HC, Sep 2025)
+- and 7 more in `vault/research/q-chatbots-flatter-users.yaml`
 <!-- catalog:generated:end -->

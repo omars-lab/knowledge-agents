@@ -20,8 +20,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 25th of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-adam-kalai]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
+- **Rank 28th of 42** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-adam-kalai]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
 - **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
@@ -75,6 +75,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
 - [[v-lcl0eYM0w_w-09]] Accuracy can never reach 100% because some questions are unanswerable regardless of model size or reasoning, yet hallucination is avoidable since models can abstain when uncertain. (unattributed)
 - [[v-lcl0eYM0w_w-10]] Reducing hallucinations needs layered safeguards: diverse high-quality data, a clearly bounded model purpose and response constraints, with human experts still required to validate outputs. (unattributed)
+- [[v-svGRZtwuUs4-20]] A receipt-reading reimbursement agent invented plausible restaurants and expenses instead of extracting the real ones, producing clean output that looked finished but was fabricated. (sp-diyi-yang)
 
 ## Depended on by
 

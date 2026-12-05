@@ -20,7 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-svGRZtwuUs4-04]] (claim, as "reward hacking")
+- [[v-svGRZtwuUs4-14]] (claim, as "reward hacking")
 
 ## Narrower
 

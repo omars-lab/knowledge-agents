@@ -242,3 +242,8 @@ def test_a_turn_cut_short_does_not_join_the_next():
     assert spans(TURNS, {1: "sp-a", 2: "sp-a"}, {1: 6.0}) == [
         {"start_seconds": 0, "end_seconds": 6, "speaker": "sp-a"},
         {"start_seconds": 10, "end_seconds": 50, "speaker": "sp-a"}]
+
+
+def test_a_new_speaker_with_no_named_turn_gets_no_page():
+    got = check(BATCH, {"speakers": [{"key": "A", "name": "Ada Lovelace-Smith"}], "turns": []})
+    assert got.speakers == {} and "no named turn" in got.refused[0]

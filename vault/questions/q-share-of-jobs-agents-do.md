@@ -21,7 +21,7 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 42** (score 30.5): 9 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 7th of 42** (score 30.5): 9 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 9 speakers: [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]], [[sp-sabrina-ramonov]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
@@ -41,6 +41,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-10]] The speaker doubts AI will take millions of jobs; the bigger worry is misuse, such as AI seizing weapons or running cyberattacks, which needs guardrails and security safeguards. (sp-gagan-biyani)
+- [[v-PB_y2A_K-18-02]] Unlike a human who passes the bar, an AI that aces the exam cannot simply be dropped into a law firm to replace a lawyer, because AI ability is not one ladder where hard skills imply easy ones. (unattributed)
 - [[v-SHiZJf6hfjk-28]] Fully automating a job is hard: the automatic telephone switch dated from the 1890s, yet the last traditional US operator lost the job only in 1978. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-37]] Full workflow automation is harder and slower than AI leaders suggest; people are more likely to be augmented, though the shift to a new economy may be rocky over 10 to 20 years. (unattributed)
@@ -73,6 +74,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-GY5YyPLfqp0-11]] He would not yet entrust money to a fund with no humans in the loop and distrusts heavily AI-driven firms, because an agent is only as good as whoever trained it. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
 - [[v-IhizZJBfJCY-10]] Only about 10,000 of nearly 300,000 firms studied had hired staff to integrate generative AI, so most companies are still far from real AI adoption. (sp-jon-krohn)
+- [[v-PB_y2A_K-18-06]] The task-horizon results mostly cover software engineering, a narrow slice of work, and a human task taking a month includes waiting, data gathering and other activities an AI does not do. (unattributed)
 - [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
 - [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
@@ -84,6 +86,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
 - [[v-aI7XknJJC5Q-05]] AI-written work often looks polished yet contains errors people miss; about half of CNET's first 75 AI-written articles had mistakes editors did not catch, the so-called workslop problem. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-19]] A recently reported study found AI systems could actually do only about 2.5 percent of the jobs people tried them on, far below the hopes driving chip demand. (sp-gary-marcus)
+- [[v-g1bqJPEGWHE-25]] AI could do much of a title search, but rules requiring a human to sign off and appear in court will keep such work from being fully automated. (unattributed)
 - [[v-xqcl9dAAkC0-09]] It is still early for agents in production: few companies beyond big tech and top startups have deployed them successfully at scale. (sp-sabrina-ramonov)
 
 ## Depended on by

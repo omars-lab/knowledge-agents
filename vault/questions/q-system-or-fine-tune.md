@@ -20,7 +20,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 27th of 42** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 36th of 42** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 5 speakers: [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
@@ -45,6 +45,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-loXZk5uYWLE-14]] On current continual learning benchmarks every leading method learns in context or through an external memory harness, so a fair comparison with learning in the weights is still missing. (unattributed)
 - [[v-loXZk5uYWLE-17]] Plain fine-tuning does poorly on reversals, syllogisms and rephrasings, but fine-tuning on augmented, rephrased training data can do better than in-context learning. (unattributed)
 - [[v-loXZk5uYWLE-23]] Synthetic data does not make information from nothing; it uses a model to make latent information explicit, which plain fine-tuning misses unless data is augmented, replayed or reasoned over before distilling. (sp-ilija-lichkovski)
+- [[v-pj4V994ub-Y-14]] Cursor's benchmarks held the model and harness fixed and only added semantic search, and every model performed better, showing that how the agent sees the code is a lever separate from the model. (unattributed)
+- [[v-pj4V994ub-Y-22]] The gain from better retrieval depends on model and task: one Codex model used fewer tokens and less time, while another showed no improvement at all. (unattributed)
 
 ## Depended on by
 

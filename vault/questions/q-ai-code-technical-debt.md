@@ -21,8 +21,8 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-bill-harding]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
+- **Rank 27th of 42** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).
 - **What the links do:** 4 ask it, 17 discuss it, 3 answer it.
@@ -75,6 +75,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 - [[v-WJ-GMcvg1fs-20]] Interview research found that troubleshooting code developers do not understand drains heavy cognitive effort, so AI-generated code that breaks unexpectedly is a major source of fatigue. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-22]] Cognitive surrender, accepting AI output while giving up understanding and the chance to learn, feeds cognitive debt and erodes skills. (unattributed)
 - [[v-WJ-GMcvg1fs-24]] Warning signs of mounting cognitive and intent debt include burnout, less talk among teammates, changes breaking with nobody knowing who can fix them, surprises, and unhappier users despite faster delivery. (sp-margaret-anne-storey)
+- [[v-svGRZtwuUs4-23]] When trying to improve after losses, coding agents bolted on new code for each corner case instead of refining what worked or rethinking the strategy, unlike an experienced human player. (sp-diyi-yang)
 
 ### Adds nuance
 

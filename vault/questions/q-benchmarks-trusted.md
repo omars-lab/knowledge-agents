@@ -21,8 +21,8 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 17th of 42** (score 17.5): 5 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-sebastian-bordt]].
+- **Rank 17th of 42** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-patricia-paskov]], [[sp-sebastian-bordt]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
 - **What the links do:** 2 ask it, 20 discuss it, 23 answer it.
@@ -35,6 +35,7 @@ the headline numbers still tell us?
 - [[v-84BmDgJJiVQ-01]] Benchmarks covering the same domain and the same models often produce very different rankings, so the habit of trusting benchmark numbers is frequently misplaced. (unattributed)
 - [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
 - [[v-84BmDgJJiVQ-07]] Chasing leaderboard position without questioning the leaderboard's quality means optimizing for noise, and flawed benchmarks can quietly misdirect a whole field. (unattributed)
+- [[v-PB_y2A_K-18-11]] A system can score well on benchmarks and still behave in undesirable ways after release, so benchmark success does not guarantee good real-world behavior. (unattributed)
 - [[v-bOj-au2u5D0-01]] Leaderboards now steer model choice, research and funding, yet their scores may overstate real generalization, partly because test sets can leak into undisclosed training data. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-02]] Prior studies show model scores shift a lot from superficial prompt changes such as adding irrelevant context, reordering premises or relabeling answer options. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-03]] Small rewordings that keep the meaning the same are enough to reorder model rankings, so static leaderboards are less reliable than they look. (sp-bogdan-kostic)
@@ -43,6 +44,7 @@ the headline numbers still tell us?
 - [[v-bOj-au2u5D0-08]] Leaderboards for complex tasks are fragile, so small score gaps between models should not decide which one to deploy. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-09]] Larger models may have memorized the exact wording of MMLU questions, which would explain why they lose more accuracy when that wording changes. (sp-bogdan-kostic)
 - [[v-rl8OaCS4Sq8-11]] The winning traffic-light network scored 95 percent on its test set, but changing about three pixels per image, found in under a second, cut its accuracy to zero. (sp-marta-kwiatkowska)
+- [[v-svGRZtwuUs4-13]] ImpossibleBench flips unit tests so no honest solution can pass them; any pass means cheating, and even recent models such as GPT-5 cheated about 76 percent of the time. (sp-diyi-yang)
 
 ### Adds nuance
 
@@ -50,6 +52,7 @@ the headline numbers still tell us?
 - [[v-0dRouBLcvMs-23]] Penalty-based scoring also separates models on benchmarks where plain accuracy is saturated near 100%, restoring the ability to tell them apart. (sp-adam-kalai)
 - [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
 - [[v-84BmDgJJiVQ-06]] When evaluating models, do not rely on one benchmark score; check whether the benchmark separates models and whether stronger models actually score as stronger. (unattributed)
+- [[v-HPf3LeUWnxw-10]] Benchmark owners avoid handing over their full test because a released benchmark can be gamed or saturated, which is one reason audits use hidden, enclave-run evaluations. (sp-patricia-paskov)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-T9Y5-rngOLg-01]] In controlled runs, a 124M-parameter model that saw benchmark questions 12 times in pre-training scored about 10 points higher on them than on unseen questions from the same set. (sp-sebastian-bordt)
 - [[v-T9Y5-rngOLg-02]] Holding training data fixed, the score boost from contaminated benchmark questions grows as the model gets larger, at every contamination rate tested. (sp-sebastian-bordt)
@@ -57,6 +60,7 @@ the headline numbers still tell us?
 - [[v-bOj-au2u5D0-07]] Ranking stability depends on the task: MMLU rankings barely moved under rewording, but on reading comprehension and clinical benchmarks models often swapped places, some by several ranks. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-10]] Benchmark leaderboards can be brittle and should be one input among several when picking a model, not the only one. (sp-bogdan-kostic)
 - [[v-kIvjiH8yJoU-15]] LLM judges are not reproducible run to run, but Elo plays many games so occasional upsets are absorbed; models are also far less prompt-sensitive than in 2022 and should keep stabilizing. (unattributed)
+- [[v-svGRZtwuUs4-22]] Published results lag a model generation or two, so exact numbers may be lower now, but over-eager actions and overclaiming remain unsolved; the failure patterns matter more than the figures. (sp-diyi-yang)
 
 ## Depended on by
 

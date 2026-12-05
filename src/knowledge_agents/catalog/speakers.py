@@ -171,6 +171,11 @@ def check(batch: dict[str, Any], answers: dict[str, Any], words: list[Word] | No
         else:
             labels[n] = keys[key]
     out.spans = spans([turns[n] for n in sorted(turns)], labels, ends)
+    for sid in [s for s in out.speakers if s not in labels.values()]:
+        # A new speaker with no turn would get a page that links to nothing they said.
+        if out.speakers[sid]["new"]:
+            del out.speakers[sid]
+            out.refused.append(f"speaker {sid} has no named turn, so no page is made for them")
     return out
 
 

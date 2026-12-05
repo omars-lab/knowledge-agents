@@ -22,15 +22,69 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 42nd of 42** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-slow-down-ai-race`.
+- **Rank 16th of 42** (score 22): 5 separate speakers answer it; contested: 4 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]].
+- **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
+- **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
+- **What the links do:** 2 ask it, 29 discuss it, 1 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-g1bqJPEGWHE-04]] Anthropic's chief executive called the resignation warnings overblown yet argued labs should deliberately slow capability gains, use the time well, and could hand control to the right coalition of governments. (sp-batya-ungar-sargon)
+- [[v-vBoKkUQuNJ8-04]] A feasible first US-China deal would extend the Biological Weapons Convention so neither side uses AI for bioweapons or releases models that bioterrorists could exploit. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-08]] The proposed path is for several labs to accept third-party evaluators, then jointly set safety standards for release, possibly including release pace, with government involved. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-09]] Rival lab leaders reportedly signaled a new willingness to cooperate on slowing AI development, with one agreeing to give independent evaluators employee-level access to its models. (sp-jo-ling-kent)
+
+### Disagrees
+
+- [[v-g1bqJPEGWHE-06]] If every American lab slowed down together, China would simply pull ahead, so a national slowdown defeats itself. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-10]] As with nuclear arms, rivals will build AI regardless, and mutual possession may produce a stable stalemate, which beats leaving the technology only to adversaries. (sp-robby-soave)
+- [[v-g1bqJPEGWHE-18]] Labs should be transparent with Congress, but an open-ended pause shutting AI development down entirely would be absurd. (sp-robby-soave)
+
+### Adds nuance
+
+- [[v-HPf3LeUWnxw-16]] Piloting verification tools at lab level now would prepare for an international regime in which the US and China could check each other's claims about pacing or slowing down, though that is also a huge political problem. (sp-patricia-paskov)
+- [[v-HPf3LeUWnxw-18]] International AI verification needs agreed claims, mutual verification technology and political bodies; nuclear experience shows agreeing definitions takes ages, so that and the technical work should start now. (unattributed)
+- [[v-g1bqJPEGWHE-01]] A researcher who quit Anthropic says neither it nor OpenAI behaves responsibly, since both are pushing toward self-improving superintelligence and gambling with human lives. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-05]] A skeptic argues labs that think AI is dangerous could slow themselves, but instead ask government to force it because none wants to fall behind and they hope to form a protective cartel. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-16]] Pacing the frontier is reasonable in principle, but if leading labs slow down, a competitor further behind may refuse and catch up. (sp-robby-soave)
+- [[v-g1bqJPEGWHE-17]] If OpenAI and Anthropic coordinated to slow down, they could breach antitrust law, since rivals are supposed to compete rather than agree on pace. (sp-robby-soave)
+- [[v-vBoKkUQuNJ8-03]] The geopolitical race with China, more than commercial rivalry, is what most limits slowing down; still, withholding chips from authoritarian states and tightening security against theft could buy some extra time. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-05]] A joint speed limit on AI progress would matter more long term but will be very hard, because the military advantage of pulling ahead gives both sides huge incentives to defect. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-06]] Any pact to slow AI needs airtight ways to verify the other side is not cheating, which could take years and may prove impossible, though it is worth attempting. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-10]] Even while calling its models dangerous and urging a slowdown, the lab says it will keep releasing advanced models. (sp-jo-ling-kent)
+- [[v-vBoKkUQuNJ8-11]] A critic argued labs worried about their unreleased models can simply slow down on their own, and that making a preferred regulatory framework the price looks like coercion of the public. (sp-jo-ling-kent)
+- [[v-vBoKkUQuNJ8-12]] The lab head opposes an outright ban on superintelligence but considers a mandated kill switch for AI systems a good idea. (sp-jo-ling-kent)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-05 for: "pause ai development", "slow down ai race", "international ai coordination agreement".
+
+### Asked
+
+- [Can Anyone Slow Down the AI Race?](https://www.youtube.com/watch?v=bbnLEUoqUfc) (YouTube, The Science?, 911 views)
+- [Should we at some point pause AI development?](https://news.ycombinator.com/item?id=35370985) (Hacker News, Mar 2023, 1 points)
+
+### Discussed
+
+- [Pause AI Development NOW](https://www.youtube.com/watch?v=nVhr0FHOWn8) (YouTube, Senator Bernie Sanders, 414,398 views)
+- [Tech CEOs urge slowdown of AI race amid safety concerns](https://www.youtube.com/watch?v=H427s1MydlU) (YouTube, ABC News, 331,276 views)
+- [We Must PAUSE AI Development](https://www.youtube.com/watch?v=BwKGHjo7dxM) (YouTube, Senator Bernie Sanders, 99,366 views)
+- [Anthropic CEO Dario Amodei says U.S.-China AI race poses "toughest dilemma"](https://www.youtube.com/watch?v=vBoKkUQuNJ8) (YouTube, Face the Nation and CBS News, 73,855 views)
+- [PauseAI CEO: “We Have 6 Months Left” | How Close Is AGI? S1E01](https://www.youtube.com/watch?v=TGGjXr3yFFs) (YouTube, Julien de Waal, 26,481 views)
+- [Top AI CEOs calling for pause in development](https://www.youtube.com/watch?v=b8uS-yjc-3Q) (YouTube, CBS 8 San Diego, 18,407 views)
+- [Should the U.S. slow down the AI race? Debate with Robby Soave and Batya Ungar-Sargon | Prove It!](https://www.youtube.com/watch?v=g1bqJPEGWHE) (YouTube, NewsNation, 11,449 views)
+- [What’s the Endgame of the AI Race?](https://www.youtube.com/watch?v=gx6KcMLC5-o) (YouTube, Late Stage, 9,383 views)
+- and 21 more in `vault/research/q-slow-down-ai-race.yaml`
+
+### Answered
+
+- [The People Building a Way to Slow Down the AI Race](https://news.ycombinator.com/item?id=49336393) (Hacker News, Aug 2026, 3 points)
 <!-- catalog:generated:end -->

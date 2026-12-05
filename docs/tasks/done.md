@@ -224,3 +224,13 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - Omar's yes (2026-12-05, in chat) to s-030..s-033. All four accepted: safety check before release
   and slowing the race (philosopher), agents obeying hidden instructions (architect, Agents in
   practice), chatbots that flatter users (practitioner).
+- Round 14 (2026-12-05): first answers for the four questions accepted that day and for agent
+  file search vs an index. Web research for all five (26 to 54 links labelled), then nine videos,
+  198 claims: George He (X4w2Pkz5tDY), Roudy Khoury (pj4V994ub-Y) and Leonie Monigatti
+  (ynJyIKwjonM) on agent search; Diyi Yang's Stanford lecture (svGRZtwuUs4) on hidden
+  instructions; Alok Kanojia with Andrew Huberman (sqYLH72eCg0) on flattering chatbots; Patricia
+  Paskov (HPf3LeUWnxw) and Carina Prunkl (PB_y2A_K-18) on a safety check before release; Batya
+  Ungar-Sargon and Robby Soave (g1bqJPEGWHE), and Dario Amodei with Jo Ling Kent (vBoKkUQuNJ8), on
+  slowing the race. Eleven new speakers. Nine claims refused (times outside their passage). Three
+  turns the namers called guesses were dropped by hand, and a speaker the namer listed with no
+  turns is now dropped by the merge instead of getting an empty page.
