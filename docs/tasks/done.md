@@ -253,3 +253,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Eight new speakers; 90 of the 151 claims are named. Chalmers's talk sits in one caption turn that
   opens with the host, so it stays unnamed; the TED-Ed lesson may be read by a narrator, so it does
   too. Thirteen claims refused (times outside their passage).
+- The organizer's tenth round (2026-12-05) put three suggestions on the review page, from what
+  round 15 raised: read hidden instructions after safety guarantees (s-040), and two new questions:
+  whether looking inside a model or its reasoning can catch unsafe behaviour early (s-041), and
+  whether AI building better AI sets off runaway progress (s-042).

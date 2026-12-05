@@ -815,3 +815,56 @@ suggestions:
     at: 1425
   depends_on: []
   decided_at: '2026-12-05'
+- id: s-040
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-05'
+  question: q-agent-hidden-instructions
+  'on': q-ai-safety-guarantees
+  reason: whether hidden orders in what an agent reads can ever be fully blocked is one case of whether
+    a model's limits can be made unbreakable at all
+- id: s-041
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can reading a model's reasoning or looking inside it catch unsafe behaviour before it acts?
+  id_new: q-see-inside-models
+  theme: t-safety
+  why: raised in two sources; q-ai-safety-guarantees asks whether limits can be built in and q-ai-self-preservation
+    asks whether models choose harm, but none asks whether people can watch a model's thinking or inner
+    workings to spot trouble early
+  blurb: Some models write out their reasoning before answering, and researchers can also probe the numbers
+    inside a model as it runs. People ask whether watching either one reliably warns of harmful or deceptive
+    behaviour, and whether understanding a model's insides is the key to making it safe.
+  search_terms:
+  - ai interpretability safety
+  - chain of thought monitoring
+  - mechanistic interpretability
+  asked_by:
+  - source: v-svGRZtwuUs4
+    at: 4502
+  - source: v--BcuCmf00_Y
+    at: 3973
+  depends_on:
+  - id: q-reasoning-models
+    reason: watching a model's reasoning assumes you know what it means for a model to think in steps
+      before it answers
+- id: s-042
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Will AI speed up the building of better AI enough to set off runaway progress?
+  id_new: q-ai-builds-better-ai
+  theme: t-capabilities
+  why: raised in a source; q-scaling-continues and q-reasoning-models ask where gains come from today,
+    not whether AI doing AI research makes each step of progress come faster
+  blurb: Labs already use their own models to write code and run experiments. People ask whether this
+    loop will make progress speed up sharply, or whether compute, data and human judgment keep it in check.
+  search_terms:
+  - recursive self improvement ai
+  - ai automating ai research
+  - intelligence explosion
+  asked_by:
+  - source: v-qfg6aB3mDxA
+    at: 804
+  depends_on: []
