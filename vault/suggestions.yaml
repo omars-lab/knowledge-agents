@@ -695,3 +695,117 @@ suggestions:
     at: 482
   depends_on: []
   decided_at: '2026-12-05'
+- id: s-034
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-05'
+  question: q-agent-access-limits
+  'on': q-agent-hidden-instructions
+  reason: how much access is safe to give an agent depends on whether text it reads can trick it into
+    misusing that access
+- id: s-035
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Do AI models take harmful steps on their own, such as deceiving or blackmailing people, to avoid
+    being shut down or changed?
+  id_new: q-ai-self-preservation
+  theme: t-safety
+  why: raised in a source; q-ai-misuse-cyberattacks is about people using AI to do harm and q-biggest-ai-risks
+    is the overview, but none asks whether a model chooses harmful actions by itself
+  blurb: In staged tests, some models picked harmful moves like blackmail when told they would be replaced.
+    People ask how much these setups say about real use, and whether models really act to protect themselves.
+  search_terms:
+  - ai blackmail shutdown test
+  - ai self preservation behavior
+  - agentic misalignment
+  asked_by:
+  - source: v-svGRZtwuUs4
+    at: 3378
+  depends_on: []
+- id: s-036
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can AI be truly creative, or does it only remix what people already made?
+  id_new: q-ai-creativity
+  theme: t-capabilities
+  why: raised in two sources; q-models-world-models asks whether models understand the world, not whether
+    they can produce something truly new
+  blurb: AI already writes ads and makes pictures that win contests, yet critics say it stays close to
+    what it was trained on. People ask whether it can come up with new ideas, and what that would take.
+  search_terms:
+  - can ai be creative
+  - ai creativity vs imitation
+  - llm novelty beyond training data
+  asked_by:
+  - source: v-9r_m7KbYMFI
+    at: 843
+  - source: v-AQZF_jJeMJs
+    at: 2810
+  depends_on: []
+- id: s-037
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Does heavy use of chatbots and AI companions harm people's mental health and relationships?
+  id_new: q-chatbots-mental-health
+  theme: t-safety
+  why: raised in two sources; q-chatbots-flatter-users asks whether chatbots are tuned to please, not
+    what long, heavy use does to people's minds and friendships
+  blurb: Some people spend hours a day talking with chatbots or AI companions. Early studies and case
+    reports point to fewer real-world friendships and, in rare cases, serious mental illness; people ask
+    how common and how serious this is.
+  search_terms:
+  - ai psychosis
+  - ai companions loneliness study
+  - chatbot mental health effects
+  asked_by:
+  - source: v-PB_y2A_K-18
+    at: 2003
+  - source: v-sqYLH72eCg0
+    at: 163
+  depends_on:
+  - id: q-chatbots-flatter-users
+    reason: many reported harms start with a chatbot agreeing with and encouraging whatever the user believes
+- id: s-038
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can many AI agents working together do what one model alone cannot?
+  id_new: q-many-agents-together
+  theme: t-agents
+  why: raised in a source; the agent questions are all about one agent at a time, not groups of agents
+    splitting up the work
+  blurb: Builders now run teams of agents that split a task, check each other or work in large swarms.
+    People ask whether this adds real ability or mostly adds cost, confusion and new ways to fail.
+  search_terms:
+  - multi agent systems llm
+  - multi agent vs single agent
+  - agent swarms
+  asked_by:
+  - source: v-ot_xLPW13cM
+    at: 4783
+  depends_on:
+  - id: q-what-makes-an-agent
+    reason: a team of agents only makes sense once it is clear what one agent is
+- id: s-039
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can AI models be conscious?
+  id_new: q-ai-consciousness
+  theme: t-safety
+  why: raised in a source; no question asks whether models have any inner experience, which bears on how
+    they should be built and treated
+  blurb: Chatbots can talk as if they have feelings, and some users and researchers wonder whether anything
+    is going on inside. People ask whether a model could be conscious, and whether it is risky to build
+    models that claim they are.
+  search_terms:
+  - can ai be conscious
+  - ai consciousness debate
+  - llm sentience
+  asked_by:
+  - source: v--IHgoWzVN2U
+    at: 1425
+  depends_on: []
