@@ -20,7 +20,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 38** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 18th of 42** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).

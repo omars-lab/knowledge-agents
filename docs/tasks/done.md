@@ -221,3 +221,6 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   rounds 12 and 13 raised: an independent safety check before release (s-030), slowing the race
   (s-031), agents obeying instructions hidden in what they read (s-032), and chatbots that flatter
   users (s-033). Near-repeats, one-source remarks and a declined AGI-timing question were left out.
+- Omar's yes (2026-12-05, in chat) to s-030..s-033. All four accepted: safety check before release
+  and slowing the race (philosopher), agents obeying hidden instructions (architect, Agents in
+  practice), chatbots that flatter users (practitioner).

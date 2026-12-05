@@ -20,7 +20,7 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 38** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 21st of 42** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-martin-keen]].
 - **On the web** (checked 2026-11-28): 36 relevant links: Hacker News 19, arXiv 1, YouTube 16. First seen Aug 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (19), YouTube (9), arXiv cs.AI (1), Simon Scrapes (1).

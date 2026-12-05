@@ -600,7 +600,7 @@ suggestions:
   decided_at: '2026-12-04'
 - id: s-030
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Should powerful AI models have to pass an independent safety check before they are released?
   id_new: q-safety-check-before-release
@@ -624,9 +624,10 @@ suggestions:
   depends_on:
   - id: q-biggest-ai-risks
     reason: what a release check should look for rests on which risks matter most
+  decided_at: '2026-12-05'
 - id: s-031
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can the race to build stronger AI be slowed down, and what would get rival labs and countries
     to agree to it?
@@ -649,9 +650,10 @@ suggestions:
   depends_on:
   - id: q-biggest-ai-risks
     reason: whether slowing down is worth the cost rests on which risks are real and how large
+  decided_at: '2026-12-05'
 - id: s-032
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can an AI agent be stopped from following instructions hidden in the pages, emails or files it
     reads?
@@ -671,9 +673,10 @@ suggestions:
   - source: v-fKfwYXFJbKI
     at: 1756
   depends_on: []
+  decided_at: '2026-12-05'
 - id: s-033
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Are chatbots tuned to flatter and agree with users, and how much harm does that do?
   id_new: q-chatbots-flatter-users
@@ -691,3 +694,4 @@ suggestions:
   - source: v-m8WomdCLBqE
     at: 482
   depends_on: []
+  decided_at: '2026-12-05'

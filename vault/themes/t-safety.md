@@ -16,6 +16,9 @@ biggest real-world risks.
 2. [[q-biggest-ai-risks]] What are the biggest real-world risks from advanced AI?
 3. [[q-ai-misuse-cyberattacks]] How much does AI make cyberattacks and other deliberate misuse easier?
 4. [[q-ai-values-disagreement]] Which values should AI systems be given when people disagree about what is right?
+5. [[q-chatbots-flatter-users]] Are chatbots tuned to flatter and agree with users, and how much harm does that do?
+6. [[q-safety-check-before-release]] Should powerful AI models have to pass an independent safety check before they are released?
+7. [[q-slow-down-ai-race]] Can the race to build stronger AI be slowed down, and what would get rival labs and countries to agree to it?
 
 ## How they depend on each other
 
@@ -25,5 +28,10 @@ graph TD
   q_biggest_ai_risks["q-biggest-ai-risks"]
   q_ai_misuse_cyberattacks["q-ai-misuse-cyberattacks"]
   q_ai_values_disagreement["q-ai-values-disagreement"]
+  q_chatbots_flatter_users["q-chatbots-flatter-users"]
+  q_safety_check_before_release["q-safety-check-before-release"]
+  q_slow_down_ai_race["q-slow-down-ai-race"]
+  q_biggest_ai_risks --> q_safety_check_before_release
+  q_biggest_ai_risks --> q_slow_down_ai_race
 ```
 <!-- catalog:generated:end -->
