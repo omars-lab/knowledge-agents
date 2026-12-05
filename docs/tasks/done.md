@@ -203,3 +203,17 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - Omar's yes (2026-12-04, in chat) to the organizer's four safety questions s-026..s-029: the
   biggest real-world risks, misuse and cyberattacks, safety guarantees, and whose values. All four
   accepted under t-safety (risks and values: philosopher; misuse and guarantees: architect).
+- Round 13 (2026-12-04): first answers for the four safety questions. Web research for each (26 to
+  49 links labelled), then six videos: Yoshua Bengio (qe9QSCF-d88, 13 claims) on the biggest
+  risks; Adi Irani (qVET1vD3NtQ, 6) and Mustafa Suleyman with Ina Fried (-IHgoWzVN2U, 21) on
+  misuse; Marta Kwiatkowska (rl8OaCS4Sq8, 15) and Stuart Russell with Roman Yampolskiy
+  (ot_xLPW13cM, 54) on safety guarantees; Adrian Rosebrock (9r_m7KbYMFI, 15) on whose values.
+  Hinton's and Luccioni's TED talks were skipped (no English automatic captions). Two Russell
+  claims refused (times outside their passage). 14 new questions raised.
+- Speaker naming: a talk with no speaker-change marks is one caption turn, so a host's or
+  audience's questions at its end kept the whole talk unnamed (Bengio, Kwiatkowska, Rosebrock this
+  round). The speaker-namer may now give `until_words`, the second voice's first words; the merge
+  ends the speaker's span where the cached captions say them once, else refuses it. Bengio is now
+  named on 11 of 13 claims, Kwiatkowska on 15 of 15. Rosebrock's video goes back and forth all
+  through, so it stays unnamed. `name_speakers.py --prepare` also removes an earlier answers file,
+  since the agent may not read it and so can't overwrite it.

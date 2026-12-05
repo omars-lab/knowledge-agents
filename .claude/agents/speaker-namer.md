@@ -32,11 +32,17 @@ wrong name on a public page is worse than none, so when in doubt, leave a turn o
    clear who is talking: answering the question the host just asked, talking about "our" company
    when that is the guest's, the host's introduction. Leave out short replies ("Yeah.", "Right")
    you can't place, and any turn that seems to hold two voices.
+   One exception: a turn that is one person's talk and only at its end turns to a second voice
+   (a host's or moderator's questions, an audience Q&A). Name it with
+   `{"n": <turn>, "speaker": "<key>", "until_words": "<the second voice's first 4 to 8 words>"}`,
+   copied exactly from the turn's text, picking words that appear only once in that turn. The
+   speaker is named up to where those words start, and nothing after. If the voices go back and
+   forth through the turn, leave it out.
 5. Write the file named in the batch's `answers_file`, exactly this shape:
 
    ```json
    {"speakers": [{"key": "A", "name": "...", "role": "..."}],
-    "turns": [{"n": 2, "speaker": "A"}]}
+    "turns": [{"n": 2, "speaker": "A"}, {"n": 3, "speaker": "A", "until_words": "..."}]}
    ```
 
 Rules:

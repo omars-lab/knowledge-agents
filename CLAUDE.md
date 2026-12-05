@@ -244,7 +244,7 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 20. **Quartz skips git-ignored files, so the catalog site's content folder sits outside the repo.** `make site-build` copies public notes to `~/Library/Caches/knowledge-agents/site-content`; pointed at a folder under `build/` Quartz finds no notes. Quartz also writes links without `.html`, which the page-comments server only serves from development-manager 1.36.2 on. See `.claude/skills/publish-hub/SKILL.md`.
 
-21. **A new agent type in `.claude/agents/` loads only in a new session.** In the session that wrote it, `subagent_type: discussion-judge` fails with "agent type not found". Start a `general-purpose` agent and tell it to read and follow `.claude/agents/<name>.md` instead.
+21. **A new agent type in `.claude/agents/` loads only in a new session.** In the session that wrote it, `subagent_type: discussion-judge` fails with "agent type not found". Start a `general-purpose` agent and tell it to read and follow `.claude/agents/<name>.md` instead. The same holds for an edited agent file: the session keeps the copy it loaded at start, so `subagent_type: speaker-namer` ran on the old rules after `until_words` was added (2026-12-04).
 
 22. **Quartz's sidebar graph is a canvas, so page comments can't pin to one dot in it.** Comment on the matching box on `/flow`; each row and box there carries a `data-comment-id` (`flow-row-<id>`, `flow-<id>`, `flow-<id>-helps-<other>`).
 

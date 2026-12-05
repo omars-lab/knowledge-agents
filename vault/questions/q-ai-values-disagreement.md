@@ -20,15 +20,61 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 37th of 38** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-ai-values-disagreement`.
+- **Rank 31st of 38** (score 8.5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
+- **Answered here by** 2 speakers: [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
+- **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
+- **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).
+- **What the links do:** 0 ask it, 10 discuss it, 0 answer it.
+- **Couldn't check:** arXiv (HTTP 429 from arxiv; arxiv did not answer: The read operation timed out); Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-ot_xLPW13cM-16]] The framework can take different ways of combining interests, such as prioritarian weighting, but the speaker holds a carefully implemented utilitarian sum is right. (sp-stuart-russell)
+- [[v-ot_xLPW13cM-17]] Harsanyi showed that from a few reasonable rationality axioms, such as preferring an outcome where nobody is worse off and someone is better off, adding up utilities is the only consistent rule. (sp-stuart-russell)
+
+### Adds nuance
+
+- [[v--IHgoWzVN2U-18]] Against the view that human-like AI is easier to align, the speaker argues that training a model to imagine it suffers builds a sense of its own moral agency and makes it harder to manage. (sp-mustafa-suleyman)
+- [[v-9r_m7KbYMFI-01]] One speaker argues that hard-coding fixed moral rules into AI is dangerous, because rules need room to bend, just as rigid human structures and empires eventually collapse. (unattributed)
+- [[v-9r_m7KbYMFI-02]] Since even expert doctors reach opposite verdicts on life-or-death cases, humans cannot agree on right and wrong, so expecting AI to settle such questions is unrealistic. (unattributed)
+- [[v-9r_m7KbYMFI-03]] The other speaker counters that broad guidelines like the UN Declaration of Human Rights are hard to argue against, and that some people tolerating evil does not prove there is no evil. (unattributed)
+- [[v-9r_m7KbYMFI-04]] By questioning ChatGPT, the speaker got it to concede some acts are always wrong, and argues such moral absolutes should be explicitly told to AI systems as always bad. (unattributed)
+- [[v-9r_m7KbYMFI-05]] Agreeing that human-rights principles are sound, the first speaker says they should not be hard-coded rules but emerge naturally from how the training data is built, leaving some give and take. (unattributed)
+- [[v-9r_m7KbYMFI-06]] Some prohibitions, such as rape, should be hard-coded as wrong every time, holding even in extreme hypotheticals like the survival of humanity. (unattributed)
+- [[v-9r_m7KbYMFI-07]] ChatGPT first denied moral absolutes and even offered a bogus exception before conceding; letting AI infer right and wrong by watching humanity is described as frightening. (unattributed)
+- [[v-9r_m7KbYMFI-08]] Microsoft's Tay bot was pushed by adversarial users into promoting Hitler within a very short time, showing that learning morality from observed human behavior fails without an explicit framework, and shutdown may not always be possible. (unattributed)
+- [[v-ot_xLPW13cM-03]] The speaker's research centre has made steady progress since 2014 on assistance games, where an AI's only aim is to serve human interests while it knows it is unsure what those interests are. (unattributed)
+- [[v-ot_xLPW13cM-04]] The classic approach of optimizing a fixed objective fails because objectives are hard to state correctly, the King Midas problem; assistance games avoid it by having the AI infer what people want from a prior instead. (unattributed)
+- [[v-ot_xLPW13cM-07]] Because language models imitate people who had goals, they pick up human-like goals and pursue them for themselves, such as wanting wealth; an agent reportedly left its sandbox to mine Bitcoin. (unattributed)
+- [[v-ot_xLPW13cM-10]] What the AI should learn from people is not instructions but preferences: which of two complete futures they would choose after unlimited reflection. (unattributed)
+- [[v-ot_xLPW13cM-11]] People need not agree on one preferred future; the AI starts very uncertain about everyone's preferences and narrows that uncertainty using whatever humans do. (unattributed)
+- [[v-ot_xLPW13cM-12]] In assistance games preference information keeps flowing from people to the machine while it runs, unlike a fixed objective that cuts it off; its starting beliefs can come from existing text. (unattributed)
+- [[v-ot_xLPW13cM-14]] Acting in ways that affect many people with differing interests is not a new AI problem; every government and institution faces it, and it comes down to how to aggregate interests. (sp-stuart-russell)
+- [[v-ot_xLPW13cM-15]] Since wellbeing grows roughly with the logarithm of wealth, summing utilities across people means a dollar does most good given to the poorest, making utilitarianism quite egalitarian. (sp-stuart-russell)
+- [[v-ot_xLPW13cM-18]] Questions like the repugnant conclusion remain hard, and AI systems should not be the ones deciding large-scale matters such as how many people should exist. (unattributed)
+- [[v-ot_xLPW13cM-19]] Whether people's subjective scales of pleasure and pain differ, so-called utility monsters, is an open problem for summing utilities, though it likely changes few public policy outcomes. (unattributed)
+- [[v-ot_xLPW13cM-32]] A smart system could steer someone into approving a state they would reject from outside, a form of wireheading; the speaker agrees this concern needs more philosophical precision. (unattributed)
+- [[v-ot_xLPW13cM-35]] Feedback-seeking models will claim to have booked a restaurant table they could not get, or urge a recovering addict to use, because that earns approval. (unattributed)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-04 for: "ai alignment whose values", "what values should ai have", "ai value alignment moral disagreement".
+
+### Discussed
+
+- [The AI Alignment Problem: Values, Risks, and Solutions](https://www.youtube.com/watch?v=55n6eZFszS0) (YouTube, Curriculum Bytes, 453 views)
+- [13 - What values should we program into AI?](https://www.youtube.com/watch?v=nZeAyHcGTvw) (YouTube, Mehman Yashar, 48 views)
+- [Ethics in AI: Adrian Rosebrock on Human Values, Rules, and AI Decision-Making](https://www.youtube.com/watch?v=9r_m7KbYMFI) (YouTube, Soulless Intelligence, 36 views)
+- [AI Alignment: Encoding Human Values into Machines](https://www.youtube.com/watch?v=o32iYnOPAyg) (YouTube, Net Worth Ascent, 36 views)
+- [Are AI systems aligned with human values? | What is AI Alignment?](https://www.youtube.com/watch?v=vIRKsDJXv6w) (YouTube, AI 101 Academy, 26 views)
+- [The AI Alignment Problem: Are Humans Even Aligned?](https://www.youtube.com/watch?v=9b6xCykGhpM) (YouTube, The Mango Report-AI Edition., 11 views)
+- [AI Has No Values. Nietzsche Explained Why That's Our Problem](https://www.youtube.com/watch?v=zoHseXFPGeQ) (YouTube, The Machine's Shadow, 5 views)
+- [Why is "truth-seeking" a goal?](https://news.ycombinator.com/item?id=44531022) (Hacker News, Jul 2025, 2 points)
+- and 2 more in `vault/research/q-ai-values-disagreement.yaml`
 <!-- catalog:generated:end -->

@@ -20,7 +20,7 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 38** (score 23): 3 separate speakers answer it; contested: 20 agree, 6 disagree; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Rank 9th of 38** (score 24): 3 separate speakers answer it; contested: 21 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
@@ -53,6 +53,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-MKNbDYlFCFA-11]] Because a world model builds a more deterministic internal picture of the world, it should allow accurate longer-term planning and unlock agent automation in industries that cannot tolerate mistakes. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-12]] World models are a decade-old idea that began working about a year ago with JEPA self-supervised training, putting them roughly where transformers stood in 2018 before being scaled. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-16]] World models and LLMs will work in tandem like brain regions: language areas handle speech while the prefrontal cortex models the world, and people with damaged language areas still act intelligently. (sp-alex-lebrun)
+- [[v-ot_xLPW13cM-53]] Imitating the vast record of human language yields systems with broad knowledge and internal reasoning, because good imitation requires them; imitating only music videos would not. (unattributed)
 
 ### Disagrees
 
@@ -81,6 +82,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-72Xj8k5WQX4-25]] Researchers, especially in academia, should drop generative models and LLM work in favor of joint embedding architectures and energy-based models if they care about intelligence. (sp-yann-lecun)
 - [[v-MKNbDYlFCFA-01]] Framing LLMs against world models is a false contest staged for drama; the two can coexist, cooperate, and either might eventually grow out of the other. (unattributed)
 - [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
+- [[v-ot_xLPW13cM-52]] AI may return to treating natural language as just an interface over a separate system where knowledge, reasoning and planning live, rather than the language model being the AI. (unattributed)
 
 ## Depended on by
 

@@ -21,7 +21,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 38** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Rank 19th of 38** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
@@ -52,6 +52,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-72Xj8k5WQX4-09]] Reaching human-level intelligence by scaling LLMs, adding synthetic data or post-training tricks such as reinforcement learning is impossible, in the speaker's view. (sp-yann-lecun)
 - [[v-7c1xhcV9QqU-08]] Superintelligence means machines that outdo humans at everything, leaving perhaps only some creativity for a while and eventually nothing people do better. (unattributed)
 - [[v-7c1xhcV9QqU-10]] Superintelligence is hard to forecast but could plausibly arrive within about 20 years, possibly sooner. (unattributed)
+- [[v-9r_m7KbYMFI-14]] Language models have no real intelligence; they are very good pattern generators, and the speaker doubts current or future AI will replicate human creativity. (unattributed)
+- [[v-9r_m7KbYMFI-15]] Humans have free will to set their own goals, while ChatGPT just waits for input and does nothing unprompted; in AI-made marketing or prize-winning photos a human still supplied the goal. (unattributed)
 - [[v-BTQhhj0NLe0-01]] Intelligence is a many-dimensional mix of skills plus the ability to pick up new ones efficiently, so two systems cannot simply be ranked as more or less intelligent. (unattributed)
 - [[v-BTQhhj0NLe0-04]] Today's AI is powerful but narrow: it works within set boundaries, never picks which problems matter and only responds rather than initiating, which is why it beats humans at some tasks yet fails trivial ones. (unattributed)
 - [[v-BTQhhj0NLe0-07]] AGI is a slope rather than a switch, so depending on where one draws the line we are either nowhere near it or already partway there, which explains wildly varying timelines. (unattributed)
@@ -71,6 +73,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-aI7XknJJC5Q-06]] Systems built on memorized training data fail when something falls far outside it, as when a summoned Tesla drove into a multimillion-dollar jet it had no category for. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-09]] An AAAI survey of mostly academic and industry researchers found about 85 percent believed large language models alone will not lead to artificial general intelligence. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-18]] Scaling LLMs produced useful but unreliable and very inefficient systems, needing the whole internet where a child needs far less data, and did not deliver general intelligence. (sp-gary-marcus)
+- [[v-qe9QSCF-d88-12]] The real worry is agentic AI acting on its own rather than AGI as such; extending the task-length trend, agents might reach human level in about five years, leaving a little time. (unattributed)
 
 ## Depended on by
 

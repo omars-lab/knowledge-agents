@@ -21,14 +21,15 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 32nd of 38** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 1 speaker: [[sp-john-hempton]].
+- **Rank 33rd of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 2 speakers: [[sp-john-hempton]], [[sp-mustafa-suleyman]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-income-inequality`.
 
 ## Answers
 
 ### Adds nuance
 
+- [[v--IHgoWzVN2U-21]] Inequality will probably worsen over the next five to ten years, but democratic pressure can force redistribution, and AI-driven material abundance should still lift living standards worldwide. (sp-mustafa-suleyman)
 - [[v-GY5YyPLfqp0-37]] For now AI is aimed more at higher-paid workers than at lower-paid ones. (sp-john-hempton)
 
 ## Depended on by

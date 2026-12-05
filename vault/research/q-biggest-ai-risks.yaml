@@ -1,0 +1,207 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-biggest-ai-risks
+researched_at: '2026-12-04'
+search_terms:
+- biggest risks of ai
+- ai risks real world
+- ai existential risk vs near term harms
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 80
+  arxiv:
+    status: ok
+    searched: 1
+    found: 0
+    partly_failed: 'HTTP 429 from arxiv; arxiv did not answer: The read operation timed out'
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49843266
+  title: The Biggest Risk of AI Wearables Is Not Personal Privacy – It's Human Agency
+  where: Hacker News
+  date: '2026-09-25'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38965633
+  title: 'AI Disinformation One of Biggest Risks: World Economic Forum'
+  where: Hacker News
+  date: '2024-01-12'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=34060820
+  title: The biggest risk of large language models is that they may bury us in lies
+  where: Hacker News
+  date: '2022-12-20'
+  role: discusses
+  engagement: 44
+  comments: 39
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41299275
+  title: Biggest US companies warn of growing AI risk
+  where: Hacker News
+  date: '2024-08-20'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41154403
+  title: Benn Mann's Manifest 2024 Speech – Forecasting AI Risks
+  where: Hacker News
+  date: '2024-08-04'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48853135
+  title: Fable Ban and Reversal Exposed We Cant Measure AI Cyber Risk in Real World
+  where: Hacker News
+  date: '2026-07-09'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=PepwZ1bUhAU
+  title: The biggest real-world risks of AI
+  where: CBS News
+  date: null
+  role: discusses
+  engagement: 73316
+- site: youtube
+  url: https://www.youtube.com/watch?v=qe9QSCF-d88
+  title: The Catastrophic Risks of AI — and a Safer Path | Yoshua Bengio | TED
+  where: TED
+  date: null
+  role: answers
+  engagement: 763154
+- site: youtube
+  url: https://www.youtube.com/watch?v=soFWS8NBcSU
+  title: Top 10 Security Risks in AI Agents Explained
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 59555
+- site: youtube
+  url: https://www.youtube.com/watch?v=_Fi4cpKCXss
+  title: More AI researchers speak out after viral warning that AI could kill humanity within a decade
+  where: NBC News
+  date: null
+  role: discusses
+  engagement: 682982
+- site: youtube
+  url: https://www.youtube.com/watch?v=pGLWeE0S6k4
+  title: AI researcher warns companies are ignoring catastrophic risks
+  where: PBS NewsHour
+  date: null
+  role: discusses
+  engagement: 136636
+- site: youtube
+  url: https://www.youtube.com/watch?v=rvxfcmloDhU
+  title: 'AI experts on doomsday fears: It''s too late to stop the AI threat'
+  where: CNN
+  date: null
+  role: discusses
+  engagement: 425414
+- site: youtube
+  url: https://www.youtube.com/watch?v=v07Y4fmSi6Y
+  title: 'Risks of Agentic AI: What You Need to Know About Autonomous AI'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 105199
+- site: youtube
+  url: https://www.youtube.com/watch?v=zW2GaUwDQyA
+  title: 'AI risks: Will artificial intelligence really kill us all?'
+  where: CBS Sunday Morning
+  date: null
+  role: discusses
+  engagement: 266426
+- site: youtube
+  url: https://www.youtube.com/watch?v=eXdVDhOGqoE
+  title: AI Is Dangerous, but Not for the Reasons You Think | Sasha Luccioni | TED
+  where: TED
+  date: null
+  role: answers
+  engagement: 2175228
+- site: youtube
+  url: https://www.youtube.com/watch?v=2I4qMBiK6hg
+  title: AI out of control? - Why Artificial Intelligence experts are sounding the alarm | DW Documentary
+  where: DW Documentary
+  date: null
+  role: discusses
+  engagement: 2845332
+- site: youtube
+  url: https://www.youtube.com/watch?v=L8HdlknRkA4
+  title: The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED
+  where: TED and Nicholas Thompson
+  date: null
+  role: answers
+  engagement: 1535869
+- site: youtube
+  url: https://www.youtube.com/watch?v=UclrVWafRAI
+  title: 'The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy'
+  where: The Diary Of A CEO and The Roman Forum with Roman Yampolskiy
+  date: null
+  role: discusses
+  engagement: 26205919
+- site: youtube
+  url: https://www.youtube.com/watch?v=-IHgoWzVN2U
+  title: Microsoft AI CEO Mustafa Suleyman on AI risks, Hackers and Nvidia’s power | The Axios Show
+  where: Axios
+  date: null
+  role: discusses
+  engagement: 32535
+- site: youtube
+  url: https://www.youtube.com/watch?v=-ozxK77lwZE
+  title: How AI Ends Humanity in 10 Years (Most Likely Simulations)
+  where: The Infographics Show
+  date: null
+  role: discusses
+  engagement: 1088429
+- site: youtube
+  url: https://www.youtube.com/watch?v=cPgwnUr1sbE
+  title: A reasonable person's guide to how AI destroys humanity | About That
+  where: CBC News
+  date: null
+  role: discusses
+  engagement: 2360540
+- site: youtube
+  url: https://www.youtube.com/watch?v=Dy2kbPEwoi4
+  title: AI researcher says there is 'substantial probability' AI could kill all humans in next decade
+  where: NBC News
+  date: null
+  role: discusses
+  engagement: 1263891
+- site: youtube
+  url: https://www.youtube.com/watch?v=bjnUJq5OONM
+  title: The Worst Case Scenario for AI
+  where: JRE Clips
+  date: null
+  role: discusses
+  engagement: 2713614
+- site: youtube
+  url: https://www.youtube.com/watch?v=1u5qMZvd6ps
+  title: Will AI Destroy Humanity? | Robin Hanson vs. David Krueger
+  where: Hermetiq
+  date: null
+  role: discusses
+  engagement: 7368
+- site: youtube
+  url: https://www.youtube.com/watch?v=d-Qmkjgsx4Q
+  title: 'What We Lose When AI Makes Choices for Us | For Humanity #76'
+  where: The AI Risk Network | AI Safety and Jacob Ward | The Rip Current
+  date: null
+  role: discusses
+  engagement: 147488

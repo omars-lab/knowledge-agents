@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 38** (score 39.5): 7 separate speakers answer it; 1 question depends on it; contested: 12 agree, 9 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]].
+- **Rank 2nd of 38** (score 41.5): 8 separate speakers answer it; 1 question depends on it; contested: 12 agree, 9 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -57,6 +57,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Adds nuance
 
+- [[v--IHgoWzVN2U-07]] Nothing technical constrains improvement soon: another thousandfold of training compute is in view, synthetic data from RL environments replaces scarce data, and models now learn from rewards that cannot be verified. (sp-mustafa-suleyman)
 - [[v-21EYKqUsPfg-14]] LLMs both scale with compute and pack in human knowledge, so whether they fit the bitter lesson is open; they may hit the limits of internet data and be overtaken by systems that learn from experience. (unattributed)
 - [[v-21EYKqUsPfg-17]] Starting from human knowledge and adding scalable methods later is fine in principle, but historically researchers get stuck in the human-knowledge approach and lose out. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-18]] The scalable method is learning from experience toward a goal, trying things and seeing what works; LLMs try to do without a goal or sense of better and worse, which starts in the wrong place. (unattributed)

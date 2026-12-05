@@ -21,8 +21,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 38** (score 49.5): 17 separate speakers answer it; 5 questions depend on it; contested: 1 agree, 5 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 17 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]].
+- **Rank 1st of 38** (score 51.5): 18 separate speakers answer it; 5 questions depend on it; contested: 1 agree, 5 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 18 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -77,6 +77,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-20]] In early runs where an agent's environment changed every hundred training steps, some shifts such as hotel booking to restaurant operations caused sharp performance drops, while other shifts went smoothly. (unattributed)
 - [[v-m5pn6XH9rdM-12]] Because all experiments and code are open, agents can be handed an experiment idea as a GitHub issue and run it themselves, which the speaker expects to greatly speed up research. (sp-percy-liang)
+- [[v-ot_xLPW13cM-40]] Evaluating one model alone misses collective intelligence: a swarm of over a thousand agents did more together than any single agent could, like a group brainstorming. (unattributed)
+- [[v-qe9QSCF-d88-05]] AI is still weak at planning, but the length of tasks it can complete has grown exponentially over five years, doubling roughly every seven months, and rising agency is the main worry. (sp-yoshua-bengio)
 - [[v-xqcl9dAAkC0-07]] Since LLMs are probabilistic, the same prompt or agent flow run a hundred times can produce different results, which is why agents need guardrails. (sp-sabrina-ramonov)
 - [[v-xqcl9dAAkC0-08]] For sensitive billing tasks the speaker keeps a guardrail by writing the instruction sent to the agent himself instead of passing customers' free text, and says less sensitive uses can allow open requests. (sp-sabrina-ramonov)
 - [[v-xqcl9dAAkC0-09]] It is still early for agents in production: few companies beyond big tech and top startups have deployed them successfully at scale. (sp-sabrina-ramonov)

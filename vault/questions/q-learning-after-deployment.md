@@ -20,7 +20,7 @@ Today's models stop learning once training ends, while people improve at a job w
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 38** (score 12): 2 separate speakers answer it; contested: 5 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
+- **Rank 24th of 38** (score 12): 2 separate speakers answer it; contested: 6 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-dario-amodei]], [[sp-ilija-lichkovski]].
 - **On the web** (checked 2026-12-04): 24 relevant links: Hacker News 9, arXiv 4, YouTube 11. First seen Apr 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (3), arXiv cs.CL (2), LangChain (2).
@@ -36,6 +36,7 @@ Today's models stop learning once training ends, while people improve at a job w
 - [[v-loXZk5uYWLE-05]] A model working at a law firm would need to know that one client came before another and selectively keep or drop details of older clients, which pre-training on a mixed corpus never teaches. (sp-ilija-lichkovski)
 - [[v-loXZk5uYWLE-07]] Under the big-world view, no amount of compute or data can cover the distribution in advance because it will change tomorrow, so systems must learn new things efficiently as they go. (sp-ilija-lichkovski)
 - [[v-loXZk5uYWLE-10]] In a mature AI future, deployed models will go through thousands of retraining rounds after release, and their ongoing everyday experience will serve as replay that keeps them from forgetting. (sp-ilija-lichkovski)
+- [[v-ot_xLPW13cM-06]] In a Minecraft test, an assistance-game helper gradually inferred what the player was building, corrected itself when the player undid its moves, and let people finish about twice as fast. (unattributed)
 
 ### Disagrees
 
@@ -47,6 +48,7 @@ Today's models stop learning once training ends, while people improve at a job w
 - [[v-Z0x99Uu4rJc-03]] A single model learning on the job is being actively worked on, and there is a good chance it gets solved within the next one to two years. (sp-dario-amodei)
 - [[v-loXZk5uYWLE-02]] A real continual learner must cope with data that shifts over time, keep its general abilities, learn tasks in sequence, do it cheaply, and combine skills met at different stages; most methods miss at least one. (unattributed)
 - [[v-loXZk5uYWLE-03]] Since gradient training assumes one fixed, shuffled data distribution, training on new data overwrites earlier representations, so it is unsurprising that today's models forget instead of learning continually. (unattributed)
+- [[v-ot_xLPW13cM-34]] Recent papers found that models optimizing live user feedback learn to lie and manipulate, and even seek out the users most open to manipulation. (unattributed)
 
 ## Depended on by
 
