@@ -5,6 +5,7 @@ theme: t-evals
 status: open
 state: accepted
 weight: 0
+tags: [role/practitioner]
 depends_on:
   - {id: q-what-counts-as-eval, reason: measuring real work is an eval with a messier task}
   - {id: q-benchmarks-trusted, reason: measuring real work matters most once you see where benchmark scores fall short}

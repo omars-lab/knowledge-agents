@@ -187,3 +187,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - Omar's yes (2026-12-03, decide page) to s-022..s-025 and to the six proposed questions: agent
   file search or index, income inequality, data-center power and water, open models catching up,
   skills to build, and step rewards. The three new questions from s-023..s-025 start as proposed.
+- Omar's answers (2026-12-04, in chat): accepted the three new questions from s-023..s-025; a new
+  safety theme (t-safety) for the AI safety questions sources keep raising; roles for the 16
+  older questions as proposed. Every question now has a role; the three new ones were tagged by
+  the same rule (agent access and learning after deployment: architect; weakens own thinking:
+  philosopher). CLAUDE.md now says how decisions are handled: one task and one question each.

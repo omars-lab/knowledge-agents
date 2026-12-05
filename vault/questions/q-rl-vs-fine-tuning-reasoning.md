@@ -5,6 +5,7 @@ theme: t-capabilities
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-reasoning-models, reason: you need to know what reasoning at answer time buys before asking how to train it}
 asked_by:

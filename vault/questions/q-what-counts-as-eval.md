@@ -5,6 +5,7 @@ theme: t-evals
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by: []
 search_terms: [llm evals, llm evaluation, evaluating ai models]

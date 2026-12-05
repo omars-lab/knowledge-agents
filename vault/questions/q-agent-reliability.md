@@ -5,6 +5,7 @@ theme: t-agents
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-what-makes-an-agent, reason: you need to agree on what an agent is before judging one}
   - {id: q-what-counts-as-eval, reason: reliability claims rest on how it was measured}

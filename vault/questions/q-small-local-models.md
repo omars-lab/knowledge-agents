@@ -5,6 +5,7 @@ theme: t-capabilities
 status: open
 state: accepted
 weight: 0
+tags: [role/practitioner]
 depends_on:
   - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}
 asked_by: []

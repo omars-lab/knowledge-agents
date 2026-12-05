@@ -5,6 +5,7 @@ theme: t-adoption
 status: open
 state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on:
   - {id: q-measure-real-work, reason: whether AI can stand in for staff rests on measuring what it does at real work}
 asked_by:

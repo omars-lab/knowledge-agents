@@ -5,6 +5,7 @@ theme: t-capabilities
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by: []
 search_terms: [scaling laws, ai scaling wall, end of llm scaling]

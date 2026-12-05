@@ -5,6 +5,7 @@ theme: t-adoption
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-cost-of-intelligence, reason: putting everything in the prompt is a cost question}
 asked_by: []

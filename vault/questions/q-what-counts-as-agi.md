@@ -5,6 +5,7 @@ theme: t-evals
 status: open
 state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on:
   - {id: q-what-makes-an-agent, reason: 'common definitions rest on a system doing work on its own, which is what makes an agent'}
 asked_by:

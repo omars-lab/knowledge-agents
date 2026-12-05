@@ -3,8 +3,9 @@ id: q-agent-access-limits
 question: How much access to a company's systems and data should an AI agent be given?
 theme: t-agents
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-agent-reliability, reason: how much an agent can safely be allowed to touch depends on how often it gets things wrong}
 asked_by:

@@ -5,6 +5,7 @@ theme: t-evals
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-what-counts-as-eval, reason: you judge a benchmark against what a good eval is}
 asked_by: []

@@ -3,8 +3,9 @@ id: q-learning-after-deployment
 question: Do AI systems need to keep learning after they are deployed to be useful in real jobs?
 theme: t-capabilities
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by:
   - {source: v-21EYKqUsPfg, at: 1832}
