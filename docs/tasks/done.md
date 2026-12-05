@@ -234,3 +234,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   slowing the race. Eleven new speakers. Nine claims refused (times outside their passage). Three
   turns the namers called guesses were dropped by hand, and a speaker the namer listed with no
   turns is now dropped by the merge instead of getting an empty page.
+- The organizer's ninth round (2026-12-05) put six suggestions on the review page: read agent
+  access after hidden instructions (s-034), and five new questions: models acting to avoid
+  shutdown (s-035), AI creativity (s-036), chatbots and mental health (s-037), many agents working
+  together (s-038), and AI consciousness (s-039).
