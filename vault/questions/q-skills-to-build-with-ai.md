@@ -22,7 +22,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 27th of 34** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 31st of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
@@ -31,6 +31,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 ### Adds nuance
 
 - [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
+- [[v-H3_6sRXr16M-07]] As AI does more of our thinking, people may need to train their minds on purpose, the way they go to a gym, likely through dedicated cognitive-training services. (unattributed)
 - [[v-MKNbDYlFCFA-18]] Fears that AI will dull people are too pessimistic; children growing up with AI will know its limits and be augmented by it rather than replaced. (sp-alex-lebrun)
 
 ## Depended on by

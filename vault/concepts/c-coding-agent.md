@@ -22,7 +22,10 @@ visibility: public
 
 - [[q-agent-file-search-or-index]] (question, as "coding agents")
 - [[v-6hQL9dbnNqA-08]] (claim, as "coding agent")
+- [[v-AQZF_jJeMJs-12]] (claim, as "coding agents")
 - [[v-WJ-GMcvg1fs-10]] (claim, as "coding agents")
+- [[v-u5u_JvUysqA-01]] (claim, as "coding agent")
+- [[v-u5u_JvUysqA-04]] (claim, as "coding agent")
 
 ## Narrower
 

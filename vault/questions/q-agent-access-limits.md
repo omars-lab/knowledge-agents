@@ -21,17 +21,72 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 34** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-agent-access-limits`.
+- **Rank 27th of 38** (score 8): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-alexander-darby]].
+- **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
+- **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
+- **What the links do:** 1 ask it, 4 discuss it, 32 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 **Concepts:** [[c-ai-agent|AI agent]] (term)
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-u5u_JvUysqA-02]] The agent's tool servers hold no passwords or API keys, only certificates lasting 15 minutes and renewed every five, and the gateway maps it to a read-only database user and a group that can only view one namespace. (unattributed)
+- [[v-u5u_JvUysqA-03]] The agent's role explicitly denies secrets everywhere and a 15-minute certificate lifetime is enforced by the server: a request for 12-hour certificates still got only 15 minutes. (unattributed)
+- [[v-u5u_JvUysqA-04]] The coding agent was started with no built-in shell or file tools, only the two access servers, because an agent with a shell on the laptop could go find the owner's own credentials. (unattributed)
+- [[v-u5u_JvUysqA-05]] Access is limited by two independent layers: the identity gateway decides which identity the agent may use, and the database itself decides what that read-only identity may do. (unattributed)
+- [[v-u5u_JvUysqA-06]] Given no hints, the agent found the outage's root cause within seconds, and when it lacked permission to fix it, it did not try workarounds but told the human what an accountable person must do; that split is the goal. (unattributed)
+- [[v-u5u_JvUysqA-08]] Attempts to read secrets, drop a table and become database administrator were all refused by access rules, with none of the refusals depending on the model's own judgment. (unattributed)
+- [[v-u5u_JvUysqA-09]] An agent should have its own identity, because if it logs in as you, every action in the audit log is recorded as yours. (unattributed)
+- [[v-u5u_JvUysqA-10]] Agent credentials should be short-lived and narrowly scoped, with both limits enforced on the server rather than in a file on the user's laptop, and the agent should diagnose while a human repairs. (unattributed)
+
+### Adds nuance
+
+- [[v-fKfwYXFJbKI-01]] MCP first shipped with no authentication to move fast, and months after auth was added around 2,000 servers still sat open on the internet; new agent protocols should never launch without authorization. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-02]] In a reported attack on Perplexity's Comet browser, a malicious Reddit post led the browsing agent to publicly reply with the user's Gmail address and a token granting access to the account. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-03]] Because a browser holds email, banking and crypto wallets, agentic browsers with spoofing and exfiltration flaws are unacceptable; such gaps arise mainly from pressure to ship fast, which pushes security aside. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-04]] Even a minimal agent loop has obvious attack points: unvalidated user input and every model call whose output decides the program's next step. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-05]] Production agents rarely stay a simple loop: with sub-agents, agent-to-agent calls and tools there are many inputs to validate and outputs steering a dynamic control flow, which makes securing them hard in practice. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-07]] Role-based access must be spread across a multi-agent system: each agent and tool may need a different identity, such as acting as the calling user versus a broader read role, rather than treating the root agent as the only identity. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-08]] A 'least dynamism' principle should pair with least privilege: many agent problems need far less autonomy than teams default to, and some can be fully deterministic workflows. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-10]] Many agent tools are written far too permissively; each tool should be built defensively, imagining how an attacker would misuse it. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-11]] The Comet data theft, filed as prompt injection, could have been blocked by a cheap regex or high-entropy scan on the agent's output for secret-like strings, adding no real latency. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-12]] Since agents routinely handle secrets like login tokens, teams should push for trusted execution environments or private compute with cryptographic guarantees that the provider cannot see the processing. (sp-alexander-darby)
+- [[v-fKfwYXFJbKI-13]] Tying identity to the root agent lets its highest privilege cascade down to every sub-agent and tool, so privileges should be assigned per component instead. (sp-alexander-darby)
+- [[v-u5u_JvUysqA-01]] A coding agent only becomes truly useful when it can touch real production systems, but handing it your own login or a long-lived key is a poor way to do that; it should get its own short-lived, narrow identity. (unattributed)
+- [[v-u5u_JvUysqA-07]] The model spotted an instruction planted in a support ticket and refused to follow it, but the speaker says security should not rest on the model behaving well. (unattributed)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-04 for: "ai agent permissions least privilege", "ai agent credentials security", "agent access control production".
+
+### Asked
+
+- [Is anyone else bothered that AI agents can basically do what they want?](https://news.ycombinator.com/item?id=47833278) (Hacker News, Apr 2026, 1 points)
+
+### Discussed
+
+- [Top 10 Security Risks in AI Agents Explained](https://www.youtube.com/watch?v=soFWS8NBcSU) (YouTube, IBM Technology, 59,534 views)
+- [15% of AI agent skill files carry hardcoded credentials with DB write access](https://news.ycombinator.com/item?id=48143167) (Hacker News, May 2026, 4 points)
+- [Forbes -- AI Agents Keep Collecting Permissions, and Companies Are Losing Track](https://www.youtube.com/watch?v=oQgJyEbwt00) (YouTube, AI Papers Podcast Daily, 4 views)
+- [AI agent has more production access than your senior engineers](https://news.ycombinator.com/item?id=46966307) (Hacker News, Feb 2026, 1 points)
+
+### Answered
+
+- [Securing AI Agents with Zero Trust](https://www.youtube.com/watch?v=d8d9EZHU7fw) (YouTube, IBM Technology, 227,201 views)
+- [Guide to Architect Secure AI Agents: Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA) (YouTube, IBM Technology, 125,915 views)
+- [Why AI Agents Need Sandboxes for Security & Access Control](https://www.youtube.com/watch?v=iR4Cy-RURbo) (YouTube, IBM Technology, 57,833 views)
+- [What is Agentic Security Runtime? Securing AI Agents](https://www.youtube.com/watch?v=NH0plIdqDMk) (YouTube, IBM Technology, 37,252 views)
+- [Agentic Runtime Security Explained: Securing Non‑Human Identities](https://www.youtube.com/watch?v=HtnlUosO3XA) (YouTube, IBM Technology, 36,109 views)
+- [Secure Your AI Agent's Production Access with Teleport](https://www.youtube.com/watch?v=u5u_JvUysqA) (YouTube, Julien Simon, 24,891 views)
+- [Identity and Access Management for Agents](https://www.youtube.com/watch?v=DQX81oJfsTE) (YouTube, Google Cloud Tech, 12,452 views)
+- [How to Build Production AI Agents with Permissions and Scopes](https://www.youtube.com/watch?v=H0fuB0y8DWI) (YouTube, Nicolai Nielsen, 7,252 views)
+- and 24 more in `vault/research/q-agent-access-limits.yaml`
 <!-- catalog:generated:end -->

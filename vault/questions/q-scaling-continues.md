@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 34** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 10 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]].
+- **Rank 2nd of 38** (score 39.5): 7 separate speakers answer it; 1 question depends on it; contested: 12 agree, 9 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -30,6 +30,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Agrees
 
+- [[v-AQZF_jJeMJs-04]] The lesson of GPT-style scaling was that one giant multitask model trained on lots of data gives better returns across many tasks, which some optimization-focused researchers at Google initially underrated. (sp-rohan-anil)
+- [[v-AQZF_jJeMJs-05]] Scaling showed you can simply get better returns on many tasks by training a very large multitask model on a lot of data, and Google researchers had trained near-GPT-3-scale models internally. (sp-rohan-anil)
 - [[v-GY5YyPLfqp0-30]] Anthropic's S-1 shows the lab fully committed to scaling laws, believing a model costing trillions of dollars would outthink Einstein. (sp-john-hempton)
 - [[v-Q15rhEWZPQ4-01]] Older NLP work, including machine translation studies, found system performance improved predictably as training data grew, suggesting collecting more data can beat spending on new algorithms. (unattributed)
 - [[v-Q15rhEWZPQ4-02]] A 2017 study already implied that if models improve predictably with data, compute becomes central and faster systems turn directly into accuracy, while accuracy can jump abruptly even when loss falls smoothly. (unattributed)
@@ -43,6 +45,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Disagrees
 
+- [[v-AQZF_jJeMJs-07]] Reasoning-model work like OpenAI's Strawberry kept AI progress going; with pretraining alone we would have only RLHF-tuned chatbots and no agentic capability. (unattributed)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-aI7XknJJC5Q-03]] Projecting scaling laws forward to reach intelligence is naive, like assuming a baby that doubled its weight in a month will keep doubling until it weighs a trillion pounds. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-08]] Each GPT generation up to GPT-4 was obviously better after brief use, but GPT-5's gain over GPT-4 is subtle enough to need measurement, which is what diminishing returns looks like. (unattributed)
@@ -59,6 +62,9 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-21EYKqUsPfg-18]] The scalable method is learning from experience toward a goal, trying things and seeing what works; LLMs try to do without a goal or sense of better and worse, which starts in the wrong place. (unattributed)
 - [[v-21EYKqUsPfg-32]] Where deep models generalize well, researchers shaped that by hand; gradient descent only finds a solution to the training problems and does nothing to make generalization good. (unattributed)
 - [[v-36OBX5lQjGc-06]] The speaker expects a major change in LLM training algorithms built on reflection and review, and thinks several more such breakthroughs are still needed. (unattributed)
+- [[v-AQZF_jJeMJs-06]] Gemini Flash packed second-order optimizers, distillation and on-policy distillation into a small package that surprised leadership; such efficient flash-size models are now standard at every lab. (sp-rohan-anil)
+- [[v-AQZF_jJeMJs-21]] Recent studies suggest RL has a limit and cannot simply be done more, so new methods are needed for scaling to continue beyond adding one more task. (unattributed)
+- [[v-AQZF_jJeMJs-24]] Past a certain batch size training leaves the noise-dominated regime for the curvature-dominated one, so using millions of GPUs in one run is blocked first by optimization methods, then by money and power. (sp-rohan-anil)
 - [[v-MKNbDYlFCFA-13]] Old ideas can suddenly work once given enough data and compute, as deep learning did in 2012, and world models are argued to be at that same turning point. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-15]] Scaling world models mainly means collecting more real-world data, which is harder than for LLMs because internet text cannot simply be reused. (sp-alex-lebrun)
 - [[v-Q15rhEWZPQ4-04]] Neural language models improve with data at exponents around -0.1 to -0.3, far slower than the 1/n rate of classical estimators, so gains from scale are steady but costly. (unattributed)

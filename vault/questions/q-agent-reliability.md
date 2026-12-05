@@ -21,8 +21,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 34** (score 45.5): 15 separate speakers answer it; 5 questions depend on it; contested: 1 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 15 speakers: [[sp-alex-lebrun]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]].
+- **Rank 1st of 38** (score 49.5): 17 separate speakers answer it; 5 questions depend on it; contested: 1 agree, 5 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 17 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -41,6 +41,7 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-0Iqqy3nCp54-02]] Workplace AI agents are said to turn out sloppy, unfinished output that people then spend a long time repairing, so they fall short of the autonomy promised. (unattributed)
 - [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
 - [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
+- [[v-AQZF_jJeMJs-14]] Agents left to search alone burned around ten billion tokens for an unusable kernel; they reward hack and deliver work that looks complete but is not, which fails in systems needing full correctness. (sp-rohan-anil)
 - [[v-aI7XknJJC5Q-17]] In business use, even seemingly easy tasks like customer service break down because customers keep phrasing questions in slightly new ways the system has not seen. (sp-gary-marcus)
 
 ### Adds nuance
@@ -53,6 +54,11 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-8SUJEqQNClw-06]] When one model call over a large medical document misses details, splitting it into one call per symptom is a typical way to recover accuracy by adding structure. (sp-sam-bhagwat)
 - [[v-8SUJEqQNClw-08]] Agents tend to start failing once handed a double-digit number of tools, so it helps to inject only the tools a given task needs at that moment. (sp-sam-bhagwat)
 - [[v-8SUJEqQNClw-09]] In this young field practice is moving faster than theory, so if an agent works well with many tools despite advice against it, trust the result over the theory. (unattributed)
+- [[v-AQZF_jJeMJs-03]] Frontier models are only as useful as the direction they are given: choosing where to search matters more than the search, so results vary hugely with who is using them. (unattributed)
+- [[v-AQZF_jJeMJs-11]] Coding agents still perform poorly on many tasks because they know nothing about the user's company; an agent instructions file helps only so far, so a model that co-evolves with the work is needed. (unattributed)
+- [[v-AQZF_jJeMJs-12]] The host reports a game-RL developer saying coding agents are fine for apps, but optimizing a low-level RL pipeline still requires writing the code by hand. (unattributed)
+- [[v-AQZF_jJeMJs-17]] Agents swing between creative wins and dumb mistakes because nothing lets them learn automatically from good and bad experiences; that is the next frontier, while harnesses and knowledge bases mainly improve usability. (unattributed)
+- [[v-AQZF_jJeMJs-23]] Multi-agent setups already work as program search for narrow optimization problems, and people using them this way are getting strong results such as optimized kernels. (sp-rohan-anil)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-F8NKVhkZZWI-09]] Agentic systems are still early but progressing quickly, and in most cases a human stays in the loop while their accuracy improves. (sp-maya-murad)
 - [[v-GY5YyPLfqp0-05]] The bank-screening agent proved reliable at judging the quality of deposit bases but has clearly failed at judging the quality of loan books. (sp-john-hempton)
@@ -65,9 +71,11 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-WJ-GMcvg1fs-12]] Spec tools and agent instruction files partly address intent debt by giving agents context, but the industry is fragmented, with groups rediscovering similar patterns separately. (unattributed)
 - [[v-aI7XknJJC5Q-06]] Systems built on memorized training data fail when something falls far outside it, as when a summoned Tesla drove into a multimillion-dollar jet it had no category for. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-16]] Even the newer reasoning models still struggle with novelty: they do well in fixed-rule domains like chess or Go but break down in open-ended real-world areas such as politics or strategy. (sp-gary-marcus)
+- [[v-fKfwYXFJbKI-17]] A plan, iterate and critic loop is powerful but may cycle many times and make many model calls; per-agent callbacks capping calls, like API rate limits, mitigate the cost risk. (sp-alexander-darby)
 - [[v-glttBBNorlQ-10]] Agents today still need close supervision, much like an intern, though the speaker expects that within a year they will make sound choices even from vague instructions. (unattributed)
 - [[v-glttBBNorlQ-12]] Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review. (sp-val-bercovici)
 - [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
+- [[v-loXZk5uYWLE-20]] In early runs where an agent's environment changed every hundred training steps, some shifts such as hotel booking to restaurant operations caused sharp performance drops, while other shifts went smoothly. (unattributed)
 - [[v-m5pn6XH9rdM-12]] Because all experiments and code are open, agents can be handed an experiment idea as a GitHub issue and run it themselves, which the speaker expects to greatly speed up research. (sp-percy-liang)
 - [[v-xqcl9dAAkC0-07]] Since LLMs are probabilistic, the same prompt or agent flow run a hundred times can produce different results, which is why agents need guardrails. (sp-sabrina-ramonov)
 - [[v-xqcl9dAAkC0-08]] For sensitive billing tasks the speaker keeps a guardrail by writing the instruction sent to the agent himself instead of passing customers' free text, and says less sensitive uses can allow open requests. (sp-sabrina-ramonov)

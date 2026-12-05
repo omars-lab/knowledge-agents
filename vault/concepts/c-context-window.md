@@ -29,6 +29,9 @@ visibility: public
 - [[v-UabBYexBD4k-02]] (claim, as "long context")
 - [[v-UabBYexBD4k-05]] (claim, as "long context")
 - [[v-UabBYexBD4k-10]] (claim, as "long context")
+- [[v-Z0x99Uu4rJc-01]] (claim, as "context window")
+- [[v-Z0x99Uu4rJc-06]] (claim, as "long context")
+- [[v-Z0x99Uu4rJc-07]] (claim, as "long context")
 - [[sp-martin-keen]] (speaker, as "long context")
 
 ## Narrower

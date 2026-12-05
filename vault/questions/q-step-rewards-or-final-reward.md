@@ -21,7 +21,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 34** (score 2): 1 separate speaker answers it.
+- **Rank 33rd of 38** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 1 speaker: [[sp-richard-sutton]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 
@@ -31,6 +31,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 
 - [[v-21EYKqUsPfg-26]] Temporal difference learning handles distant rewards: a value function predicts the long-run outcome, and any rise in that prediction immediately reinforces the step that caused it. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-34]] AlphaGo learned only from final game outcomes, while AlphaZero used temporal difference learning, dropped human knowledge, and played chess and other games extremely well. (sp-richard-sutton)
+- [[v-loXZk5uYWLE-11]] On-policy distillation keeps RL's learning from the model's own attempts but adds dense feedback on every step, avoiding RL's tiny signal of roughly one bit per very long rollout. (unattributed)
 
 ### Adds nuance
 

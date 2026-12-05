@@ -512,3 +512,89 @@ suggestions:
     at: 1832
   depends_on: []
   decided_at: '2026-12-03'
+- id: s-026
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-12-04'
+  text: What are the biggest real-world risks from advanced AI?
+  id_new: q-biggest-ai-risks
+  theme: t-safety
+  why: raised in a source; no question asks which harms from AI matter most, and the new safety theme
+    has no overview question to start from
+  blurb: Talk of AI risk ranges from rogue machines to everyday failures like rushed launches, power held
+    by a few firms and rules that lag behind. People ask which of these dangers are real and which matter
+    most.
+  search_terms:
+  - biggest risks of ai
+  - ai risks real world
+  - ai existential risk vs near term harms
+  asked_by:
+  - source: v-BTQhhj0NLe0
+    at: 292
+  depends_on: []
+  decided_at: '2026-12-04'
+- id: s-027
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-12-04'
+  text: How much does AI make cyberattacks and other deliberate misuse easier?
+  id_new: q-ai-misuse-cyberattacks
+  theme: t-safety
+  why: raised in a source; no question covers people using AI on purpose to do harm, as opposed to AI
+    failing on its own
+  blurb: Hackers, scammers and hostile states can use the same models everyone else does. The question
+    is how much real help AI gives them beyond what they could already do, and what stops it.
+  search_terms:
+  - ai cyberattacks misuse
+  - ai uplift for hackers
+  - malicious use of ai
+  asked_by:
+  - source: v-CkA1zF6QB-s
+    at: 826
+  depends_on: []
+  decided_at: '2026-12-04'
+- id: s-028
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-12-04'
+  text: Can an AI system be built so its safety limits cannot be broken?
+  id_new: q-ai-safety-guarantees
+  theme: t-safety
+  why: 'raised in two sources: one says safety trained into a model can always be broken and asks for
+    limits that cannot be, the other asks for safety that can be proven the way cryptography is; no question
+    covers whether safety can be guaranteed by design'
+  blurb: Clever prompts keep getting models to do what they were trained to refuse. Some researchers argue
+    for designs whose safety can be proven or built into how the system works, rather than trained in
+    and tested after.
+  search_terms:
+  - can llms be made jailbreak proof
+  - provable ai safety guarantees
+  - jailbreak robustness llm
+  asked_by:
+  - source: v-72Xj8k5WQX4
+    at: 1085
+  - source: v-0dRouBLcvMs
+    at: 2970
+  depends_on: []
+  decided_at: '2026-12-04'
+- id: s-029
+  kind: new-question
+  decision: accepted
+  suggested_at: '2026-12-04'
+  text: Which values should AI systems be given when people disagree about what is right?
+  id_new: q-ai-values-disagreement
+  theme: t-safety
+  why: raised in a source; no question asks whose values a model should follow, which is at the heart
+    of making AI behave well
+  blurb: Every model is trained to follow some idea of good behaviour, yet people and countries disagree
+    on morals. People ask whether a few shared values such as honesty and refusing harm are enough, and
+    who gets to choose.
+  search_terms:
+  - ai alignment whose values
+  - what values should ai have
+  - ai value alignment moral disagreement
+  asked_by:
+  - source: v-21EYKqUsPfg
+    at: 3897
+  depends_on: []
+  decided_at: '2026-12-04'

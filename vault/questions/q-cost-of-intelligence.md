@@ -20,7 +20,7 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 34** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 6th of 38** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 8 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
@@ -48,6 +48,8 @@ may not be now.
 - [[v-4gBGRsR7d48-14]] Open models improve mainly by distilling from OpenAI and Anthropic models, which both labs have now blocked, and open models still need data centers that are economically viable, which remains unproven. (sp-ed-zitron)
 - [[v-4gBGRsR7d48-16]] Agentic products add cost on top of already expensive GPU compute, since each needs its own virtual machine and memory, while bringing in little revenue and seeing little use for things like shopping. (unattributed)
 - [[v-4gBGRsR7d48-49]] Anyone who truly believes in language models should want to slow down and make them far cheaper before promising the world; instead the industry spends maximally, risking a blowup. (sp-ed-zitron)
+- [[v-AQZF_jJeMJs-02]] Agents let researchers run many more experiments from loose specifications, but high token prices still keep many researchers from using them. (unattributed)
+- [[v-AQZF_jJeMJs-22]] Whether cheaper, older hardware stays valuable depends on its running cost, amortization and how much better kernels improve it; with compute demand this high it could remain worthwhile for many uses. (unattributed)
 - [[v-BTQhhj0NLe0-11]] AGI need not be conscious to be disruptive; being faster, cheaper than people and widely deployed is enough. (unattributed)
 - [[v-GY5YyPLfqp0-13]] When a capital-heavy, competitive industry with cheap marginal output gains 5 to 20 percent in efficiency yearly, each better plant brings excess supply and dooms incumbents, as solar panels falling from $5 to 15 cents a watt showed. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-15]] Frontier AI has the ruinous shape of solar and textiles: training costs climbing from billions toward a trillion, inference far cheaper at the margin, and open competition. (sp-john-hempton)

@@ -1,0 +1,202 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-learning-after-deployment
+researched_at: '2026-12-04'
+search_terms:
+- continual learning llm
+- ai learning on the job after deployment
+- continual learning agi bottleneck
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 15
+  arxiv:
+    status: ok
+    searched: 3
+    found: 5
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49050360
+  title: What is the status on continual learning for LLMs?
+  where: Hacker News
+  date: '2026-07-25'
+  role: asks
+  engagement: 5
+  comments: 14
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49591888
+  title: 'Show HN: CellularFlow – Continual-learning LLM using associative memory'
+  where: Hacker News
+  date: '2026-09-06'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42961528
+  title: 'Continual Learning of Large Language Models: A Comprehensive Survey'
+  where: Hacker News
+  date: '2025-02-06'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45464802
+  title: A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs
+  where: Hacker News
+  date: '2025-10-03'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46339929
+  title: 'Show HN: Skill capsules" for LLMs, a "poor man''s continual learning"'
+  where: Hacker News
+  date: '2025-12-20'
+  role: answers
+  engagement: 1
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50272479
+  title: 'Sleep framework: A new way for LLMs to retain knowledge in continual learning'
+  where: Hacker News
+  date: '2026-10-28'
+  role: answers
+  engagement: 278
+  comments: 59
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47259384
+  title: We don't need continual learning for AGI. What top labs are currently doing
+  where: Hacker News
+  date: '2026-03-05'
+  role: discusses
+  engagement: 7
+  comments: 7
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47757552
+  title: 'Show HN: Continual Learning with .md'
+  where: Hacker News
+  date: '2026-04-13'
+  role: answers
+  engagement: 34
+  comments: 34
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50219762
+  title: 'Show HN: Benchmarks of continual learning model trained for a month on a laptop'
+  where: Hacker News
+  date: '2026-10-24'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: arxiv
+  url: https://arxiv.org/abs/2404.09339v1
+  title: Towards Practical Tool Usage for Continually Learning LLMs
+  where: arXiv cs.CL
+  date: '2024-04-14'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2609.18779v1
+  title: 'CERA-MoA: Co-Evolving Routing Mechanisms with Continually Learning LLM Agents'
+  where: arXiv cs.AI
+  date: '2026-09-16'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2404.16789v3
+  title: 'Continual Learning of Large Language Models: A Comprehensive Survey'
+  where: arXiv cs.LG
+  date: '2024-04-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2606.04703v1
+  title: Rethinking Continual Experience Internalization for Self-Evolving LLM Agents
+  where: arXiv cs.CL
+  date: '2026-06-03'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=loXZk5uYWLE
+  title: What Continual Learning Actually Means feat. Ilija Lichkovski from Prime Intellect
+  where: Deep Learning with Yacine
+  date: null
+  role: discusses
+  engagement: 14772
+- site: youtube
+  url: https://www.youtube.com/watch?v=Z0x99Uu4rJc
+  title: AGI Might Not Need Continual Learning – Dario Amodei
+  where: Dwarkesh Clips and Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 14596
+- site: youtube
+  url: https://www.youtube.com/watch?v=whnDiwcL4HE
+  title: Why Nobody Has Solved Continual Learning
+  where: LangChain
+  date: null
+  role: discusses
+  engagement: 16831
+- site: youtube
+  url: https://www.youtube.com/watch?v=ohRQpK_CKG4
+  title: 'Continual Learning: The big challenge for AI - How to learn new things quickly | Lex Fridman Podcast'
+  where: Lex Clips
+  date: null
+  role: discusses
+  engagement: 7437
+- site: youtube
+  url: https://www.youtube.com/watch?v=VVmUxcaai38
+  title: Continual Learning With LoRA - Never Stop Training AI Model
+  where: Vuk Rosić
+  date: null
+  role: answers
+  engagement: 3355
+- site: youtube
+  url: https://www.youtube.com/watch?v=StDAmjuQOE4
+  title: The Boring Version of Continual Learning
+  where: LangChain
+  date: null
+  role: discusses
+  engagement: 5452
+- site: youtube
+  url: https://www.youtube.com/watch?v=eYrMF9Cht8A
+  title: 'Continual Learning: How AI Agents Get Better With Every Use | Arjun Karanam, Trajectory'
+  where: Sequoia Capital
+  date: null
+  role: discusses
+  engagement: 45438
+- site: youtube
+  url: https://www.youtube.com/watch?v=aiR7F4jqjXY
+  title: 'Memory and Continual Learning: Engram''s Dan Biderman and Jessy Lin'
+  where: Sequoia Capital
+  date: null
+  role: discusses
+  engagement: 29784
+- site: youtube
+  url: https://www.youtube.com/watch?v=nyvmYnz6EAg
+  title: Why I don’t think AGI is right around the corner
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=AQZF_jJeMJs
+  title: Continual Learning Is the Next Bottleneck | Rohan Anil (Core Automation )
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=qQ0I1TR4h9k
+  title: The Bottleneck of Continual Learning and the Path to AGI
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
