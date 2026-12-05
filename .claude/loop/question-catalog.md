@@ -75,8 +75,9 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
    `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
    URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
-   the name). If every case fails with HTTP 500 and the agent's log says `claude -p exited 1: no
-   stderr`, its login has run out: run `make claude-agent-auth-seed-studio` and run them again.
+   the name). If every case fails with HTTP 500 and the agent's log says `api_error=no_credential`
+   (or, on a Studio deployed before that message was added, just `claude -p exited 1: no stderr`), its login has run out:
+   run `make claude-agent-auth-seed-studio` and run them again.
 3. One `make loop-score` line for the stretch, then one message to Omar: what moved, and the
    asks ordered by how much work each frees (an empty list is fine).
 
