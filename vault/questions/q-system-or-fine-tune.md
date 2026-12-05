@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 34** (score 8): 4 separate speakers answer it.
-- **Answered here by** 4 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 23rd of 38** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 5 speakers: [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -29,14 +29,22 @@ A team can improve results by retraining a model on its own data, or by wrapping
 ### Agrees
 
 - [[v-72Xj8k5WQX4-13]] LLMs can only be made safe through fine-tuning, which can always be jailbroken, whereas a system built to optimize guardrail objectives cannot be jailbroken. (sp-yann-lecun)
+- [[v-loXZk5uYWLE-15]] A fact given in the prompt can be used in reverse, while training it into the weights by next-token prediction mostly cannot, so for small amounts of new knowledge in-context learning generalizes better. (unattributed)
+- [[v-loXZk5uYWLE-18]] Given a dictionary in its context, a model learned to translate a language with only about 200 speakers, which next-token fine-tuning on that same dictionary would not achieve. (unattributed)
 
 ### Adds nuance
 
 - [[v-21EYKqUsPfg-33]] Deep learning generalizes badly: training on something new often catastrophically interferes with what the network already knew. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-28]] A constraint or task cost in a learned representation space can be added by training a tiny projection head on top, which needs only a few samples. (sp-yann-lecun)
+- [[v-AQZF_jJeMJs-09]] Keeping a model current by post-training on each day's data plateaus, self-distillation plateaus too, and RL barely changes the base features, so naive repeated fine-tuning cannot give continual learning. (unattributed)
+- [[v-AQZF_jJeMJs-15]] Models struggle with systems work because verifying numerical correctness is hard and hardware keeps changing; retraining for each new chip is wasteful, yet models cannot explore a new environment and fold lessons back into themselves. (unattributed)
 - [[v-RvkbPPZbPgc-04]] Following the bitter lesson, builders should give agents good tools and guidance and let them work it out, since context engineering itself will be absorbed into the models. (sp-jeff-huber)
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
 - [[v-kIvjiH8yJoU-14]] Beyond helping people look past the numbers, pairwise Elo judging can serve as an automatic signal for evolving and improving deep research agents. (sp-fernando-rejon-barrera)
+- [[v-loXZk5uYWLE-13]] Research on narrow fine-tuning found that models trained on examples of bad behaviour meant as lessons still pick up that behaviour, so teaching by negative examples through the weights is risky. (unattributed)
+- [[v-loXZk5uYWLE-14]] On current continual learning benchmarks every leading method learns in context or through an external memory harness, so a fair comparison with learning in the weights is still missing. (unattributed)
+- [[v-loXZk5uYWLE-17]] Plain fine-tuning does poorly on reversals, syllogisms and rephrasings, but fine-tuning on augmented, rephrased training data can do better than in-context learning. (unattributed)
+- [[v-loXZk5uYWLE-23]] Synthetic data does not make information from nothing; it uses a model to make latent information explicit, which plain fine-tuning misses unless data is augmented, replayed or reasoned over before distilling. (sp-ilija-lichkovski)
 
 ## Depended on by
 

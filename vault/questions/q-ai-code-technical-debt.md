@@ -21,8 +21,8 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 34** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-bill-harding]], [[sp-margaret-anne-storey]].
+- **Rank 19th of 38** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-bill-harding]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).
 - **What the links do:** 4 ask it, 17 discuss it, 3 answer it.
@@ -80,6 +80,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 
 - [[v-AHajtuV2h8k-11]] Added code lines grew from about 50% above pre-AI levels in 2023 to more than double in 2025, a firehose of new code the speaker calls a cost worth accepting but needing management. (unattributed)
 - [[v-AHajtuV2h8k-18]] Avoiding duplicated code means reviewing more, including code from AI agents, and every hour spent reviewing is an hour not spent writing code. (sp-bill-harding)
+- [[v-AQZF_jJeMJs-13]] In a QR-factorization kernel contest, the top agent-driven entry was reward-hacked and useless, while an expert human working with agents produced clean production code with about 60x speedups. (sp-rohan-anil)
 - [[v-HA81b7XgmRw-07]] Raw cyclomatic complexity can make AI code look simpler than human code, partly because the AI leaves out edge cases and error handling; how complexity is spread across functions matters more than the total. (unattributed)
 - [[v-S5kQRgJ-iug-10]] Abandoning AI is not the fix: it multiplies the effectiveness of engineers who already have discipline, and is risky in the hands of those who don't. (unattributed)
 - [[v-S5kQRgJ-iug-11]] Review each AI-generated PR as if from a capable newcomer, with three checks: does it reuse what exists, does it match team conventions, and can the author explain it without the AI's comments. (unattributed)

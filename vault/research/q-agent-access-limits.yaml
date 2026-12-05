@@ -1,0 +1,302 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-agent-access-limits
+researched_at: '2026-12-04'
+search_terms:
+- ai agent permissions least privilege
+- ai agent credentials security
+- agent access control production
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 87
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46966307
+  title: AI agent has more production access than your senior engineers
+  where: Hacker News
+  date: '2026-02-10'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49363710
+  title: 'Launch HN: OneCLI (YC S26) – OSS sandboxed agent harness for teams'
+  where: Hacker News
+  date: '2026-08-19'
+  role: answers
+  engagement: 88
+  comments: 37
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46470115
+  title: 'Show HN: Open-source AI workflows with read-only auth scopes'
+  where: Hacker News
+  date: '2026-01-02'
+  role: answers
+  engagement: 12
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47573123
+  title: 'AI Agents Still Need Passwords: Three Approaches to Credential Security'
+  where: Hacker News
+  date: '2026-03-30'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47865822
+  title: 'Show HN: Agent Vault – Open-source credential proxy and vault for agents'
+  where: Hacker News
+  date: '2026-04-22'
+  role: answers
+  engagement: 156
+  comments: 55
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47175942
+  title: 'Show HN: A self-hosted OAuth 2.0 server for authenticating AI agents and machine'
+  where: Hacker News
+  date: '2026-02-27'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48143167
+  title: 15% of AI agent skill files carry hardcoded credentials with DB write access
+  where: Hacker News
+  date: '2026-05-15'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47573245
+  title: 'Show HN: AgentLair – Give your AI agent an email identity and credential vault'
+  where: Hacker News
+  date: '2026-03-30'
+  role: answers
+  engagement: 2
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46956070
+  title: 'Show HN: Pincer-MCP – Stop AI agents from reading their own credentials'
+  where: Hacker News
+  date: '2026-02-10'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47765374
+  title: 'Show HN: Kontext CLI – Credential broker for AI coding agents in Go'
+  where: Hacker News
+  date: '2026-04-14'
+  role: answers
+  engagement: 70
+  comments: 17
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50261335
+  title: 'Show HN: Weir - Catch credential leaks in the AI agents you build and use'
+  where: Hacker News
+  date: '2026-10-27'
+  role: answers
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50273069
+  title: 'Show HN: Keep your credentials out of the AI agents you use and build'
+  where: Hacker News
+  date: '2026-10-28'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47425779
+  title: 'Show HN: Faramesh – open-source runtime enforcement for AI agents'
+  where: Hacker News
+  date: '2026-03-18'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44499658
+  title: 'Show HN: Tansive – AI Agents that won''t accidentally restart your prod database'
+  where: Hacker News
+  date: '2025-07-08'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47833278
+  title: Is anyone else bothered that AI agents can basically do what they want?
+  where: Hacker News
+  date: '2026-04-20'
+  role: asks
+  engagement: 1
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48572665
+  title: 'Show HN: Safe database access for AI agents'
+  where: Hacker News
+  date: '2026-06-17'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44504537
+  title: 'Show HN: Did that MCP Server leak your database?'
+  where: Hacker News
+  date: '2025-07-08'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46431020
+  title: I built MCP Guard because giving AI agents direct database access terrified me
+  where: Hacker News
+  date: '2025-12-30'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=d8d9EZHU7fw
+  title: Securing AI Agents with Zero Trust
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 227201
+- site: youtube
+  url: https://www.youtube.com/watch?v=oQgJyEbwt00
+  title: Forbes -- AI Agents Keep Collecting Permissions, and Companies Are Losing Track
+  where: AI Papers Podcast Daily
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=wqrkUtRauC4
+  title: 'AI Agent Security: Least Privilege Patterns That Reduce Risk | Module 2.2'
+  where: KryptoMindz Technologies
+  date: null
+  role: answers
+  engagement: 81
+- site: youtube
+  url: https://www.youtube.com/watch?v=S3PtZAN-gyk
+  title: What Is Least Privilege for AI Agents? Narrower at Every Hop
+  where: The Language of Governed AI
+  date: null
+  role: answers
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=4HiuiYIJRTU
+  title: 'AI Agent Permissions Explained: What Should an AI Agent Access? | Least Privilege for AI Agents'
+  where: Ambilio
+  date: null
+  role: answers
+  engagement: 57
+- site: youtube
+  url: https://www.youtube.com/watch?v=soFWS8NBcSU
+  title: Top 10 Security Risks in AI Agents Explained
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 59534
+- site: youtube
+  url: https://www.youtube.com/watch?v=L8uQ4AU72-I
+  title: 'AI Agent Least Privilege Is Not Enough: Why Permissions and Context Matter'
+  where: Reflectiz
+  date: null
+  role: answers
+  engagement: 237
+- site: youtube
+  url: https://www.youtube.com/watch?v=PEH2_aegC74
+  title: 'AI Agent Security: Treat Every Agent Like a Privileged Identity'
+  where: Caiber AI Security
+  date: null
+  role: answers
+  engagement: 90
+- site: youtube
+  url: https://www.youtube.com/watch?v=AkyMmDSX8b4
+  title: 'How Agent Vault Works: Credential Brokering for AI Agents'
+  where: Infisical
+  date: null
+  role: answers
+  engagement: 2887
+- site: youtube
+  url: https://www.youtube.com/watch?v=3LOpd0-KbXE
+  title: Credential Brokering for AI Agents, Explained
+  where: Infisical
+  date: null
+  role: answers
+  engagement: 1525
+- site: youtube
+  url: https://www.youtube.com/watch?v=NH0plIdqDMk
+  title: What is Agentic Security Runtime? Securing AI Agents
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 37252
+- site: youtube
+  url: https://www.youtube.com/watch?v=HtnlUosO3XA
+  title: 'Agentic Runtime Security Explained: Securing Non‑Human Identities'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 36109
+- site: youtube
+  url: https://www.youtube.com/watch?v=gZHALZpPOXg
+  title: 'Securing AI agent access to credentials: the making of 1Password Secure Agentic Autofill'
+  where: 1Password
+  date: null
+  role: answers
+  engagement: 970
+- site: youtube
+  url: https://www.youtube.com/watch?v=iR4Cy-RURbo
+  title: Why AI Agents Need Sandboxes for Security & Access Control
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 57833
+- site: youtube
+  url: https://www.youtube.com/watch?v=UMYtqHptYvA
+  title: 'Guide to Architect Secure AI Agents: Best Practices for Safety'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 125915
+- site: youtube
+  url: https://www.youtube.com/watch?v=DQX81oJfsTE
+  title: Identity and Access Management for Agents
+  where: Google Cloud Tech
+  date: null
+  role: answers
+  engagement: 12452
+- site: youtube
+  url: https://www.youtube.com/watch?v=u5u_JvUysqA
+  title: Secure Your AI Agent's Production Access with Teleport
+  where: Julien Simon
+  date: null
+  role: answers
+  engagement: 24891
+- site: youtube
+  url: https://www.youtube.com/watch?v=H0fuB0y8DWI
+  title: How to Build Production AI Agents with Permissions and Scopes
+  where: Nicolai Nielsen
+  date: null
+  role: answers
+  engagement: 7252
+- site: youtube
+  url: https://www.youtube.com/watch?v=fKfwYXFJbKI
+  title: 'Alexander Darby: Securing AI Agents in Production'
+  where: Python Ireland
+  date: null
+  role: answers
+  engagement: 136

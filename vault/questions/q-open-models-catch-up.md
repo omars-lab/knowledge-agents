@@ -20,8 +20,8 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 34** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 1 speaker: [[sp-ed-zitron]].
+- **Rank 30th of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 2 speakers: [[sp-ed-zitron]], [[sp-ilija-lichkovski]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 
 ## Answers
@@ -29,6 +29,11 @@ The strongest models are mostly kept behind company services, while others publi
 ### Disagrees
 
 - [[v-4gBGRsR7d48-14]] Open models improve mainly by distilling from OpenAI and Anthropic models, which both labs have now blocked, and open models still need data centers that are economically viable, which remains unproven. (sp-ed-zitron)
+
+### Adds nuance
+
+- [[v-AQZF_jJeMJs-01]] Research cannot be locked inside one organization because talent and ideas are spread worldwide; what big institutions add is the ability to scale an idea quickly. (unattributed)
+- [[v-loXZk5uYWLE-22]] Strategies for making synthetic training data are probably one of the biggest competitive advantages the leading labs hold right now. (sp-ilija-lichkovski)
 
 ## Depended on by
 

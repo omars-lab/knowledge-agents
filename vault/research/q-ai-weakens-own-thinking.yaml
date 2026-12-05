@@ -1,0 +1,206 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-weakens-own-thinking
+researched_at: '2026-12-04'
+search_terms:
+- ai cognitive offloading
+- does ai make us worse at thinking
+- ai reliance critical thinking study
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 6
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42653898
+  title: 'AI and cognitive offloading: sharing the thinking process with machines'
+  where: Hacker News
+  date: '2025-01-10'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47490608
+  title: Artificial intelligence, cognitive offloading and implications for education [pdf]
+  where: Hacker News
+  date: '2026-03-23'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46265402
+  title: Cognitive Offloading in the Era of AI
+  where: Hacker News
+  date: '2025-12-14'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42682055
+  title: 'AI Tools: Impacts on Cognitive Offloading and the Future of Critical Thinking'
+  where: Hacker News
+  date: '2025-01-13'
+  role: answers
+  engagement: 34
+  comments: 14
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47113891
+  title: 'Ask HN: Cognitive Offloading to AI'
+  where: Hacker News
+  date: '2026-02-22'
+  role: asks
+  engagement: 12
+  comments: 9
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45182339
+  title: The risks of cognitive offloading [to AI]
+  where: Hacker News
+  date: '2025-09-09'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=YAfdoDc7_5o
+  title: Cognitive Offloading in the Age of AI | Paris de L´Etraz | TEDxIEMadrid
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 16089
+- site: youtube
+  url: https://www.youtube.com/watch?v=Olt57docm10
+  title: 'Cognitive offloading to AI: how bad will it get? | Animated video essay'
+  where: Steve Adams
+  date: null
+  role: discusses
+  engagement: 60537
+- site: youtube
+  url: https://www.youtube.com/watch?v=VWDdEA-MReg
+  title: 'Cognitive Offloading: How AI Creates Cognitive Debt'
+  where: Katie Keene-Montgomery, Ph.D.
+  date: null
+  role: discusses
+  engagement: 752
+- site: youtube
+  url: https://www.youtube.com/watch?v=6sJ50Ybp44I
+  title: How ChatGPT Slowly Destroys Your Brain
+  where: Justin Sung
+  date: null
+  role: discusses
+  engagement: 1161560
+- site: youtube
+  url: https://www.youtube.com/watch?v=H3_6sRXr16M
+  title: Using AI Makes Your Brain Lazy, Even After You Stop Using It, New Study Shows
+  where: Sabine Hossenfelder
+  date: null
+  role: discusses
+  engagement: 166621
+- site: youtube
+  url: https://www.youtube.com/watch?v=mh8uxdYoIAs
+  title: Is AI Making Us Stupid? The Science of Cognitive Offloading
+  where: Krim Tiet
+  date: null
+  role: discusses
+  engagement: 141
+- site: youtube
+  url: https://www.youtube.com/watch?v=2FWxvLfaAWY
+  title: Is AI Making You Worse at Thinking?
+  where: Kareem Soliman
+  date: null
+  role: discusses
+  engagement: 32
+- site: youtube
+  url: https://www.youtube.com/watch?v=JaWGm_OiL9Y
+  title: Is AI Making Us Worse at Thinking? What Science Says
+  where: Vivid Exhibit
+  date: null
+  role: answers
+  engagement: 40
+- site: youtube
+  url: https://www.youtube.com/watch?v=19tCarMDiI0
+  title: Will AI Make Us Worse at Thinking? (What the Studies Show)
+  where: Outlook Earth
+  date: null
+  role: answers
+  engagement: 24
+- site: youtube
+  url: https://www.youtube.com/watch?v=zNeUkclOpQM
+  title: Is AI Making You Worse at Thinking? The Experiments
+  where: OddlyProvenFacts
+  date: null
+  role: answers
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=6aVRQDKJ9Dg
+  title: ChatGPT Brain Rot Is Real (And Getting Worse)
+  where: Vanessa Wingårdh
+  date: null
+  role: discusses
+  engagement: 1354334
+- site: youtube
+  url: https://www.youtube.com/watch?v=vT5VSdTPUa0
+  title: 'Use AI Without Losing Your Brain: 6 Simple Habits'
+  where: futureproofaihq
+  date: null
+  role: answers
+  engagement: 3
+- site: youtube
+  url: https://www.youtube.com/watch?v=3lPnN8omdPA
+  title: How to Stop AI from Killing Your Critical Thinking | Advait Sarkar | TED
+  where: TED
+  date: null
+  role: answers
+  engagement: 1004492
+- site: youtube
+  url: https://www.youtube.com/watch?v=k7PvscqGD24
+  title: 'AI & Education: Generative AI & the Future of Critical Thinking'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 386765
+- site: youtube
+  url: https://www.youtube.com/watch?v=m8WomdCLBqE
+  title: Is AI making us dumber? Maybe. | Charlie Gedeon | TEDxSherbrooke Street West
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 463324
+- site: youtube
+  url: https://www.youtube.com/watch?v=BQv3Bgp26NA
+  title: Is AI 'rusting' our brains? | Sol Rashidi | TEDxCharleston
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 1132676
+- site: youtube
+  url: https://www.youtube.com/watch?v=GwEjuhpo26o
+  title: How AI is Ruining Education For Everyone
+  where: Cole Hastings
+  date: null
+  role: discusses
+  engagement: 548462
+- site: youtube
+  url: https://www.youtube.com/watch?v=5gf5PGtiTHE
+  title: Using AI tools for writing can reduce brain activity and critical thinking skills, study finds
+  where: CBS News
+  date: null
+  role: discusses
+  engagement: 21304
+- site: youtube
+  url: https://www.youtube.com/watch?v=wQKusDfZkUU
+  title: Is AI hurting our critical thinking skills? New study weighs in
+  where: KHOU 11
+  date: null
+  role: discusses
+  engagement: 919

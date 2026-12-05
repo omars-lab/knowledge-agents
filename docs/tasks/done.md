@@ -192,3 +192,14 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   older questions as proposed. Every question now has a role; the three new ones were tagged by
   the same rule (agent access and learning after deployment: architect; weakens own thinking:
   philosopher). CLAUDE.md now says how decisions are handled: one task and one question each.
+- Round 12 (2026-12-04): first answers for the three questions accepted that day. Web research for
+  each (37, 25 and 24 links kept), then eight videos: Alexander Darby (fKfwYXFJbKI, 18 claims) and
+  Julien Simon (u5u_JvUysqA, 10) on how much access an agent should get; Advait Sarkar
+  (3lPnN8omdPA, 12), Charlie Gedeon (m8WomdCLBqE, 8) and Sabine Hossenfelder (H3_6sRXr16M, 7) on
+  whether AI weakens people's own thinking; Dario Amodei (Z0x99Uu4rJc, 7), Ilija Lichkovski
+  (loXZk5uYWLE, 23) and Rohan Anil (AQZF_jJeMJs, 24) on learning after deployment. Six new
+  speakers; Simon and Hossenfelder were left unnamed (neither says their full name aloud and the
+  details don't spell it), as were the hosts named by first name only. 13 new questions raised.
+- Omar's yes (2026-12-04, in chat) to the organizer's four safety questions s-026..s-029: the
+  biggest real-world risks, misuse and cyberattacks, safety guarantees, and whose values. All four
+  accepted under t-safety (risks and values: philosopher; misuse and guarantees: architect).

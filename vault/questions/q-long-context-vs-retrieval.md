@@ -20,8 +20,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 34** (score 24.5): 6 separate speakers answer it; 1 question depends on it; contested: 3 agree, 14 disagree; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-fernando-rejon-barrera]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]].
+- **Rank 5th of 38** (score 29.5): 8 separate speakers answer it; 1 question depends on it; contested: 3 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -57,6 +57,7 @@ Models can now read whole books at once. Is search-then-answer still worth build
 ### Adds nuance
 
 - [[v-21EYKqUsPfg-28]] In an LLM, information picked up on the job has to sit in the context window, whereas a continual learner would absorb it into its weights as a policy fitted to its environment. (unattributed)
+- [[v-AQZF_jJeMJs-16]] Knowledge an agent gathers can live only in a markdown file or its context, and the context does not reach far enough to replace learning it into the model. (unattributed)
 - [[v-F8NKVhkZZWI-01]] A model alone cannot answer questions about a person's private data, such as their remaining vacation days, so useful answers come from building a system that gives the model access to that data. (sp-maya-murad)
 - [[v-Iif64GuH5m4-02]] Retrieval-augmented generation pauses the model to fetch relevant chunks from your own, often private, data so it answers from those facts rather than only its internal knowledge. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-04]] Retrieval needs no training step, so private data never leaks into future models, and the retriever can filter documents per user so answers respect each person's access rights. (sp-ofer-mendelevitch)
@@ -67,7 +68,12 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - [[v-UabBYexBD4k-02]] Retrieval-augmented generation only works if the search step actually surfaces the right passages; long context skips the embedding model and database and leaves the model's attention to find the answer. (sp-martin-keen)
 - [[v-UabBYexBD4k-03]] Early models held only about 4K tokens, which made retrieval unavoidable, but windows of a million or more tokens (around 700,000 words) now raise the question of whether retrieval is needless complexity. (sp-martin-keen)
 - [[v-UabBYexBD4k-10]] The speaker's verdict: use long context for a bounded set of documents needing whole-document reasoning, like one legal contract or a book summary, and keep a vector database for open-ended enterprise knowledge. (sp-martin-keen)
+- [[v-Z0x99Uu4rJc-04]] Nothing fundamental blocks longer context windows: you train at longer lengths and learn to serve them at inference, and both are engineering problems labs are working on. (sp-dario-amodei)
+- [[v-Z0x99Uu4rJc-05]] Context windows grew from about 2,000 tokens with GPT-3 to 128K with GPT-4 Turbo between 2020 and 2023, then stayed roughly flat, and beyond that users report the model handles the full context worse. (unattributed)
+- [[v-Z0x99Uu4rJc-06]] Serving long context is an inference and memory problem, since the whole KV cache must be held and shuffled across GPUs, rather than an open research question. (sp-dario-amodei)
+- [[v-Z0x99Uu4rJc-07]] Quality loss at long context may come from training at a short length and serving at a longer one; training at long lengths is harder but would reduce that degradation. (sp-dario-amodei)
 - [[v-kIvjiH8yJoU-02]] Retrieval-augmented generation never required vector search; vector lookup was just the simplest early option, and today the model itself picks among search tools such as BM25, vector or hybrid. (sp-fernando-rejon-barrera)
+- [[v-loXZk5uYWLE-09]] Memory built into the weights gives automatic recall that improves as memory grows, whereas an external memory store tends to get harder to retrieve from the bigger it becomes. (sp-ilija-lichkovski)
 
 ## Depended on by
 

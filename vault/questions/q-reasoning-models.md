@@ -20,7 +20,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 34** (score 14.5): 4 separate speakers answer it; 1 question depends on it; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 15th of 38** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
@@ -36,6 +36,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-21EYKqUsPfg-09]] The interviewer counters that in chain-of-thought a model will notice its approach to a math problem is wrong and restart with another, so some flexible self-correction exists within context. (unattributed)
 - [[v-F8NKVhkZZWI-03]] Letting a language model plan and break a hard problem into parts, adjusting the plan when stuck, gives better odds of success than taking its first quick answer. (sp-maya-murad)
 - [[v-aI7XknJJC5Q-14]] Reasoning models make several passes instead of one fixed-time pass, spending longer on harder problems, apparently by imitating people talking through steps, though nobody has made this work well everywhere. (unattributed)
+- [[v-loXZk5uYWLE-06]] Reasoning in token space gives a model a sense of steps unfolding in time, so it can compose operations instead of acting statelessly, and that makes it much more capable. (unattributed)
 - [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-04]] Prompting a model to write out intermediate steps before its final answer, as in the original chain-of-thought work, makes a correct answer more likely on reasoning problems. (sp-nikita-namjoshi)
