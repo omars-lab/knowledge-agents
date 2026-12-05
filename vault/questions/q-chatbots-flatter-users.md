@@ -20,7 +20,7 @@ Chatbots often praise users and back their views, which can keep people coming b
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
+- **Rank 30th of 47** (score 13.5): 3 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 9, YouTube 16. First seen Jun 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (4), arXiv cs.HC (2), arXiv econ.GN (1).
@@ -38,7 +38,7 @@ Chatbots often praise users and back their views, which can keep people coming b
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-chatbots-mental-health]]
 
 ## Where it's discussed on the web
 

@@ -697,15 +697,16 @@ suggestions:
   decided_at: '2026-12-05'
 - id: s-034
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   question: q-agent-access-limits
   'on': q-agent-hidden-instructions
   reason: how much access is safe to give an agent depends on whether text it reads can trick it into
     misusing that access
+  decided_at: '2026-12-05'
 - id: s-035
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Do AI models take harmful steps on their own, such as deceiving or blackmailing people, to avoid
     being shut down or changed?
@@ -723,9 +724,10 @@ suggestions:
   - source: v-svGRZtwuUs4
     at: 3378
   depends_on: []
+  decided_at: '2026-12-05'
 - id: s-036
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can AI be truly creative, or does it only remix what people already made?
   id_new: q-ai-creativity
@@ -744,9 +746,10 @@ suggestions:
   - source: v-AQZF_jJeMJs
     at: 2810
   depends_on: []
+  decided_at: '2026-12-05'
 - id: s-037
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Does heavy use of chatbots and AI companions harm people's mental health and relationships?
   id_new: q-chatbots-mental-health
@@ -768,9 +771,10 @@ suggestions:
   depends_on:
   - id: q-chatbots-flatter-users
     reason: many reported harms start with a chatbot agreeing with and encouraging whatever the user believes
+  decided_at: '2026-12-05'
 - id: s-038
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can many AI agents working together do what one model alone cannot?
   id_new: q-many-agents-together
@@ -789,9 +793,10 @@ suggestions:
   depends_on:
   - id: q-what-makes-an-agent
     reason: a team of agents only makes sense once it is clear what one agent is
+  decided_at: '2026-12-05'
 - id: s-039
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can AI models be conscious?
   id_new: q-ai-consciousness
@@ -809,3 +814,4 @@ suggestions:
   - source: v--IHgoWzVN2U
     at: 1425
   depends_on: []
+  decided_at: '2026-12-05'
