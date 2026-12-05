@@ -21,8 +21,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 42** (score 20.5): 5 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 13th of 42** (score 22.5): 6 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
@@ -73,6 +73,9 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-SHiZJf6hfjk-38]] The transition will likely be slower than expected because industries must redesign their business models, as electricity took about 40 years and computers 30 to 40 to pay off. (sp-avi-goldfarb)
 - [[v-WJ-GMcvg1fs-33]] New human roles will open in talking to users, making trade-offs and judging solutions, though she cannot say whether total jobs will fall. (unattributed)
 - [[v-WJ-GMcvg1fs-34]] Some current developer layoffs are a correction for over-hiring after COVID rather than AI replacement, and promised automation, like the paperless office, tends to take far longer than predicted. (unattributed)
+- [[v-g1bqJPEGWHE-13]] Public fear of AI is driven less by doomsday scenarios than by job loss and feeling excluded from the wealth, with AI estimated at up to 70% of recent GDP growth that isn't trickling down. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-24]] Creative workers will be more shielded from AI than they expect, while people doing tedious non-creative research will be replaced fastest. (unattributed)
+- [[v-g1bqJPEGWHE-26]] AI is wiping out entry-level white-collar work for college graduates while helping blue-collar workers, whose hands-on jobs still need people even beside factory robots. (sp-batya-ungar-sargon)
 
 ## Depended on by
 

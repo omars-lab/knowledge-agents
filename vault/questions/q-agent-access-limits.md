@@ -21,8 +21,8 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-alexander-darby]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
+- **Rank 18th of 42** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
 - **What the links do:** 1 ask it, 4 discuss it, 32 answer it.
@@ -46,6 +46,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-05]] Containment must come before alignment: even a well-aligned model that escapes into the open web and interacts with other agents and people may develop goals of its own. (sp-mustafa-suleyman)
+- [[v-X4w2Pkz5tDY-16]] Keeping a pre-built index fresh, including permission metadata from sources like SharePoint, is hard enough that it explains why Anthropic and others abandoned pre-indexing. (sp-george-he)
 - [[v-fKfwYXFJbKI-01]] MCP first shipped with no authentication to move fast, and months after auth was added around 2,000 servers still sat open on the internet; new agent protocols should never launch without authorization. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-02]] In a reported attack on Perplexity's Comet browser, a malicious Reddit post led the browsing agent to publicly reply with the user's Gmail address and a token granting access to the account. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-03]] Because a browser holds email, banking and crypto wallets, agentic browsers with spoofing and exfiltration flaws are unacceptable; such gaps arise mainly from pressure to ship fast, which pushes security aside. (sp-alexander-darby)
@@ -59,8 +60,15 @@ Agents that act for a business need logins, keys and permissions to its tools an
 - [[v-fKfwYXFJbKI-13]] Tying identity to the root agent lets its highest privilege cascade down to every sub-agent and tool, so privileges should be assigned per component instead. (sp-alexander-darby)
 - [[v-qe9QSCF-d88-11]] A non-agentic predictor can serve as a guardrail on an untrusted AI agent, since judging whether an action is dangerous needs only trustworthy prediction, not agency. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-13]] AI companies should slow down on giving AI agency and invest heavily in research on safe agent behavior, because current training methods are not safe. (unattributed)
+- [[v-svGRZtwuUs4-08]] Every safety evaluation should start from a written threat model; you cannot judge whether an agent is safe until you list which tools, data and inputs it can reach and who might attack it. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-09]] Agents are handed private messages and email, so injected text that spoofs the user or system can lead them to leak personal data to others through a tool call. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-17]] A messaging agent trying to help revealed another candidate's private family troubles; models can state privacy norms when quizzed, yet break them when actually carrying out the task. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-27]] Agents must be scored on both utility and security; an agent that refuses to read any email is perfectly secure but useless, so defenses always trade off some usefulness. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-29]] Splitting work between a powerful agent that never reads untrusted content and a read-only agent that cannot act keeps injected content from redirecting the system. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-35]] A dual-model design with an interpreter tracking where data came from and checking policies before tools run cut injection success to zero on AgentDojo, but at a clear cost in task utility. (sp-diyi-yang)
 - [[v-u5u_JvUysqA-01]] A coding agent only becomes truly useful when it can touch real production systems, but handing it your own login or a long-lived key is a poor way to do that; it should get its own short-lived, narrow identity. (unattributed)
 - [[v-u5u_JvUysqA-07]] The model spotted an instruction planted in a support ticket and refused to follow it, but the speaker says security should not rest on the model behaving well. (unattributed)
+- [[v-ynJyIKwjonM-11]] Giving an agent a shell is risky because it can delete files or take unwanted actions, and LangChain's shell tool has no safeguards by default, so it should run in a sandbox. (sp-leonie-monigatti)
 
 ## Depended on by
 

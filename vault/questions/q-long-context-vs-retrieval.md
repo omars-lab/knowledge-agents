@@ -20,8 +20,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 42** (score 29.5): 8 separate speakers answer it; 1 question depends on it; contested: 3 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]].
+- **Rank 4th of 42** (score 35.5): 11 separate speakers answer it; 1 question depends on it; contested: 3 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 11 speakers: [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-george-he]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]], [[sp-roudy-khoury]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -53,6 +53,21 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - [[v-UabBYexBD4k-07]] Long context makes the model reprocess a large document, around 250K tokens for a 500-page manual, on every query, while retrieval pays that cost once at indexing; prompt caching helps only for static content. (sp-martin-keen)
 - [[v-UabBYexBD4k-08]] As the context grows to hundreds of thousands of tokens, attention gets diluted and models often miss or hallucinate details buried mid-document, whereas retrieving a few relevant chunks removes the noise. (sp-martin-keen)
 - [[v-UabBYexBD4k-09]] Enterprise data runs to terabytes or petabytes, far beyond even million-token windows, so a retrieval layer remains necessary to filter it down to what fits. (sp-martin-keen)
+- [[v-X4w2Pkz5tDY-05]] Company data mixing PDFs, slides, images and diagrams has no tidy folder structure to grep, needs access control and is too large to handle locally, so it calls for a maintained retrieval system. (sp-george-he)
+- [[v-X4w2Pkz5tDY-08]] Context windows grew from about 100K to a million tokens, but the real question is cost: whether you want to pay to push all those tokens or raw binaries through the model. (sp-george-he)
+- [[v-X4w2Pkz5tDY-09]] Using the model's context to ingest and search documents gets very expensive; a pre-built index avoids reprocessing the same documents on every query. (sp-george-he)
+- [[v-X4w2Pkz5tDY-15]] Complex documents with tables, charts or scans should be parsed once into structured text such as markdown that keeps their layout, so the agent need not reread costly binary content every time. (sp-george-he)
+- [[v-pj4V994ub-Y-03]] In a big codebase many files share the same keyword, such as tests and plugin implementations of a cache, so agents often start editing the wrong file, and adding more files only makes the context noisier. (unattributed)
+- [[v-pj4V994ub-Y-04]] Loading an entire codebase into a million-token context window did not solve the problem: the agent had more material but still had to work out which parts mattered. (unattributed)
+- [[v-pj4V994ub-Y-05]] In production code, tests and mocks outnumber the implementation, so in a full-context dump the code to change gets buried and lost in the middle; choosing what to show is a retrieval and ranking problem. (unattributed)
+- [[v-pj4V994ub-Y-06]] Filling a huge context window means resending and reprocessing all those tokens on every request, which adds latency and cost even with caching. (unattributed)
+- [[v-pj4V994ub-Y-07]] Developers learn a large project by following relationships, from an endpoint through the classes it calls, not by reading code as flat text, so agents should be given that structural knowledge too. (unattributed)
+- [[v-pj4V994ub-Y-15]] A good setup lets the agent pick a search method per task: grep for a known identifier, keyword search filtered to top hits, then expanding through the code graph to assemble context before the model acts. (unattributed)
+- [[v-pj4V994ub-Y-19]] On one task, giving a Codex model structure-assisted search cut token use by about 20 percent and finished about 13 percent faster, with both models tested still solving the task. (sp-roudy-khoury)
+- [[v-pj4V994ub-Y-20]] Clean context guides the agent: grep hands the model every file containing the identifier, whereas ranked retrieval sends only what is relevant. (unattributed)
+- [[v-pj4V994ub-Y-21]] Even when the right class ranks first, retrieved results still need filtering to strip noise such as tests and sibling implementations before the code goes to the model. (unattributed)
+- [[v-ynJyIKwjonM-01]] The speaker argues context engineering is mostly about search: the tools that pick which pieces from many sources enter the context window do most of the work, so they deserve more credit. (sp-leonie-monigatti)
+- [[v-ynJyIKwjonM-09]] Letting the search engine do counts and aggregations beats returning every matching record for the model to count, since models are poor at counting and long result lists fill the context window. (sp-leonie-monigatti)
 
 ### Adds nuance
 
@@ -68,12 +83,17 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - [[v-UabBYexBD4k-02]] Retrieval-augmented generation only works if the search step actually surfaces the right passages; long context skips the embedding model and database and leaves the model's attention to find the answer. (sp-martin-keen)
 - [[v-UabBYexBD4k-03]] Early models held only about 4K tokens, which made retrieval unavoidable, but windows of a million or more tokens (around 700,000 words) now raise the question of whether retrieval is needless complexity. (sp-martin-keen)
 - [[v-UabBYexBD4k-10]] The speaker's verdict: use long context for a bounded set of documents needing whole-document reasoning, like one legal contract or a book summary, and keep a vector database for open-ended enterprise knowledge. (sp-martin-keen)
+- [[v-X4w2Pkz5tDY-06]] Whether to search files directly or build an index depends on data size and curation effort: with roughly a hundred to a thousand files, plain file search inside the agent's context is fine. (sp-george-he)
+- [[v-X4w2Pkz5tDY-10]] Handing document reading to sub-agents on cheaper models only partly helps, since each sub-agent still needs full context, making them heavy in tokens and latency. (sp-george-he)
 - [[v-Z0x99Uu4rJc-04]] Nothing fundamental blocks longer context windows: you train at longer lengths and learn to serve them at inference, and both are engineering problems labs are working on. (sp-dario-amodei)
 - [[v-Z0x99Uu4rJc-05]] Context windows grew from about 2,000 tokens with GPT-3 to 128K with GPT-4 Turbo between 2020 and 2023, then stayed roughly flat, and beyond that users report the model handles the full context worse. (unattributed)
 - [[v-Z0x99Uu4rJc-06]] Serving long context is an inference and memory problem, since the whole KV cache must be held and shuffled across GPUs, rather than an open research question. (sp-dario-amodei)
 - [[v-Z0x99Uu4rJc-07]] Quality loss at long context may come from training at a short length and serving at a longer one; training at long lengths is harder but would reduce that degradation. (sp-dario-amodei)
 - [[v-kIvjiH8yJoU-02]] Retrieval-augmented generation never required vector search; vector lookup was just the simplest early option, and today the model itself picks among search tools such as BM25, vector or hybrid. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-09]] Memory built into the weights gives automatic recall that improves as memory grows, whereas an external memory store tends to get harder to retrieve from the bigger it becomes. (sp-ilija-lichkovski)
+- [[v-pj4V994ub-Y-23]] Retrieval for agents carries running costs: indices, code graphs and embeddings must be kept in sync with the agent's edits or it acts on stale code, plus extra storage, hosting and search latency. (unattributed)
+- [[v-ynJyIKwjonM-02]] A fixed retrieval pipeline searches on every message even when no context is needed, which can confuse the model, and searches only once, which fails multi-hop questions; agentic retrieval lets the agent decide whether and how often to search. (sp-leonie-monigatti)
+- [[v-ynJyIKwjonM-18]] Agents now reason well enough to discard irrelevant search hits, but in long conversations those leftover results stay in the context window and can confuse the agent, so thresholds depend on the use case. (sp-leonie-monigatti)
 
 ## Depended on by
 

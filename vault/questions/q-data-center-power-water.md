@@ -20,11 +20,15 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 34th of 42** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 2 speakers: [[sp-ed-zitron]], [[sp-john-hempton]].
+- **Rank 35th of 42** (score 11): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 4 speakers: [[sp-batya-ungar-sargon]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-robby-soave]].
 - **On the web:** not researched yet. Run `/research-questions q-data-center-power-water`.
 
 ## Answers
+
+### Agrees
+
+- [[v-g1bqJPEGWHE-22]] Data centers should meet local conditions, but blocking them over complaints like noise would mean the country never builds any industrial project again. (sp-robby-soave)
 
 ### Disagrees
 
@@ -57,6 +61,8 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 - [[v-GY5YyPLfqp0-47]] Hosting buildings and power while foreign firms own the chips protects Australia from chip turnover only partly: if new chips need less power, the extra solar capacity built may go unsold. (unattributed)
 - [[v-GY5YyPLfqp0-48]] Since a fraction of a millisecond is irrelevant to multi-minute AI tasks, data centers belong in regional areas and should generate most of their own power so they don't raise household electricity prices. (unattributed)
 - [[v-GY5YyPLfqp0-49]] Regional Australia, with sun, land, long transmission lines and untariffed Chinese solar and sodium batteries promised at $75 per kWh, is well placed to power data centers cheaply. (unattributed)
+- [[v-g1bqJPEGWHE-15]] Data centers should pay for their own power, local electricity rates should be frozen, residents should vote on siting, tax breaks should be capped, and jobs should go to locals. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-23]] Blue-collar workers in Rust Belt towns see data centers as a boon like the old factories, though rural neighbors still object to seeing and hearing them nearby. (sp-batya-ungar-sargon)
 
 ## Depended on by
 

@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v-PB_y2A_K-18-14]] (claim, as "data contamination")
 - [[v-bOj-au2u5D0-01]] (claim, as "leak into undisclosed training data")
 - [[v-bOj-au2u5D0-09]] (claim, as "memorized the exact wording")
 

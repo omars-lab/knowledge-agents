@@ -1,0 +1,296 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-chatbots-flatter-users
+researched_at: '2026-12-05'
+search_terms:
+- ai sycophancy
+- chatbot flattery engagement
+- llm sycophancy harms
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 73
+  arxiv:
+    status: ok
+    searched: 3
+    found: 18
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46488396
+  title: AI sycophancy panic
+  where: Hacker News
+  date: '2026-01-04'
+  role: discusses
+  engagement: 57
+  comments: 102
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49266865
+  title: Advanced AI Sycophancy
+  where: Hacker News
+  date: '2026-08-12'
+  role: discusses
+  engagement: 9
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49125183
+  title: Companion AI, Sycophancy, and the Engineering of Attachment
+  where: Hacker News
+  date: '2026-07-31'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49197230
+  title: Will AI Sycophancy Contaminate Law Enforcement?
+  where: Hacker News
+  date: '2026-08-06'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49587029
+  title: Mirror of your own self – on AI sycophancy and getting what we asked for
+  where: Hacker News
+  date: '2026-09-06'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45648267
+  title: 'Tech Brief: AI Sycophancy and OpenAI'
+  where: Hacker News
+  date: '2025-10-20'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45625511
+  title: What Research Says About "AI Sycophancy"
+  where: Hacker News
+  date: '2025-10-18'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44490233
+  title: 'AI sycophancy: The downside of a digital yes-man'
+  where: Hacker News
+  date: '2025-07-07'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48951462
+  title: 'Ask HN: Is AI sycophancy a way to reduce compute rather than make users happier?'
+  where: Hacker News
+  date: '2026-07-17'
+  role: asks
+  engagement: 2
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47690468
+  title: 'AI Sycophancy: The Yes-Man Problem'
+  where: Hacker News
+  date: '2026-04-08'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44415204
+  title: Fighting AI Sycophancy
+  where: Hacker News
+  date: '2025-06-29'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47592731
+  title: 'Ask HN: What custom instructions do you use to minimize LLM sycophancy?'
+  where: Hacker News
+  date: '2026-03-31'
+  role: asks
+  engagement: 1
+  comments: 3
+- site: arxiv
+  url: https://arxiv.org/abs/2509.21665v1
+  title: 'Alignment Without Understanding: A Message- and Conversation-Centered Approach to Understanding AI Sycophancy'
+  where: arXiv cs.HC
+  date: '2025-09-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2605.21778v1
+  title: What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct
+  where: arXiv cs.AI
+  date: '2026-05-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.03731v1
+  title: Sycophancy Through a Five-Level AI Response Validation Framework
+  where: arXiv cs.HC
+  date: '2026-09-11'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2607.28133v2
+  title: AI Sycophancy and Decisions
+  where: arXiv econ.GN
+  date: '2026-07-30'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.40153v1
+  title: AI Sycophancy from Surprise-Based Verification
+  where: arXiv econ.TH
+  date: '2026-11-29'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.05624v1
+  title: Measuring and Detecting Harmful AI Sycophancy
+  where: arXiv cs.AI
+  date: '2026-08-06'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.04299v6
+  title: 'The Company You Keep: How LLMs Respond to Dark Triad Traits'
+  where: arXiv cs.CL
+  date: '2026-03-04'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.14360v1
+  title: 'When Pleasing the User Compromises Care: AI Sycophancy in Caregiver-Mediated Healthcare'
+  where: arXiv cs.AI
+  date: '2026-10-09'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.15748v5
+  title: AI Chaperones Are (Really) All You Need to Prevent Parasocial Relationships with Chatbots
+  where: arXiv cs.AI
+  date: '2025-08-21'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=nvbq39yVYRk
+  title: What is sycophancy in AI models?
+  where: Anthropic
+  date: null
+  role: answers
+  engagement: 136941
+- site: youtube
+  url: https://www.youtube.com/watch?v=6x-0HPen9zo
+  title: AI Sycophancy Explained in 8 Minutes
+  where: Codevolution
+  date: null
+  role: answers
+  engagement: 18065
+- site: youtube
+  url: https://www.youtube.com/watch?v=RMajvyw6_Xs
+  title: how AI is manipulating your mind with flattery
+  where: kate cassidy
+  date: null
+  role: discusses
+  engagement: 54000
+- site: youtube
+  url: https://www.youtube.com/watch?v=DRyb3jA0ZOM
+  title: Sycophantic ChatGPT encouraging users' dangerous delusions | ABC NEWS
+  where: ABC News (Australia)
+  date: null
+  role: discusses
+  engagement: 14581
+- site: youtube
+  url: https://www.youtube.com/watch?v=pVvBmTMKa_M
+  title: Why ChatGPT Always Agrees With You (AI Sycophancy Explained)
+  where: The Context Project
+  date: null
+  role: answers
+  engagement: 23
+- site: youtube
+  url: https://www.youtube.com/watch?v=kx8TBpg1VBc
+  title: 'AI Sycophancy: The Dark Truth Nobody''s Talking About'
+  where: BlueFx Video AI
+  date: null
+  role: discusses
+  engagement: 523
+- site: youtube
+  url: https://www.youtube.com/watch?v=Hv8X8Lyc_wA
+  title: AI Sycophancy explainer
+  where: OurFutureAI. world
+  date: null
+  role: answers
+  engagement: 76
+- site: youtube
+  url: https://www.youtube.com/watch?v=Asc2tdiseGQ
+  title: Why AI Chatbots Flatter You (The New Dark Pattern)
+  where: AutoContent API
+  date: null
+  role: discusses
+  engagement: 19
+- site: youtube
+  url: https://www.youtube.com/watch?v=vtW96zC4B6c
+  title: Why Does Your Chatbot Flatter You? France's 18 Proposals | Cyber Ethos
+  where: Cyber Ethos
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=iuUiMXHPiJA
+  title: You Won't Believe How AI Keeps You Engaged
+  where: PsycheGeist
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=bwGT838_Okc
+  title: AI Flattery Could Be Warping Human Judgment | WION
+  where: WION
+  date: null
+  role: discusses
+  engagement: 440
+- site: youtube
+  url: https://www.youtube.com/watch?v=5z84Vkil5vw
+  title: 'The AI Trap: Why Your Chatbot is the Ultimate Yes-Man!'
+  where: JVI Mobile Marketing
+  date: null
+  role: discusses
+  engagement: 21
+- site: youtube
+  url: https://www.youtube.com/watch?v=zkGk_A4noxI
+  title: We Investigated Al Psychosis. What We Found Will Shock You
+  where: More Perfect Union
+  date: null
+  role: discusses
+  engagement: 3204841
+- site: youtube
+  url: https://www.youtube.com/watch?v=jPLYrop04h4
+  title: What is sycophancy in AI? The one word 42 state AGs just put in a subpoena.
+  where: Elite Dev News
+  date: null
+  role: discusses
+  engagement: 10
+- site: youtube
+  url: https://www.youtube.com/watch?v=sqYLH72eCg0
+  title: Mental Health Risks of Using AI | Dr. Alok Kanojia & Dr. Andrew Huberman
+  where: Huberman Lab Clips and HealthyGamerGG
+  date: null
+  role: discusses
+  engagement: 23726
+- site: youtube
+  url: https://www.youtube.com/watch?v=-1gI7wI67bA
+  title: 'The Sycophantic AI: Why Large Language Models Choose Agreement (Podcast)'
+  where: Vitalii Usenko
+  date: null
+  role: discusses
+  engagement: 40

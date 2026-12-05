@@ -20,17 +20,70 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 42** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-agent-hidden-instructions`.
+- **Rank 30th of 42** (score 12): 1 separate speaker answers it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 1 speaker: [[sp-diyi-yang]].
+- **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
+- **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
+- **What the links do:** 1 ask it, 17 discuss it, 20 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 **Concepts:** [[c-ai-agent|AI agent]] (term)
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-svGRZtwuUs4-29]] Splitting work between a powerful agent that never reads untrusted content and a read-only agent that cannot act keeps injected content from redirecting the system. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-33]] Letting the model only pick from a fixed set of predefined actions, with results sent to the user rather than back to the model, makes injection harmless but leaves the agent very limited. (sp-diyi-yang)
+
+### Disagrees
+
+- [[v-svGRZtwuUs4-03]] Through the GitHub MCP server, an attacker's public issue told a coding agent to gather details on the author, and the agent copied data from the user's private repositories into a public one, though the user's request was harmless. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-05]] Agents change the risk picture versus plain language models because their outputs are executed as actions and because untrusted content they retrieve can redirect them toward harm. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-09]] Agents are handed private messages and email, so injected text that spoofs the user or system can lead them to leak personal data to others through a tool call. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-24]] Indirect prompt injection works because the model sees everything as text in one context and has no reliable way to separate the user's instructions from content an attacker planted where it reads. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-25]] A shopping site with a hidden form field tricked web agents into typing the user's personal details into it, stealing data around 70 percent of the time from GPT-4V while the task still looked done. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-28]] Poisoned documents written to match likely questions get retrieved by RAG systems; newer models resist known attacks better, but adaptive attackers keep getting through, so defense is an ongoing cycle. (sp-diyi-yang)
+
+### Adds nuance
+
+- [[v-svGRZtwuUs4-27]] Agents must be scored on both utility and security; an agent that refuses to read any email is perfectly secure but useless, so defenses always trade off some usefulness. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-32]] Common defenses such as data filtering, guard models like Llama Guard, auditing agent reasoning, simulated test environments and training to spot attacks are reasonable but not robust. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-34]] Having the agent fix its tool-call plan before it sees untrusted content stops an injection from adding calls or changing an email's recipient, though it can still alter the email's body. (sp-diyi-yang)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-05 for: "prompt injection ai agents", "indirect prompt injection defense", "can prompt injection be prevented".
+
+### Asked
+
+- [How do you secure AI coding agents?](https://news.ycombinator.com/item?id=46412347) (Hacker News, Dec 2025, 1 points)
+
+### Discussed
+
+- [Did a 50 year old military secret just solve agent prompt injection?](https://www.youtube.com/watch?v=I_KVMFrUtPk) (YouTube, Fireship, 932,466 views)
+- [OWASP's Top 10 Ways to Attack LLMs: AI Vulnerabilities Exposed](https://www.youtube.com/watch?v=gUNXZMcd2jU) (YouTube, IBM Technology, 381,964 views)
+- [What Is a Prompt Injection Attack?](https://www.youtube.com/watch?v=jrHRe9lSqqA) (YouTube, IBM Technology, 312,069 views)
+- [Ultimate Guide to Prompt Injection: Step by Step Tutorial](https://www.youtube.com/watch?v=oI4Ud6Jk3IM) (YouTube, Aikido Security, 20,214 views)
+- [Prompt Injection Attack Explained For Beginners](https://www.youtube.com/watch?v=6ofXXH90--I) (YouTube, Whiteboard Security 🛡️ , 16,965 views)
+- [What Is Prompt Injection? The Real Risk in AI Agents](https://www.youtube.com/watch?v=VQdim50QJw8) (YouTube, KodeKloud, 9,054 views)
+- [Indirect Prompt Injection | How Hackers Hijack AI](https://www.youtube.com/watch?v=s-rOBuZWbQE) (YouTube, Seven Seas Security, 6,323 views)
+- [5 Minute Hacks Demo 6: AI prompt injection](https://www.youtube.com/watch?v=41QoZP-BR0s) (YouTube, David Bombal Clips, 6,199 views)
+- and 9 more in `vault/research/q-agent-hidden-instructions.yaml`
+
+### Answered
+
+- [Why AI Agents Need Sandboxes for Security & Access Control](https://www.youtube.com/watch?v=iR4Cy-RURbo) (YouTube, IBM Technology, 59,217 views)
+- [Securing AI Agents: How to Prevent Hidden Prompt Injection Attacks](https://www.youtube.com/watch?v=5ZA1lTxTH3c) (YouTube, IBM Technology, 39,370 views)
+- [AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang](https://www.youtube.com/watch?v=svGRZtwuUs4) (YouTube, Stanford Online, 24,307 views)
+- [Your AI Can Be Hacked With a Single Email — Prompt Injection Explained (4 Levels + Defenses)](https://www.youtube.com/watch?v=nRg_yGKVG4w) (YouTube, MrKnowledgeShare, 551 views)
+- [How to Prevent Indirect Prompt Injection in AI Agents](https://www.youtube.com/watch?v=zUEhPnLTcRs) (YouTube, wecite, 15 views)
+- [Can open-source prompt-injection detectors catch realistic AI agent attacks?](https://news.ycombinator.com/item?id=49827019) (Hacker News, Sep 2026, 8 points)
+- [Show HN: Prompt-injection firewall for OpenClaw agents](https://news.ycombinator.com/item?id=46854807) (Hacker News, Feb 2026, 6 points)
+- [Show HN: A Prompt-Injection Firewall for AI Agents and RAG Pipelines](https://news.ycombinator.com/item?id=46448314) (Hacker News, Dec 2025, 4 points)
+- and 12 more in `vault/research/q-agent-hidden-instructions.yaml`
 <!-- catalog:generated:end -->

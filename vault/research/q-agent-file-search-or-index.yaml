@@ -1,0 +1,118 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-agent-file-search-or-index
+researched_at: '2026-12-05'
+search_terms:
+- grep vs semantic search coding agent
+- agent file system vs vector database
+- codebase indexing vs agentic search
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 9
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47141625
+  title: 'Show HN: Srclight – Deep code indexing MCP server (FTS5 and Tree-sitter)'
+  where: Hacker News
+  date: '2026-02-24'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47113273
+  title: 'Show HN: Vexp – graph-RAG context engine, 65-70% fewer tokens for AI agents'
+  where: Hacker News
+  date: '2026-02-22'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=rIKo3mxmVd0
+  title: Semantic search vs grep in Claude Code, at a third of the cost
+  where: takara-ai
+  date: null
+  role: answers
+  engagement: 181
+- site: youtube
+  url: https://www.youtube.com/watch?v=-kfj3m9Yto8
+  title: 'Grep vs Vector Search: The Battle for the Future of Agentic Search'
+  where: 'The Hidden Layer: Decoding Artificial Intelligence'
+  date: null
+  role: discusses
+  engagement: 145
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q_zE2VjEkGg
+  title: 'Beyond Grep: Semantic Code Search for Safer Change at Scale'
+  where: Moderne and OpenRewrite
+  date: null
+  role: discusses
+  engagement: 379
+- site: youtube
+  url: https://www.youtube.com/watch?v=gPeWb4_DMok
+  title: I Stopped Using Grep and My Agent Got 10x Faster
+  where: Better Stack
+  date: null
+  role: answers
+  engagement: 18051
+- site: youtube
+  url: https://www.youtube.com/watch?v=pj4V994ub-Y
+  title: 'Beyond Grep: Building Reliable Coding Agents with Better Search - Amine Gani & Roudy Khoury, Adelean'
+  where: OpenSearch
+  date: null
+  role: answers
+  engagement: 76
+- site: youtube
+  url: https://www.youtube.com/watch?v=Cu_3RCWzMlU
+  title: 'Qwen Gifts ZG: Local-First Semantic grep for You and Your AI Agent'
+  where: Fahd Mirza
+  date: null
+  role: discusses
+  engagement: 9937
+- site: youtube
+  url: https://www.youtube.com/watch?v=X4w2Pkz5tDY
+  title: Grep or Embeddings? Agentic Search Over Company Documents — George He, LlamaIndex
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 29897
+- site: youtube
+  url: https://www.youtube.com/watch?v=rXFV1ivDe6c
+  title: Are Vector Databases Still Needed? RAG, AI Agents & Search
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 604864
+- site: youtube
+  url: https://www.youtube.com/watch?v=60G93MXT4DI
+  title: Why the Best AI Coding Tools Abandoned RAG (And What They Use Instead)
+  where: Cole Medin
+  date: null
+  role: answers
+  engagement: 69915
+- site: youtube
+  url: https://www.youtube.com/watch?v=ynJyIKwjonM
+  title: Agentic Search for Context Engineering — Leonie Monigatti, Elastic
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 31201
+- site: youtube
+  url: https://www.youtube.com/watch?v=UM6sFg_jdlE
+  title: RAG is dead, right?? — Kuba Rogut, Turbopuffer
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 37041

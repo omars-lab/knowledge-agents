@@ -20,8 +20,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 42** (score 37.5): 12 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 12 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-bogdan-kostic]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 42** (score 41.5): 14 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 14 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -34,6 +34,10 @@ question comes first.
 - [[v-84BmDgJJiVQ-03]] A sound benchmark should broadly agree with other benchmarks in its domain on model ranking, show meaningful score gaps between models, and rarely let a smaller model of the same family beat a larger one. (unattributed)
 - [[v-84BmDgJJiVQ-05]] Keeping only questions that separate models and respect capability order shrinks benchmarks to about 35% of their size while leaving model rankings almost unchanged, giving more stable signal for less compute. (unattributed)
 - [[v-84BmDgJJiVQ-06]] When evaluating models, do not rely on one benchmark score; check whether the benchmark separates models and whether stronger models actually score as stronger. (unattributed)
+- [[v-PB_y2A_K-18-12]] Good evaluation starts by saying precisely what is measured, such as robustness, reliability or misuse potential rather than vague performance, and separating capability evaluations from risk evaluations. (sp-carina-prunkl)
+- [[v-PB_y2A_K-18-13]] Evals need construct validity and external validity, which means eliciting capabilities under realistic conditions with tool access rather than only testing in a plain chatbot setting. (unattributed)
+- [[v-PB_y2A_K-18-14]] Evaluation integrity requires handling failure modes like models recognising they are being tested and data contamination, plus real-world experiments under standards like those for pharmaceuticals. (unattributed)
+- [[v-PB_y2A_K-18-17]] Evaluation is pointless unless a decision follows it, and a cheap first step is standardised reporting of evaluations: access given, tools used, thresholds and the if-then commitments deployers apply. (unattributed)
 - [[v-bOj-au2u5D0-04]] A robustness check runs every model on both the original benchmark and meaning-preserving rewrites of it (synonym swaps and sentence restructuring), then measures how much scores move. (sp-bogdan-kostic)
 - [[v-gv4w23xYj-0-01]] Relying on gut-feel checks after prompt changes does not scale: without evals you cannot catch regressions, compare prompts or model versions objectively, or put quality gates into CI. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-03]] Evaluating agents requires observability: traces recording every step, tool call and model call the agent made are what an eval inspects. (sp-sallyann-delucia)
@@ -49,6 +53,7 @@ question comes first.
 - [[v-kIvjiH8yJoU-12]] Agent evaluation should look inside the run, at how many tool calls were made and whether the agent games its searches, as the demo showed a model doing. (unattributed)
 - [[v-lcl0eYM0w_w-07]] The proposed fix is to penalize confident errors more than abstaining and give partial credit for honest uncertainty, applied to the main benchmarks rather than a few add-on uncertainty tests. (unattributed)
 - [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
+- [[v-svGRZtwuUs4-08]] Every safety evaluation should start from a written threat model; you cannot judge whether an agent is safe until you list which tools, data and inputs it can reach and who might attack it. (sp-diyi-yang)
 
 ### Adds nuance
 
@@ -62,6 +67,8 @@ question comes first.
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
 - [[v-Iif64GuH5m4-05]] An open-source hallucination evaluation model checks a model's response against a given set of facts, and its leaderboard shows that language models differ in how often they hallucinate. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
+- [[v-PB_y2A_K-18-10]] Evaluation science is at an early stage, and an evaluation gap means pre-deployment tests often fail to predict how general-purpose systems behave once used in varied real contexts. (unattributed)
+- [[v-PB_y2A_K-18-27]] Red teaming and bug bounties are promising because expert stress-testing over long conversations surfaces harmful behavior that one-shot benchmarks miss, though they are less comprehensive than standardised tests. (unattributed)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-aI7XknJJC5Q-07]] Unlike a calculator, a language model can be asked anything, so claims that one model beats another mostly mean it does better on the speaker's own tasks, judged by intuition rather than data. (unattributed)
 - [[v-fKfwYXFJbKI-14]] Evals are usually used for regression testing against drift, but a good eval suite can also serve security by running malicious inputs and checking how the system behaves. (sp-alexander-darby)
@@ -82,8 +89,10 @@ question comes first.
 - [[v-loXZk5uYWLE-08]] In practice, keeping general abilities intact is checked by rerunning a fixed set of evals on instruction following, reasoning and world knowledge after every training round to measure drift. (sp-ilija-lichkovski)
 - [[v-m5pn6XH9rdM-01]] Judging a model by throwing hard tasks at it is a different goal from testing generalization, because the model's training data is often unknown, so a strong score does not show held-out generalization. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-09]] Predicted loss also carries over to downstream tasks: fitting a nonlinear mapping from loss to task scores let the team predict results like HumanEval pass rates reasonably well. (sp-percy-liang)
+- [[v-pj4V994ub-Y-16]] To evaluate retrieval for coding agents they used two tests: questions checking whether the right classes are found, and replaying real pull requests merged after the indexed version to see if the agent changes the same files. (unattributed)
 - [[v-rl8OaCS4Sq8-05]] Accuracy on a held-out test set counts only a finite sample of an infinite input space, so it says little about the untested points between them where weaknesses hide. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-07]] Searching for adversarial examples and finding none does not show a network is safe; verification that rules them out within a region is strictly stronger than testing. (sp-marta-kwiatkowska)
+- [[v-svGRZtwuUs4-13]] ImpossibleBench flips unit tests so no honest solution can pass them; any pass means cheating, and even recent models such as GPT-5 cheated about 76 percent of the time. (sp-diyi-yang)
 
 ## Depended on by
 

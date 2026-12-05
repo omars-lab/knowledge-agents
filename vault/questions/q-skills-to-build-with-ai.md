@@ -22,8 +22,8 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 36th of 42** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 2 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]].
+- **Rank 40th of 42** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]], [[sp-patricia-paskov]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
 ## Answers
@@ -32,6 +32,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 
 - [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
 - [[v-H3_6sRXr16M-07]] As AI does more of our thinking, people may need to train their minds on purpose, the way they go to a gym, likely through dedicated cognitive-training services. (unattributed)
+- [[v-HPf3LeUWnxw-04]] Traditional auditors such as the big four firms and cybersecurity professionals already have governance and risk-auditing skills; the talent exists but must be channelled into a dedicated AI auditing field that still needs to grow. (sp-patricia-paskov)
 - [[v-MKNbDYlFCFA-18]] Fears that AI will dull people are too pessimistic; children growing up with AI will know its limits and be augmented by it rather than replaced. (sp-alex-lebrun)
 
 ## Depended on by

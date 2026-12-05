@@ -20,7 +20,7 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 42** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 8th of 42** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 8 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).

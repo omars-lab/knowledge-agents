@@ -1,0 +1,95 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-safety-check-before-release
+researched_at: '2026-12-05'
+search_terms:
+- ai model licensing before release
+- independent ai audits frontier models
+- ai safety regulation pre-deployment testing
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 2
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: youtube
+  url: https://www.youtube.com/watch?v=dCJoYpJRCQE
+  title: Anthropic delays next AI model for safety reasons
+  where: CBS News
+  date: null
+  role: discusses
+  engagement: 10526
+- site: youtube
+  url: https://www.youtube.com/watch?v=51Oo8N3PwAg
+  title: Anthropic Is Putting AI Safety Testers Inside the Company — Here's How Frontier AI Will Be Audited
+  where: Emma Explains AI
+  date: null
+  role: discusses
+  engagement: 18
+- site: youtube
+  url: https://www.youtube.com/watch?v=whPc085-eKw
+  title: 'Don''t Just Trust the Lab: Why AI Needs Independent Evaluation'
+  where: InnoVirtuoso
+  date: null
+  role: discusses
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=I0qhT3es5GY
+  title: Demis Hassabis Is Right About AI Risk—But Testing Is Not Enough
+  where: Energetic Paradigm
+  date: null
+  role: discusses
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=9EAAxuDbCLs
+  title: Anthropic Let Auditors Inside. They Found AI Is Speeding Up AI. What Happens Next?
+  where: Fred In Tech
+  date: null
+  role: discusses
+  engagement: 101
+- site: youtube
+  url: https://www.youtube.com/watch?v=6hPFI3f1PXM
+  title: '"When AI Builds Itself": Inside the Redacted Anthropic Audit'
+  where: The AI Gap
+  date: null
+  role: discusses
+  engagement: 425
+- site: youtube
+  url: https://www.youtube.com/watch?v=HPf3LeUWnxw
+  title: How Double-Blind Tests Could Secure Frontier AI | Patricia Paskov
+  where: 'MTS '
+  date: null
+  role: answers
+  engagement: 695
+- site: youtube
+  url: https://www.youtube.com/watch?v=8i5VuXkWDAE
+  title: Outside Auditors Spent Eleven Weeks Inside Anthropic and Found Its AI Has Doubled the Speed at Wh...
+  where: Unscarcity
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=73TmfQUyS-k
+  title: How Frontier AI Safety Checks Work Before Deployment
+  where: WhyNova
+  date: null
+  role: discusses
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=PB_y2A_K-18
+  title: Why AI Evaluation Science Can't Keep Up (with Carina Prunkl)
+  where: Future of Life Institute
+  date: null
+  role: discusses
+  engagement: 1654

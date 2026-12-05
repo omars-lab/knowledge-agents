@@ -20,8 +20,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 42** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-gabe-goodhart]], [[sp-maddy]].
+- **Rank 33rd of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -58,6 +58,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-sf5g7ebcW0Y-03]] Small open models on commodity hardware work well until they fail: quantization can trap them in reasoning loops, they run out of context, or they are simply too small for the task, so validation and orchestration guardrails are needed. (sp-gabe-goodhart)
 - [[v-sf5g7ebcW0Y-04]] Even with guardrails, some jobs still need a very large frontier model too big to run yourself, so the aim is to offload those tasks to it while keeping the rest on smaller models without heavy configuration work. (sp-gabe-goodhart)
 - [[v-sf5g7ebcW0Y-05]] A hybrid setup can let a frontier model drive the main agent while local models handle speech-to-text on the device and a private workflow, so audio and private data never reach the frontier model. (sp-gabe-goodhart)
+- [[v-ynJyIKwjonM-14]] Elastic's internal testing found a stronger model greatly cut errors in filling tool parameters for general-purpose search tools, though even a strong model still makes some mistakes. (sp-leonie-monigatti)
 
 ## Depended on by
 

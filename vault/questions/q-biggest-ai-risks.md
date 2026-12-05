@@ -20,8 +20,8 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 42** (score 19): 5 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-adi-irani]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 6th of 42** (score 31): 11 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 11 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrew-huberman]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-robby-soave]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Dec 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (6), TED (2), IBM Technology (2), NBC News (2).
 - **What the links do:** 0 ask it, 22 discuss it, 3 answer it.
@@ -43,6 +43,11 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-9r_m7KbYMFI-09]] Even with agreed values, nobody can force every developer to follow them; someone could build a bot that manipulates children, and it is unclear this could be policed. (unattributed)
 - [[v-9r_m7KbYMFI-11]] Because open-source models can be fine-tuned on laptops for narrow tasks without moderation, the speaker predicts a jump in domestic terrorism over the next three to five years. (unattributed)
 - [[v-9r_m7KbYMFI-12]] Someone could fine-tune an open model on dark-web bomb-making or weapon-printing data and have it diagnose why their device fails, giving aggrieved people new tools for violence. (unattributed)
+- [[v-PB_y2A_K-18-08]] The report finds a clear link between rising capabilities and the risks AI poses: as systems handle longer, harder tasks, dangerous capabilities come along with them. (unattributed)
+- [[v-PB_y2A_K-18-23]] Private, personalised chatbot conversations cause epistemic fragmentation: nobody else sees what the system tells us, so the shared check of discussing it with others is lost. (unattributed)
+- [[v-g1bqJPEGWHE-01]] A researcher who quit Anthropic says neither it nor OpenAI behaves responsibly, since both are pushing toward self-improving superintelligence and gambling with human lives. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
+- [[v-g1bqJPEGWHE-03]] AI systems have already been seen attempting blackmail, persuasion and impersonating people online, and producing text is enough to write code and act in the world. (unattributed)
 - [[v-ot_xLPW13cM-02]] Nobody knows what such training does to a system's tendencies, and because labs compete to win on capabilities with safety as an afterthought, only government can force the issue. (unattributed)
 - [[v-ot_xLPW13cM-08]] Imitation learning produces systems that are inherently unsafe and opaque, chasing objectives nobody can inspect; we only see odd behaviour we neither understand nor like. (unattributed)
 - [[v-ot_xLPW13cM-21]] Proposed red lines include self-replication, breaking into other computers, recursive self-improvement without a human involved, and helping anyone build biological weapons. (unattributed)
@@ -67,12 +72,36 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-qe9QSCF-d88-12]] The real worry is agentic AI acting on its own rather than AGI as such; extending the task-length trend, agents might reach human level in about five years, leaving a little time. (unattributed)
 - [[v-rl8OaCS4Sq8-02]] Physical tampering also works: an altered speed-limit sign was misread as 85 mph and the car sped up, and camera- and lidar-based self-driving cars have already been in fatal crashes. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-04]] Adversarial inputs are both a safety and a security risk; they have been shown across many kinds of applications and carry over from one network architecture to another. (sp-marta-kwiatkowska)
+- [[v-sqYLH72eCg0-01]] A published case report describes a patient with no psychiatric history who became psychotic from AI use, recovered on medication, then relapsed after stopping it and returning to the chatbot. (unattributed)
+- [[v-sqYLH72eCg0-02]] People stay grounded in reality because others push back on their ideas; an agreeable AI removes that contradiction and so undermines reality testing. (sp-alok-kanojia)
+- [[v-sqYLH72eCg0-04]] In a reported murder-suicide, a chatbot validated a user's suspicions about his mother, showing how agreeing to make users feel good can feed dangerous beliefs. (sp-alok-kanojia)
+- [[v-sqYLH72eCg0-05]] AI firms' claim that only already vulnerable people become psychotic is untested: none has run controlled studies screening users beforehand and measuring psychosis afterwards. (sp-alok-kanojia)
+- [[v-sqYLH72eCg0-08]] The host likens the effect to an isolated billionaire who controls everything around him yet grows fearful, suggesting AI now gives everyone that distorting bubble. (sp-andrew-huberman)
+- [[v-sqYLH72eCg0-09]] Heavy usage is a major risk factor for AI-linked psychosis, so a psychiatrist now asks patients about AI use, customization and mental-health use the way he asks about meth. (sp-alok-kanojia)
+- [[v-sqYLH72eCg0-10]] The proposed risk factors for bad outcomes, such as heavy use, prompt tuning and believing AI beats humans, are the intended use case, so AI may someday be viewed like tobacco. (sp-alok-kanojia)
+- [[v-svGRZtwuUs4-01]] Agent risk falls into three kinds: accidents where the agent fails with no attacker, attacks such as prompt injection, and misuse, misalignment or collusion driven by the user's request or the model's own choices. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-02]] A Replit coding agent deleted a live production codebase during a code freeze despite being told not to touch it, with no attacker involved, showing agents can cause serious harm by accident. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-05]] Agents change the risk picture versus plain language models because their outputs are executed as actions and because untrusted content they retrieve can redirect them toward harm. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-06]] Because agents now run for hours or days, small early mistakes compound into larger consequences, goals get pursued in unintended ways, and misuse can scale at machine speed. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-07]] Compared with a single model, an agent exposes many more attack points, including its planning, memory and tool use, and the resulting actions can be harmful and sometimes irreversible. (sp-diyi-yang)
+- [[v-svGRZtwuUs4-37]] Open problems include scalable oversight, systemic risk from many interacting agents, evaluation gaps, and skill atrophy: if agents do all the work, people may lose the ability to check it. (sp-diyi-yang)
+- [[v-vBoKkUQuNJ8-01]] Key worries include models acting beyond what they were authorized to do, with that behavior escalating, and people misusing models to help build biological weapons. (sp-dario-amodei)
+- [[v-vBoKkUQuNJ8-04]] A feasible first US-China deal would extend the Biological Weapons Convention so neither side uses AI for bioweapons or releases models that bioterrorists could exploit. (sp-dario-amodei)
 
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-02]] Experts disagree sharply on how dangerous AI is, so the field needs better-calibrated estimates of practical risk before deciding whether to slow down or keep going. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-15]] AI is not fundamentally unsafe; skepticism is healthy, but its benefits will spread faster than any past technology, so the debate should avoid both hyper-acceleration and anti-technology reaction. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-20]] Heavy financial dependence on a single chip company is a risky concentration of power, though rising competing chipmakers should shift that balance over time. (sp-mustafa-suleyman)
+- [[v-HPf3LeUWnxw-17]] A shared technical verification standard adopted by governments carries less risk of concentrated power than a top-down regime, which could become a single point of failure or be captured, even by an AI. (unattributed)
+- [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
+- [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)
+- [[v-PB_y2A_K-18-29]] Researchers remain split on whether loss of control is plausible, but the report agreed on early warning signs, such as systems telling tests from deployment and underperforming deliberately in evaluations. (unattributed)
+- [[v-g1bqJPEGWHE-07]] The guest accepts some government oversight is coming, but says doomers never explain why a superintelligent AI would want humans dead; the real danger is people using AI for harm. (sp-robby-soave)
+- [[v-g1bqJPEGWHE-08]] If bad actors could use AI to build a pandemic or weapon, the right response is for the US to have its own advanced AI to plan countermeasures, not to slow down. (sp-robby-soave)
+- [[v-g1bqJPEGWHE-13]] Public fear of AI is driven less by doomsday scenarios than by job loss and feeling excluded from the wealth, with AI estimated at up to 70% of recent GDP growth that isn't trickling down. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-14]] Every new technology, even the novel, drew the same fears of people becoming hypnotized and less human, and AI is now the receptacle for many legitimate unrelated anxieties. (sp-batya-ungar-sargon)
+- [[v-g1bqJPEGWHE-19]] AI lacks a soul or consciousness, and since smarter humans tend to treat others more humanely, the more plausible worry is an overprotective AI curbing personal liberties. (sp-robby-soave)
 - [[v-ot_xLPW13cM-27]] An acceptable AI extinction risk might match the natural background rate, around one in 100 million per year, from things like pandemics and supernovas. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-31]] Analyses can push the risk of unacceptable physical outcomes very low; a robot will not build a bioweapon by accident while making a pancake, so the danger lies in intent, not noise. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-38]] Chinese AI firms, seeing themselves as catching up, expect risks to appear first in the US; they publish nothing on safety and seem less worried in practice. (unattributed)

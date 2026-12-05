@@ -24,6 +24,12 @@ visibility: public
 - [[v-6hQL9dbnNqA-08]] (claim, as "coding agent")
 - [[v-AQZF_jJeMJs-12]] (claim, as "coding agents")
 - [[v-WJ-GMcvg1fs-10]] (claim, as "coding agents")
+- [[v-pj4V994ub-Y-08]] (claim, as "coding agents")
+- [[v-pj4V994ub-Y-16]] (claim, as "coding agents")
+- [[v-svGRZtwuUs4-02]] (claim, as "coding agent")
+- [[v-svGRZtwuUs4-03]] (claim, as "coding agent")
+- [[v-svGRZtwuUs4-15]] (claim, as "coding agent")
+- [[v-svGRZtwuUs4-23]] (claim, as "coding agents")
 - [[v-u5u_JvUysqA-01]] (claim, as "coding agent")
 - [[v-u5u_JvUysqA-04]] (claim, as "coding agent")
 

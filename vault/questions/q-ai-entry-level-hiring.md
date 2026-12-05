@@ -21,8 +21,8 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 32nd of 42** (score 6): 2 separate speakers answer it; contested: 9 agree, 1 disagree.
-- **Answered here by** 2 speakers: [[sp-avi-goldfarb]], [[sp-jon-krohn]].
+- **Rank 37th of 42** (score 9): 3 separate speakers answer it; contested: 10 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-jon-krohn]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-entry-level-hiring`.
 
 ## Answers
@@ -38,6 +38,7 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 - [[v-SHiZJf6hfjk-06]] Because AI handles the reading, redacting and summarizing that junior lawyers do, law may become top-heavy: experienced lawyers stay safe while firms hire fewer newcomers or pay them less. (unattributed)
 - [[v-SHiZJf6hfjk-14]] Law trains juniors through document work AI now does, so junior lawyers become less useful and law may turn into a long, lower-paid apprenticeship like surgical training. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-23]] Computer science enrollment has dropped for the first time after about 15 years of growth, alongside fewer junior software hires. (unattributed)
+- [[v-g1bqJPEGWHE-26]] AI is wiping out entry-level white-collar work for college graduates while helping blue-collar workers, whose hands-on jobs still need people even beside factory robots. (sp-batya-ungar-sargon)
 
 ### Disagrees
 

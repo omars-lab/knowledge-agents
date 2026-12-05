@@ -21,7 +21,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 42** (score 22): 5 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 15th of 42** (score 22): 5 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
@@ -64,6 +64,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-MLSs8Asmthk-14]] If developers code only about two hours a day, halving coding time lifts overall productivity by only around 12 percent. (unattributed)
 - [[v-MLSs8Asmthk-15]] Arguing over productivity percentages misses the point, since lines shipped per day matter little next to the other things these tools make possible. (unattributed)
 - [[v-MLSs8Asmthk-21]] Tenfold gains exist only in narrow areas like rapid prototyping; for general programming the speaker sees a bit over 30 percent, which is still too much to ignore. (unattributed)
+- [[v-PB_y2A_K-18-07]] Despite its flaws, measuring tasks by how long humans need is a first approach to task complexity, and the report's authors found no better alternative measure. (unattributed)
+- [[v-PB_y2A_K-18-13]] Evals need construct validity and external validity, which means eliciting capabilities under realistic conditions with tool access rather than only testing in a plain chatbot setting. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
 - [[v-WJ-GMcvg1fs-35]] The five SPACE productivity dimensions still hold up with AI, but what is measured under each, such as tokens or PR counts as activity, has shifted. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-36]] Measuring AI's impact must include developer well-being, since satisfied developers are more productive and creative, yet survey answers may be unreliable because developers fear speaking honestly. (sp-margaret-anne-storey)

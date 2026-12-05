@@ -22,8 +22,8 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 42** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 22 web links (YouTube 11, Hacker News 10, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-alexander-darby]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]].
+- **Rank 21st of 42** (score 18): 5 separate speakers answer it; contested: 6 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 22 web links (YouTube 11, Hacker News 10, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-alexander-darby]], [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-12-02): 22 relevant links: Hacker News 10, arXiv 1, YouTube 11. First seen Oct 2024, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (10), IBM Technology (2), arXiv cs.SE (1), KodeKloud (1).
 - **What the links do:** 1 ask it, 8 discuss it, 13 answer it.
@@ -39,6 +39,10 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 - [[v-fKfwYXFJbKI-15]] Wrapping agents in classic deterministic workflow orchestration yields one trace per user input, making behaviour far easier to follow and secure than scattered per-agent traces, a better fit for many enterprise workflows. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-16]] Teams are biased toward highly dynamic agent designs because they feel impressive, and giving such systems open-ended compute makes 'denial of wallet' attacks that run up costs easier than ever. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-18]] Common fan-out research pipelines, splitting a plan into parallel searches and merging results, need no dynamism and can simply run as a parallel DAG in a tool like Airflow. (sp-alexander-darby)
+
+### Disagrees
+
+- [[v-X4w2Pkz5tDY-11]] Rather than hard-coding a choice between vector search and file search, give the agent both kinds of tools and let it use semantic search to narrow scope, then grep and read files to ground answers. (sp-george-he)
 
 ### Adds nuance
 
@@ -56,6 +60,9 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 - [[v-xqcl9dAAkC0-05]] Once a set of API tools is attached, a single agent covered all three support cases that needed separate hardcoded workflows, plus other requests those same tools make possible. (sp-sabrina-ramonov)
 - [[v-xqcl9dAAkC0-06]] Given a task and a toolset, the agent itself chose which steps made sense and used only the relevant tools, so the builder no longer had to stitch together branching paths by hand. (sp-sabrina-ramonov)
 - [[v-xqcl9dAAkC0-13]] The more business services and API endpoints an agent can use, the more action combinations exist, which makes an agent that picks among them more valuable than building every path by hand. (sp-sabrina-ramonov)
+- [[v-ynJyIKwjonM-13]] When you don't yet know how an agent will query, start with a general-purpose tool, log its behavior, and build a specialized tool where it keeps needing four or five calls per question or repeats a pattern. (sp-leonie-monigatti)
+- [[v-ynJyIKwjonM-15]] Despite repeated claims it is dead, plain single-step retrieval remains effective for many uses; how to route between it and slower agentic retrieval is unclear and may itself need agent-like logic. (sp-leonie-monigatti)
+- [[v-ynJyIKwjonM-16]] Patching each agent mistake with another line of instructions works for a demo but does not scale, since every new edge case adds more documentation to the prompt. (sp-leonie-monigatti)
 
 ## Depended on by
 

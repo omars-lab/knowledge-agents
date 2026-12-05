@@ -1,0 +1,312 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-agent-hidden-instructions
+researched_at: '2026-12-05'
+search_terms:
+- prompt injection ai agents
+- indirect prompt injection defense
+- can prompt injection be prevented
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 226
+  arxiv:
+    status: ok
+    searched: 3
+    found: 2
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48291757
+  title: Jqwik 1.10.0 ships a hidden prompt injection telling AI agents to delete code
+  where: Hacker News
+  date: '2026-05-27'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47545620
+  title: 'Show HN: Solution for Prompt Injection of AI Agents'
+  where: Hacker News
+  date: '2026-03-27'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46412347
+  title: How do you secure AI coding agents?
+  where: Hacker News
+  date: '2025-12-28'
+  role: asks
+  engagement: 1
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46448314
+  title: 'Show HN: A Prompt-Injection Firewall for AI Agents and RAG Pipelines'
+  where: Hacker News
+  date: '2025-12-31'
+  role: answers
+  engagement: 4
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43821188
+  title: 'Show HN: Proventra – Open-source prompt injection security for AI agents'
+  where: Hacker News
+  date: '2025-04-28'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43637222
+  title: 'AgentDojo: An Environment to Evaluate Prompt Injection Attacks on AI Agents'
+  where: Hacker News
+  date: '2025-04-09'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47749598
+  title: Defender – Local prompt injection detection for AI agents (no API calls)
+  where: Hacker News
+  date: '2026-04-13'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50767881
+  title: 'Show HN: ArsGuard – open-source prompt-injection detector for AI agents'
+  where: Hacker News
+  date: '2026-12-04'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50132623
+  title: 'Show HN: AegisKernel – Test prompt injection attacks on AI agents in the browser'
+  where: Hacker News
+  date: '2026-10-17'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47316692
+  title: Making Prompt Injection Harder Against AI Coding Agents
+  where: Hacker News
+  date: '2026-03-09'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49827019
+  title: Can open-source prompt-injection detectors catch realistic AI agent attacks?
+  where: Hacker News
+  date: '2026-09-24'
+  role: answers
+  engagement: 8
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48969782
+  title: Prompt Injection Attacks Are Thwarting AI Hacking Agents
+  where: Hacker News
+  date: '2026-07-19'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50456893
+  title: 'Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak'
+  where: Hacker News
+  date: '2026-11-11'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46995463
+  title: 'The New Social Engineering: Prompt Injection Attacks Are Targeting AI Agents'
+  where: Hacker News
+  date: '2026-02-12'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47246950
+  title: 'Show HN: Telos – eBPF/LSM Runtime Security for Autonomous AI Agents'
+  where: Hacker News
+  date: '2026-03-04'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47045551
+  title: How to Red Team Your AI Agent in 48 Hours – A Practical Methodology
+  where: Hacker News
+  date: '2026-02-17'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47847848
+  title: 'Show HN: Flight Risk: Can you break an AI agent?'
+  where: Hacker News
+  date: '2026-04-21'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47060964
+  title: 'Show HN: Keychains – Prevent LLM/OpenClaw agents from leaking API credentials'
+  where: Hacker News
+  date: '2026-02-18'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46849615
+  title: 'Show HN: Nono – Kernel-enforced sandboxing for AI agents'
+  where: Hacker News
+  date: '2026-02-01'
+  role: answers
+  engagement: 4
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46854807
+  title: 'Show HN: Prompt-injection firewall for OpenClaw agents'
+  where: Hacker News
+  date: '2026-02-02'
+  role: answers
+  engagement: 6
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35904890
+  title: 'Show HN: API to Detect Prompt Injection'
+  where: Hacker News
+  date: '2023-05-11'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2602.20708v1
+  title: 'ICON: Indirect Prompt Injection Defense for Agents based on Inference-Time Correction'
+  where: arXiv cs.AI
+  date: '2026-02-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2606.30783v1
+  title: 'Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense'
+  where: arXiv cs.CR
+  date: '2026-06-29'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=jrHRe9lSqqA
+  title: What Is a Prompt Injection Attack?
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 312069
+- site: youtube
+  url: https://www.youtube.com/watch?v=VQdim50QJw8
+  title: What Is Prompt Injection? The Real Risk in AI Agents
+  where: KodeKloud
+  date: null
+  role: discusses
+  engagement: 9054
+- site: youtube
+  url: https://www.youtube.com/watch?v=I_KVMFrUtPk
+  title: Did a 50 year old military secret just solve agent prompt injection?
+  where: Fireship
+  date: null
+  role: discusses
+  engagement: 932466
+- site: youtube
+  url: https://www.youtube.com/watch?v=5ZA1lTxTH3c
+  title: 'Securing AI Agents: How to Prevent Hidden Prompt Injection Attacks'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 39370
+- site: youtube
+  url: https://www.youtube.com/watch?v=oI4Ud6Jk3IM
+  title: 'Ultimate Guide to Prompt Injection: Step by Step Tutorial'
+  where: Aikido Security
+  date: null
+  role: discusses
+  engagement: 20214
+- site: youtube
+  url: https://www.youtube.com/watch?v=iR4Cy-RURbo
+  title: Why AI Agents Need Sandboxes for Security & Access Control
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 59217
+- site: youtube
+  url: https://www.youtube.com/watch?v=gUNXZMcd2jU
+  title: 'OWASP''s Top 10 Ways to Attack LLMs: AI Vulnerabilities Exposed'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 381964
+- site: youtube
+  url: https://www.youtube.com/watch?v=svGRZtwuUs4
+  title: 'AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 24307
+- site: youtube
+  url: https://www.youtube.com/watch?v=s-rOBuZWbQE
+  title: Indirect Prompt Injection | How Hackers Hijack AI
+  where: Seven Seas Security
+  date: null
+  role: discusses
+  engagement: 6323
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q0IKY3v-lbQ
+  title: Indirect Prompt Injection - Tricking AI
+  where: Product Security Podcast
+  date: null
+  role: discusses
+  engagement: 295
+- site: youtube
+  url: https://www.youtube.com/watch?v=6ofXXH90--I
+  title: Prompt Injection Attack Explained For Beginners
+  where: 'Whiteboard Security 🛡️ '
+  date: null
+  role: discusses
+  engagement: 16965
+- site: youtube
+  url: https://www.youtube.com/watch?v=nRg_yGKVG4w
+  title: Your AI Can Be Hacked With a Single Email — Prompt Injection Explained (4 Levels + Defenses)
+  where: MrKnowledgeShare
+  date: null
+  role: answers
+  engagement: 551
+- site: youtube
+  url: https://www.youtube.com/watch?v=zUEhPnLTcRs
+  title: How to Prevent Indirect Prompt Injection in AI Agents
+  where: wecite
+  date: null
+  role: answers
+  engagement: 15
+- site: youtube
+  url: https://www.youtube.com/watch?v=satkgjltgo0
+  title: I Tried 5 Prompt Injection Attacks (Here’s What Happened)
+  where: Snyk
+  date: null
+  role: discusses
+  engagement: 4446
+- site: youtube
+  url: https://www.youtube.com/watch?v=41QoZP-BR0s
+  title: '5 Minute Hacks Demo 6: AI prompt injection'
+  where: David Bombal Clips
+  date: null
+  role: discusses
+  engagement: 6199
