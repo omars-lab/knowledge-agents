@@ -57,6 +57,10 @@ def prepare(target: str) -> bool:
                msg="no speaker-change marks; only a one-voice video can be named (docs/issues/caption-speaker-marks-missing.md)")
     out = batch_path(vid)
     pb.BATCHES.mkdir(parents=True, exist_ok=True)
+    stale = pb.BATCHES / f"{vid}.speakers.answers.json"
+    if stale.exists():  # the agent may not read it, so its Write can't overwrite it; a rerun starts clean
+        stale.unlink()
+        fc.log("speaker_answers_removed", video=vid, path=stale, msg="earlier answers removed for a fresh read")
     out.write_text(json.dumps({"video": vid, "details": details, "known_speakers": known, "turns": rows,
                                "answers_file": str(pb.BATCHES / f"{vid}.speakers.answers.json")}, indent=1),
                    encoding="utf-8")
@@ -73,7 +77,11 @@ def merge(target: str, dry_run: bool) -> bool:
             if not p.exists():
                 raise fc.FetchError(f"{p} is missing; {fix}")
         batch, answers = json.loads(batch_path(vid).read_text()), json.loads(answers_path.read_text())
-        named = spk.check(batch, answers)
+        words = None
+        if any("until_words" in t for t in answers.get("turns") or []):
+            path, _ = fc.fetch(vid, refresh=False)  # cached; only needed to place until_words
+            words = words_from_json3(json.loads(path.read_text(encoding="utf-8")))
+        named = spk.check(batch, answers, words)
         title, channel, published = mc.metadata(vid)
     except (fc.FetchError, json.JSONDecodeError, KeyError, ValueError) as exc:
         fc.log("error", target=target, msg=str(exc))

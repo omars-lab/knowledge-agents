@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from knowledge_agents.catalog import generate
+from knowledge_agents.catalog.captions import Word
 from knowledge_agents.catalog.check import check_vault
 from knowledge_agents.catalog.claims import claim_notes, video_note
 from knowledge_agents.catalog.rank import UNATTRIBUTED
@@ -203,3 +204,41 @@ def test_a_span_naming_a_missing_speaker_fails_the_vault_check(tmp_path: Path):
     (tmp_path / f"sources/videos/v-{vid}.md").write_text(note, encoding="utf-8")
     problems = check_vault(load_vault(tmp_path)).problems
     assert any("sp-nobody" in str(p) for p in problems)
+
+
+# A one-turn talk whose last words are a host's question (made-up captions, one word a second).
+TALK_TEXT = "so costs keep falling and our customers use more thank you so what about the next year"
+TALK_WORDS = [Word(start_ms=i * 1000, text=w, speaker_change=False) for i, w in enumerate(TALK_TEXT.split())]
+TALK = {**BATCH, "turns": [{"n": 1, "start_seconds": 0.0, "end_seconds": 18.0, "text": TALK_TEXT}]}
+ADA = [{"key": "A", "name": "Ada Lovelace-Smith"}]
+
+
+def test_until_words_names_the_speaker_up_to_where_the_second_voice_starts():
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "until_words": "so what about the"}]},
+                TALK_WORDS)
+    assert got.refused == []
+    assert got.spans == [{"start_seconds": 0, "end_seconds": 11, "speaker": "sp-ada-lovelace-smith"}]
+
+
+@pytest.mark.parametrize("until,words,why", [
+    ("what about", TALK_WORDS, "fewer than 4 words"),
+    ("so what about the", None, "no caption words"),
+    ("never said in it", TALK_WORDS, "found 0 times"),
+    ("so costs keep falling", TALK_WORDS, "where the turn starts"),
+])
+def test_until_words_that_cant_pin_one_moment_leave_the_turn_unattributed(until, words, why):
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "until_words": until}]}, words)
+    assert got.spans == [] and why in got.refused[0]
+
+
+def test_until_words_said_twice_are_refused():
+    twice = TALK_WORDS + [Word(start_ms=18000, text=w, speaker_change=False) for w in "so what about the".split()]
+    turn = {**TALK, "turns": [{**TALK["turns"][0], "end_seconds": 22.0}]}
+    got = check(turn, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "until_words": "so what about the"}]}, twice)
+    assert "found 2 times" in got.refused[0]
+
+
+def test_a_turn_cut_short_does_not_join_the_next():
+    assert spans(TURNS, {1: "sp-a", 2: "sp-a"}, {1: 6.0}) == [
+        {"start_seconds": 0, "end_seconds": 6, "speaker": "sp-a"},
+        {"start_seconds": 10, "end_seconds": 50, "speaker": "sp-a"}]
