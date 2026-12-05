@@ -5,6 +5,7 @@ theme: t-adoption
 status: open
 state: accepted
 weight: 0
+tags: [role/practitioner]
 depends_on:
   - {id: q-agent-reliability, reason: how much work moves to agents depends on how far they can be trusted}
   - {id: q-measure-real-work, reason: claims of faster work need a way to measure it}

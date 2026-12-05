@@ -3,8 +3,9 @@ id: q-ai-weakens-own-thinking
 question: Does leaning on AI weaken people's own understanding and ability to learn?
 theme: t-adoption
 status: open
-state: proposed
+state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on: []
 asked_by:
   - {source: v-WJ-GMcvg1fs, at: 2109}

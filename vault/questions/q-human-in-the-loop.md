@@ -5,6 +5,7 @@ theme: t-agents
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-agent-reliability, reason: where to check depends on where agents fail}
 asked_by: []

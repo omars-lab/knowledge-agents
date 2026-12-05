@@ -5,6 +5,7 @@ theme: t-capabilities
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on:
   - {id: q-scaling-continues, reason: thinking longer is one answer to where gains come from now}
 asked_by: []

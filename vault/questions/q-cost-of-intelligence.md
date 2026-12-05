@@ -5,6 +5,7 @@ theme: t-adoption
 status: open
 state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on: []
 asked_by: []
 search_terms: [llm inference cost, falling cost of ai, token price decline]

@@ -359,6 +359,23 @@ make langfuse-check      # Verify connectivity
 
 **Requirement:** Langfuse must have `HOSTNAME: 0.0.0.0` in its environment — Next.js otherwise binds only to its primary network interface and is unreachable from the private-site network.
 
+## Decisions waiting on Omar
+
+Every decision only Omar can make gets its own task and its own question.
+
+1. **One task per decision**, made with TaskCreate as soon as the decision comes up. Name it
+   "Decide: <the choice>" and say in the description what it holds up. Something only he can do
+   that is not a choice, such as merging a PR in another repo, gets a task too.
+2. **Ask each one with AskUserQuestion**, up to four per call. Put the recommended option
+   first. Every option gives its pros, cons and what it commits to. When the answer has a
+   shape (a list of roles, a layout, wording), show it in the option's `preview`.
+3. **Act on each answer in the same stretch.** Make the change, mark the task completed, and
+   note the decision in `docs/tasks/done.md`.
+
+A yes or no Omar presses on the decide page (`/decide`) is a decision too: apply it, reply on the
+thread naming the commit, and close it. (Omar, 2026-12-04: "track a task per decision that needs
+to be made and use ask question tool for each".)
+
 <!-- page-comments:begin -->
 ## Page comments
 

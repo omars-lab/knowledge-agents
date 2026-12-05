@@ -5,6 +5,7 @@ theme: t-agents
 status: open
 state: accepted
 weight: 0
+tags: [role/architect]
 depends_on: []
 asked_by: []
 search_terms: [what is an ai agent, agents vs chatbots, agentic ai definition]

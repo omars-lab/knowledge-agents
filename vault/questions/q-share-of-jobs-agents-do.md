@@ -5,6 +5,7 @@ theme: t-adoption
 status: open
 state: accepted
 weight: 0
+tags: [role/philosopher]
 depends_on:
   - {id: q-measure-real-work, reason: a share of jobs is only as good as the way real work was measured}
   - {id: q-agent-reliability, reason: whether an agent can do a job on its own rests on how long it can work before a person has to step in}
