@@ -21,7 +21,7 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 47** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 44th of 47** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 3 speakers: [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-mustafa-suleyman]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-income-inequality`.
 

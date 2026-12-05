@@ -1,0 +1,282 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-chatbots-mental-health
+researched_at: '2026-12-05'
+search_terms:
+- ai psychosis
+- ai companions loneliness study
+- chatbot mental health effects
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 124
+  arxiv:
+    status: ok
+    searched: 3
+    found: 10
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45027072
+  title: In Search of AI Psychosis
+  where: Hacker News
+  date: '2025-08-26'
+  role: discusses
+  engagement: 214
+  comments: 235
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45088651
+  title: First Murder-Suicide Case Associated with AI Psychosis
+  where: Hacker News
+  date: '2025-09-01'
+  role: discusses
+  engagement: 42
+  comments: 35
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44968966
+  title: Microsoft boss troubled by rise in reports of 'AI psychosis'
+  where: Hacker News
+  date: '2025-08-21'
+  role: discusses
+  engagement: 21
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47737642
+  title: Lawyer behind AI psychosis cases warns of mass casualty risks
+  where: Hacker News
+  date: '2026-04-12'
+  role: discusses
+  engagement: 13
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48251127
+  title: I've Spent 25 Years Studying Loneliness. AI Is About to Make It Worse
+  where: Hacker News
+  date: '2026-05-23'
+  role: discusses
+  engagement: 7
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2605.26858v1
+  title: 'Rethinking AI Psychosis: Misnomers, Conceptual Limits, and Existential Drift'
+  where: arXiv cs.HC
+  date: '2026-05-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2508.19588v1
+  title: 'Hallucinating with AI: AI Psychosis as Distributed Delusions'
+  where: arXiv cs.CY
+  date: '2025-08-27'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.19574v2
+  title: 'AI Psychosis: Does Conversational AI Amplify Delusion-Related Language?'
+  where: arXiv cs.HC
+  date: '2026-03-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.23937v1
+  title: 'An Echo Chamber of One: Should AI Psychosis Be a Distinct Clinical Entity?'
+  where: arXiv cs.CY
+  date: '2026-08-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2509.10970v2
+  title: 'The Psychogenic Machine: Simulating AI Psychosis, Delusion Reinforcement and Harm Enablement in Large Language Models'
+  where: arXiv cs.LG
+  date: '2025-09-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.13017v1
+  title: 'How LLMs Respond to Escalating Delusions: Four Longitudinal Trajectories of Model Behavior'
+  where: arXiv cs.HC
+  date: '2026-08-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2604.13860v5
+  title: '"AI Psychosis" in Context: How Conversation History Shapes LLM Responses to Delusional Beliefs'
+  where: arXiv cs.HC
+  date: '2026-04-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.19141v1
+  title: Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians
+  where: arXiv cs.AI
+  date: '2026-02-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.19948v2
+  title: 'Assessing Risks of Large Language Models in Mental Health Support: A Framework for Automated Clinical AI Red Teaming'
+  where: arXiv cs.CL
+  date: '2026-02-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.16567v1
+  title: Characterizing Delusional Spirals through Human-LLM Chat Logs
+  where: arXiv cs.CL
+  date: '2026-03-17'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=1nVwqDL3XCI
+  title: AI Psychosis Is Killing People. It’s Time to Talk About It
+  where: SciShow
+  date: null
+  role: discusses
+  engagement: 1049087
+- site: youtube
+  url: https://www.youtube.com/watch?v=zkGk_A4noxI
+  title: We Investigated Al Psychosis. What We Found Will Shock You
+  where: More Perfect Union
+  date: null
+  role: discusses
+  engagement: 3205167
+- site: youtube
+  url: https://www.youtube.com/watch?v=CRqjeIOL-xk
+  title: I Missed 4 Signs of AI Psychosis. One Cost Me Something I Can't Get Back.
+  where: Brad the Dad
+  date: null
+  role: discusses
+  engagement: 289578
+- site: youtube
+  url: https://www.youtube.com/watch?v=LxmIIYj5FQE
+  title: AI is Sending People into Psychosis
+  where: Vanessa Wingårdh
+  date: null
+  role: discusses
+  engagement: 521810
+- site: youtube
+  url: https://www.youtube.com/watch?v=pM6Bz76XNVE
+  title: 'Try Not to Cringe: AI Psychosis'
+  where: Cody & Ko
+  date: null
+  role: discusses
+  engagement: 1065886
+- site: youtube
+  url: https://www.youtube.com/watch?v=JRAGHkDaP64
+  title: Let Me Explain AI Psychosis
+  where: Psych with Prabh
+  date: null
+  role: discusses
+  engagement: 253
+- site: youtube
+  url: https://www.youtube.com/watch?v=_f2-Ot_gMbQ
+  title: The Rise of Second Hand AI Psychosis
+  where: Boomer Ranting in the Woods
+  date: null
+  role: discusses
+  engagement: 42242
+- site: youtube
+  url: https://www.youtube.com/watch?v=hEYStE-Gaco
+  title: This Chatbot Would Not Let Him Go
+  where: When Nobody’s Watching
+  date: null
+  role: discusses
+  engagement: 2380
+- site: youtube
+  url: https://www.youtube.com/watch?v=-w4JrIxFZRA
+  title: Can AI Companions Help Heal Loneliness? | Eugenia Kuyda | TED
+  where: TED
+  date: null
+  role: discusses
+  engagement: 107712
+- site: youtube
+  url: https://www.youtube.com/watch?v=VTN1_0gwZSs
+  title: Can AI companionship cure loneliness – or deepen it?
+  where: PBS NewsHour
+  date: null
+  role: discusses
+  engagement: 25617
+- site: youtube
+  url: https://www.youtube.com/watch?v=8toZH7T8KS4
+  title: 'AI Companions: Cure for Loneliness — or Part of the Problem?'
+  where: The Tortoise Report
+  date: null
+  role: discusses
+  engagement: 550
+- site: youtube
+  url: https://www.youtube.com/watch?v=ny26teC-4bU
+  title: AI and the End of Loneliness | Paul Bloom | TED
+  where: TED
+  date: null
+  role: discusses
+  engagement: 106994
+- site: youtube
+  url: https://www.youtube.com/watch?v=9m6A7YBGgeM
+  title: 'AI Companionship and Loneliness: What a 12-Month Study Found'
+  where: Keep Ember
+  date: null
+  role: answers
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=XJAze_FppJ4
+  title: How AI Companions Are Destroying Human Intimacy | Angela Ivy Leong | TEDxWest Vancouver
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 16772
+- site: youtube
+  url: https://www.youtube.com/watch?v=sTzlM1WpqJE
+  title: Can AI Cure Loneliness—or Make It Worse?
+  where: Brain Dust
+  date: null
+  role: discusses
+  engagement: 59
+- site: youtube
+  url: https://www.youtube.com/watch?v=A5crWeLKDwc
+  title: Do AI relationships make us less lonely? It's complicated
+  where: CBC News
+  date: null
+  role: discusses
+  engagement: 2888
+- site: youtube
+  url: https://www.youtube.com/watch?v=qzTS-iAi26Y
+  title: Concerns rise over AI chatbots' impact on youth mental health
+  where: Click On Detroit | Local 4 | WDIV
+  date: null
+  role: discusses
+  engagement: 7476
+- site: youtube
+  url: https://www.youtube.com/watch?v=DfqW9XogAEo
+  title: AI chatbots are creating mental health issues
+  where: KTLA 5
+  date: null
+  role: discusses
+  engagement: 3207
+- site: youtube
+  url: https://www.youtube.com/watch?v=zy476fcweqU
+  title: Psychologist urges caution using AI chatbots as personal therapists | ABC NEWS
+  where: ABC News (Australia)
+  date: null
+  role: discusses
+  engagement: 20032
+- site: youtube
+  url: https://www.youtube.com/watch?v=60uRECiXwec
+  title: Researchers warn problematic AI chatbot use could pose growing mental health risk for kids
+  where: CBS Miami
+  date: null
+  role: discusses
+  engagement: 1088
+- site: youtube
+  url: https://www.youtube.com/watch?v=o27su0jq9jE
+  title: Concerns over AI chatbot mental health advice trends among teens
+  where: CityNews
+  date: null
+  role: discusses
+  engagement: 1072

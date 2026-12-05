@@ -21,7 +21,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 47** (score 24): 6 separate speakers answer it; contested: 77 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
+- **Rank 12th of 47** (score 24): 6 separate speakers answer it; contested: 77 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).
@@ -148,6 +148,8 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - [[v-ot_xLPW13cM-43]] The remaining scenario is that capabilities jump enough to deliver or promise value that keeps the bubble intact, which could also bring a loss-of-control event. (unattributed)
 - [[v-ot_xLPW13cM-49]] A burst would resemble the late-1980s AI winter or the dotcom crash: a huge loss of inflated market value with knock-on effects for the real economy. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-51]] When the 1980s bubble burst, expert-system technology lived on under other names such as business rules, so a burst now would not make the technology disappear. (unattributed)
+- [[v-qfg6aB3mDxA-18]] Anthropic's annualized revenue reportedly rose from about $1 billion at the end of 2024 to $9 billion a year later and roughly $30 billion now. (unattributed)
+- [[v-qfg6aB3mDxA-19]] Citing Axios, the speaker says no company in history has grown organic revenue this fast from such a base, and that this much money creates strong pressure to push AI at full speed. (unattributed)
 
 ## Depended on by
 

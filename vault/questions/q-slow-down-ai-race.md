@@ -22,7 +22,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 47** (score 22): 5 separate speakers answer it; contested: 4 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Rank 16th of 47** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
@@ -34,6 +34,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 ### Agrees
 
 - [[v-g1bqJPEGWHE-04]] Anthropic's chief executive called the resignation warnings overblown yet argued labs should deliberately slow capability gains, use the time well, and could hand control to the right coalition of governments. (sp-batya-ungar-sargon)
+- [[v-qfg6aB3mDxA-16]] Like the Angles hiring Saxon mercenaries who then took over, the US and China are racing to build AI neither can control; because both leaders want to keep power themselves, an agreement to curb the race is possible. (unattributed)
 - [[v-vBoKkUQuNJ8-04]] A feasible first US-China deal would extend the Biological Weapons Convention so neither side uses AI for bioweapons or releases models that bioterrorists could exploit. (sp-dario-amodei)
 - [[v-vBoKkUQuNJ8-08]] The proposed path is for several labs to accept third-party evaluators, then jointly set safety standards for release, possibly including release pace, with government involved. (sp-dario-amodei)
 - [[v-vBoKkUQuNJ8-09]] Rival lab leaders reportedly signaled a new willingness to cooperate on slowing AI development, with one agreeing to give independent evaluators employee-level access to its models. (sp-jo-ling-kent)

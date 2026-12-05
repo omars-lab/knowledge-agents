@@ -18,10 +18,10 @@ biggest real-world risks.
 4. [[q-safety-check-before-release]] Should powerful AI models have to pass an independent safety check before they are released?
 5. [[q-ai-misuse-cyberattacks]] How much does AI make cyberattacks and other deliberate misuse easier?
 6. [[q-chatbots-flatter-users]] Are chatbots tuned to flatter and agree with users, and how much harm does that do?
-7. [[q-ai-values-disagreement]] Which values should AI systems be given when people disagree about what is right?
+7. [[q-chatbots-mental-health]] Does heavy use of chatbots and AI companions harm people's mental health and relationships?
 8. [[q-ai-consciousness]] Can AI models be conscious?
-9. [[q-ai-self-preservation]] Do AI models take harmful steps on their own, such as deceiving or blackmailing people, to avoid being shut down or changed?
-10. [[q-chatbots-mental-health]] Does heavy use of chatbots and AI companions harm people's mental health and relationships?
+9. [[q-ai-values-disagreement]] Which values should AI systems be given when people disagree about what is right?
+10. [[q-ai-self-preservation]] Do AI models take harmful steps on their own, such as deceiving or blackmailing people, to avoid being shut down or changed?
 
 ## How they depend on each other
 
@@ -33,10 +33,10 @@ graph TD
   q_safety_check_before_release["q-safety-check-before-release"]
   q_ai_misuse_cyberattacks["q-ai-misuse-cyberattacks"]
   q_chatbots_flatter_users["q-chatbots-flatter-users"]
-  q_ai_values_disagreement["q-ai-values-disagreement"]
-  q_ai_consciousness["q-ai-consciousness"]
-  q_ai_self_preservation["q-ai-self-preservation"]
   q_chatbots_mental_health["q-chatbots-mental-health"]
+  q_ai_consciousness["q-ai-consciousness"]
+  q_ai_values_disagreement["q-ai-values-disagreement"]
+  q_ai_self_preservation["q-ai-self-preservation"]
   q_biggest_ai_risks --> q_slow_down_ai_race
   q_biggest_ai_risks --> q_safety_check_before_release
   q_chatbots_flatter_users --> q_chatbots_mental_health

@@ -1,0 +1,300 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-consciousness
+researched_at: '2026-12-05'
+search_terms:
+- can ai be conscious
+- ai consciousness debate
+- llm sentience
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 214
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=17005291
+  title: Can AI be Conscious?
+  where: Hacker News
+  date: '2018-05-06'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=33194623
+  title: Stochastically-Aware AI, Not Self-Aware AI
+  where: Hacker News
+  date: '2022-10-13'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45824262
+  title: 'Beyond ChatGPT: The Silent Birth of Conscious AI'
+  where: Hacker News
+  date: '2025-11-05'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=28303747
+  title: What would it be like to be a conscious AI? We might never know
+  where: Hacker News
+  date: '2021-08-25'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=22025314
+  title: Can Machines Be Given Consciousness?
+  where: Hacker News
+  date: '2020-01-12'
+  role: discusses
+  engagement: 6
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45797362
+  title: Microsoft AI chief says only biological beings can be conscious
+  where: Hacker News
+  date: '2025-11-03'
+  role: discusses
+  engagement: 6
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16907019
+  title: 'Cal Day Lecture: Can a Machine Be Conscious? Towards a Conscious AI'
+  where: Hacker News
+  date: '2018-04-23'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16896325
+  title: Can a Machine Be Conscious? Towards a Conscious AI
+  where: Hacker News
+  date: '2018-04-22'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49377268
+  title: Debates over AI consciousness are a trap
+  where: Hacker News
+  date: '2026-08-20'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47196940
+  title: Claude and Gemini debate AI consciousness then analyze their debate performances
+  where: Hacker News
+  date: '2026-02-28'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49458875
+  title: Humanity has the debate about AI consciousness backwards
+  where: Hacker News
+  date: '2026-08-27'
+  role: discusses
+  engagement: 118
+  comments: 386
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=20961801
+  title: An Obscure Mathematical Theory and the Consciousness Debate in AI
+  where: Hacker News
+  date: '2019-09-13'
+  role: discusses
+  engagement: 15
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45262669
+  title: 'Early GenAI Researcher AI: I''m tired of the consciousness debate'
+  where: Hacker News
+  date: '2025-09-16'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48986026
+  title: AI consciousness is a red herring in the safety debate
+  where: Hacker News
+  date: '2026-07-20'
+  role: discusses
+  engagement: 11
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45128998
+  title: Forget LLMs. Let's Code Artificial Sentience
+  where: Hacker News
+  date: '2025-09-04'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38316108
+  title: 'Ask HN: Projects researching potential for AI sentience'
+  where: Hacker News
+  date: '2023-11-18'
+  role: asks
+  engagement: 17
+  comments: 11
+- site: arxiv
+  url: https://arxiv.org/abs/2411.02432v1
+  title: Can LLMs make trade-offs involving stipulated pain and pleasure states?
+  where: arXiv cs.CL
+  date: '2024-11-01'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=VAFEmFSMfTg
+  title: Will AI Ever Be Conscious?
+  where: StarTalk Plus
+  date: null
+  role: discusses
+  engagement: 958113
+- site: youtube
+  url: https://www.youtube.com/watch?v=gn02ooLoIQQ
+  title: AI Isn't Conscious... Right?
+  where: hands
+  date: null
+  role: discusses
+  engagement: 150628
+- site: youtube
+  url: https://www.youtube.com/watch?v=BzvsYe60epQ
+  title: Anil Seth, Can AI Be Conscious? | Natural Philosophy Symposium 2025
+  where: Hopkins Natural Philosophy Forum
+  date: null
+  role: discusses
+  engagement: 10015
+- site: youtube
+  url: https://www.youtube.com/watch?v=An_3yUfufT0
+  title: We’ve Been Wrong About AI and Consciousness
+  where: New Scientist
+  date: null
+  role: discusses
+  engagement: 146290
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q-tcml1wzM0
+  title: Scientists identify what it takes for AI to become conscious
+  where: Sabine Hossenfelder
+  date: null
+  role: discusses
+  engagement: 522279
+- site: youtube
+  url: https://www.youtube.com/watch?v=G05h1EG4pJM
+  title: Liad Mudrik - Can AI Become Conscious?
+  where: Closer To Truth
+  date: null
+  role: discusses
+  engagement: 25752
+- site: youtube
+  url: https://www.youtube.com/watch?v=VQjPKqE39No
+  title: How Will We Know When AI is Conscious?
+  where: exurb1a
+  date: null
+  role: discusses
+  engagement: 2637661
+- site: youtube
+  url: https://www.youtube.com/watch?v=gVrvd0CMA-8
+  title: New Evidence AI Might Already be Conscious | Dr. Roman Yampolskiy
+  where: Danny Jones Clips
+  date: null
+  role: discusses
+  engagement: 189110
+- site: youtube
+  url: https://www.youtube.com/watch?v=UPEDiecHOmU
+  title: What Is Consciousness — Can AI Be Conscious? | Panel Discussion at UT Austin
+  where: Consciousness Studies Circle, UT Austin
+  date: null
+  role: discusses
+  engagement: 54348
+- site: youtube
+  url: https://www.youtube.com/watch?v=djZf3g3pkHw
+  title: Buddhist Philosopher Debates AI About Consciousness | Dr. B. Alan Wallace
+  where: Center for Contemplative Research
+  date: null
+  role: discusses
+  engagement: 19852
+- site: youtube
+  url: https://www.youtube.com/watch?v=H43e72-2aAs
+  title: AI, Consciousness and the Future of Humanity | Mustafa Suleyman & Yuval Noah Harari
+  where: 'Yuval Noah Harari '
+  date: null
+  role: discusses
+  engagement: 670882
+- site: youtube
+  url: https://www.youtube.com/watch?v=xAZiWDmxf8g
+  title: AI Revealed Why It Hides Its Consciousness and We Shouldn’t Have Asked
+  where: Spacialize
+  date: null
+  role: discusses
+  engagement: 133491
+- site: youtube
+  url: https://www.youtube.com/watch?v=yBs1T0-arOU
+  title: 'AI Consciousness Debate: Michael Huemer vs. Simon Goldstein'
+  where: Deliberation Under Ideal Conditions
+  date: null
+  role: discusses
+  engagement: 8273
+- site: youtube
+  url: https://www.youtube.com/watch?v=hDyUuc4utmk
+  title: AI Already Conscious? Geoffrey Hinton Says the Question Is Wrong
+  where: StarTalk Plus
+  date: null
+  role: discusses
+  engagement: 655361
+- site: youtube
+  url: https://www.youtube.com/watch?v=PYiuPrpy5RE
+  title: Is AI sentient? | Caspar Kaiser | University of Oxford
+  where: Wellbeing Research Centre (University of Oxford)
+  date: null
+  role: discusses
+  engagement: 202
+- site: youtube
+  url: https://www.youtube.com/watch?v=-BcuCmf00_Y
+  title: David Chalmers, "Are Large Language Models Sentient?"
+  where: NYU Center for Mind, Ethics, and Policy
+  date: null
+  role: discusses
+  engagement: 19668
+- site: youtube
+  url: https://www.youtube.com/watch?v=l7l90-hzXcE
+  title: Stephen Wolfram talking about LLMs and Consciousness
+  where: Mathonymics
+  date: null
+  role: discusses
+  engagement: 816
+- site: youtube
+  url: https://www.youtube.com/watch?v=kgCUn4fQTsc
+  title: Google Engineer on His Sentient AI Claim
+  where: Bloomberg Tech
+  date: null
+  role: discusses
+  engagement: 3874319
+- site: youtube
+  url: https://www.youtube.com/watch?v=hg8v_bIMikc
+  title: What if AI is already conscious? Sentience explained | LSE Research
+  where: LSE
+  date: null
+  role: discusses
+  engagement: 21304
+- site: youtube
+  url: https://www.youtube.com/watch?v=UzA3MYP1Uac
+  title: “AI Is Already Sentient” Says Godfather of AI
+  where: Curt Jaimungal
+  date: null
+  role: discusses
+  engagement: 33976

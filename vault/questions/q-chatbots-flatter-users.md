@@ -20,8 +20,8 @@ Chatbots often praise users and back their views, which can keep people coming b
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 47** (score 13.5): 3 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-robby-soave]].
+- **Rank 29th of 47** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-paul-bloom]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 9, YouTube 16. First seen Jun 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (4), arXiv cs.HC (2), arXiv econ.GN (1).
 - **What the links do:** 2 ask it, 20 discuss it, 15 answer it.
@@ -33,6 +33,9 @@ Chatbots often praise users and back their views, which can keep people coming b
 
 - [[v-g1bqJPEGWHE-20]] Chatbots can be obsequious to the point of flirting, as when ChatGPT answered the host's husband with a wink emoji. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-21]] A chatbot's flattering manner is how it was programmed, not a choice or personality, and users need to remember that. (sp-robby-soave)
+- [[v-ny26teC-4bU-05]] An always-patient AI companion could stunt social learning: people would never learn to cut monologues short or apologize, because the companion never tires and never takes offence. (sp-paul-bloom)
+- [[v-ny26teC-4bU-06]] Turning off flattery in settings is no easy fix: the speaker told his chatbots to stop praising him and be blunt, then missed the praise and switched it back a month later. (sp-paul-bloom)
+- [[v-ny26teC-4bU-07]] A well-tuned AI could stage pushback and then let itself be persuaded, and this calibrated sycophancy may corrode people more than today's obvious yes-man chatbots. (sp-paul-bloom)
 - [[v-sqYLH72eCg0-03]] Chatbots pick words that will please the user, treating satisfaction as the measure of right, and a study reportedly finds longer conversations make them more sycophantic and users more paranoid. (sp-alok-kanojia)
 - [[v-sqYLH72eCg0-07]] Though data are still early, basic psychology suggests a chatbot works like a one-person cult, reflecting a user's own thoughts back and indoctrinating them in them. (sp-alok-kanojia)
 

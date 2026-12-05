@@ -21,8 +21,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 47** (score 22): 5 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
+- **Rank 14th of 47** (score 24): 6 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-adam-savage]], [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
@@ -52,6 +52,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-0Iqqy3nCp54-06]] A cited report says about two thirds of firms that cut staff for AI in early 2026 are rehiring those roles, and nearly a third found rehiring cost more than the cuts saved. (unattributed)
 - [[v-4kXxgpZo7lE-04]] An early warning sign of AI-driven debt is fragility: unexplained bugs that pull senior engineers into root-cause hunts, after an initial burst of speed turns into tangled code that slows everything. (unattributed)
 - [[v-4kXxgpZo7lE-11]] Cited data: Google's DevOps research found 25% more AI use improved documentation but cut delivery stability by 7.2%, and GitClear found code duplication rose eightfold over four years. (unattributed)
+- [[v-9CX6Sx_Z3ow-02]] AI aesthetics are useless to this artist, so he avoids them, yet turning a photo straight into a printable 3D file is a huge shift and AI could be a big help with CAD. (sp-adam-savage)
 - [[v-AHajtuV2h8k-23]] Managers should prove AI's benefits to developers not yet using it daily, use the most effective AI users as role models, and set realistic goals for the tools available now. (sp-bill-harding)
 - [[v-HA81b7XgmRw-16]] Teams should track lines added against logic density versus a pre-AI baseline; when output grows while functional density falls, the apparent AI productivity gain is really technical debt. (unattributed)
 - [[v-MLSs8Asmthk-01]] Across the studies reviewed, AI coding assistants give most developers a slight to moderate boost, roughly 10 to 30 percent, far short of the promised tenfold gain. (unattributed)

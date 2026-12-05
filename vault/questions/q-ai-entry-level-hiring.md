@@ -21,7 +21,7 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 37th of 47** (score 9): 3 separate speakers answer it; contested: 10 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 41st of 47** (score 9): 3 separate speakers answer it; contested: 10 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-jon-krohn]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-entry-level-hiring`.
 

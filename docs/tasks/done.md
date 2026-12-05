@@ -243,3 +243,13 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   (architect), AI creativity (philosopher), chatbots and mental health (practitioner), many agents
   together (architect), and AI consciousness, kept under Safety and risk at Omar's choice
   (philosopher).
+- Round 15 (2026-12-05): first answers for the five questions accepted that day. Web research for
+  all five (41 to 89 links labelled), then ten videos, 151 claims: Tristan Harris with Megyn Kelly
+  (qfg6aB3mDxA) on models acting to avoid shutdown; Fei-Fei Li with Andrew Huberman (T_vn-WmQ2OI),
+  a TED-Ed lesson by Gil Weinberg (Rh9vBczqMk0) and Adam Savage (9CX6Sx_Z3ow) on AI creativity;
+  Eugenia Kuyda (-w4JrIxFZRA) and Paul Bloom (ny26teC-4bU) on chatbots and mental health; Luke
+  Alvoeiro of Factory (ow1we5PzK-o) and Michael Ryan's Stanford lecture (TlX_ft_PQIM) on many
+  agents together; Anil Seth (BzvsYe60epQ) and David Chalmers (-BcuCmf00_Y) on AI consciousness.
+  Eight new speakers; 90 of the 151 claims are named. Chalmers's talk sits in one caption turn that
+  opens with the host, so it stays unnamed; the TED-Ed lesson may be read by a narrator, so it does
+  too. Thirteen claims refused (times outside their passage).

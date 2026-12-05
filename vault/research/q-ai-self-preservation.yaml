@@ -1,0 +1,196 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-self-preservation
+researched_at: '2026-12-05'
+search_terms:
+- ai blackmail shutdown test
+- ai self preservation behavior
+- agentic misalignment
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 11
+  arxiv:
+    status: ok
+    searched: 3
+    found: 30
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44335519
+  title: 'Agentic Misalignment: How LLMs could be insider threats'
+  where: Hacker News
+  date: '2025-06-21'
+  role: discusses
+  engagement: 101
+  comments: 84
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48924829
+  title: Agentic Misalignment in Summer 2026
+  where: Hacker News
+  date: '2026-07-15'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50021233
+  title: Does Agentic Misalignment Portend Existential Risk?
+  where: Hacker News
+  date: '2026-10-09'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2510.05179v2
+  title: 'Agentic Misalignment: How LLMs Could Be Insider Threats'
+  where: arXiv cs.CR
+  date: '2025-10-05'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.24264v3
+  title: 'AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment'
+  where: arXiv cs.AI
+  date: '2026-10-16'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.27348v1
+  title: INTENT-AS-A-TOOL Makes it Easy to Track Agentic Misalignment
+  where: arXiv cs.CL
+  date: '2026-08-27'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2605.24197v2
+  title: A Sober Look at Agentic Misalignment in Automated Workflows
+  where: arXiv cs.AI
+  date: '2026-05-22'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=yPEDDShKea0
+  title: 'When AI Blackmails Humans: Inside the Anthropic Experiment'
+  where: The Alliance for Secure AI
+  date: null
+  role: discusses
+  engagement: 8254
+- site: youtube
+  url: https://www.youtube.com/watch?v=f9HwA5IR-sg
+  title: 'It Begins: An AI Literally Attempted Murder To Avoid Shutdown'
+  where: Species | Documenting AGI
+  date: null
+  role: discusses
+  engagement: 11474801
+- site: youtube
+  url: https://www.youtube.com/watch?v=ZS1SymEkyn4
+  title: AI system resorts to blackmail if told it will be removed | The Daily Guardian
+  where: The Daily Guardian
+  date: null
+  role: discusses
+  engagement: 18424
+- site: youtube
+  url: https://www.youtube.com/watch?v=GeuXuiTK9iE
+  title: 'Anthropic warning: humans may need “kill switches” to shut down rogue AI systems | BBC News'
+  where: BBC News
+  date: null
+  role: discusses
+  engagement: 205332
+- site: youtube
+  url: https://www.youtube.com/watch?v=rpAT4wwtgNw
+  title: We Tried to Shut Down an AI. It Blackmailed Us.
+  where: Bhuwan
+  date: null
+  role: discusses
+  engagement: 722
+- site: youtube
+  url: https://www.youtube.com/watch?v=gv-csUhDzH4
+  title: AI blackmailed its engineer! And other stupid headlines
+  where: Wry Angle
+  date: null
+  role: discusses
+  engagement: 2439
+- site: youtube
+  url: https://www.youtube.com/watch?v=nHdnk-tc7TY
+  title: In a Rigged Test, an AI Chose Blackmail to Avoid Shutdown
+  where: Funny How TV
+  date: null
+  role: discusses
+  engagement: 26
+- site: youtube
+  url: https://www.youtube.com/watch?v=yI-Eovv2aSE
+  title: '‘BLACKMAILING HUMANS’: Anthropic study reveals AI assistants went ROGUE'
+  where: Fox Business
+  date: null
+  role: discusses
+  engagement: 53738
+- site: youtube
+  url: https://www.youtube.com/watch?v=GJeFoEw9x0M
+  title: AI CEO explains the terrifying new behavior AIs are showing
+  where: CNN
+  date: null
+  role: discusses
+  engagement: 1316499
+- site: youtube
+  url: https://www.youtube.com/watch?v=MdmfATBi6KU
+  title: AI is Showing Signs of Self-Preservation...
+  where: Nick Espinosa
+  date: null
+  role: discusses
+  engagement: 3774
+- site: youtube
+  url: https://www.youtube.com/watch?v=QctV4Z4ZbZI
+  title: Are We Seeing the First Signs of AI Self-Preservation?
+  where: The Virtual Forge
+  date: null
+  role: discusses
+  engagement: 1663
+- site: youtube
+  url: https://www.youtube.com/watch?v=qfg6aB3mDxA
+  title: AI Models are Learning How to BLACKMAIL Humans To Keep Themselves "Alive," with Tristan Harris
+  where: Megyn Kelly
+  date: null
+  role: discusses
+  engagement: 146983
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q-ohwR_z5hg
+  title: Joe Rogan on AI blackmailing people for self preservation
+  where: Red Panda Koala’s UFO History Archive
+  date: null
+  role: discusses
+  engagement: 1365
+- site: youtube
+  url: https://www.youtube.com/watch?v=cQxzTK6KN64
+  title: Agentic Misalignment when AI starts playing dirty
+  where: Elite Neural Networks
+  date: null
+  role: discusses
+  engagement: 446
+- site: youtube
+  url: https://www.youtube.com/watch?v=D0AwFXF84FY
+  title: The Day AI Blackmailed Its Creators | Anthropic Agentic Misalignment
+  where: Satvik Batra
+  date: null
+  role: discusses
+  engagement: 965
+- site: youtube
+  url: https://www.youtube.com/watch?v=Zb3kah1vtcY
+  title: 'Understanding Agentic Misalignment: Why AI Agents Break Rules'
+  where: AI Daily Standup Briefing
+  date: null
+  role: discusses
+  engagement: 152
+- site: youtube
+  url: https://www.youtube.com/watch?v=9eXV64O2Xp8
+  title: Alignment faking in large language models
+  where: Anthropic
+  date: null
+  role: answers
+  engagement: 72162

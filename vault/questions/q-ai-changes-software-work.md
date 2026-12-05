@@ -21,7 +21,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 47** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Rank 21st of 47** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
@@ -61,6 +61,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-WJ-GMcvg1fs-23]] Relying on tools is old, as with maps and calculators; with AI, developers' mental work shifts from writing code toward specifying requirements and verification. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-32]] Like the industrial revolution, AI will shift roles, but she expects demand for software engineers to grow rather than shrink because more software capacity fuels appetite for more software. (unattributed)
 - [[v-WJ-GMcvg1fs-39]] A software system includes what its people know, not just the code, and AI is blurring the boundaries between program manager, developer and designer roles. (sp-margaret-anne-storey)
+- [[v-qfg6aB3mDxA-21]] Friends at AI labs reportedly say AI now writes essentially all of the code at those companies, which helps explain their rapid growth. (unattributed)
 
 ### Adds nuance
 

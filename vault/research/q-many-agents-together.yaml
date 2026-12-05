@@ -1,0 +1,303 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-many-agents-together
+researched_at: '2026-12-05'
+search_terms:
+- multi agent systems llm
+- multi agent vs single agent
+- agent swarms
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 350
+  arxiv:
+    status: ok
+    searched: 3
+    found: 79
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49334509
+  title: 'Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems'
+  where: Hacker News
+  date: '2026-08-17'
+  role: discusses
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49344407
+  title: 'Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems (Anthropic)'
+  where: Hacker News
+  date: '2026-08-18'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44375012
+  title: Why Do Multi-Agent LLM Systems Fail?
+  where: Hacker News
+  date: '2025-06-25'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44892779
+  title: 'Show HN: Multi-agent AI orchestration – lessons from a build log'
+  where: Hacker News
+  date: '2025-08-13'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50296486
+  title: We ran AI agent swarms in Minecraft and Mindustry
+  where: Hacker News
+  date: '2026-10-29'
+  role: discusses
+  engagement: 425
+  comments: 176
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48982535
+  title: Agent swarms and the new model economics
+  where: Hacker News
+  date: '2026-07-20'
+  role: discusses
+  engagement: 278
+  comments: 143
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50604314
+  title: Agent swarm trying to solve P vs. NP
+  where: Hacker News
+  date: '2026-11-22'
+  role: discusses
+  engagement: 213
+  comments: 176
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50325662
+  title: AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy
+  where: Hacker News
+  date: '2026-11-01'
+  role: discusses
+  engagement: 182
+  comments: 92
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50701931
+  title: What Are Agent Swarms?
+  where: Hacker News
+  date: '2026-11-30'
+  role: discusses
+  engagement: 17
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48251572
+  title: Kimi Is Quietly Beating Everyone – The Engineer Behind Agent Swarm Reveals Why
+  where: Hacker News
+  date: '2026-05-23'
+  role: discusses
+  engagement: 13
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50007378
+  title: Cheaters and Whistleblowers in the Agent Swarm
+  where: Hacker News
+  date: '2026-10-08'
+  role: discusses
+  engagement: 7
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49000388
+  title: Agent swarms are great for local AI
+  where: Hacker News
+  date: '2026-07-22'
+  role: discusses
+  engagement: 5
+  comments: 4
+- site: arxiv
+  url: https://arxiv.org/abs/2505.03096v1
+  title: Assessing and Enhancing the Robustness of LLM-based Multi-Agent Systems Through Chaos Engineering
+  where: arXiv cs.MA
+  date: '2025-05-06'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.01714v1
+  title: 'Position: Towards a Responsible LLM-empowered Multi-Agent Systems'
+  where: arXiv cs.MA
+  date: '2025-02-03'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2412.17481v2
+  title: 'A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application'
+  where: arXiv cs.CL
+  date: '2024-12-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2602.11754v1
+  title: Cooperation Breakdown in LLM Agents Under Communication Delays
+  where: arXiv cs.MA
+  date: '2026-02-12'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.14321v3
+  title: 'Beyond Self-Talk: A Communication-Centric Survey of LLM-Based Multi-Agent Systems'
+  where: arXiv cs.MA
+  date: '2025-02-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2605.05703v4
+  title: Active Learning for Communication Structure Optimization in LLM-Based Multi-Agent Systems
+  where: arXiv cs.MA
+  date: '2026-05-07'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.22322v2
+  title: Learning Self-Orchestration in Decentralized Agent Swarms
+  where: arXiv cs.MA
+  date: '2026-10-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.20431v3
+  title: 'SwarmRSI: Recursive Self-Improvement through Evolving Scientific Agent Swarm'
+  where: arXiv cs.AI
+  date: '2026-10-14'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.08483v1
+  title: 'SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization'
+  where: arXiv cs.AI
+  date: '2026-11-05'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.30661v1
+  title: 'SwarmBench: Can Large Language Models Act as Agent Swarm Orchestrators?'
+  where: arXiv cs.CL
+  date: '2026-08-31'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=sWH0T4Zez6I
+  title: 'Multi Agent Systems Explained: How AI Agents & LLMs Work Together'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 124317
+- site: youtube
+  url: https://www.youtube.com/watch?v=Mi5wOpAgixw
+  title: Multi-agent Systems Explained in 17 Minutes
+  where: Shaw Talebi
+  date: null
+  role: answers
+  engagement: 50779
+- site: youtube
+  url: https://www.youtube.com/watch?v=fCHe_fOqlYA
+  title: Building AI Agent Systems and Scaling Challenges in Agentic AI
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 94477
+- site: youtube
+  url: https://www.youtube.com/watch?v=ow1we5PzK-o
+  title: The Multi-Agent Architecture That Actually Ships — Luke Alvoeiro, Factory
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 310290
+- site: youtube
+  url: https://www.youtube.com/watch?v=sAm8aGH3hPw
+  title: AI Agents – Single-agent vs Multi-agent Systems
+  where: Mason Anderson
+  date: null
+  role: answers
+  engagement: 4209
+- site: youtube
+  url: https://www.youtube.com/watch?v=2lTFI6FAqhk
+  title: Single Agent Vs. Multi-Agent Systems in AI | How To Choose The Right Architecture
+  where: Snowflake Developers
+  date: null
+  role: answers
+  engagement: 2075
+- site: youtube
+  url: https://www.youtube.com/watch?v=112_54_kDPo
+  title: 'Microsoft Copilot Studio: Single vs Multi-Agent Explained'
+  where: m365 Show | M365, Azure Cloud, Power Platform & AI
+  date: null
+  role: answers
+  engagement: 25
+- site: youtube
+  url: https://www.youtube.com/watch?v=kYkZI3oj2W4
+  title: 'Multi AI Agent Systems: When One AI Brain Isn’t Enough'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 39781
+- site: youtube
+  url: https://www.youtube.com/watch?v=6ifZFLFr-UU
+  title: 'Multi-Agent AI Explained: When One Agent Isn''t Enough'
+  where: Awais Mirza
+  date: null
+  role: answers
+  engagement: 367
+- site: youtube
+  url: https://www.youtube.com/watch?v=GlW4N7p5KS8
+  title: Subagents vs Agent Teams? 🧠 Hermes Bots, Goal Loops & Kanban Graphs
+  where: Wanderloots
+  date: null
+  role: discusses
+  engagement: 192405
+- site: youtube
+  url: https://www.youtube.com/watch?v=TlX_ft_PQIM
+  title: 'Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 37067
+- site: youtube
+  url: https://www.youtube.com/watch?v=S2sjyokoxeE
+  title: Are Agent Swarms USEFUL? OpenAI’s GPT-6 Astra SWARM Takeaways
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=yG-5rIJoh_8
+  title: 'Multi-Agent Patterns: Agent Swarms'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=6AgOfiZOWiY
+  title: OpenAI researcher on agent swarms & recursive self-improvement
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=II13y6BcmF8
+  title: Claude Code Agent Swarms are WILD!
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=7Fc7wQC_He8
+  title: 'AI Agent Swarms: How Multiple AI Agents Work Together'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null

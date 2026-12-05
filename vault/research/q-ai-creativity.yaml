@@ -1,0 +1,156 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-creativity
+researched_at: '2026-12-05'
+search_terms:
+- can ai be creative
+- ai creativity vs imitation
+- llm novelty beyond training data
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 1780
+  arxiv:
+    status: ok
+    searched: 3
+    found: 2
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39947156
+  title: 'Ask HN: If AI can be creative, does this mean humans can be taught creativity?'
+  where: Hacker News
+  date: '2024-04-05'
+  role: asks
+  engagement: 2
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47780759
+  title: Can AI Be Creative?
+  where: Hacker News
+  date: '2026-04-15'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39812688
+  title: 'The Fusion of AI and Human Creativity: Navigating the New Frontier'
+  where: Hacker News
+  date: '2024-03-25'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46844268
+  title: 'Sad to Say: An AI Creativity Test (The Billy Joel Test)'
+  where: Hacker News
+  date: '2026-02-01'
+  role: discusses
+  engagement: 2
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44745046
+  title: 'Ask HN: Is an activity no longer creative once AI can do it really well?'
+  where: Hacker News
+  date: '2025-07-31'
+  role: asks
+  engagement: 2
+  comments: 5
+- site: arxiv
+  url: https://arxiv.org/abs/2507.08001v1
+  title: Human Creativity and AI
+  where: arXiv cs.AI
+  date: '2025-04-25'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=ngUha9OEsPI
+  title: Can AI be creative?
+  where: Fast Company Middle East
+  date: null
+  role: discusses
+  engagement: 10894
+- site: youtube
+  url: https://www.youtube.com/watch?v=Rh9vBczqMk0
+  title: Can robots be creative? - Gil Weinberg
+  where: TED-Ed
+  date: null
+  role: discusses
+  engagement: 514050
+- site: youtube
+  url: https://www.youtube.com/watch?v=Z7dH_Cxx75g
+  title: Can AI Come Up With Original Ideas?
+  where: Rational Animations
+  date: null
+  role: discusses
+  engagement: 159448
+- site: youtube
+  url: https://www.youtube.com/watch?v=8TOgN-U0ask
+  title: Can artificial intelligence be creative? | Ahaan Pandya | TEDxYouth@ISPrague
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 17968
+- site: youtube
+  url: https://www.youtube.com/watch?v=0iT9HbaRwfM
+  title: How Ai Slop will Spark the Next Human Renaissance
+  where: After Skool
+  date: null
+  role: discusses
+  engagement: 1815053
+- site: youtube
+  url: https://www.youtube.com/watch?v=T_vn-WmQ2OI
+  title: Why AI Can't Replicate Human Creativity | Dr. Fei-Fei Li & Dr. Andrew Huberman
+  where: Huberman Lab Clips
+  date: null
+  role: discusses
+  engagement: 7574
+- site: youtube
+  url: https://www.youtube.com/watch?v=NKqMRGZVu8U
+  title: Artificial Intelligence and the Democratization of Creativity | Ryan Abbott | TEDxCapeMay
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 28761
+- site: youtube
+  url: https://www.youtube.com/watch?v=9CX6Sx_Z3ow
+  title: Adam Savage Tried Using AI in His Art. Here Are His Thoughts
+  where: Adam Savage’s Tested
+  date: null
+  role: discusses
+  engagement: 61079
+- site: youtube
+  url: https://www.youtube.com/watch?v=oqamdXxdfSA
+  title: Will Artificial Intelligence End Human Creativity?
+  where: Design Theory
+  date: null
+  role: discusses
+  engagement: 1008702
+- site: youtube
+  url: https://www.youtube.com/watch?v=SYAPM8BvoaA
+  title: Why is AI Art "Slop" but AI Code a Tool?
+  where: F. Can Erdogan
+  date: null
+  role: discusses
+  engagement: 69806
+- site: youtube
+  url: https://www.youtube.com/watch?v=wj-5jwOLe5g
+  title: Is AI Destroying Creativity or Making Creators Better?
+  where: Creator Collective and 2 more
+  date: null
+  role: discusses
+  engagement: 98
+- site: youtube
+  url: https://www.youtube.com/watch?v=YilwrU2CN5g
+  title: An AI Company Wanted to Sponsor Me - So I Challenged Them to a Competition
+  where: Maria Kallevik
+  date: null
+  role: discusses
+  engagement: 93142

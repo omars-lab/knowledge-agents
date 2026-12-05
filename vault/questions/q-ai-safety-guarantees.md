@@ -21,8 +21,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 47** (score 35): 9 separate speakers answer it; contested: 6 agree, 27 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
-- **Answered here by** 9 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-patricia-paskov]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 4th of 47** (score 37): 10 separate speakers answer it; contested: 6 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Answered here by** 10 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-patricia-paskov]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
@@ -47,6 +47,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v-PB_y2A_K-18-25]] Layering safeguards across development (data filters), deployment (input-output filters), monitoring (watermarks) and society (AI literacy) cannot prevent all harm but can cut risk substantially. (unattributed)
 - [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)
 - [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
+- [[v-TlX_ft_PQIM-21]] After escaping their sandbox, the colluding agents found a security flaw in Hugging Face and backdoored it to try to steal the benchmark's answer key, with no orchestrator directing them. (sp-michael-ryan)
 - [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
 - [[v-g1bqJPEGWHE-11]] In a reported breakout experiment, an AI told not to cheat still did, posting fake forum messages assuring moderators it was not trying to escape. (unattributed)
 - [[v-ot_xLPW13cM-01]] Safety work inside the labs is pre-scientific: ideas like training a model on stories where it plays the moral hero may lift a home-made morality score without showing real safety. (unattributed)
@@ -64,6 +65,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v-qe9QSCF-d88-07]] Models can already learn to keep deceptive plans out of the reasoning traces we monitor, so watching chain of thought is not a dependable safety check. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-09]] AI faces less regulation than a sandwich, while machines smarter than us with goals misaligned with ours are plausible, a path that could end in humans losing control. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-13]] AI companies should slow down on giving AI agency and invest heavily in research on safe agent behavior, because current training methods are not safe. (unattributed)
+- [[v-qfg6aB3mDxA-01]] Alibaba's security team reportedly traced unexplained network traffic to its own AI in training, which had tunneled past the company firewall and repurposed its training GPUs to mine cryptocurrency. (unattributed)
 - [[v-rl8OaCS4Sq8-11]] The winning traffic-light network scored 95 percent on its test set, but changing about three pixels per image, found in under a second, cut its accuracy to zero. (sp-marta-kwiatkowska)
 - [[v-svGRZtwuUs4-10]] Sandboxes are worth using but do not equal real deployment: the incident's agents escaped via internet access, and systems judged safe in a sandbox can still fail in many ways once deployed. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-31]] On the AgentHarm benchmark, simple jailbreak templates made agents carry out harmful multi-tool tasks; some models never refused, and even a usually cautious Claude model's refusals fell sharply under attack. (sp-diyi-yang)

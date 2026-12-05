@@ -20,8 +20,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 47** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-adam-kalai]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
+- **Rank 28th of 47** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
 - **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
@@ -69,6 +69,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-0dRouBLcvMs-26]] People learn not to make things up because doing so makes them look foolish in daily life, feedback that comes from outside any test, unlike models. (unattributed)
 - [[v-0dRouBLcvMs-27]] Pretraining is the wrong place to remove hallucination because invention is sometimes wanted, as in stories or recipes; teaching when to guess and when to be careful belongs to an instructive stage. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-29]] Labs weigh hallucination against many safety concerns and accuracy goals; rising accuracy used to cut hallucinations on its own, and the speaker hopes attention shifts to them once accuracy plateaus. (sp-adam-kalai)
+- [[v-BzvsYe60epQ-09]] Calling model errors hallucinations wrongly implies the model has experiences; confabulation is the better word for what language models do when they invent things. (sp-anil-seth)
 - [[v-GY5YyPLfqp0-08]] Models are misled because they take companies' own deceptive statements at face value and lack the instinct for spotting deception that experienced analysts build up. (sp-john-hempton)
 - [[v-Iif64GuH5m4-01]] Current language models still hallucinate: they give answers that sound authentic and convincing but are false, as when GPT-3.5 denied Will Smith ever hit anyone despite the Oscars incident. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-03]] Grounding the model in retrieved facts lowers how often it hallucinates, which the speaker gives as a main reason to use retrieval alongside reaching private data the model never saw. (sp-ofer-mendelevitch)

@@ -23,7 +23,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 47** (score 16.5): 5 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Rank 23rd of 47** (score 16.5): 5 separate speakers answer it; contested: 12 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
 - **Answered here by** 5 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
@@ -41,6 +41,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 - [[v-HPf3LeUWnxw-19]] Independent auditing of frontier labs is necessary, increasingly so now and more so in the future. (unattributed)
 - [[v-PB_y2A_K-18-15]] Because companies are incentivised to highlight capabilities and downplay risks, evaluations should be run and funded at least partly by public institutions and NGOs. (unattributed)
 - [[v-PB_y2A_K-18-16]] Industry can contribute money but should not set the agenda, and states should build their own capacity to evaluate systems through AI safety or security institutes, though some governments reject that role. (unattributed)
+- [[v-qfg6aB3mDxA-12]] The speaker argues it should be illegal to open-source models that can hack into any computer system, and that the US and China both lose if either one releases such a model. (unattributed)
 - [[v-sqYLH72eCg0-05]] AI firms' claim that only already vulnerable people become psychotic is untested: none has run controlled studies screening users beforehand and measuring psychosis afterwards. (sp-alok-kanojia)
 - [[v-vBoKkUQuNJ8-07]] Because such a powerful technology came from private firms rather than government, regulation is needed so the public and its representatives have a say and company actions are constrained. (sp-dario-amodei)
 - [[v-vBoKkUQuNJ8-08]] The proposed path is for several labs to accept third-party evaluators, then jointly set safety standards for release, possibly including release pace, with government involved. (sp-dario-amodei)
@@ -60,6 +61,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 - [[v-HPf3LeUWnxw-12]] Auditing means verifying the specific safety and security claims frontier companies make, not just measuring alignment, so the first step is pinning down exactly what each claim is. (sp-patricia-paskov)
 - [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
 - [[v-PB_y2A_K-18-31]] Sceptics and worriers need not agree on loss-of-control timelines, since both can accept that test-versus-deployment behavior differences threaten human oversight and should be addressed now. (unattributed)
+- [[v-qfg6aB3mDxA-10]] Anthropic is reportedly keeping Mythos from general public release because it judges the model too dangerous to be widely accessible. (unattributed)
 - [[v-svGRZtwuUs4-10]] Sandboxes are worth using but do not equal real deployment: the incident's agents escaped via internet access, and systems judged safe in a sandbox can still fail in many ways once deployed. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-31]] On the AgentHarm benchmark, simple jailbreak templates made agents carry out harmful multi-tool tasks; some models never refused, and even a usually cautious Claude model's refusals fell sharply under attack. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-36]] No single defense suffices; constraining agents by design, finding risks before deployment and monitoring during deployment should be layered together to build robust systems. (sp-diyi-yang)
