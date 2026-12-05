@@ -21,8 +21,8 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 38** (score 12.5): 3 separate speakers answer it; 1 question depends on it; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-sebastian-bordt]].
+- **Rank 16th of 38** (score 17.5): 5 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-sebastian-bordt]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
 - **What the links do:** 2 ask it, 20 discuss it, 23 answer it.
@@ -42,9 +42,11 @@ the headline numbers still tell us?
 - [[v-bOj-au2u5D0-06]] Because synonym changes hurt far more than grammatical rearrangement, the authors conclude current models lean on word-level pattern matching rather than abstract understanding of structure. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-08]] Leaderboards for complex tasks are fragile, so small score gaps between models should not decide which one to deploy. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-09]] Larger models may have memorized the exact wording of MMLU questions, which would explain why they lose more accuracy when that wording changes. (sp-bogdan-kostic)
+- [[v-rl8OaCS4Sq8-11]] The winning traffic-light network scored 95 percent on its test set, but changing about three pixels per image, found in under a second, cut its accuracy to zero. (sp-marta-kwiatkowska)
 
 ### Adds nuance
 
+- [[v--IHgoWzVN2U-08]] If every lab disclosed the pretraining perplexity of its largest model on a shared test set, regulators would have a uniform view of who is where, though perplexity alone would not be enough to throttle progress. (sp-mustafa-suleyman)
 - [[v-0dRouBLcvMs-23]] Penalty-based scoring also separates models on benchmarks where plain accuracy is saturated near 100%, restoring the ability to tell them apart. (sp-adam-kalai)
 - [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
 - [[v-84BmDgJJiVQ-06]] When evaluating models, do not rely on one benchmark score; check whether the benchmark separates models and whether stronger models actually score as stronger. (unattributed)

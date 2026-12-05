@@ -21,7 +21,7 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 38** (score 22): 6 separate speakers answer it; contested: 2 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Rank 12th of 38** (score 22): 6 separate speakers answer it; contested: 2 agree, 7 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).

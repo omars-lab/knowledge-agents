@@ -1,0 +1,96 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-values-disagreement
+researched_at: '2026-12-04'
+search_terms:
+- ai alignment whose values
+- what values should ai have
+- ai value alignment moral disagreement
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 121
+  arxiv:
+    status: couldnt_check
+    reason: 'HTTP 429 from arxiv; arxiv did not answer: The read operation timed out'
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39117374
+  title: AI's next fight is over whose values it should hold
+  where: Hacker News
+  date: '2024-01-24'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44531022
+  title: Why is "truth-seeking" a goal?
+  where: Hacker News
+  date: '2025-07-11'
+  role: discusses
+  engagement: 2
+  comments: 15
+- site: youtube
+  url: https://www.youtube.com/watch?v=bIdV66gDoKk
+  title: Who Really Controls AI's Values? (It's Not You)
+  where: The Awkward Reality
+  date: null
+  role: discusses
+  engagement: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=vIRKsDJXv6w
+  title: Are AI systems aligned with human values? | What is AI Alignment?
+  where: AI 101 Academy
+  date: null
+  role: discusses
+  engagement: 26
+- site: youtube
+  url: https://www.youtube.com/watch?v=o32iYnOPAyg
+  title: 'AI Alignment: Encoding Human Values into Machines'
+  where: Net Worth Ascent
+  date: null
+  role: discusses
+  engagement: 36
+- site: youtube
+  url: https://www.youtube.com/watch?v=55n6eZFszS0
+  title: 'The AI Alignment Problem: Values, Risks, and Solutions'
+  where: Curriculum Bytes
+  date: null
+  role: discusses
+  engagement: 453
+- site: youtube
+  url: https://www.youtube.com/watch?v=nZeAyHcGTvw
+  title: 13 - What values should we program into AI?
+  where: Mehman Yashar
+  date: null
+  role: discusses
+  engagement: 48
+- site: youtube
+  url: https://www.youtube.com/watch?v=9b6xCykGhpM
+  title: 'The AI Alignment Problem: Are Humans Even Aligned?'
+  where: The Mango Report-AI Edition.
+  date: null
+  role: discusses
+  engagement: 11
+- site: youtube
+  url: https://www.youtube.com/watch?v=zoHseXFPGeQ
+  title: AI Has No Values. Nietzsche Explained Why That's Our Problem
+  where: The Machine's Shadow
+  date: null
+  role: discusses
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=9r_m7KbYMFI
+  title: 'Ethics in AI: Adrian Rosebrock on Human Values, Rules, and AI Decision-Making'
+  where: Soulless Intelligence
+  date: null
+  role: discusses
+  engagement: 36

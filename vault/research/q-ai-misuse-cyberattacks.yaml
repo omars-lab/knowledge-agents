@@ -1,0 +1,213 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-misuse-cyberattacks
+researched_at: '2026-12-04'
+search_terms:
+- ai cyberattacks misuse
+- ai uplift for hackers
+- malicious use of ai
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 89
+  arxiv:
+    status: ok
+    searched: 1
+    found: 0
+    partly_failed: 'HTTP 429 from arxiv; arxiv did not answer: The read operation timed out'
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43540413
+  title: 'Show HN: CVE-Bench, the first LLM benchmark using real-world web vulnerabilities'
+  where: Hacker News
+  date: '2025-03-31'
+  role: answers
+  engagement: 6
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16436886
+  title: Preparing for Malicious Uses of AI
+  where: Hacker News
+  date: '2018-02-22'
+  role: discusses
+  engagement: 330
+  comments: 227
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39368859
+  title: Disrupting malicious uses of AI by state-affiliated threat actors
+  where: Hacker News
+  date: '2024-02-14'
+  role: answers
+  engagement: 125
+  comments: 84
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48496332
+  title: OpenAI's June 2026 Report on Malicious Uses of AI [pdf]
+  where: Hacker News
+  date: '2026-06-11'
+  role: answers
+  engagement: 20
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49654199
+  title: Anthropic blocks 'malicious use' of AI that could develop biological weapons
+  where: Hacker News
+  date: '2026-09-11'
+  role: discusses
+  engagement: 7
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16426657
+  title: 'The Malicious Use of AI: Forecasting, Prevention, and Mitigation [pdf]'
+  where: Hacker News
+  date: '2018-02-21'
+  role: answers
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43128816
+  title: Disrupting Malicious Uses of AI
+  where: Hacker News
+  date: '2025-02-21'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47161881
+  title: 'Disrupting malicious uses of AI: An update, February 2026 [pdf]'
+  where: Hacker News
+  date: '2026-02-26'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=19777891
+  title: 'The Malicious Use of AI: Forecasting, Prevention, and Mitigation (2018) [pdf]'
+  where: Hacker News
+  date: '2019-04-29'
+  role: answers
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45501903
+  title: 'Disrupting malicious uses of AI: October 2025'
+  where: Hacker News
+  date: '2025-10-07'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16547421
+  title: 'Malicious Use of AI: Forecasting, Prevention, and Mitigation [pdf]'
+  where: Hacker News
+  date: '2018-03-08'
+  role: answers
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=16486215
+  title: 'The Malicious Use of AI: Forecasting, Prevention and Mitigation'
+  where: Hacker News
+  date: '2018-02-28'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=0tHb6U2604g
+  title: AI ATTACKS! How Hackers Weaponize Artificial Intelligence
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 239084
+- site: youtube
+  url: https://www.youtube.com/watch?v=qgASQt2GEBE
+  title: 'India Warns Banks Of AI Cyberattacks: AI Agents Can Execute Unauthorised Transactions | WION'
+  where: WION
+  date: null
+  role: discusses
+  engagement: 79608
+- site: youtube
+  url: https://www.youtube.com/watch?v=xQc45TnZK64
+  title: 'Anthropic Reports SHOCKING AI Misuse: Claude Used For Bioweapons, Surveillance, Espionage'
+  where: Mint
+  date: null
+  role: discusses
+  engagement: 41782
+- site: youtube
+  url: https://www.youtube.com/watch?v=m1JPnkkj7D8
+  title: '''They don''t know how bad it is'': AI expert on DWP cyber incident'
+  where: Sky News
+  date: null
+  role: discusses
+  engagement: 144152
+- site: youtube
+  url: https://www.youtube.com/watch?v=qVET1vD3NtQ
+  title: Cybersecurity in the age of AI | Adi Irani | TEDxDESC Youth
+  where: TEDx Talks
+  date: null
+  role: discusses
+  engagement: 169940
+- site: youtube
+  url: https://www.youtube.com/watch?v=XGLqQiIAdAg
+  title: 'AI revolution: Cyber security & data protection concerns'
+  where: Al Jazeera English
+  date: null
+  role: discusses
+  engagement: 7256
+- site: youtube
+  url: https://www.youtube.com/watch?v=zy1ZsRZAMKk
+  title: Anthropic Reveals How It Blocked Misuse Of Its AI Models For Cyberattacks, Bioweapons | N18G
+  where: CNBC-TV18
+  date: null
+  role: discusses
+  engagement: 790
+- site: youtube
+  url: https://www.youtube.com/watch?v=dopjKNkbUlo
+  title: 'ARTEX Explained: The AI Hacking Tool the FBI Warned About'
+  where: AI Security
+  date: null
+  role: discusses
+  engagement: 72410
+- site: youtube
+  url: https://www.youtube.com/watch?v=ShSAnS33EcY
+  title: Can ChatGPT Hack You I Tested It😲
+  where: Uplift Technologies
+  date: null
+  role: discusses
+  engagement: 15
+- site: youtube
+  url: https://www.youtube.com/watch?v=6zXm4TzLE0s
+  title: Mistral Just Gave Away an AI It Says Could Help Real Attacks
+  where: Undertow AI
+  date: null
+  role: discusses
+  engagement: 21
+- site: youtube
+  url: https://www.youtube.com/watch?v=DDnbCm_0sRo
+  title: ChatGPT for Criminals? EvilGPT, WormGPT, FraudGPT and other malicious AI Chatbots
+  where: Florian Dalwigk
+  date: null
+  role: discusses
+  engagement: 17773
+- site: youtube
+  url: https://www.youtube.com/watch?v=_d_hQ3rBiyI
+  title: AI Hallucination, Deepfake Fraud and Malicious Use (MIT Domains 3 & 4)
+  where: Enterprise-wide AI Risk Management © (EW-AiRM ©)
+  date: null
+  role: discusses
+  engagement: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=EY_RNkfk8yw
+  title: Government regulations for malicious use of AI needed
+  where: News24
+  date: null
+  role: discusses
+  engagement: 453

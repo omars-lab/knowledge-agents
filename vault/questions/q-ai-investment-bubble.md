@@ -21,8 +21,8 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 38** (score 20): 4 separate speakers answer it; contested: 76 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]].
+- **Rank 8th of 38** (score 24): 6 separate speakers answer it; contested: 77 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).
 - **What the links do:** 0 ask it, 44 discuss it, 3 answer it.
@@ -108,6 +108,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - [[v-GY5YyPLfqp0-43]] Supply elasticity barely matters: solar makers went bankrupt repeatedly on 2-3% yearly gains, so any steady improvement plus a reason to build the next plant guarantees oversupply. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-46]] The unambiguous bubble is in compute; frontier models might be one too, though Anthropic's apparent fivefold efficiency edge has left him unsure. (unattributed)
 - [[v-GY5YyPLfqp0-50]] Public money put into data centers is close to a guaranteed loss, because it follows the solar panel pattern and picking winners in such an industry is impossible. (unattributed)
+- [[v-ot_xLPW13cM-42]] Because CEOs are spending heavily on AI without seeing real returns, a burst bubble remains the more likely outcome, though the speaker cut his estimate from 70 percent to 50 to 60 percent. (unattributed)
 
 ### Disagrees
 
@@ -117,6 +118,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 
 ### Adds nuance
 
+- [[v--IHgoWzVN2U-20]] Heavy financial dependence on a single chip company is a risky concentration of power, though rising competing chipmakers should shift that balance over time. (sp-mustafa-suleyman)
 - [[v-4e3Gd7CruCU-01]] Judging by hard numbers such as order backlogs rather than stories, the speaker sees the AI market trade as still running, with recent volatility just shaking out investors who had grown complacent. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-02]] Circular financing, like Nvidia backstopping data centers that could not borrow alone, inflates AI spending while demand grows but leaves Nvidia exposed once the cycle's demand runs out; the sums look manageable yet markets may overshoot. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-06]] For memory makers the bigger near-term risk is not a new rival but the boom-bust cycle, where too much added capacity collapses margins; China may eventually break the three-firm RAM hold, but slowly. (sp-lyn-alden)
@@ -143,6 +145,9 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - [[v-MKNbDYlFCFA-19]] Markets back whatever makes the most money, which is not necessarily the technically right approach to AI. (unattributed)
 - [[v-MKNbDYlFCFA-21]] Unlike OpenAI in 2018, world-model companies face entrenched rivals spending about a trillion dollars a year on infrastructure, so they must prove returns to win any share. (unattributed)
 - [[v-SHiZJf6hfjk-39]] A trailer voice says AI isn't overhyped and not using it is dangerous, but people will overestimate how fast change comes, while about 30 percent of the US market sits in seven firms. (unattributed)
+- [[v-ot_xLPW13cM-43]] The remaining scenario is that capabilities jump enough to deliver or promise value that keeps the bubble intact, which could also bring a loss-of-control event. (unattributed)
+- [[v-ot_xLPW13cM-49]] A burst would resemble the late-1980s AI winter or the dotcom crash: a huge loss of inflated market value with knock-on effects for the real economy. (sp-stuart-russell)
+- [[v-ot_xLPW13cM-51]] When the 1980s bubble burst, expert-system technology lived on under other names such as business rules, so a burst now would not make the technology disappear. (unattributed)
 
 ## Depended on by
 

@@ -21,8 +21,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 38** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-yann-lecun]].
+- **Rank 10th of 38** (score 23.5): 8 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -32,6 +32,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 
 ### Agrees
 
+- [[v--IHgoWzVN2U-03]] Wherever a reward can be checked automatically, models can bootstrap themselves to far better performance, and they can also learn from subjective feedback such as conversation and aesthetic judgment. (sp-mustafa-suleyman)
+- [[v--IHgoWzVN2U-07]] Nothing technical constrains improvement soon: another thousandfold of training compute is in view, synthetic data from RL environments replaces scarce data, and models now learn from rewards that cannot be verified. (sp-mustafa-suleyman)
 - [[v-21EYKqUsPfg-01]] Reinforcement learning is the basic form of AI because it is about understanding one's world, whereas large language models copy what people do instead of working out what to do. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-06]] Imitation cannot be a real prior, because the LLM framework has no notion of actual knowledge or of what makes an action good, which continual learning during interaction requires. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)

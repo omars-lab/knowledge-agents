@@ -21,8 +21,8 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 38** (score 3): 1 separate speaker answers it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 1 speaker: [[sp-richard-sutton]].
+- **Rank 37th of 38** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 2 speakers: [[sp-mustafa-suleyman]], [[sp-richard-sutton]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 
 ## Answers
@@ -35,6 +35,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 
 ### Adds nuance
 
+- [[v--IHgoWzVN2U-03]] Wherever a reward can be checked automatically, models can bootstrap themselves to far better performance, and they can also learn from subjective feedback such as conversation and aesthetic judgment. (sp-mustafa-suleyman)
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 

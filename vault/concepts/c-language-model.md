@@ -38,6 +38,8 @@ visibility: public
 - [[v-aI7XknJJC5Q-11]] (claim, as "language model")
 - [[v-aI7XknJJC5Q-21]] (claim, as "language models")
 - [[v-m5pn6XH9rdM-03]] (claim, as "language models")
+- [[v-ot_xLPW13cM-07]] (claim, as "language models")
+- [[v-ot_xLPW13cM-52]] (claim, as "language model")
 - [[sp-gary-marcus]] (speaker, as "language models")
 - [[v-lcl0eYM0w_w]] (video, as "language models")
 

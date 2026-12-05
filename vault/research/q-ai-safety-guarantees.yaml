@@ -1,0 +1,144 @@
+# Written by research.py merge on 2026-12-04 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-safety-guarantees
+researched_at: '2026-12-04'
+search_terms:
+- can llms be made jailbreak proof
+- provable ai safety guarantees
+- jailbreak robustness llm
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 2
+  arxiv:
+    status: couldnt_check
+    reason: 'HTTP 429 from arxiv; arxiv did not answer: The read operation timed out'
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44935298
+  title: 'Show HN: Provability Fabric – From Guardrails to Guarantees for AI Agents'
+  where: Hacker News
+  date: '2025-08-17'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=LGHaMcP_flA
+  title: Anthropic’s STUNNING New Jailbreak - Cracks EVERY Frontier Model
+  where: Matthew Berman
+  date: null
+  role: discusses
+  engagement: 125333
+- site: youtube
+  url: https://www.youtube.com/watch?v=5nExrNrOqQQ
+  title: 'I Tested 15 Real AI Jailbreaks: Here''s What Worked and Why'
+  where: Hub City Learning
+  date: null
+  role: discusses
+  engagement: 321
+- site: youtube
+  url: https://www.youtube.com/watch?v=PrvMkEwnm08
+  title: 'Lecture 17: Provable safety guarantees. Steganography. | Mathematics for AI Safety'
+  where: Fields Institute
+  date: null
+  role: answers
+  engagement: 657
+- site: youtube
+  url: https://www.youtube.com/watch?v=_3iIDr7ZDA0
+  title: Safety and robustness for deep learning with provable guarantees - Marta Kwiatkowska - Oxford
+  where: The Alan Turing Institute
+  date: null
+  role: answers
+  engagement: 892
+- site: youtube
+  url: https://www.youtube.com/watch?v=rl8OaCS4Sq8
+  title: Marta Kwiatkowska – Safety and robustness for deep learning with provable guarantees
+  where: ML in PL
+  date: null
+  role: answers
+  engagement: 292
+- site: youtube
+  url: https://www.youtube.com/watch?v=23-Y0SGSL5o
+  title: The Secret to Making AI Attack-Proof
+  where: 'Zohencel AI '
+  date: null
+  role: discusses
+  engagement: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=UJ6MB1IxQTM
+  title: Safety and robustness for deep learning with provable guarantees | AI FOR GOOD DISCOVERY
+  where: AI for Good
+  date: null
+  role: answers
+  engagement: 286
+- site: youtube
+  url: https://www.youtube.com/watch?v=ot_xLPW13cM
+  title: 'Stuart Russell: AI Safety Is Still Pre-Scientific'
+  where: The Roman Forum with Roman Yampolskiy
+  date: null
+  role: discusses
+  engagement: 37235
+- site: youtube
+  url: https://www.youtube.com/watch?v=fiFNqQ3XeOk
+  title: 'AI Safety with Evan Myaznono: Bottlenecks in Formal Verification and Specification'
+  where: Bottlenecks Institute
+  date: null
+  role: discusses
+  engagement: 30
+- site: youtube
+  url: https://www.youtube.com/watch?v=bUamsPUHURA
+  title: 'USENIX Security ''25 - SelfDefend: LLMs Can Defend Themselves against Jailbreaking in...'
+  where: USENIX
+  date: null
+  role: answers
+  engagement: 214
+- site: youtube
+  url: https://www.youtube.com/watch?v=JgM3opLi3uk
+  title: 'JailbreakBench: An Open Robustness Benchmark for Jailbreaking LLMs'
+  where: neptune_ai
+  date: null
+  role: answers
+  engagement: 648
+- site: youtube
+  url: https://www.youtube.com/watch?v=w3Vh1l7xdxI
+  title: 'Constitutional Classifiers++: Fast LLM Jailbreak Defense'
+  where: AI Research Roundup
+  date: null
+  role: answers
+  engagement: 36
+- site: youtube
+  url: https://www.youtube.com/watch?v=9kpPPO3bAS8
+  title: Robustness of jailbreaking across aligned LLMs, reasoning models and agents
+  where: Simons Institute for the Theory of Computing
+  date: null
+  role: answers
+  engagement: 511
+- site: youtube
+  url: https://www.youtube.com/watch?v=uGoXO2pYYjM
+  title: 'Red-Teaming & Jailbreaking AI: Why Open-Weight Models Stay Vulnerable | Kellin Pelrine (FAR.AI)'
+  where: FAR․AI
+  date: null
+  role: discusses
+  engagement: 269
+- site: youtube
+  url: https://www.youtube.com/watch?v=TPyfwu9ffgA
+  title: 'GPT-6 Astra Jailbroken in 24 Hours: TIP Attack Explained'
+  where: NeuralNoisex
+  date: null
+  role: discusses
+  engagement: 1229
+- site: youtube
+  url: https://www.youtube.com/watch?v=TB2RWj9UzjM
+  title: '"Unlocking AI''s Defense with JailbreakBench: Groundbreaking Benchmark for LLM Jailbreaking!"'
+  where: The Best AI
+  date: null
+  role: answers
+  engagement: 46
