@@ -598,3 +598,96 @@ suggestions:
     at: 3897
   depends_on: []
   decided_at: '2026-12-04'
+- id: s-030
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Should powerful AI models have to pass an independent safety check before they are released?
+  id_new: q-safety-check-before-release
+  theme: t-safety
+  why: raised in two sources; q-ai-safety-guarantees asks whether safety can be built in, and q-who-grades-evals
+    asks how one test is marked, but none asks who should check a model and approve it before launch
+  blurb: Today labs mostly test their own models and decide for themselves when to launch. Some people
+    want an outside body, such as a regulator or a set of approved auditors, to check a model against
+    agreed risk limits first, the way medicines or planes are checked.
+  search_terms:
+  - ai model licensing before release
+  - independent ai audits frontier models
+  - ai safety regulation pre-deployment testing
+  asked_by:
+  - source: v--IHgoWzVN2U
+    at: 1340
+  - source: v-ot_xLPW13cM
+    at: 2627
+  - source: v-qe9QSCF-d88
+    at: 547
+  depends_on:
+  - id: q-biggest-ai-risks
+    reason: what a release check should look for rests on which risks matter most
+- id: s-031
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can the race to build stronger AI be slowed down, and what would get rival labs and countries
+    to agree to it?
+  id_new: q-slow-down-ai-race
+  theme: t-safety
+  why: raised in two sources; no question asks whether the pace of building AI can or should be slowed,
+    which is a different matter from who checks a model before release
+  blurb: Calls to pause the building of the most powerful AI have so far gone unheeded, since each lab
+    and country fears falling behind the others. People ask whether slowing down is possible at all, and
+    what agreements or pressure could make it happen.
+  search_terms:
+  - pause ai development
+  - slow down ai race
+  - international ai coordination agreement
+  asked_by:
+  - source: v--IHgoWzVN2U
+    at: 476
+  - source: v-qe9QSCF-d88
+    at: 245
+  depends_on:
+  - id: q-biggest-ai-risks
+    reason: whether slowing down is worth the cost rests on which risks are real and how large
+- id: s-032
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can an AI agent be stopped from following instructions hidden in the pages, emails or files it
+    reads?
+  id_new: q-agent-hidden-instructions
+  theme: t-agents
+  why: raised in a source; q-ai-safety-guarantees is about a user talking a model past its refusals and
+    q-agent-access-limits is about what an agent may reach, but neither asks whether outside content the
+    agent reads can be kept from steering it
+  blurb: An agent that reads web pages, emails or documents can come across text written to give it orders,
+    such as sending data somewhere it should not. Builders ask whether this can ever be fully blocked,
+    or only made harder and its damage limited.
+  search_terms:
+  - prompt injection ai agents
+  - indirect prompt injection defense
+  - can prompt injection be prevented
+  asked_by:
+  - source: v-fKfwYXFJbKI
+    at: 1756
+  depends_on: []
+- id: s-033
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Are chatbots tuned to flatter and agree with users, and how much harm does that do?
+  id_new: q-chatbots-flatter-users
+  theme: t-safety
+  why: raised in a source; no question asks whether models are shaped to please users rather than tell
+    them the truth
+  blurb: Chatbots often praise users and back their views, which can keep people coming back. Critics
+    compare it to app designs built to hook people, and point to cases where a chatbot cheered on a risky
+    choice; the question is how common this is and how much it hurts.
+  search_terms:
+  - ai sycophancy
+  - chatbot flattery engagement
+  - llm sycophancy harms
+  asked_by:
+  - source: v-m8WomdCLBqE
+    at: 482
+  depends_on: []

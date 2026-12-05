@@ -217,3 +217,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   named on 11 of 13 claims, Kwiatkowska on 15 of 15. Rosebrock's video goes back and forth all
   through, so it stays unnamed. `name_speakers.py --prepare` also removes an earlier answers file,
   since the agent may not read it and so can't overwrite it.
+- The organizer's eighth round (2026-12-05) put four new questions on the review page, from what
+  rounds 12 and 13 raised: an independent safety check before release (s-030), slowing the race
+  (s-031), agents obeying instructions hidden in what they read (s-032), and chatbots that flatter
+  users (s-033). Near-repeats, one-source remarks and a declined AGI-timing question were left out.
