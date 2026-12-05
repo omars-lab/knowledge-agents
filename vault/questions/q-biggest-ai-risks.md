@@ -20,7 +20,7 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 42** (score 31): 11 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 6th of 47** (score 31): 11 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** 11 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrew-huberman]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-robby-soave]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Dec 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (6), TED (2), IBM Technology (2), NBC News (2).

@@ -8,6 +8,7 @@ weight: 0
 tags: [role/architect]
 depends_on:
   - {id: q-agent-reliability, reason: how much an agent can safely be allowed to touch depends on how often it gets things wrong}
+  - {id: q-agent-hidden-instructions, reason: how much access is safe to give an agent depends on whether text it reads can trick it into misusing that access}
 asked_by:
   - {source: v-xqcl9dAAkC0, at: 842}
 search_terms: [ai agent permissions least privilege, ai agent credentials security, agent access control production]
@@ -21,7 +22,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 42** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Rank 18th of 47** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).

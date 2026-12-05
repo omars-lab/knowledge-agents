@@ -238,3 +238,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   access after hidden instructions (s-034), and five new questions: models acting to avoid
   shutdown (s-035), AI creativity (s-036), chatbots and mental health (s-037), many agents working
   together (s-038), and AI consciousness (s-039).
+- Omar's answers (2026-12-05, in chat) to s-034..s-039: yes to all six. Agent access is now read
+  after hidden instructions; five new accepted questions: models acting to avoid shutdown
+  (architect), AI creativity (philosopher), chatbots and mental health (practitioner), many agents
+  together (architect), and AI consciousness, kept under Safety and risk at Omar's choice
+  (philosopher).
