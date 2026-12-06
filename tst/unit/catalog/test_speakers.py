@@ -244,6 +244,37 @@ def test_a_turn_cut_short_does_not_join_the_next():
         {"start_seconds": 10, "end_seconds": 50, "speaker": "sp-a"}]
 
 
+def test_from_words_names_the_speaker_from_where_their_own_words_start():
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "from_words": "and our customers use"}]},
+                TALK_WORDS)
+    assert got.refused == []
+    assert got.spans == [{"start_seconds": 4, "end_seconds": 18, "speaker": "sp-ada-lovelace-smith"}]
+
+
+def test_from_words_and_until_words_together_name_the_middle():
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "from_words": "and our customers use",
+                                                   "until_words": "so what about the"}]}, TALK_WORDS)
+    assert got.spans == [{"start_seconds": 4, "end_seconds": 11, "speaker": "sp-ada-lovelace-smith"}]
+
+
+def test_from_words_after_until_words_are_refused():
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "from_words": "so what about the",
+                                                   "until_words": "and our customers use"}]}, TALK_WORDS)
+    assert got.spans == [] and "come after" in got.refused[0]
+
+
+def test_from_words_that_cant_pin_one_moment_leave_the_turn_unattributed():
+    got = check(TALK, {"speakers": ADA, "turns": [{"n": 1, "speaker": "A", "from_words": "never said in it"}]},
+                TALK_WORDS)
+    assert got.spans == [] and "from_words" in got.refused[0] and "found 0 times" in got.refused[0]
+
+
+def test_a_turn_starting_partway_does_not_join_the_one_before():
+    assert spans(TURNS, {1: "sp-a", 2: "sp-a"}, starts={2: 14.0}) == [
+        {"start_seconds": 0, "end_seconds": 10, "speaker": "sp-a"},
+        {"start_seconds": 14, "end_seconds": 50, "speaker": "sp-a"}]
+
+
 def test_a_new_speaker_with_no_named_turn_gets_no_page():
     got = check(BATCH, {"speakers": [{"key": "A", "name": "Ada Lovelace-Smith"}], "turns": []})
     assert got.speakers == {} and "no named turn" in got.refused[0]

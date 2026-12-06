@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-09
 statement: Under a presumptive behaviorism, an AI behaving as richly as a conscious animal such as a mouse should be presumed conscious unless someone names a relevant difference.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: agrees

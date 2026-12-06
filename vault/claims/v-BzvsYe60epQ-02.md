@@ -2,7 +2,7 @@
 id: v-BzvsYe60epQ-02
 statement: Rapid, exponential-looking progress tempts people to believe they stand at a turning point such as the arrival of conscious machines, but on an exponential curve every moment looks like that.
 source: v-BzvsYe60epQ
-speaker: unattributed
+speaker: sp-anil-seth
 answers:
 - question: q-ai-consciousness
   stance: disagrees

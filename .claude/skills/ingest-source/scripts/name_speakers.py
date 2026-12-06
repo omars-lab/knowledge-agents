@@ -78,8 +78,8 @@ def merge(target: str, dry_run: bool) -> bool:
                 raise fc.FetchError(f"{p} is missing; {fix}")
         batch, answers = json.loads(batch_path(vid).read_text()), json.loads(answers_path.read_text())
         words = None
-        if any("until_words" in t for t in answers.get("turns") or []):
-            path, _ = fc.fetch(vid, refresh=False)  # cached; only needed to place until_words
+        if any(cut in t for t in answers.get("turns") or [] for cut in spk.CUTS):
+            path, _ = fc.fetch(vid, refresh=False)  # cached; only needed to place from_words/until_words
             words = words_from_json3(json.loads(path.read_text(encoding="utf-8")))
         named = spk.check(batch, answers, words)
         title, channel, published = mc.metadata(vid)

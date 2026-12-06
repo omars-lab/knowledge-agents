@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-10
 statement: Lack of senses is among the stronger objections to pure language model sentience, but thought-only consciousness seems possible and fast-growing vision-language models make the objection temporary.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

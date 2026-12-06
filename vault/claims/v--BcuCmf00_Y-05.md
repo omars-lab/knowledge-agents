@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-05
 statement: A model saying it is sentient is weak evidence, because leading prompts make the same model claim either to be sentient or not.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

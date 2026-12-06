@@ -2,7 +2,7 @@
 id: v-BzvsYe60epQ-03
 statement: Part of the appeal of machine consciousness is a playing-God narrative and the transhumanist hope that, if minds run on computers, people could upload themselves and live on indefinitely.
 source: v-BzvsYe60epQ
-speaker: unattributed
+speaker: sp-anil-seth
 answers:
 - question: q-ai-consciousness
   stance: nuance

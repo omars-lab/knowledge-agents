@@ -23,7 +23,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 49** (score 16.5): 5 separate speakers answer it; contested: 12 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Rank 26th of 49** (score 16.5): 5 separate speakers answer it; contested: 12 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
 - **Answered here by** 5 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).

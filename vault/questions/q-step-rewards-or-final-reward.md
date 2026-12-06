@@ -21,7 +21,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 47th of 49** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 49th of 49** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 2 speakers: [[sp-mustafa-suleyman]], [[sp-richard-sutton]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 

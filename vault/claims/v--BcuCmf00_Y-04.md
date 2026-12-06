@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-04
 statement: Most philosophers surveyed think fish and newborns are conscious, which shows consciousness needs far less than adult human abilities and lowers the bar for sentient AI.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

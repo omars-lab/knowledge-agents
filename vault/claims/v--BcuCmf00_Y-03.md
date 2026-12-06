@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-03
 statement: Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

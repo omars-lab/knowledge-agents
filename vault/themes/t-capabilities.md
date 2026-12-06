@@ -21,8 +21,8 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 8. [[q-learning-after-deployment]] Do AI systems need to keep learning after they are deployed to be useful in real jobs?
 9. [[q-small-local-models]] When is a small model run on your own machine good enough?
 10. [[q-open-models-catch-up]] Can openly released models catch up with the best closed ones?
-11. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
-12. [[q-ai-builds-better-ai]] Will AI speed up the building of better AI enough to set off runaway progress?
+11. [[q-ai-builds-better-ai]] Will AI speed up the building of better AI enough to set off runaway progress?
+12. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
 
 ## How they depend on each other
 
@@ -38,8 +38,8 @@ graph TD
   q_learning_after_deployment["q-learning-after-deployment"]
   q_small_local_models["q-small-local-models"]
   q_open_models_catch_up["q-open-models-catch-up"]
-  q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
   q_ai_builds_better_ai["q-ai-builds-better-ai"]
+  q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
   q_scaling_continues --> q_reasoning_models
   q_reasoning_models --> q_rl_vs_fine_tuning_reasoning
   q_rl_vs_fine_tuning_reasoning --> q_step_rewards_or_final_reward

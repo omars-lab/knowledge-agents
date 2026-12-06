@@ -20,8 +20,8 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 49** (score 15): 2 separate speakers answer it; contested: 3 agree, 12 disagree; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-anil-seth]], [[sp-tristan-harris]].
+- **Rank 23rd of 49** (score 17): 3 separate speakers answer it; contested: 3 agree, 12 disagree; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 16, arXiv 1, YouTube 20. First seen Apr 2018, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (16), StarTalk Plus (2), arXiv cs.CL (1), hands (1).
 - **What the links do:** 1 ask it, 35 discuss it, 1 answer it.
@@ -31,15 +31,15 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 
 ### Agrees
 
-- [[v--BcuCmf00_Y-09]] Under a presumptive behaviorism, an AI behaving as richly as a conscious animal such as a mouse should be presumed conscious unless someone names a relevant difference. (unattributed)
+- [[v--BcuCmf00_Y-09]] Under a presumptive behaviorism, an AI behaving as richly as a conscious animal such as a mouse should be presumed conscious unless someone names a relevant difference. (sp-david-chalmers)
 - [[v-BzvsYe60epQ-04]] In a clip shown by the speaker, Geoffrey Hinton answers yes when asked whether consciousness may already have arrived inside AI systems. (unattributed)
 - [[v-BzvsYe60epQ-21]] The respondent argues predictive processing's account of binocular rivalry draws its power from the content of representations, not biology, so any hardware running that algorithm, silicon included, might have the same experiences. (unattributed)
 
 ### Disagrees
 
-- [[v--BcuCmf00_Y-01]] After trying a restricted public version of LaMDA 2, the speaker saw no particular signs of sentience and nothing that set it apart from GPT-3. (unattributed)
-- [[v-BzvsYe60epQ-01]] The speaker leans, without certainty, toward biological naturalism: the idea that consciousness is at root a property of living things, which would rule out consciousness in today's AI. (unattributed)
-- [[v-BzvsYe60epQ-02]] Rapid, exponential-looking progress tempts people to believe they stand at a turning point such as the arrival of conscious machines, but on an exponential curve every moment looks like that. (unattributed)
+- [[v--BcuCmf00_Y-01]] After trying a restricted public version of LaMDA 2, the speaker saw no particular signs of sentience and nothing that set it apart from GPT-3. (sp-david-chalmers)
+- [[v-BzvsYe60epQ-01]] The speaker leans, without certainty, toward biological naturalism: the idea that consciousness is at root a property of living things, which would rule out consciousness in today's AI. (sp-anil-seth)
+- [[v-BzvsYe60epQ-02]] Rapid, exponential-looking progress tempts people to believe they stand at a turning point such as the arrival of conscious machines, but on an exponential curve every moment looks like that. (sp-anil-seth)
 - [[v-BzvsYe60epQ-05]] Two biases push us to see minds in machines: anthropocentrism, treating the human pairing of traits as a rule, and anthropomorphism, projecting human qualities onto things from surface resemblance. (sp-anil-seth)
 - [[v-BzvsYe60epQ-08]] AlphaFold runs on the same transformer machinery as chatbots yet nobody calls it conscious, so believing Claude is conscious but AlphaFold is not mostly reflects our pull toward language. (sp-anil-seth)
 - [[v-BzvsYe60epQ-09]] Calling model errors hallucinations wrongly implies the model has experiences; confabulation is the better word for what language models do when they invent things. (sp-anil-seth)
@@ -52,23 +52,23 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 
 ### Adds nuance
 
-- [[v--BcuCmf00_Y-02]] The speaker's gut says it would be very surprising if language models were sentient, but he holds that intuition is an unreliable guide and the question is not obvious either way. (unattributed)
-- [[v--BcuCmf00_Y-03]] Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI. (unattributed)
-- [[v--BcuCmf00_Y-04]] Most philosophers surveyed think fish and newborns are conscious, which shows consciousness needs far less than adult human abilities and lowers the bar for sentient AI. (unattributed)
-- [[v--BcuCmf00_Y-05]] A model saying it is sentient is weak evidence, because leading prompts make the same model claim either to be sentient or not. (unattributed)
-- [[v--BcuCmf00_Y-06]] People finding a chatbot sentient counts for little, since humans readily attribute minds even to simple programs like ELIZA; what matters is the behavior behind the impression. (unattributed)
-- [[v--BcuCmf00_Y-08]] The broad general abilities of language models give some prima facie, far from conclusive, evidence that the sentience hypothesis deserves to be taken seriously. (unattributed)
-- [[v--BcuCmf00_Y-10]] Lack of senses is among the stronger objections to pure language model sentience, but thought-only consciousness seems possible and fast-growing vision-language models make the objection temporary. (unattributed)
-- [[v--BcuCmf00_Y-11]] Arguments that a body is required for consciousness are weak, and language models already drive robot and virtual bodies, so the embodiment objection is fading. (unattributed)
-- [[v--BcuCmf00_Y-13]] Language models' reasoning failures do not rule out sentience, since children and mice are sentient while reasoning poorly in many of the same ways. (unattributed)
-- [[v--BcuCmf00_Y-14]] Language models lack stable goals and beliefs, shifting personas like an actor; they act more as engines that drive agents than as unified agents themselves. (unattributed)
-- [[v--BcuCmf00_Y-15]] The missing unified agency is a strong reason to doubt current models are conscious, but person-specific data, RL fine-tuning and prompting could give future models that unity. (unattributed)
+- [[v--BcuCmf00_Y-02]] The speaker's gut says it would be very surprising if language models were sentient, but he holds that intuition is an unreliable guide and the question is not obvious either way. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-03]] Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-04]] Most philosophers surveyed think fish and newborns are conscious, which shows consciousness needs far less than adult human abilities and lowers the bar for sentient AI. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-05]] A model saying it is sentient is weak evidence, because leading prompts make the same model claim either to be sentient or not. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-06]] People finding a chatbot sentient counts for little, since humans readily attribute minds even to simple programs like ELIZA; what matters is the behavior behind the impression. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-08]] The broad general abilities of language models give some prima facie, far from conclusive, evidence that the sentience hypothesis deserves to be taken seriously. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-10]] Lack of senses is among the stronger objections to pure language model sentience, but thought-only consciousness seems possible and fast-growing vision-language models make the objection temporary. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-11]] Arguments that a body is required for consciousness are weak, and language models already drive robot and virtual bodies, so the embodiment objection is fading. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-13]] Language models' reasoning failures do not rule out sentience, since children and mice are sentient while reasoning poorly in many of the same ways. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-14]] Language models lack stable goals and beliefs, shifting personas like an actor; they act more as engines that drive agents than as unified agents themselves. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-15]] The missing unified agency is a strong reason to doubt current models are conscious, but person-specific data, RL fine-tuning and prompting could give future models that unity. (sp-david-chalmers)
 - [[v--BcuCmf00_Y-16]] Unlike ELIZA or AlphaGo, which lack concepts or generality, language models show enough general capacity and concept-like representations to make their sentience worth taking seriously. (unattributed)
 - [[v--BcuCmf00_Y-17]] A model repeating consciousness intuitions learned from philosophy texts proves little, but plausible reactions to a brand-new consciousness thought experiment would count as some evidence. (unattributed)
 - [[v--BcuCmf00_Y-18]] Interpretability could cut either way: finding recurrence or a global workspace would strengthen the case for consciousness, while finding mere template matching would weaken it. (unattributed)
 - [[v--BcuCmf00_Y-19]] Consciousness is rich and multi-dimensional, so neither a yes-or-no label nor a single scale of degree captures how one system's consciousness compares with another's. (unattributed)
 - [[v--BcuCmf00_Y-20]] Self-reports about inner states would be strong evidence only from a model never exposed to human writing on consciousness; current models have read too much of it. (unattributed)
-- [[v-BzvsYe60epQ-03]] Part of the appeal of machine consciousness is a playing-God narrative and the transhumanist hope that, if minds run on computers, people could upload themselves and live on indefinitely. (unattributed)
+- [[v-BzvsYe60epQ-03]] Part of the appeal of machine consciousness is a playing-God narrative and the transhumanist hope that, if minds run on computers, people could upload themselves and live on indefinitely. (sp-anil-seth)
 - [[v-BzvsYe60epQ-06]] Fluent language is especially seductive to our biases because we see language as what makes us special; the speaker gets several emails a day from people sure their chatbot is conscious. (sp-anil-seth)
 - [[v-BzvsYe60epQ-07]] Opinion has shifted: a Google engineer was fired for calling LaMDA conscious, while an Anthropic welfare researcher now openly puts the chance at 15 percent, and surveys show a sizeable minority think language models are somewhat conscious. (sp-anil-seth)
 - [[v-BzvsYe60epQ-11]] Conscious AI rests on computational functionalism, the claim that the right computation suffices for consciousness; this is stronger than functionalism, and even leading AI-consciousness assessments admit their conclusions depend on it. (sp-anil-seth)

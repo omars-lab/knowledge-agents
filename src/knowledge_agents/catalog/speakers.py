@@ -6,7 +6,9 @@ The speaker step hands back an answers file:
      "turns": [{"n": 2, "speaker": "A"}, {"n": 3, "speaker": "A", "until_words": "so what about the"}]}
 
 A turn left out stays unattributed. `until_words` names a turn's speaker only up to where those
-words start (found exactly once in the caption words), for a talk with a host's questions at its end. Two rules keep a confident wrong name off a public page:
+words start, and `from_words` only from where they start (each found exactly once in the caption
+words), for a talk with a host's questions at its end or a host's introduction at its start.
+Two rules keep a confident wrong name off a public page:
 
 - a name must be spelled out in the video's own written details (title, description or chapter
   titles). Captions mishear names, so a name heard only in them is refused. The channel's name
@@ -155,22 +157,35 @@ def check(batch: dict[str, Any], answers: dict[str, Any], words: list[Word] | No
                              "new": sid not in known}
     turns = {t["n"]: t for t in batch.get("turns") or []}
     labels: dict[int, str] = {}
+    starts: dict[int, float] = {}
     ends: dict[int, float] = {}
     for t in answers.get("turns") or []:
-        n, key, until = t.get("n"), t.get("speaker"), t.get("until_words")
+        n, key = t.get("n"), t.get("speaker")
         if n not in turns:
             out.refused.append(f"turn {n!r} is not in the batch")
-        elif key not in keys:
+            continue
+        if key not in keys:
             out.refused.append(f"turn {n} names speaker {key!r}, which is not a kept speaker")
-        elif until is not None:
-            at = until_seconds(words, turns[n], str(until))
+            continue
+        cuts: dict[str, float] = {}
+        for cut in CUTS:
+            if t.get(cut) is None:
+                continue
+            at = phrase_seconds(words, turns[n], str(t[cut]))
             if isinstance(at, str):
-                out.refused.append(f"turn {n} until_words {until!r} {at}; the turn stays unattributed")
-            else:
-                labels[n], ends[n] = keys[key], at
+                out.refused.append(f"turn {n} {cut} {t[cut]!r} {at}; the turn stays unattributed")
+                break
+            cuts[cut] = at
         else:
+            if cuts.get("from_words", -1.0) >= cuts.get("until_words", float("inf")):
+                out.refused.append(f"turn {n} from_words come after its until_words; the turn stays unattributed")
+                continue
             labels[n] = keys[key]
-    out.spans = spans([turns[n] for n in sorted(turns)], labels, ends)
+            if "from_words" in cuts:
+                starts[n] = cuts["from_words"]
+            if "until_words" in cuts:
+                ends[n] = cuts["until_words"]
+    out.spans = spans([turns[n] for n in sorted(turns)], labels, ends, starts)
     for sid in [s for s in out.speakers if s not in labels.values()]:
         # A new speaker with no turn would get a page that links to nothing they said.
         if out.speakers[sid]["new"]:
@@ -181,12 +196,16 @@ def check(batch: dict[str, Any], answers: dict[str, Any], words: list[Word] | No
 
 UNTIL_MIN_WORDS = 4  # fewer words than this ("so", "thank you") turn up too often to pin a moment
 
+# A turn's speaker may be named only from where `from_words` start (a host's introduction comes
+# first) and only up to where `until_words` start (a host's questions come last).
+CUTS = ("from_words", "until_words")
 
-def until_seconds(words: list[Word] | None, turn: dict[str, Any], phrase: str) -> float | str:
-    """Where a second voice starts inside a turn: the time of the first of `phrase`'s words, found
+
+def phrase_seconds(words: list[Word] | None, turn: dict[str, Any], phrase: str) -> float | str:
+    """Where a voice changes inside a turn: the time of the first of `phrase`'s words, found
     exactly once among the caption words inside the turn. A turn with no marks holds a whole talk,
-    and a host's questions at its end would otherwise keep the whole talk unnamed. Returns why
-    not, as text, when the phrase can't pin one moment."""
+    and a host's introduction before it or questions after it would otherwise keep the whole talk
+    unnamed. Returns why not, as text, when the phrase can't pin one moment."""
     want = _fold(phrase).split()
     if len(want) < UNTIL_MIN_WORDS:
         return f"has fewer than {UNTIL_MIN_WORDS} words"
@@ -206,10 +225,12 @@ def until_seconds(words: list[Word] | None, turn: dict[str, Any], phrase: str) -
 
 
 def spans(turns: list[dict[str, Any]], labels: dict[int, str],
-          ends: dict[int, float] | None = None) -> list[dict[str, Any]]:
+          ends: dict[int, float] | None = None,
+          starts: dict[int, float] | None = None) -> list[dict[str, Any]]:
     """Run labelled turns together while the speaker stays the same; a gap or unlabelled turn ends a
-    span, and so does a turn cut short where a second voice starts (`ends`)."""
-    ends = ends or {}
+    span, and so does a turn cut short where a second voice starts (`ends`). A turn whose speaker
+    starts partway in (`starts`) never joins the turn before it."""
+    ends, starts = ends or {}, starts or {}
     out: list[dict[str, Any]] = []
     last = None
     for t in turns:
@@ -217,9 +238,10 @@ def spans(turns: list[dict[str, Any]], labels: dict[int, str],
         if sid is None:
             last = None
             continue
-        start = int(t["start_seconds"])
+        start = int(starts[t["n"]]) if t["n"] in starts else int(t["start_seconds"])
         end = int(ends[t["n"]]) if t["n"] in ends else int(round(t["end_seconds"]))
-        if last is not None and out[-1]["speaker"] == sid and last == t["n"] - 1:
+        if (last is not None and out[-1]["speaker"] == sid and last == t["n"] - 1
+                and t["n"] not in starts):
             out[-1]["end_seconds"] = end
         else:
             out.append({"start_seconds": start, "end_seconds": end, "speaker": sid})

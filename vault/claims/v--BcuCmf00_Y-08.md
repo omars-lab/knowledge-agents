@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-08
 statement: The broad general abilities of language models give some prima facie, far from conclusive, evidence that the sentience hypothesis deserves to be taken seriously.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

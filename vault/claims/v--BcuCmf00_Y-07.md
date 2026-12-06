@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-07
 statement: Language models show early domain-general intelligence, doing reasonably across math, science, literature and programming, and are closer to passing the Turing test than anyone expected.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-what-counts-as-agi
   stance: nuance
