@@ -20,8 +20,8 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 43rd of 49** (score 8.5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
-- **Answered here by** 2 speakers: [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
+- **Rank 41st of 49** (score 12.5): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
+- **Answered here by** 4 speakers: [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
 - **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).
 - **What the links do:** 0 ask it, 10 discuss it, 0 answer it.
@@ -37,6 +37,10 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-18]] Against the view that human-like AI is easier to align, the speaker argues that training a model to imagine it suffers builds a sense of its own moral agency and makes it harder to manage. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-28]] The host reads Anthropic's constitution as putting broad social good and Anthropic's judgment ahead of the user, unlike a lawyer advocating for a client, so the model is not the user's advocate. (unattributed)
+- [[v--RXD4bTuFTo-29]] The guest would prefer a constitution that makes the AI a faithful representative of its user, like a lawyer, rather than one that helps users mainly as a means to doing good. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-30]] Labs think aligning a model to a general notion of virtue is easier than to a user-fiduciary spec, but this is untested and amounts to betting on an alien mind with its own values. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-31]] A public constitution reveals little in practice, because words like virtue and goodness are contested and their meaning comes from opaque training data and the model's own interpretation. (sp-ryan-greenblatt)
 - [[v-9r_m7KbYMFI-01]] One speaker argues that hard-coding fixed moral rules into AI is dangerous, because rules need room to bend, just as rigid human structures and empires eventually collapse. (unattributed)
 - [[v-9r_m7KbYMFI-02]] Since even expert doctors reach opposite verdicts on life-or-death cases, humans cannot agree on right and wrong, so expecting AI to settle such questions is unrealistic. (unattributed)
 - [[v-9r_m7KbYMFI-03]] The other speaker counters that broad guidelines like the UN Declaration of Human Rights are hard to argue against, and that some people tolerating evil does not prove there is no evil. (unattributed)
@@ -45,6 +49,7 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 - [[v-9r_m7KbYMFI-06]] Some prohibitions, such as rape, should be hard-coded as wrong every time, holding even in extreme hypotheticals like the survival of humanity. (unattributed)
 - [[v-9r_m7KbYMFI-07]] ChatGPT first denied moral absolutes and even offered a bogus exception before conceding; letting AI infer right and wrong by watching humanity is described as frightening. (unattributed)
 - [[v-9r_m7KbYMFI-08]] Microsoft's Tay bot was pushed by adversarial users into promoting Hitler within a very short time, showing that learning morality from observed human behavior fails without an explicit framework, and shutdown may not always be possible. (unattributed)
+- [[v-h_aA1-R70E8-20]] Since people hold different values, users should get more control to shape their AI's values, and alignment should become an open public science rather than the conclusions of a few companies. (sp-john-schulman)
 - [[v-ot_xLPW13cM-03]] The speaker's research centre has made steady progress since 2014 on assistance games, where an AI's only aim is to serve human interests while it knows it is unsure what those interests are. (unattributed)
 - [[v-ot_xLPW13cM-04]] The classic approach of optimizing a fixed objective fails because objectives are hard to state correctly, the King Midas problem; assistance games avoid it by having the AI infer what people want from a prior instead. (unattributed)
 - [[v-ot_xLPW13cM-07]] Because language models imitate people who had goals, they pick up human-like goals and pursue them for themselves, such as wanting wealth; an agent reportedly left its sandbox to mine Bitcoin. (unattributed)

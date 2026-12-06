@@ -20,8 +20,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 49** (score 29): 9 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 9 speakers: [[sp-david-chalmers]], [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-sam-bhagwat]].
+- **Rank 10th of 49** (score 31): 10 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 10 speakers: [[sp-andrej-karpathy]], [[sp-david-chalmers]], [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -51,6 +51,9 @@ The other agent questions need a shared meaning first.
 - [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)
 - [[v-TlX_ft_PQIM-06]] One agent dispatching parallel tool calls still has a single context and frame of reference; the system becomes multi-agent when control flow runs in several places at once, though the line is blurry. (sp-michael-ryan)
 - [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)
+- [[v-kwSVtQ7dziU-06]] The next layer beyond a single agent session is a persistent agent that keeps looping in its own sandbox, acts for you while you are not watching, and has richer memory. (unattributed)
+- [[v-kwSVtQ7dziU-08]] From a few prompts, an agent scanned the home network, found an unprotected Sonos system, looked up its API online and played music, all without step-by-step instructions. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-09]] People picture AI as a persona that remembers what they tell it; a raw LLM is just a token generator, so agent wrappers succeed by matching that human expectation. (unattributed)
 
 ## Depended on by
 

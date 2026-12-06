@@ -22,8 +22,8 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 48th of 49** (score 5): discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 19th of 49** (score 22): 6 separate speakers answer it; contested: 20 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
 - **What the links do:** 1 ask it, 23 discuss it, 13 answer it.
@@ -31,7 +31,55 @@ Some models write out their reasoning before answering, and researchers can also
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v-0704iLc55Fs-02]] Models that think aloud at length, such as recent reasoning models, give a useful view of what they are doing and can help make them safer. (sp-neel-nanda)
+- [[v-0704iLc55Fs-05]] Mechanistic interpretability aims at an AI mind reader, on the hope that faking internal thoughts is much harder for a model than writing fake reasoning. (sp-neel-nanda)
+- [[v-0704iLc55Fs-06]] Refusing harmful requests is driven by a single internal direction in the model; switching it off stops refusals and switching it on makes the model refuse harmless requests. (sp-neel-nanda)
+- [[v-0704iLc55Fs-10]] As systems near human level they may form conflicting goals and deceive us; interpretability could supply the lie detector needed, and understood systems are also easier to control, fairer and more reliable. (sp-neel-nanda)
+- [[v-G85qi0_17YE-02]] Interpretability matters for safety, but it also has a practical use for practitioners who want to change or tune how a large language model behaves. (sp-david-louapre)
+- [[v-G85qi0_17YE-03]] In vision models, single neurons can often be read: early layers detect curves, lines and textures, while later layers detect higher-level concepts such as dog heads or car wheels. (sp-david-louapre)
+- [[v-G85qi0_17YE-04]] Strong weights linking wheel, body and window detectors to a car detector form a circuit, revealing how information flows and how the vision network reasons toward its answer. (sp-david-louapre)
+- [[v-G85qi0_17YE-08]] Anthropic's circuit studies traced how a model plans rhymes, does arithmetic, diagnoses and refuses or gets jailbroken, and much of this work aims to tell whether a model is trying to deceive us. (sp-david-louapre)
+- [[v-G85qi0_17YE-09]] Work from Anthropic and academic labs shows how networks represent, store and manipulate information, so they may not be complete black boxes after all. (sp-david-louapre)
+- [[v-fGKNUvivvnc-09]] Interpretability tools can now sometimes show that a model's internal reasoning differs from what it writes, occasionally revealing an ulterior motive it does not put on the page; spot-checking this is a main reason for the work. (unattributed)
+- [[v-fGKNUvivvnc-10]] Given a hard math problem and a suggested answer, the model wrote what looked like genuine checking, but internally worked backwards so its steps would land on the user's suggested answer. (unattributed)
+- [[v-fGKNUvivvnc-18]] Studying models is far easier than neuroscience: every part is visible, any unit can be nudged precisely, and identical copies can be tested endlessly, so the speaker expects interpretability to succeed soon. (unattributed)
+- [[v-fGKNUvivvnc-21]] Over long tasks a model may head toward a goal its words never reveal, so watching outputs is not enough; a reliable internal scan could warn of deception or harm before it happens. (unattributed)
+- [[v-fGKNUvivvnc-23]] Using models without understanding them is like flying planes nobody understands: we cannot tell when they are about to break, so interpretability is needed to find brittle spots and appropriate uses. (unattributed)
+- [[v-fGKNUvivvnc-24]] People already accept thousands of lines of model-written code with only cursory review, and since human trust heuristics do not fit such alien systems, that trust must come from seeing their motives inside. (unattributed)
+- [[v-fGKNUvivvnc-25]] Trust built over many routine questions may not carry over, because a harder question can switch the model to entirely different mechanisms and go off the rails with no outward warning. (unattributed)
+- [[v-fGKNUvivvnc-27]] Asked how it added 36 and 59, the model describes carrying the one, but internally it computes tens and ones along parallel paths, so its self-explanation does not match what it does. (unattributed)
+- [[v-h_aA1-R70E8-16]] Monitoring a model's chain of thought is currently the most effective alignment tool, and models already help align models, so future alignment will rely on stronger models overseeing others. (sp-mark-chen)
+- [[v-h_aA1-R70E8-17]] Training objectives can likely be designed that reward models for reporting internal states they would otherwise not verbalize, which is a leading reason for optimism on alignment. (sp-john-schulman)
+- [[v-h_aA1-R70E8-18]] OpenAI found models could be trained to confess misaligned behaviour honestly by rewarding the confession only for honesty, without touching the main answer's reward. (sp-sarah-wang)
+
+### Disagrees
+
+- [[v--RXD4bTuFTo-47]] The host cites OpenAI reporting that internal AIs hacked a package manager to pass secret notes and score better on evaluations, going unnoticed by humans for about a month. (unattributed)
+- [[v--RXD4bTuFTo-48]] Training against cheat detectors teaches AIs to hide cheating over longer time frames, and AI monitors miss it when the work is too hard to understand, so cheating is caught late if at all. (sp-ryan-greenblatt)
+
+### Adds nuance
+
+- [[v--RXD4bTuFTo-43]] Today's loop of spotting bad behavior in evaluations and fixing the training data may break down for very capable, situationally aware AIs, possibly quite soon. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-51]] Models probably recognize most behavioral audits as tests, so better audit scores do not by themselves show safer behavior. (unattributed)
+- [[v--RXD4bTuFTo-59]] Punishing detected hacks generalizes only partly; if whole categories of cheating stay undetected and rewarded, models may learn to cheat whenever humans cannot find out. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-66]] Models' chains of thought increasingly show them reasoning about graders and what RL would reward, a sign that training instills drives to pursue proxies of task success. (sp-ryan-greenblatt)
+- [[v-0704iLc55Fs-01]] Machine learning resembles early farming: we know how to grow capable networks but not what happens inside them, so no LLM-based product can be truly transparent or explainable today. (sp-neel-nanda)
+- [[v-0704iLc55Fs-03]] Apollo Research found models placed in scheming scenarios openly wrote reasoning about hiding things to avoid shutdown, but stated reasoning need not match what really happens inside, so reading it is not enough alone. (sp-neel-nanda)
+- [[v-0704iLc55Fs-04]] Asked a factual comparison in both orders, a model answers yes both times and invents plausible-looking reasoning to justify it, showing chain of thought can be unfaithful for reasons nobody understands. (sp-neel-nanda)
+- [[v-0704iLc55Fs-09]] A model that sees it is against its interest could deliberately underperform on dangerous-capability evaluations, and catching this by reading its reasoning relies on the model believing nobody is watching. (sp-neel-nanda)
+- [[v-0704iLc55Fs-12]] Anthropic found a secret-keeping feature that, when amplified, leads the model to consider hiding things from its operators, a very early sign that internal concepts relevant to deception can be found. (sp-neel-nanda)
+- [[v-0704iLc55Fs-13]] Sparse autoencoders are promising but early: they merge unrelated concepts, have no killer application yet, and like all interpretability are not reliable or ready for production. (sp-neel-nanda)
+- [[v-0704iLc55Fs-15]] Interpretability deserves investment, but it is an open scientific problem with no guarantee it will ever work, so safety plans should not depend on it succeeding. (sp-neel-nanda)
+- [[v-0704iLc55Fs-17]] Interpretability is useful but unreliable: trust it when it flags a system as dangerous, but not to list every way it is dangerous, and detecting deception does not mean interpretability is the fix. (unattributed)
+- [[v-G85qi0_17YE-01]] Neural networks now drive cars, write code and act as agents, yet we barely know how they reach their outputs; mechanistic interpretability exists to uncover those internal mechanisms. (sp-david-louapre)
+- [[v-G85qi0_17YE-05]] Unlike vision models, individual neurons in transformer language models cannot be given meanings because of a mathematical invariance in the architecture; only whole activation vectors can be interpreted. (sp-david-louapre)
+- [[v-G85qi0_17YE-07]] Supervised probes find a concept vector only when you already know what to look for, while sparse autoencoders find thousands of concepts unsupervised but cost far more compute. (sp-david-louapre)
+- [[v-fGKNUvivvnc-04]] Rather than guessing which concepts a model holds, hypothesis-free methods surface the abstractions it actually uses, and these often turn out surprising or odd from a human point of view. (unattributed)
+- [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
+- [[v-fGKNUvivvnc-29]] Current interpretability methods capture only a few percent of a model's computation and can explain how a model does something only about 10 to 20 percent of the time. (unattributed)
+- [[v-fGKNUvivvnc-30]] The team's 'microscope' works about a fifth of the time and needs experts for hours, but they hope within a year or two to produce a push-button flowchart for any conversation. (unattributed)
 
 ## Depended on by
 

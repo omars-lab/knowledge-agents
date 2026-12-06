@@ -21,8 +21,8 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 49** (score 18): 3 separate speakers answer it; contested: 3 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-adam-savage]], [[sp-andrew-huberman]], [[sp-fei-fei-li]].
+- **Rank 18th of 49** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-adam-savage]], [[sp-andrew-huberman]], [[sp-fei-fei-li]], [[sp-john-schulman]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 18 relevant links: Hacker News 5, arXiv 1, YouTube 12. First seen Mar 2024, last seen Apr 2026.
 - **Where it comes up most:** Hacker News (5), TEDx Talks (2), arXiv cs.AI (1), Fast Company Middle East (1).
 - **What the links do:** 2 ask it, 15 discuss it, 1 answer it.
@@ -32,6 +32,8 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 
 ### Agrees
 
+- [[v--RXD4bTuFTo-03]] In fields that can be put inside a tight verification loop, such as mathematics, AI can produce a rush of results including genuinely new breakthroughs. (unattributed)
+- [[v--RXD4bTuFTo-05]] AI already produces modest new mathematical ideas and constructions, on a continuum with field-founding breakthroughs like group theory that it is simply not yet good enough to reach. (sp-ryan-greenblatt)
 - [[v-Rh9vBczqMk0-04]] Genetic algorithms that copy biological evolution, mutating and recombining musical phrases and then selecting among them, are a promising route to machines producing original and valuable art. (unattributed)
 - [[v-Rh9vBczqMk0-05]] Using a human-chosen ideal melody as the fitness function lets evolved music both pass the Lovelace test through its built-in randomness and come out beautiful because human taste steers selection. (unattributed)
 - [[v-Rh9vBczqMk0-07]] Human creativity may itself be just neurons shaped by biological processes and random experience, and if a work moves people deeply, who or what made it may not matter. (unattributed)
@@ -53,6 +55,8 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 - [[v-T_vn-WmQ2OI-02]] The internet is a vast multimodal record of human text, photos, video and music, and training on it is why AI is so good at recognizing and synthesizing patterns, especially in language. (sp-fei-fei-li)
 - [[v-T_vn-WmQ2OI-04]] AlphaGo's famous move 37 counts as creativity, but a special kind: it came from compute and memory applied to a game with clear mathematical rules and objectives. (sp-fei-fei-li)
 - [[v-T_vn-WmQ2OI-05]] AI can solve math problems by recalling known methods even top mathematicians forget, but problems needing never-invented solutions may require a hybrid of humans and AI working together. (sp-fei-fei-li)
+- [[v-h_aA1-R70E8-06]] Left alone for days on a research idea, a strong model runs sensible experiments but usually fails the goal; with a human building understanding and asking questions the AI would not, the project gets much further. (sp-john-schulman)
+- [[v-h_aA1-R70E8-10]] AI can read and memorize the whole research literature, but it lacks the experience of making predictions and being proven wrong, and the way it is trained may weaken that kind of intuition. (unattributed)
 
 ## Depended on by
 

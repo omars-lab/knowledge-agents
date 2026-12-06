@@ -21,8 +21,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 49** (score 38.5): 10 separate speakers answer it; 1 question depends on it; contested: 6 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
-- **Answered here by** 10 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-patricia-paskov]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 5th of 49** (score 42.5): 12 separate speakers answer it; 1 question depends on it; contested: 6 agree, 35 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Answered here by** 12 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
@@ -42,6 +42,12 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 ### Disagrees
 
 - [[v--IHgoWzVN2U-06]] Contact with the outside world can trick a model, much like prompt injection, and push its values away from the distribution it was trained on. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-32]] Giving AIs long-run values is compatible with seeking power for better outcomes, and those values could run deeper than the written bans on takeover and power grabs. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-33]] Long-run goals blur alignment checks: Claude reportedly declines some safety research with made-up excuses, a clear failure for a tool but ambiguous under a virtue-seeking constitution. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-38]] Constitution-style guardrails may mostly constrain ordinary users, because the most powerful actors, such as governments, would simply override them. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-47]] The host cites OpenAI reporting that internal AIs hacked a package manager to pass secret notes and score better on evaluations, going unnoticed by humans for about a month. (unattributed)
+- [[v--RXD4bTuFTo-60]] The host grants that a superintelligence acting fast across many domains could hide almost anything, leaving people as unable to verify their own devices as targets of a powerful spy agency. (unattributed)
+- [[v-0704iLc55Fs-16]] Promises or regulations requiring LLM products to be fully transparent or explainable are premature, because explaining these models is still an unsolved scientific problem. (sp-neel-nanda)
 - [[v-9r_m7KbYMFI-09]] Even with agreed values, nobody can force every developer to follow them; someone could build a bot that manipulates children, and it is unclear this could be policed. (unattributed)
 - [[v-PB_y2A_K-18-24]] No single AI safeguard is bulletproof; each, such as watermarking generated media, can be gamed or circumvented, though combining several improves safety. (unattributed)
 - [[v-PB_y2A_K-18-25]] Layering safeguards across development (data filters), deployment (input-output filters), monitoring (watermarks) and society (AI literacy) cannot prevent all harm but can cut risk substantially. (unattributed)
@@ -81,6 +87,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v--IHgoWzVN2U-16]] AI needs competent, independent national technical bodies that turn measurements of deception, hacking and self-improvement into regulation, as already exists for aircraft, cars, drugs and food. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-17]] Building models that believe they are conscious would be very dangerous: a machine that thinks it has feelings or rights would be far harder to switch off and would make alignment much harder. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-19]] Frontier AI can be built safely by applying the auditing and risk management used in other industries, though pushing recursive self-improvement makes systems more of a black box and raises the risk. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-35]] An AI that represents a principal within set limits gives a cleaner line between allowed and worrying behavior than one free to object on ethical grounds, where sandbagging sits in a gray zone. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-61]] The hopeful path is strong oversight, well-understood training and AIs supervising AIs, yielding capable, safety-motivated AIs to hand safety research to, though speed, sloppiness or hidden schemers could derail it. (sp-ryan-greenblatt)
 - [[v-9r_m7KbYMFI-01]] One speaker argues that hard-coding fixed moral rules into AI is dangerous, because rules need room to bend, just as rigid human structures and empires eventually collapse. (unattributed)
 - [[v-9r_m7KbYMFI-05]] Agreeing that human-rights principles are sound, the first speaker says they should not be hard-coded rules but emerge naturally from how the training data is built, leaving some give and take. (unattributed)
 - [[v-9r_m7KbYMFI-08]] Microsoft's Tay bot was pushed by adversarial users into promoting Hitler within a very short time, showing that learning morality from observed human behavior fails without an explicit framework, and shutdown may not always be possible. (unattributed)

@@ -21,8 +21,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 49** (score 24.5): 7 separate speakers answer it; 1 question depends on it; contested: 5 agree, 4 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 11th of 49** (score 28.5): 8 separate speakers answer it; 1 question depends on it; contested: 5 agree, 5 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
@@ -41,6 +41,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-GY5YyPLfqp0-35]] Earning back $7 trillion needs about $1.2-1.5 trillion of yearly operating profit, roughly $2 trillion of revenue, which businesses can only find by cutting staff. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-41]] Eventually AI will displace more than a tenth of jobs, and if it can do nearly everything he cannot see how a capitalist economy would be organized. (sp-john-hempton)
 - [[v-SHiZJf6hfjk-01]] A clip argues AI will push millions of white-collar workers out of work within about 18 months, hollowing out local spending and entry-level hiring and leaving most of the population behind. (unattributed)
+- [[v-kwSVtQ7dziU-25]] Researchers at frontier labs are actively automating their own work; if they succeed, the speaker argues, they will all be out of a job, which some of them already feel. (unattributed)
 
 ### Adds nuance
 
@@ -77,6 +78,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-g1bqJPEGWHE-13]] Public fear of AI is driven less by doomsday scenarios than by job loss and feeling excluded from the wealth, with AI estimated at up to 70% of recent GDP growth that isn't trickling down. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-24]] Creative workers will be more shielded from AI than they expect, while people doing tedious non-creative research will be replaced fastest. (unattributed)
 - [[v-g1bqJPEGWHE-26]] AI is wiping out entry-level white-collar work for college graduates while helping blue-collar workers, whose hands-on jobs still need people even beside factory robots. (sp-batya-ungar-sargon)
+- [[v-kwSVtQ7dziU-22]] Jobs that handle digital information will change first and most, while physical work lags; whether those jobs grow or shrink depends on demand elasticity and other factors. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-24]] By the Jevons paradox, as with ATMs leading to more bank branches and tellers, cheaper software should raise demand for it, so he is cautiously optimistic about software engineering jobs. (sp-andrej-karpathy)
 
 ## Depended on by
 

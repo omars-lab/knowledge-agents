@@ -20,8 +20,8 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 42nd of 49** (score 9): 3 separate speakers answer it; contested: 1 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 3 speakers: [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]].
+- **Rank 45th of 49** (score 11): 4 separate speakers answer it; contested: 1 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 4 speakers: [[sp-andrej-karpathy]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 
 ## Answers
@@ -37,6 +37,10 @@ The strongest models are mostly kept behind company services, while others publi
 ### Adds nuance
 
 - [[v-AQZF_jJeMJs-01]] Research cannot be locked inside one organization because talent and ideas are spread worldwide; what big institutions add is the ability to scale an idea quickly. (unattributed)
+- [[v-kwSVtQ7dziU-26]] Open models trail closed ones, but the gap has shrunk from about 18 months to roughly six to eight months. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-27]] Heavy capital costs make it hard for open models to lead, yet they already serve most consumer uses well, and many simple uses will run locally, leaving frontier models for the hardest work. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-28]] He expects closed labs to stay ahead with open models following some months behind, and sees systemic risk in a world where intelligence is only closed, given centralization's poor record. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-29]] The speaker wants more frontier labs and more people deciding, as ensembles beat single models, and sees open models staying slightly behind the frontier as a healthy balance. (sp-andrej-karpathy)
 - [[v-loXZk5uYWLE-22]] Strategies for making synthetic training data are probably one of the biggest competitive advantages the leading labs hold right now. (sp-ilija-lichkovski)
 - [[v-ow1we5PzK-o-14]] Structure such as up-front validation contracts and milestone checkpoints can make up for models below the frontier, letting long missions succeed even with open-weight models. (sp-luke-alvoeiro)
 

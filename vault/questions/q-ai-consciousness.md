@@ -20,8 +20,8 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 49** (score 17): 3 separate speakers answer it; contested: 3 agree, 12 disagree; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-tristan-harris]].
+- **Rank 25th of 49** (score 19): 4 separate speakers answer it; contested: 3 agree, 12 disagree; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-nick-bostrom]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 16, arXiv 1, YouTube 20. First seen Apr 2018, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (16), StarTalk Plus (2), arXiv cs.CL (1), hands (1).
 - **What the links do:** 1 ask it, 35 discuss it, 1 answer it.
@@ -68,6 +68,7 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v--BcuCmf00_Y-18]] Interpretability could cut either way: finding recurrence or a global workspace would strengthen the case for consciousness, while finding mere template matching would weaken it. (unattributed)
 - [[v--BcuCmf00_Y-19]] Consciousness is rich and multi-dimensional, so neither a yes-or-no label nor a single scale of degree captures how one system's consciousness compares with another's. (unattributed)
 - [[v--BcuCmf00_Y-20]] Self-reports about inner states would be strong evidence only from a model never exposed to human writing on consciousness; current models have read too much of it. (unattributed)
+- [[v-1WcpN4ds0iY-03]] A neglected third concern is the welfare of the AIs themselves: digital minds might be conscious or hold some degree of moral status, as lab mice do, so we may owe them good treatment. (sp-nick-bostrom)
 - [[v-BzvsYe60epQ-03]] Part of the appeal of machine consciousness is a playing-God narrative and the transhumanist hope that, if minds run on computers, people could upload themselves and live on indefinitely. (sp-anil-seth)
 - [[v-BzvsYe60epQ-06]] Fluent language is especially seductive to our biases because we see language as what makes us special; the speaker gets several emails a day from people sure their chatbot is conscious. (sp-anil-seth)
 - [[v-BzvsYe60epQ-07]] Opinion has shifted: a Google engineer was fired for calling LaMDA conscious, while an Anthropic welfare researcher now openly puts the chance at 15 percent, and surveys show a sizeable minority think language models are somewhat conscious. (sp-anil-seth)
@@ -76,6 +77,7 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v-BzvsYe60epQ-17]] The speaker worries more about consciousness arising by accident in brain organoids made of human neurons than in the next generation of language models, since organoids share our biological makeup. (sp-anil-seth)
 - [[v-BzvsYe60epQ-18]] Deliberately building conscious AI would be a terrible idea, both because value alignment could get harder and because it could bring real artificial suffering into the world. (sp-anil-seth)
 - [[v-BzvsYe60epQ-22]] If free energy minimization happens even in single-celled metabolism, it becomes too widespread to mark the line between conscious and unconscious systems; at most it is necessary, leaving open what else consciousness requires. (unattributed)
+- [[v-fGKNUvivvnc-28]] Such mismatches do not settle whether models think: humans also explain their own quick mental arithmetic poorly, being bad at metacognition, so the findings support either reading. (unattributed)
 
 ## Depended on by
 

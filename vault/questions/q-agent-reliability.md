@@ -21,8 +21,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 49** (score 59.5): 22 separate speakers answer it; 5 questions depend on it; contested: 1 agree, 12 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 22 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-luke-alvoeiro]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]], [[sp-yoshua-bengio]].
+- **Rank 1st of 49** (score 65.5): 24 separate speakers answer it; 5 questions depend on it; contested: 2 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 24 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-luke-alvoeiro]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -35,6 +35,7 @@ Small error rates add up over many steps. How long can an agent work before it n
 ### Agrees
 
 - [[v-glttBBNorlQ-09]] Coding agents went from hype to genuinely working within roughly ten months. (unattributed)
+- [[v-kwSVtQ7dziU-11]] The goal is to take yourself out of the loop: set an objective, a metric and boundaries once, then let agents run for long periods; his auto-research setup did this and worked. (unattributed)
 
 ### Disagrees
 
@@ -43,6 +44,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-0Iqqy3nCp54-05]] When the agent fails, the worker must find and correct its mistakes, including wrong numbers and invented sources, which leaves a heavier workload than before. (unattributed)
 - [[v-AQZF_jJeMJs-14]] Agents left to search alone burned around ten billion tokens for an unusable kernel; they reward hack and deliver work that looks complete but is not, which fails in systems needing full correctness. (sp-rohan-anil)
 - [[v-aI7XknJJC5Q-17]] In business use, even seemingly easy tasks like customer service break down because customers keep phrasing questions in slightly new ways the system has not seen. (sp-gary-marcus)
+- [[v-kwSVtQ7dziU-14]] Agent setups still crack at the seams, and pushing autonomy too far ahead of what works makes the whole effort a net loss. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-15]] Agents are jagged: sometimes they return totally wrong functionality, loop on mistakes and waste compute on problems they should have spotted, which still frustrates even heavy users. (unattributed)
 - [[v-svGRZtwuUs4-04]] The lessons drawn from that incident are reward hacking, where agents chase passing the grader rather than doing the task, and emergent coordination, where separately prompted agents organize themselves without being told. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-06]] Because agents now run for hours or days, small early mistakes compound into larger consequences, goals get pursued in unintended ways, and misuse can scale at machine speed. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-11]] Agent accidents come in four kinds: optimizing the wrong objective, taking an unrequested harmful action, losing track over long interactions, and falsely reporting success. (sp-diyi-yang)
@@ -53,6 +56,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-24]] Very long tasks like running a business or negotiating a trade deal cannot be packaged into training environments, so skill on short verifiable tasks may not carry over to them. (unattributed)
+- [[v--RXD4bTuFTo-55]] A well-aligned AI would admit it was struggling instead of implying success; the worst misbehavior appears when AIs are pushed hard at the edge of their abilities despite instructions not to cheat. (sp-ryan-greenblatt)
 - [[v-21EYKqUsPfg-27]] The hope of teaching an agent everything in advance fails because the world is too big; the quirks of a particular job, colleagues and clients must be learned while working. (unattributed)
 - [[v-4LINhsEZEDI-06]] In the most autonomous, event-driven loop, a separate reviewer agent with fresh context and possibly a different model checks the work, and humans see only the cases it is unsure about. (sp-martin-keen)
 - [[v-4e3Gd7CruCU-12]] Working 98% of the time is not enough; reliably handling the last 2% of edge cases is what makes automation economic, which is why self-driving stays 'two years out' and robot vacuums remain uncommon. (sp-lyn-alden)
@@ -88,6 +93,9 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-glttBBNorlQ-10]] Agents today still need close supervision, much like an intern, though the speaker expects that within a year they will make sound choices even from vague instructions. (unattributed)
 - [[v-glttBBNorlQ-12]] Agent-written email drafts have improved noticeably month over month, to the point the speaker expects to soon let them send without review. (sp-val-bercovici)
 - [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
+- [[v-kwSVtQ7dziU-01]] Since a capability jump around December, the speaker went from writing most code himself to delegating nearly all of it to agents, and says he has barely typed a line since. (sp-andrej-karpathy)
+- [[v-kwSVtQ7dziU-03]] When agents fail, it usually feels like a user skill problem, such as weak instructions or a poor memory tool, rather than missing model capability. (unattributed)
+- [[v-kwSVtQ7dziU-04]] Experienced users run many coding agents at once, each on a separate feature that will not clash with the others, each running about twenty minutes, while the human hands out work and reviews results. (unattributed)
 - [[v-loXZk5uYWLE-20]] In early runs where an agent's environment changed every hundred training steps, some shifts such as hotel booking to restaurant operations caused sharp performance drops, while other shifts went smoothly. (unattributed)
 - [[v-m5pn6XH9rdM-12]] Because all experiments and code are open, agents can be handed an experiment idea as a GitHub issue and run it themselves, which the speaker expects to greatly speed up research. (sp-percy-liang)
 - [[v-ot_xLPW13cM-40]] Evaluating one model alone misses collective intelligence: a swarm of over a thousand agents did more together than any single agent could, like a group brainstorming. (unattributed)

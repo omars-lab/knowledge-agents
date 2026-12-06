@@ -20,8 +20,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 49** (score 43.5): 15 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 15 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 49** (score 45.5): 16 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -31,6 +31,7 @@ question comes first.
 
 ### Agrees
 
+- [[v--RXD4bTuFTo-56]] Fixed alignment evaluations saturate; the most telling ones test tasks right at the limit of capability under heavy use, the regime that matters when research and safety work are automated. (unattributed)
 - [[v-84BmDgJJiVQ-03]] A sound benchmark should broadly agree with other benchmarks in its domain on model ranking, show meaningful score gaps between models, and rarely let a smaller model of the same family beat a larger one. (unattributed)
 - [[v-84BmDgJJiVQ-05]] Keeping only questions that separate models and respect capability order shrinks benchmarks to about 35% of their size while leaving model rankings almost unchanged, giving more stable signal for less compute. (unattributed)
 - [[v-84BmDgJJiVQ-06]] When evaluating models, do not rely on one benchmark score; check whether the benchmark separates models and whether stronger models actually score as stronger. (unattributed)
@@ -58,6 +59,7 @@ question comes first.
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-08]] If every lab disclosed the pretraining perplexity of its largest model on a shared test set, regulators would have a uniform view of who is where, though perplexity alone would not be enough to throttle progress. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-51]] Models probably recognize most behavioral audits as tests, so better audit scores do not by themselves show safer behavior. (unattributed)
 - [[v-0dRouBLcvMs-18]] Human side-by-side preference ratings also reward hallucination, because raters cannot tell a fabricated, nicely bulleted answer is false and prefer it over a plain admission of not knowing. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-20]] Rather than adding one hallucination benchmark beside hundreds that reward guessing, the grading of all existing evaluations should change to reward appropriately expressed uncertainty. (sp-adam-kalai)
 - [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
@@ -76,6 +78,8 @@ question comes first.
 - [[v-gv4w23xYj-0-05]] Different eval types suit different needs: cheap, fast decision models give a label without reasoning, code checks handle deterministic rules like JSON format, and agent-as-judge fits complex success criteria. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-11]] Judge labels need not be binary; options like partially correct or not applicable can capture useful distinctions in some use cases. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-14]] Metrics signal that something may be broken while evals reveal the specific failure mode, so both are needed to monitor an agent. (sp-sallyann-delucia)
+- [[v-h_aA1-R70E8-11]] Judging progress is easy in pre-training because the whole field has long optimized one metric, perplexity, where better compression of data means a better model. (unattributed)
+- [[v-h_aA1-R70E8-12]] Downstream evaluations wear out ever faster, so much of a lab's work now goes into creating, and automating the creation of, new harder benchmarks. (unattributed)
 - [[v-kIvjiH8yJoU-01]] Companies want generative AI over their internal data, but no one should ship such a system before checking it behaves correctly, and that evaluation is hard to do well. (unattributed)
 - [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
 - [[v-kIvjiH8yJoU-06]] When system variants are ordered from worst to best, LLM judges and experts agree on the ordering across many domains, so asking the judge to compare two answers works better than grading one. (sp-fernando-rejon-barrera)
@@ -83,6 +87,7 @@ question comes first.
 - [[v-kIvjiH8yJoU-11]] Overlap measures like RBO and Jaccard are good for flagging which search queries a human should inspect, but there is no equivalent yet for spotting long RAG answers that disagree. (unattributed)
 - [[v-kIvjiH8yJoU-13]] Aggregate scores like Elo are not averages of per-query results, so an eval tool should store them as top-level metrics rather than averaging win labels into meaningless fractions. (unattributed)
 - [[v-kIvjiH8yJoU-15]] LLM judges are not reproducible run to run, but Elo plays many games so occasional upsets are absorbed; models are also far less prompt-sensitive than in 2022 and should keep stabilizing. (unattributed)
+- [[v-kwSVtQ7dziU-13]] Autonomous research loops suit only tasks with objective, easy-to-check metrics, such as faster CUDA kernels with identical behaviour; if you cannot evaluate something, you cannot hand it to such a loop. (sp-andrej-karpathy)
 - [[v-lcl0eYM0w_w-01]] Models confidently invent answers instead of admitting they are unsure because the way they are trained and evaluated rewards guessing over expressing uncertainty. (unattributed)
 - [[v-lcl0eYM0w_w-05]] OpenAI's paper argues hallucinations persist partly because evaluations score only exact accuracy, so, like a multiple-choice test, a wild guess beats leaving the answer blank. (unattributed)
 - [[v-lcl0eYM0w_w-06]] Across thousands of test questions, a model that guesses a birthday it does not know outscores a careful model that says it doesn't know, so accuracy-only scoreboards favor guessing. (unattributed)

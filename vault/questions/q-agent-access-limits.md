@@ -22,7 +22,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 49** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Rank 26th of 49** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
@@ -59,6 +59,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 - [[v-fKfwYXFJbKI-11]] The Comet data theft, filed as prompt injection, could have been blocked by a cheap regex or high-entropy scan on the agent's output for secret-like strings, adding no real latency. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-12]] Since agents routinely handle secrets like login tokens, teams should push for trusted execution environments or private compute with cryptographic guarantees that the provider cannot see the processing. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-13]] Tying identity to the root agent lets its highest privilege cascade down to every sub-agent and tool, so privileges should be assigned per component instead. (sp-alexander-darby)
+- [[v-kwSVtQ7dziU-10]] The speaker has not yet given his agent access to email, calendar and the rest of his digital life, out of security and privacy caution, since the tools are still new and rough. (unattributed)
 - [[v-qe9QSCF-d88-11]] A non-agentic predictor can serve as a guardrail on an untrusted AI agent, since judging whether an action is dangerous needs only trustworthy prediction, not agency. (sp-yoshua-bengio)
 - [[v-qe9QSCF-d88-13]] AI companies should slow down on giving AI agency and invest heavily in research on safe agent behavior, because current training methods are not safe. (unattributed)
 - [[v-svGRZtwuUs4-08]] Every safety evaluation should start from a written threat model; you cannot judge whether an agent is safe until you list which tools, data and inputs it can reach and who might attack it. (sp-diyi-yang)

@@ -264,3 +264,13 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   now be named with `from_words`, the speaker's own first words, the start-side twin of
   `until_words`. David Chalmers is now named on 15 of 21 claims (the rest are the audience Q&A),
   and Anil Seth on 19 of 22 (from 16).
+- Round 16 (2026-12-05): first answers for the two questions accepted that day (looking inside a
+  model to catch unsafe behaviour, and AI building better AI). Web research for both (37 and 53
+  links kept), then seven videos, 188 claims: Neel Nanda (0704iLc55Fs), Anthropic's
+  interpretability team, Josh Batson, Emmanuel Ameisen and Jack Lindsey (fGKNUvivvnc), David
+  Louapre (G85qi0_17YE), Ryan Greenblatt (-RXD4bTuFTo), Andrej Karpathy with Sarah Guo
+  (kwSVtQ7dziU), Nick Bostrom (1WcpN4ds0iY), and Sarah Wang with Mark Chen and John Schulman
+  (h_aA1-R70E8). Eleven new speakers; 108 of the 188 claims are named, none refused. On the
+  Anthropic video the namer placed later turns by back-references alone; those were cut by hand
+  before the merge, keeping only the three self-introductions and one answer to a question asked
+  by name.

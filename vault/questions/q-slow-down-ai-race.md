@@ -22,8 +22,8 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 49** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]].
+- **Rank 16th of 49** (score 24): 6 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
 - **What the links do:** 2 ask it, 29 discuss it, 1 answer it.
@@ -47,6 +47,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-62]] Even well-meaning AIs given safety research may report that alignment cannot keep pace and ask for governance to manage the speed of progress, much as labs already hint today. (sp-ryan-greenblatt)
 - [[v-HPf3LeUWnxw-16]] Piloting verification tools at lab level now would prepare for an international regime in which the US and China could check each other's claims about pacing or slowing down, though that is also a huge political problem. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-18]] International AI verification needs agreed claims, mutual verification technology and political bodies; nuclear experience shows agreeing definitions takes ages, so that and the technical work should start now. (unattributed)
 - [[v-g1bqJPEGWHE-01]] A researcher who quit Anthropic says neither it nor OpenAI behaves responsibly, since both are pushing toward self-improving superintelligence and gambling with human lives. (sp-batya-ungar-sargon)

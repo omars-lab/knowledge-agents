@@ -22,11 +22,15 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 46th of 49** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 48th of 49** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]], [[sp-patricia-paskov]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
 ## Answers
+
+### Agrees
+
+- [[v-kwSVtQ7dziU-23]] The first step for workers is to keep up with these tools rather than dismiss or fear them; jobs are bundles of tasks, some of which AI speeds up, so treat it as an empowering tool for now. (unattributed)
 
 ### Adds nuance
 

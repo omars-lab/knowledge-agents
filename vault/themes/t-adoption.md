@@ -17,8 +17,8 @@ What AI costs, how that is changing, and how it changes day-to-day work.
 4. [[q-ai-jobs-created-vs-lost]] Does AI create more jobs than it removes, and where do displaced workers go?
 5. [[q-ai-investment-bubble]] Is the money pouring into AI a bubble that will burst?
 6. [[q-ai-layoffs-pay-off]] Do companies that replace staff with AI actually save money?
-7. [[q-ai-weakens-own-thinking]] Does leaning on AI weaken people's own understanding and ability to learn?
-8. [[q-ai-changes-software-work]] How is AI changing the work of software engineers?
+7. [[q-ai-changes-software-work]] How is AI changing the work of software engineers?
+8. [[q-ai-weakens-own-thinking]] Does leaning on AI weaken people's own understanding and ability to learn?
 9. [[q-ai-code-technical-debt]] Does AI-written code pile up technical debt that costs more later?
 10. [[q-data-center-power-water]] Are the power and water costs of AI data centers worth what they deliver?
 11. [[q-ai-entry-level-hiring]] Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
@@ -35,8 +35,8 @@ graph TD
   q_ai_jobs_created_vs_lost["q-ai-jobs-created-vs-lost"]
   q_ai_investment_bubble["q-ai-investment-bubble"]
   q_ai_layoffs_pay_off["q-ai-layoffs-pay-off"]
-  q_ai_weakens_own_thinking["q-ai-weakens-own-thinking"]
   q_ai_changes_software_work["q-ai-changes-software-work"]
+  q_ai_weakens_own_thinking["q-ai-weakens-own-thinking"]
   q_ai_code_technical_debt["q-ai-code-technical-debt"]
   q_data_center_power_water["q-data-center-power-water"]
   q_ai_entry_level_hiring["q-ai-entry-level-hiring"]
