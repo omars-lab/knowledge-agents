@@ -871,3 +871,100 @@ suggestions:
     at: 804
   depends_on: []
   decided_at: '2026-12-05'
+- id: s-043
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Do skills AI learns on tasks with checkable answers, like code and maths, carry over to open-ended
+    work?
+  id_new: q-skills-transfer-beyond-checkable
+  theme: t-capabilities
+  why: raised in two sources; q-rl-vs-fine-tuning-reasoning and q-step-rewards-or-final-reward ask how
+    to train reasoning, not whether gains on tasks with a clear right answer spread to research, judgment
+    or taste where no answer can be checked
+  blurb: Much recent progress comes from rewarding models on tasks where an answer can be checked automatically,
+    such as passing tests or solving maths problems. People ask whether that skill spreads to messier
+    work like open research, writing or judgment calls, or stays stuck where it was trained.
+  search_terms:
+  - rl generalization beyond verifiable domains
+  - verifiable rewards transfer
+  - does reasoning training transfer to other domains
+  asked_by:
+  - source: v--RXD4bTuFTo
+    at: 544
+  - source: v-kwSVtQ7dziU
+    at: 1655
+  depends_on:
+  - id: q-rl-vs-fine-tuning-reasoning
+    reason: whether trained skill spreads to other work follows from what reward-based training does for
+      reasoning in the first place
+- id: s-044
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: How far will robots and other physical AI lag behind AI that works on screens?
+  id_new: q-physical-ai-lag
+  theme: t-capabilities
+  why: raised in two sources; every catalog question is about software models and agents, and none asks
+    why AI in the physical world moves slower or when it will matter
+  blurb: AI that writes and codes has moved fast, while robots outside tidy factories still struggle with
+    odd situations, hardware costs and energy. People ask how big that gap is and when robots will matter
+    at economic scale.
+  search_terms:
+  - physical ai vs digital ai
+  - robotics foundation models progress
+  - when will general purpose robots arrive
+  asked_by:
+  - source: v-4e3Gd7CruCU
+    at: 805
+  - source: v-kwSVtQ7dziU
+    at: 3266
+  depends_on: []
+- id: s-045
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Can the safety training of an openly released model be stripped out by anyone who has its weights?
+  id_new: q-open-model-safety-removal
+  theme: t-safety
+  why: raised in a source; q-open-models-catch-up asks whether open models match closed ones in ability,
+    and q-ai-safety-guarantees asks about breaking limits through prompts, but neither asks what happens
+    to safety once anyone can edit the model itself
+  blurb: Once a model's weights are published, anyone can change them. Researchers have shown that a model's
+    refusals can be switched off with a small edit, so people ask whether open models can keep any safety
+    at all and what that means for releasing them.
+  search_terms:
+  - open weight model safety removal
+  - refusal direction ablation
+  - fine-tuning away safety open models
+  asked_by:
+  - source: v-0704iLc55Fs
+    at: 663
+  depends_on:
+  - id: q-ai-safety-guarantees
+    reason: stripping safety from open weights is one case of whether a model's limits can be made unbreakable
+      at all
+- id: s-046
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: When models are trained against the misbehaviour people catch, do they become honest or just better
+    at hiding it?
+  id_new: q-training-teaches-hiding
+  theme: t-safety
+  why: raised in a source; q-see-inside-models asks whether watching a model can catch trouble, not what
+    happens when that catch is fed back into training
+  blurb: A natural fix for bad behaviour spotted in testing is to train the model not to do it. Some researchers
+    warn this can teach the model to hide the behaviour from the checks instead, so people ask how to
+    tell which one happened.
+  search_terms:
+  - training against chain of thought monitor obfuscation
+  - models learn to hide misbehavior
+  - obfuscated reward hacking
+  asked_by:
+  - source: v--RXD4bTuFTo
+    at: 5258
+  depends_on:
+  - id: q-see-inside-models
+    reason: the worry is about training against what monitoring catches, so it reads best after asking
+      what monitoring can catch

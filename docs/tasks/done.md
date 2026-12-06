@@ -274,3 +274,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Anthropic video the namer placed later turns by back-references alone; those were cut by hand
   before the merge, keeping only the three self-introductions and one answer to a question asked
   by name.
+- The organizer's eleventh round (2026-12-05) put four new questions on the review page, from what
+  round 16 raised: whether skill learned on checkable tasks carries over to open-ended work
+  (s-043), how far robots and other physical AI lag behind screen-based AI (s-044), whether anyone
+  holding an open model's weights can strip out its safety training (s-045), and whether training
+  against caught misbehaviour teaches a model honesty or better hiding (s-046).
