@@ -1,0 +1,123 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-training-teaches-hiding
+researched_at: '2026-12-05'
+search_terms:
+- training against chain of thought monitor obfuscation
+- models learn to hide misbehavior
+- obfuscated reward hacking
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 1
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: arxiv
+  url: https://arxiv.org/abs/2503.11926v1
+  title: Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation
+  where: arXiv cs.AI
+  date: '2025-03-14'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=sS3vFMia9hw
+  title: Training on Documents About Monitoring Leads to CoT Obfuscation (May 2026)
+  where: AI Paper Slop
+  date: null
+  role: answers
+  engagement: 71
+- site: youtube
+  url: https://www.youtube.com/watch?v=9Eqa5F6IFBk
+  title: 'The Lie We Built: Chain-of-Thoughts'
+  where: Discover AI
+  date: null
+  role: discusses
+  engagement: 4765
+- site: youtube
+  url: https://www.youtube.com/watch?v=vfbIv5cs2kA
+  title: 'Monitoring RL-Trained Agents, Derived: The Silent Hack'
+  where: vijay reddy
+  date: null
+  role: answers
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=KaMqK-YZUOg
+  title: An Evaded Monitor Is Not a Hidden Thought | A Research Paper by Pranay Mahendrakar
+  where: Pranay Mahendrakar
+  date: null
+  role: answers
+  engagement: 9
+- site: youtube
+  url: https://www.youtube.com/watch?v=ZLlQWJ8FsDA
+  title: Cheating LLMs & How (Not) To Stop Them | OpenAI Paper Explained
+  where: AI Papers Academy
+  date: null
+  role: answers
+  engagement: 2646
+- site: youtube
+  url: https://www.youtube.com/watch?v=xYsDeoxo_tw
+  title: Scientists Read an AI's Private Thoughts. Then It Learned to Hide Them.
+  where: BeyondKnownTech
+  date: null
+  role: discusses
+  engagement: 202
+- site: youtube
+  url: https://www.youtube.com/watch?v=OU8sBbwtCLM
+  title: What AI Shows You Isn't Always What It Did
+  where: Neural Encyclopedia
+  date: null
+  role: discusses
+  engagement: 115
+- site: youtube
+  url: https://www.youtube.com/watch?v=A1mcGeNOFZs
+  title: Why Punishing an AI for Bad Thoughts Backfires
+  where: PromptlySixty
+  date: null
+  role: discusses
+  engagement: 116
+- site: youtube
+  url: https://www.youtube.com/watch?v=Yk5iuW06fPU
+  title: AI Learned to Hide Its Bad Behavior
+  where: Lethal Intelligence Clips
+  date: null
+  role: discusses
+  engagement: 27
+- site: youtube
+  url: https://www.youtube.com/watch?v=KHil3AU-agc
+  title: How AI Models Learn to Hide Intent
+  where: Open Content Lab
+  date: null
+  role: discusses
+  engagement: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=JLpfpd5-fr8
+  title: Can AI Learn to Hide Bad Behavior? How AI Safety Monitors Fail
+  where: The Algorithm & Us
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=r-EHNf8ePa8
+  title: Can AI Hide Its Thinking From Its Own Safety Checks?
+  where: 'Arham Talks Tech '
+  date: null
+  role: discusses
+  engagement: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=qRcRrdtQcNY
+  title: 'Stefan Heimersheim - Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes'
+  where: FAR․AI
+  date: null
+  role: answers
+  engagement: 287

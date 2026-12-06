@@ -21,8 +21,8 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 49th of 53** (score 5): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 2 speakers: [[sp-mustafa-suleyman]], [[sp-richard-sutton]].
+- **Rank 51st of 53** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 3 speakers: [[sp-mustafa-suleyman]], [[sp-richard-sutton]], [[sp-will-brown]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 
 ## Answers
@@ -31,6 +31,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 
 - [[v-21EYKqUsPfg-26]] Temporal difference learning handles distant rewards: a value function predicts the long-run outcome, and any rise in that prediction immediately reinforces the step that caused it. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-34]] AlphaGo learned only from final game outcomes, while AlphaZero used temporal difference learning, dropped human knowledge, and played chess and other games extremely well. (sp-richard-sutton)
+- [[v-AQv3qRCG6Gw-12]] Judging a rollout in hindsight is easier than in the moment: looking back over the chain of events, judges, or several models agreeing, can point to the step where the model went wrong. (sp-will-brown)
 - [[v-loXZk5uYWLE-11]] On-policy distillation keeps RL's learning from the model's own attempts but adds dense feedback on every step, avoiding RL's tiny signal of roughly one bit per very long rollout. (unattributed)
 
 ### Adds nuance
@@ -38,6 +39,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 - [[v--IHgoWzVN2U-03]] Wherever a reward can be checked automatically, models can bootstrap themselves to far better performance, and they can also learn from subjective feedback such as conversation and aesthetic judgment. (sp-mustafa-suleyman)
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
+- [[v-AQv3qRCG6Gw-08]] Without clean labels, signal can be made by comparing a model with and without source material in context, by LLM judges spending compute on whether an action was good, and by scaling search. (sp-will-brown)
 - [[v-fGKNUvivvnc-10]] Given a hard math problem and a suggested answer, the model wrote what looked like genuine checking, but internally worked backwards so its steps would land on the user's suggested answer. (unattributed)
 
 ## Depended on by

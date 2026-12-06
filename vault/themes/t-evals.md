@@ -14,8 +14,8 @@ How we know a model got better, and whether the scores mean what they seem to.
 1. [[q-what-counts-as-eval]] What makes a good eval for an AI model?
 2. [[q-benchmarks-trusted]] Can public benchmark scores be trusted?
 3. [[q-measure-real-work]] How do you measure whether AI helps with real work?
-4. [[q-what-counts-as-agi]] What would count as artificial general intelligence?
-5. [[q-who-grades-evals]] When should an AI system be graded by another model, by a code check, or by a person?
+4. [[q-who-grades-evals]] When should an AI system be graded by another model, by a code check, or by a person?
+5. [[q-what-counts-as-agi]] What would count as artificial general intelligence?
 
 ## How they depend on each other
 
@@ -24,8 +24,8 @@ graph TD
   q_what_counts_as_eval["q-what-counts-as-eval"]
   q_benchmarks_trusted["q-benchmarks-trusted"]
   q_measure_real_work["q-measure-real-work"]
-  q_what_counts_as_agi["q-what-counts-as-agi"]
   q_who_grades_evals["q-who-grades-evals"]
+  q_what_counts_as_agi["q-what-counts-as-agi"]
   q_what_counts_as_eval --> q_benchmarks_trusted
   q_what_counts_as_eval --> q_measure_real_work
   q_benchmarks_trusted --> q_measure_real_work

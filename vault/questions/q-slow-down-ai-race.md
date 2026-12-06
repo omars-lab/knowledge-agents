@@ -22,7 +22,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 53** (score 24): 6 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Rank 17th of 53** (score 24): 6 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).

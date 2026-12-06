@@ -21,8 +21,8 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 53** (score 24): 6 separate speakers answer it; contested: 77 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
+- **Rank 14th of 53** (score 28): 7 separate speakers answer it; contested: 77 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).
 - **What the links do:** 0 ask it, 44 discuss it, 3 answer it.
@@ -115,6 +115,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - [[v-4e3Gd7CruCU-03]] Chipmakers are the least frothy part of the AI market, since their revenue and earnings rose faster than their share prices and they generate real free cash flow. (sp-lyn-alden)
 - [[v-MKNbDYlFCFA-07]] Heavy investment in LLMs and generative AI is justified because new models keep delivering value every few months, though money should also go to alternative approaches. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-20]] Hyperscalers investing in LLMs and agents are already getting a return on that money, and world models will only become commercially viable once they show a return too. (unattributed)
+- [[v-a8-QsBHoH94-13]] Investor enthusiasm for robotics reflects that the technology has started to work after a decade of failure, so fundraising has not been hard, though much work remains. (sp-chelsea-finn)
 
 ### Adds nuance
 

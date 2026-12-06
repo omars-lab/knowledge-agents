@@ -20,8 +20,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 53** (score 45.5): 16 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]].
+- **Rank 3rd of 53** (score 47.5): 17 separate speakers answer it; 5 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 17 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]], [[sp-will-brown]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -64,6 +64,7 @@ question comes first.
 - [[v-0dRouBLcvMs-20]] Rather than adding one hallucination benchmark beside hundreds that reward guessing, the grading of all existing evaluations should change to reward appropriately expressed uncertainty. (sp-adam-kalai)
 - [[v-84BmDgJJiVQ-02]] Many benchmarks are too blunt to tell a tiny model from a frontier one, and questions where a weaker model beats a stronger one signal the benchmark itself is broken. (unattributed)
 - [[v-84BmDgJJiVQ-04]] Testing 15 popular math, reasoning and knowledge benchmarks on 11 models found none flawless: some were consistent but could not separate models, others separated well but broke the expected size ordering. (unattributed)
+- [[v-AQv3qRCG6Gw-13]] RL needs tasks that are neither too easy nor too hard, so that rollouts differ in reward; spending compute to search for and calibrate such tasks improves the training set. (sp-will-brown)
 - [[v-GY5YyPLfqp0-01]] Given only a house's plans, a frontier model ran a first-principles heat-load analysis for about $100 of tokens, landing within 5% of the paid engineering spec and cross-checking itself with the compressor maker's free software. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-06]] Back-testing on early-2000s card lenders with known fates, using data from years before the collapse, he never found a prompt that separated the doomed Metris from the thriving Capital One. (sp-john-hempton)
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)

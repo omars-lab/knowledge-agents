@@ -1,0 +1,161 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-open-model-safety-removal
+researched_at: '2026-12-05'
+search_terms:
+- open weight model safety removal
+- refusal direction ablation
+- fine-tuning away safety open models
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 2
+  arxiv:
+    status: ok
+    searched: 3
+    found: 2
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49510240
+  title: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models
+  where: Hacker News
+  date: '2026-08-31'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38107077
+  title: Open source AI need to look at Section 4.6 of Biden's Executive Order
+  where: Hacker News
+  date: '2023-11-01'
+  role: discusses
+  engagement: 8
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42842123
+  title: 'Show HN: I Created ErisForge, a Python Library for Abliteration of LLMs'
+  where: Hacker News
+  date: '2025-01-27'
+  role: answers
+  engagement: 140
+  comments: 52
+- site: arxiv
+  url: https://arxiv.org/abs/2611.06553v1
+  title: 'Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models'
+  where: arXiv cs.AI
+  date: '2026-11-04'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=NA87QSvue6Q
+  title: 'Removing Safety Training from Open-Weight AI Models: How It Works and What the Law Can Do'
+  where: Seth Chandler
+  date: null
+  role: answers
+  engagement: 273
+- site: youtube
+  url: https://www.youtube.com/watch?v=EArYx3GZSlQ
+  title: Uncensored AI Costs $5 to Make. Nobody Can Stop It.
+  where: Devsplainers
+  date: null
+  role: discusses
+  engagement: 306561
+- site: youtube
+  url: https://www.youtube.com/watch?v=prcXZuXblxQ
+  title: I Removed an AI's Ability to Say No (Refusal Ablation Explained)
+  where: Agents with Adam
+  date: null
+  role: answers
+  engagement: 2635344
+- site: youtube
+  url: https://www.youtube.com/watch?v=JCGsUBIDf1s
+  title: 'Fool''s Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight M... (AI Podcast)'
+  where: Daily Papers AI
+  date: null
+  role: answers
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=fvLsDULDDYI
+  title: Open-Weight Model Safety Customization Risks | AI_Hacking AI_Hacking Defense AI-Hacking_Threats
+  where: Full IT Operations Courses
+  date: null
+  role: discusses
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=gSAYmPY7YYY
+  title: 'Yoshua Bengio: The Current State of Al Safety and Open-Weight Models'
+  where: Concordia AI
+  date: null
+  role: discusses
+  engagement: 554
+- site: youtube
+  url: https://www.youtube.com/watch?v=30LsiSj3RSU
+  title: 'Uncensored Local AI Models Explained: Safety Training, Open Weights, Privacy and the Law (Part 2)'
+  where: 'Neurotrophic '
+  date: null
+  role: discusses
+  engagement: 94
+- site: youtube
+  url: https://www.youtube.com/watch?v=Ofnh_UPGFEo
+  title: 'Abliterated Models Explained: AI refusals removed'
+  where: Zaran Explains
+  date: null
+  role: answers
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=fvoYRlx9sfU
+  title: 'Refusal Direction Ablation: Strip LLM Guardrails Without Retraining (2024 Paper)'
+  where: Model Under Attack
+  date: null
+  role: answers
+  engagement: 80
+- site: youtube
+  url: https://www.youtube.com/watch?v=MPKEpcNv9DM
+  title: 'Is Abliteration Getting Harder? Not Uniformly: Refusal Removal by Direction-Based Ablation and AR...'
+  where: AI Papers Podcast Daily
+  date: null
+  role: answers
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=K80lYyn5IrE
+  title: 'Insight Engine: The Geometry of Refusal'
+  where: Tigger The Rat Terrier (Tigger)
+  date: null
+  role: answers
+  engagement: 32
+- site: youtube
+  url: https://www.youtube.com/watch?v=NaYKE79KRb4
+  title: 5.2 Orthogonal Subspace Projections & Refusal Ablation | How Models Form & Enforce Safety Boundaries
+  where: Adsorp AI
+  date: null
+  role: answers
+  engagement: 19
+- site: youtube
+  url: https://www.youtube.com/watch?v=0qfz9mGnsPE
+  title: How does uncensored AI work? Abliteration explained
+  where: Neural Activation
+  date: null
+  role: answers
+  engagement: 477
+- site: youtube
+  url: https://www.youtube.com/watch?v=mPh0zBGn708
+  title: GPT-4's Refusal Is One Line of Code You Can Delete
+  where: The Neural Shade
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=jNdfnA2wSv4
+  title: AI Censorship Is Just a Direction — Heretic Removes It Automatically
+  where: NovatronIT
+  date: null
+  role: answers
+  engagement: 1216

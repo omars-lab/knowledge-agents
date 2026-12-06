@@ -21,8 +21,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 1st of 53** (score 65.5): 24 separate speakers answer it; 5 questions depend on it; contested: 2 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 24 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-luke-alvoeiro]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-yann-lecun]], [[sp-yoshua-bengio]].
+- **Rank 1st of 53** (score 75.5): 26 separate speakers answer it; 5 questions depend on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 43 web links (YouTube 17, Hacker News 14, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 26 speakers: [[sp-alex-lebrun]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-jeff-huber]], [[sp-john-hempton]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-luke-alvoeiro]], [[sp-lyn-alden]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-percy-liang]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sabrina-ramonov]], [[sp-sam-bhagwat]], [[sp-val-bercovici]], [[sp-will-brown]], [[sp-yann-lecun]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-11-28): 43 relevant links: Hacker News 14, arXiv 12, YouTube 17. First seen Sep 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (14), arXiv cs.AI (7), arXiv cs.CL (3), arXiv cs.LG (2).
 - **What the links do:** 1 ask it, 18 discuss it, 24 answer it.
@@ -34,6 +34,9 @@ Small error rates add up over many steps. How long can an agent work before it n
 
 ### Agrees
 
+- [[v-a8-QsBHoH94-05]] A ten-minute laundry task gives a robot many chances to fail catastrophically, such as dropping clothes, so long tasks demand recovering from even small mistakes. (sp-chelsea-finn)
+- [[v-a8-QsBHoH94-06]] Once shirts started crumpled or in a basket, the folding robot often scored zero percent success for months, despite trying memory, hierarchy, higher resolution and other fixes. (sp-chelsea-finn)
+- [[v-a8-QsBHoH94-09]] In homes never seen before the tidying robot succeeded about 80 percent of the time, failing in ways like stopping with an item half in a drawer or mistaking an oven for a drawer. (unattributed)
 - [[v-glttBBNorlQ-09]] Coding agents went from hype to genuinely working within roughly ten months. (unattributed)
 - [[v-kwSVtQ7dziU-11]] The goal is to take yourself out of the loop: set an objective, a metric and boundaries once, then let agents run for long periods; his auto-research setup did this and worked. (unattributed)
 
@@ -71,6 +74,8 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-AQZF_jJeMJs-12]] The host reports a game-RL developer saying coding agents are fine for apps, but optimizing a low-level RL pipeline still requires writing the code by hand. (unattributed)
 - [[v-AQZF_jJeMJs-17]] Agents swing between creative wins and dumb mistakes because nothing lets them learn automatically from good and bad experiences; that is the next frontier, while harnesses and knowledge bases mainly improve usability. (unattributed)
 - [[v-AQZF_jJeMJs-23]] Multi-agent setups already work as program search for narrow optimization problems, and people using them this way are getting strong results such as optimized kernels. (sp-rohan-anil)
+- [[v-AQv3qRCG6Gw-04]] Hand-built benchmarks of a few hundred expert tasks do not scale to open-ended work, generalizing outside the training distribution is ill-defined, and RL on a loose reward proxy invites reward hacking. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-15]] An online loop that generates tasks, solves them and keeps only those at the right pass rate, then trains on them, gave a large uplift on popular tool-use benchmarks. (sp-will-brown)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-F8NKVhkZZWI-09]] Agentic systems are still early but progressing quickly, and in most cases a human stays in the loop while their accuracy improves. (sp-maya-murad)
 - [[v-GY5YyPLfqp0-05]] The bank-screening agent proved reliable at judging the quality of deposit bases but has clearly failed at judging the quality of loan books. (sp-john-hempton)
@@ -87,6 +92,7 @@ Small error rates add up over many steps. How long can an agent work before it n
 - [[v-UM6sFg_jdlE-09]] Retrieval has become an iterative multi-step loop in which agents reason, choose semantic or full-text search as needed, and fetch only what the task requires, rather than one vector database call. (sp-kuba-rogut)
 - [[v-WJ-GMcvg1fs-10]] Teams racing ahead never wrote down user goals, needs, features and architecture choices, so both people and their coding agents lacked context, and the agents hallucinated more as products grew. (unattributed)
 - [[v-WJ-GMcvg1fs-12]] Spec tools and agent instruction files partly address intent debt by giving agents context, but the industry is fragmented, with groups rediscovering similar patterns separately. (unattributed)
+- [[v-a8-QsBHoH94-07]] The breakthrough for reliable folding came from pre-training on all robot data and then fine-tuning on a curated, consistent, high-quality set of demonstrations, though five items still took 20 minutes. (sp-chelsea-finn)
 - [[v-aI7XknJJC5Q-06]] Systems built on memorized training data fail when something falls far outside it, as when a summoned Tesla drove into a multimillion-dollar jet it had no category for. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-16]] Even the newer reasoning models still struggle with novelty: they do well in fixed-rule domains like chess or Go but break down in open-ended real-world areas such as politics or strategy. (sp-gary-marcus)
 - [[v-fKfwYXFJbKI-17]] A plan, iterate and critic loop is powerful but may cycle many times and make many model calls; per-agent callbacks capping calls, like API rate limits, mitigate the cost risk. (sp-alexander-darby)

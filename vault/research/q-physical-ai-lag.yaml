@@ -1,0 +1,89 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-physical-ai-lag
+researched_at: '2026-12-05'
+search_terms:
+- physical ai vs digital ai
+- robotics foundation models progress
+- when will general purpose robots arrive
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 4
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47216355
+  title: 'Ask HN: Billions of dollars in funding, but what''s changed for robotics?'
+  where: Hacker News
+  date: '2026-03-02'
+  role: asks
+  engagement: 9
+  comments: 3
+- site: youtube
+  url: https://www.youtube.com/watch?v=rdvtAQzx3jY
+  title: 'The New Industrialists | Physical AI vs. Digital AI: The Next Evolution in Robotics and Industry'
+  where: Microsoft Cloud
+  date: null
+  role: discusses
+  engagement: 385
+- site: youtube
+  url: https://www.youtube.com/watch?v=XN6sAlke3gA
+  title: 17 Digital vs Physical AI Part 3
+  where: Albert Tan
+  date: null
+  role: discusses
+  engagement: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=a8-QsBHoH94
+  title: 'Chelsea Finn: Building Robots That Can Do Anything'
+  where: Y Combinator
+  date: null
+  role: discusses
+  engagement: 109192
+- site: youtube
+  url: https://www.youtube.com/watch?v=ahDKnozWziY
+  title: Are General-Purpose Robots One Year Away? | The FPM Breakdown
+  where: First Principles Manufacturing
+  date: null
+  role: discusses
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=UQZooauU-FQ
+  title: Humanoid Robots and the Gap Between Hype and Reality | Bloomberg Primer
+  where: Bloomberg Originals
+  date: null
+  role: discusses
+  engagement: 702421
+- site: youtube
+  url: https://www.youtube.com/watch?v=FoEpmXYDslM
+  title: When Will We All Finally Have General Purpose Robots? (2501)
+  where: Intrepid Growth Partners
+  date: null
+  role: discusses
+  engagement: 24
+- site: youtube
+  url: https://www.youtube.com/watch?v=k1RFJTL5gfw
+  title: 'Sam Altman: "We Will Definitely Do a Humanoid." When Will OpenAI''s Robot Reach Your Home?'
+  where: MyHomeBot
+  date: null
+  role: discusses
+  engagement: 12
+- site: youtube
+  url: https://www.youtube.com/watch?v=vWRIyiJ2x38
+  title: Robotics Genius Predicts the Next Decade
+  where: Joe Lonsdale
+  date: null
+  role: discusses
+  engagement: 80028

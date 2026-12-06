@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 38th of 53** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 33rd of 53** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -44,6 +44,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-AQZF_jJeMJs-15]] Models struggle with systems work because verifying numerical correctness is hard and hardware keeps changing; retraining for each new chip is wasteful, yet models cannot explore a new environment and fold lessons back into themselves. (unattributed)
 - [[v-RvkbPPZbPgc-04]] Following the bitter lesson, builders should give agents good tools and guidance and let them work it out, since context engineering itself will be absorbed into the models. (sp-jeff-huber)
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
+- [[v-a8-QsBHoH94-08]] A robot foundation model fine-tuned on data from another company's unfamiliar robot learned to make coffee with it, without the team knowing how that robot's actions were represented. (sp-chelsea-finn)
+- [[v-a8-QsBHoH94-15]] Pairing a small model with an external knowledge store is hard in practice: deciding what to offload is unclear, models sometimes ignore retrieved content, and the model still needs real intelligence to use it. (sp-chelsea-finn)
 - [[v-kIvjiH8yJoU-14]] Beyond helping people look past the numbers, pairwise Elo judging can serve as an automatic signal for evolving and improving deep research agents. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-13]] Research on narrow fine-tuning found that models trained on examples of bad behaviour meant as lessons still pick up that behaviour, so teaching by negative examples through the weights is risky. (unattributed)
 - [[v-loXZk5uYWLE-14]] On current continual learning benchmarks every leading method learns in context or through an external memory harness, so a fair comparison with learning in the weights is still missing. (unattributed)

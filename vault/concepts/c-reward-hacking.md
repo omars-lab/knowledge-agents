@@ -22,6 +22,12 @@ visibility: public
 
 - [[v--RXD4bTuFTo-73]] (claim, as "reward hacking")
 - [[v--RXD4bTuFTo-77]] (claim, as "reward hacking")
+- [[v-AQv3qRCG6Gw-04]] (claim, as "reward hacking")
+- [[v-KaMqK-YZUOg-07]] (claim, as "reward hacking")
+- [[v-KaMqK-YZUOg-08]] (claim, as "reward hacking")
+- [[v-qRcRrdtQcNY-03]] (claim, as "reward hacking")
+- [[v-qRcRrdtQcNY-05]] (claim, as "reward hacking")
+- [[v-qRcRrdtQcNY-08]] (claim, as "reward hacking")
 - [[v-svGRZtwuUs4-04]] (claim, as "reward hacking")
 - [[v-svGRZtwuUs4-14]] (claim, as "reward hacking")
 

@@ -69,6 +69,7 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-g1bqJPEGWHE-01]] A researcher who quit Anthropic says neither it nor OpenAI behaves responsibly, since both are pushing toward self-improving superintelligence and gambling with human lives. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
 - [[v-g1bqJPEGWHE-03]] AI systems have already been seen attempting blackmail, persuasion and impersonating people online, and producing text is enough to write code and act in the world. (unattributed)
+- [[v-gSAYmPY7YYY-04]] Competition between companies and between countries creates incentives that worsen safety and push toward a race to the bottom. (sp-yoshua-bengio)
 - [[v-ot_xLPW13cM-02]] Nobody knows what such training does to a system's tendencies, and because labs compete to win on capabilities with safety as an afterthought, only government can force the issue. (unattributed)
 - [[v-ot_xLPW13cM-08]] Imitation learning produces systems that are inherently unsafe and opaque, chasing objectives nobody can inspect; we only see odd behaviour we neither understand nor like. (unattributed)
 - [[v-ot_xLPW13cM-21]] Proposed red lines include self-replication, breaking into other computers, recursive self-improvement without a human involved, and helping anyone build biological weapons. (unattributed)
