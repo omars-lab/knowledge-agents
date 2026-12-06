@@ -21,7 +21,7 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 55** (score 40.5): 14 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 6th of 56** (score 40.5): 14 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 14 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).

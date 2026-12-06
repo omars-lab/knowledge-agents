@@ -327,3 +327,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   whether AI builds better AI after whether skills transfer beyond checkable tasks (s-052), and
   one new question, whether the most capable models should be released with open weights
   (s-053). One more round at 80%+ closes new questions.
+- Omar's yes (2026-12-06, in chat) to s-051..s-053. Whether training teaches hiding is now read
+  after whether models game their rewards, and whether AI builds better AI after whether skills
+  transfer beyond checkable tasks. New accepted question: whether the most capable models should
+  be released with open weights (philosopher, Safety and risk).

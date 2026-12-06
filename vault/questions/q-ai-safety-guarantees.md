@@ -21,7 +21,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 55** (score 46): 13 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 46 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Rank 4th of 56** (score 46): 13 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 46 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
 - **Answered here by** 13 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).

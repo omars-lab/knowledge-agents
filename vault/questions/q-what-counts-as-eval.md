@@ -20,7 +20,7 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 55** (score 51): 18 separate speakers answer it; 6 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Rank 2nd of 56** (score 51): 18 separate speakers answer it; 6 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** 18 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]], [[sp-will-brown]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).

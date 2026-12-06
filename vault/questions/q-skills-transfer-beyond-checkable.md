@@ -22,7 +22,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 50th of 55** (score 9.8): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 6 web links (YouTube 6).
+- **Rank 47th of 56** (score 11.3): 3 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 6 web links (YouTube 6).
 - **Answered here by** 3 speakers: [[sp-chelsea-finn]], [[sp-nathan-lambert]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
 - **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).
@@ -48,7 +48,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-ai-builds-better-ai]]
 
 ## Where it's discussed on the web
 

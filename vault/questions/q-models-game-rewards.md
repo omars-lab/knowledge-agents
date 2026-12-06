@@ -22,7 +22,7 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 53rd of 55** (score 9): 2 separate speakers answer it; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
+- **Rank 50th of 56** (score 10.5): 2 separate speakers answer it; 1 question depends on it; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-lifu-huang]], [[sp-rory-greig]].
 - **On the web** (checked 2026-12-06): 24 relevant links: Hacker News 4, arXiv 0, YouTube 20. First seen Apr 2025, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (4), AI Research Roundup (3), DevStoriesEU (3), Anthropic (1).
@@ -65,7 +65,7 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-training-teaches-hiding]]
 
 ## Where it's discussed on the web
 
