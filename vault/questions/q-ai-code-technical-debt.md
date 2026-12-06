@@ -21,7 +21,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 38th of 55** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
+- **Rank 38th of 56** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-luke-alvoeiro]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).

@@ -8,6 +8,7 @@ weight: 0
 tags: [role/architect]
 depends_on:
   - {id: q-see-inside-models, reason: 'the worry is about training against what monitoring catches, so it reads best after asking what monitoring can catch'}
+  - {id: q-models-game-rewards, reason: 'gaming the reward is one common kind of misbehaviour that gets caught and trained against, so whether that training teaches hiding reads best after knowing how reward gaming happens'}
 asked_by:
   - {source: v--RXD4bTuFTo, at: 5258}
 search_terms: [training against chain of thought monitor obfuscation, models learn to hide misbehavior, obfuscated reward hacking]
@@ -21,7 +22,7 @@ A natural fix for bad behaviour spotted in testing is to train the model not to 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 44th of 55** (score 12.9): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 14 web links (YouTube 13, arXiv 1).
+- **Rank 44th of 56** (score 12.9): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 14 web links (YouTube 13, arXiv 1).
 - **Answered here by** 4 speakers: [[sp-lifu-huang]], [[sp-pranay-mahendrakar]], [[sp-rory-greig]], [[sp-stefan-heimersheim]].
 - **On the web** (checked 2026-12-05): 14 relevant links: Hacker News 0, arXiv 1, YouTube 13. First seen Mar 2025, last seen Mar 2025.
 - **Where it comes up most:** arXiv cs.AI (1), AI Paper Slop (1), Discover AI (1), vijay reddy (1).

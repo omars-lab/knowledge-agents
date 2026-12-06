@@ -1045,23 +1045,25 @@ suggestions:
   decided_at: '2026-12-06'
 - id: s-051
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-06'
   question: q-training-teaches-hiding
   'on': q-models-game-rewards
   reason: gaming the reward is one common kind of misbehaviour that gets caught and trained against, so
     whether that training teaches hiding reads best after knowing how reward gaming happens
+  decided_at: '2026-12-06'
 - id: s-052
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-06'
   question: q-ai-builds-better-ai
   'on': q-skills-transfer-beyond-checkable
   reason: whether AI can speed up AI research rests on whether skill gained on checkable tasks carries
     over to the open-ended judgment calls research needs
+  decided_at: '2026-12-06'
 - id: s-053
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-06'
   text: Should the most capable AI models be openly released, given what anyone could then do with them?
   id_new: q-release-open-weights
@@ -1086,3 +1088,4 @@ suggestions:
     reason: whether release is safe rests on whether the safety in a released model can simply be removed
   - id: q-ai-misuse-cyberattacks
     reason: the risk side of releasing a model is how much it helps people who want to do harm
+  decided_at: '2026-12-06'
