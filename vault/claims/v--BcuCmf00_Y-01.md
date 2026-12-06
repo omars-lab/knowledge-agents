@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-01
 statement: After trying a restricted public version of LaMDA 2, the speaker saw no particular signs of sentience and nothing that set it apart from GPT-3.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: disagrees

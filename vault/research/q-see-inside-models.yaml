@@ -1,0 +1,296 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-see-inside-models
+researched_at: '2026-12-05'
+search_terms:
+- ai interpretability safety
+- chain of thought monitoring
+- mechanistic interpretability
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 70
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1083
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50442330
+  title: The State of Mechanistic Interpretability for AI Safety
+  where: Hacker News
+  date: '2026-11-10'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44624989
+  title: Solving the Issue of Interpretability of AI
+  where: Hacker News
+  date: '2025-07-20'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49192310
+  title: Evading Chain-of-Thought Monitoring Through Model Poisoning
+  where: Hacker News
+  date: '2026-08-06'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43322612
+  title: Detecting misbehavior in frontier reasoning models
+  where: Hacker News
+  date: '2025-03-10'
+  role: answers
+  engagement: 8
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49578922
+  title: 'Ask HN: How are you monitoring Chain of Thought in Fable 5.1?'
+  where: Hacker News
+  date: '2026-09-05'
+  role: asks
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49953523
+  title: AI's 'Thought' Process Can No Longer Be Trusted
+  where: Hacker News
+  date: '2026-10-04'
+  role: discusses
+  engagement: 5
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48883090
+  title: Mechanistic interpretability researchers applying causality theory to LLMs
+  where: Hacker News
+  date: '2026-07-12'
+  role: discusses
+  engagement: 117
+  comments: 86
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49609305
+  title: God Help Us, Let's Try to Learn About Mechanistic Interpretability Techniques
+  where: Hacker News
+  date: '2026-09-08'
+  role: discusses
+  engagement: 7
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45938448
+  title: Mechanistic Interpretability Priorities [video]
+  where: Hacker News
+  date: '2025-11-15'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=37015519
+  title: Keeping AI Under Control Through Mechanistic Interpretability (MIT Talk)
+  where: Hacker News
+  date: '2023-08-05'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41396275
+  title: Introduction to Mechanistic Interpretability
+  where: Hacker News
+  date: '2024-08-29'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46112751
+  title: DeepMind gives up on mechanistic interpretability research
+  where: Hacker News
+  date: '2025-12-01'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2610.18105v1
+  title: Chain of Thought Monitoring Can Fail Even When CoT Is Necessary
+  where: arXiv cs.AI
+  date: '2026-10-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.13873v1
+  title: Transparency Disclosures for Chain-of-Thought Monitorability
+  where: arXiv cs.CY
+  date: '2026-11-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2608.02820v1
+  title: Evading Chain-of-Thought Monitoring Through Model Poisoning
+  where: arXiv cs.CR
+  date: '2026-08-03'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.28303v1
+  title: Reward Misspecification Degrades Chain-of-Thought Monitorability
+  where: arXiv cs.CL
+  date: '2026-10-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2505.23575v3
+  title: 'CoT Red-Handed: Stress Testing Chain-of-Thought Monitoring'
+  where: arXiv cs.AI
+  date: '2025-05-29'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.31610v2
+  title: 'Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach'
+  where: arXiv cs.AI
+  date: '2026-11-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2611.07586v1
+  title: Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment
+  where: arXiv cs.CL
+  date: '2026-11-05'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2510.23966v1
+  title: A Pragmatic Way to Measure Chain-of-Thought Monitorability
+  where: arXiv cs.LG
+  date: '2025-10-28'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.02741v1
+  title: On the Chain-of-Thought Monitorability of Looped Language Models
+  where: arXiv cs.AI
+  date: '2026-10-02'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2609.31121v1
+  title: 'Monitor Jailbreaking: Evading Chain-of-Thought Monitoring Without Encoded Reasoning'
+  where: arXiv cs.AI
+  date: '2026-09-25'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2404.14082v3
+  title: Mechanistic Interpretability for AI Safety -- A Review
+  where: arXiv cs.AI
+  date: '2024-04-22'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=0704iLc55Fs
+  title: An Introduction to Mechanistic Interpretability – Neel Nanda | IASEAI 2025
+  where: International Association for Safe & Ethical AI
+  date: null
+  role: discusses
+  engagement: 21340
+- site: youtube
+  url: https://www.youtube.com/watch?v=fGKNUvivvnc
+  title: 'Interpretability: Understanding how AI models think'
+  where: Anthropic
+  date: null
+  role: discusses
+  engagement: 390617
+- site: youtube
+  url: https://www.youtube.com/watch?v=-6nOs5xDiCc
+  title: 'Machine Learning Foundations for AI Safety - Week 3: Introduction to Mechanistic Interpretability'
+  where: Frontier Safety Institute
+  date: null
+  role: discusses
+  engagement: 65
+- site: youtube
+  url: https://www.youtube.com/watch?v=1DtMiRKg-cs
+  title: Understanding the inner thoughts of AI
+  where: Google DeepMind
+  date: null
+  role: discusses
+  engagement: 248247
+- site: youtube
+  url: https://www.youtube.com/watch?v=UGO_Ehywuxc
+  title: The Dark Matter of AI [Mechanistic Interpretability]
+  where: Welch Labs
+  date: null
+  role: discusses
+  engagement: 323596
+- site: youtube
+  url: https://www.youtube.com/watch?v=9Eqa5F6IFBk
+  title: 'The Lie We Built: Chain-of-Thoughts'
+  where: Discover AI
+  date: null
+  role: discusses
+  engagement: 4765
+- site: youtube
+  url: https://www.youtube.com/watch?v=39XJfbzBWPo
+  title: 'AI safety Thursdays: Chain-of-Thought Monitoring and AI Control'
+  where: Trajectory Labs
+  date: null
+  role: discusses
+  engagement: 168
+- site: youtube
+  url: https://www.youtube.com/watch?v=Jxlu0ANvw6M
+  title: 'OpenAI: Chain‑of‑Thought Monitor, DOE MOU, and TanStack Response'
+  where: DigitalWeekly-Ai
+  date: null
+  role: discusses
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=MW9DVdpuHYM
+  title: 'Chain-of-Thought Monitorability Explained: Why Smarter AI Gets Harder to Read'
+  where: The Classical Remix
+  date: null
+  role: discusses
+  engagement: 42
+- site: youtube
+  url: https://www.youtube.com/watch?v=FJpNFA4jdoM
+  title: 'OpenAI Research: Monitoring the Monitorability of AI Reasoning Models'
+  where: PaperLens
+  date: null
+  role: discusses
+  engagement: 77
+- site: youtube
+  url: https://www.youtube.com/watch?v=NPGtvH_YYXA
+  title: 'March 11: OpenAI Releases New Recommendations on AI Model Alignment via Chain of Thought'
+  where: AI News & Strategy Daily | Nate B Jones
+  date: null
+  role: discusses
+  engagement: 2581
+- site: youtube
+  url: https://www.youtube.com/watch?v=Yo5xgnIWGyg
+  title: The most important paper in AI Interpretability right now
+  where: Neural Breakdown with AVB
+  date: null
+  role: discusses
+  engagement: 27726
+- site: youtube
+  url: https://www.youtube.com/watch?v=ubDXXZ8iRAo
+  title: Mechanistic Interpretability... solved?
+  where: David Shapiro
+  date: null
+  role: discusses
+  engagement: 57392
+- site: youtube
+  url: https://www.youtube.com/watch?v=G85qi0_17YE
+  title: Mechanistic Interpretability - David Louapre - Hugging Face - dotAI 2026
+  where: dotconferences
+  date: null
+  role: discusses
+  engagement: 3646

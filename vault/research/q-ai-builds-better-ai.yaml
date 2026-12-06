@@ -1,0 +1,426 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-builds-better-ai
+researched_at: '2026-12-05'
+search_terms:
+- recursive self improvement ai
+- ai automating ai research
+- intelligence explosion
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 77
+  arxiv:
+    status: ok
+    searched: 3
+    found: 16
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49819845
+  title: Recursive self-improvement of AI research agents
+  where: Hacker News
+  date: '2026-09-23'
+  role: answers
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49799630
+  title: Banning self-recursive improvement in AI models?
+  where: Hacker News
+  date: '2026-09-22'
+  role: discusses
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46966010
+  title: Recursive self-improvement from AI models
+  where: Hacker News
+  date: '2026-02-10'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48403770
+  title: Anthropic Urges Global Pause in AI Development, Flags 'Self-Improvement' Risk
+  where: Hacker News
+  date: '2026-06-04'
+  role: discusses
+  engagement: 9
+  comments: 8
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50447699
+  title: 'Ask HN: Do you believe RSI is possible?'
+  where: Hacker News
+  date: '2026-11-10'
+  role: asks
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49687334
+  title: AI recursive self-improvement might not come so quickly after all
+  where: Hacker News
+  date: '2026-09-13'
+  role: discusses
+  engagement: 81
+  comments: 84
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48415633
+  title: Sakana AI's Recursive Self-Improvement (RSI) Lab
+  where: Hacker News
+  date: '2026-06-05'
+  role: discusses
+  engagement: 29
+  comments: 23
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49357929
+  title: AI's recursive self-improvement might not come so quickly after all
+  where: Hacker News
+  date: '2026-08-19'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48112505
+  title: AI Is Starting to Build Better AI (Recursive self-improvement)
+  where: Hacker News
+  date: '2026-05-12'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48106342
+  title: AI Is Starting to Build Better AI – Recursive self-improvement is emerging
+  where: Hacker News
+  date: '2026-05-12'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49677837
+  title: 'RSI AI Explained: What It Is and Where It Could Lead'
+  where: Hacker News
+  date: '2026-09-12'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49724297
+  title: The Liftoff Scenario That Terrifies A.I. Doomsayers
+  where: Hacker News
+  date: '2026-09-16'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49364149
+  title: 'The Download: AI''s self-improvement problem, and what''s driving the heat'
+  where: Hacker News
+  date: '2026-08-19'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49356213
+  title: 'The Recursive Economy: AI Self-Improvement and Scarcity'
+  where: Hacker News
+  date: '2026-08-19'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48053673
+  title: Automating AI Research
+  where: Hacker News
+  date: '2026-05-07'
+  role: discusses
+  engagement: 9
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48018212
+  title: 'Anthropic co-founder Jack Clark: 60%+ chance of automated AI R&D by 2029'
+  where: Hacker News
+  date: '2026-05-05'
+  role: discusses
+  engagement: 8
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48023502
+  title: AI systems are about to start building themselves
+  where: Hacker News
+  date: '2026-05-05'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47830960
+  title: AI Researchers' Views on Automating AI R&D and Intelligence Explosions
+  where: Hacker News
+  date: '2026-04-20'
+  role: answers
+  engagement: 7
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48549628
+  title: Humanity isn't ready for the coming intelligence explosion
+  where: Hacker News
+  date: '2026-06-16'
+  role: discusses
+  engagement: 191
+  comments: 508
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=15870181
+  title: A Reply to François Chollet on Intelligence Explosion
+  where: Hacker News
+  date: '2017-12-07'
+  role: discusses
+  engagement: 115
+  comments: 85
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=15788807
+  title: The impossibility of intelligence explosion
+  where: Hacker News
+  date: '2017-11-27'
+  role: discusses
+  engagement: 114
+  comments: 140
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49893266
+  title: Where's the "Intelligence Explosion"?
+  where: Hacker News
+  date: '2026-09-29'
+  role: discusses
+  engagement: 58
+  comments: 32
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50443012
+  title: Looks Like the Intelligence Explosion Will Happen in 2027 After All
+  where: Hacker News
+  date: '2026-11-10'
+  role: discusses
+  engagement: 40
+  comments: 17
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47580059
+  title: Agentic AI and the next intelligence explosion
+  where: Hacker News
+  date: '2026-03-30'
+  role: answers
+  engagement: 18
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43375735
+  title: Preparing for the Intelligence Explosion
+  where: Hacker News
+  date: '2025-03-15'
+  role: answers
+  engagement: 16
+  comments: 4
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50488278
+  title: Are we approaching an intelligence explosion?
+  where: Hacker News
+  date: '2026-11-13'
+  role: discusses
+  engagement: 7
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50007606
+  title: Intelligence Explosion
+  where: Hacker News
+  date: '2026-10-08'
+  role: discusses
+  engagement: 6
+  comments: 6
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49881803
+  title: AI godfathers warn of runaway 'intelligence explosion'
+  where: Hacker News
+  date: '2026-09-28'
+  role: discusses
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35633691
+  title: The implausibility of intelligence explosion (2017)
+  where: Hacker News
+  date: '2023-04-19'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43571794
+  title: 2027 Intelligence Explosion – Scott Alexander and Daniel Kokotajlo
+  where: Hacker News
+  date: '2025-04-03'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: arxiv
+  url: https://arxiv.org/abs/2608.14426v2
+  title: The Dynamics of Intelligence Explosions
+  where: arXiv cs.AI
+  date: '2026-08-14'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.20639v1
+  title: Agentic AI and the next intelligence explosion
+  where: arXiv cs.AI
+  date: '2026-03-21'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2609.36054v2
+  title: What if automating AI R&D triggers an intelligence explosion?
+  where: arXiv cs.CY
+  date: '2026-09-28'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2506.14863v1
+  title: Preparing for the Intelligence Explosion
+  where: arXiv cs.CY
+  date: '2025-06-17'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.33447v1
+  title: Efficiency vs Capability in the Intelligence Explosion
+  where: arXiv econ.GN
+  date: '2026-10-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2507.23181v2
+  title: Will Compute Bottlenecks Prevent an Intelligence Explosion?
+  where: arXiv econ.GN
+  date: '2025-07-31'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2610.18445v1
+  title: 'The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion'
+  where: arXiv cs.AI
+  date: '2026-10-13'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/1512.05849v1
+  title: Modeling Progress in AI
+  where: arXiv cs.AI
+  date: '2015-12-18'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/1202.6177v1
+  title: Can Intelligence Explode?
+  where: arXiv cs.AI
+  date: '2012-02-28'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=1NHPDzpfR6Y
+  title: Recursive self-improvement has started
+  where: Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 1033131
+- site: youtube
+  url: https://www.youtube.com/watch?v=j4RYyKq5HQs
+  title: '“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us'
+  where: Center for Humane Technology
+  date: null
+  role: discusses
+  engagement: 44663
+- site: youtube
+  url: https://www.youtube.com/watch?v=YOsQULgqgNA
+  title: Google cracks recursive self improvement
+  where: AI Search
+  date: null
+  role: discusses
+  engagement: 295949
+- site: youtube
+  url: https://www.youtube.com/watch?v=OqrO1E-8kiU
+  title: Anthropic Boasts Of Recursive Self Improvement
+  where: Broken Business Models
+  date: null
+  role: discusses
+  engagement: 37235
+- site: youtube
+  url: https://www.youtube.com/watch?v=t7_ZXgfJVG8
+  title: Recursive Self-Improvement
+  where: Emergent Garden
+  date: null
+  role: discusses
+  engagement: 447878
+- site: youtube
+  url: https://www.youtube.com/watch?v=6AgOfiZOWiY
+  title: OpenAI researcher on agent swarms & recursive self-improvement
+  where: Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 728488
+- site: youtube
+  url: https://www.youtube.com/watch?v=h_aA1-R70E8
+  title: OpenAI’s Cofounder & Research Chief Explain Self-Improving AI
+  where: a16z
+  date: null
+  role: discusses
+  engagement: 121902
+- site: youtube
+  url: https://www.youtube.com/watch?v=oQNTd3JHWjM
+  title: How AI Is Automating AI Research, and Why It Matters
+  where: NextGen-techreview
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=-RXD4bTuFTo
+  title: Ryan Greenblatt – What happens once AI can automate AI research?
+  where: Dwarkesh Patel
+  date: null
+  role: discusses
+  engagement: 266588
+- site: youtube
+  url: https://www.youtube.com/watch?v=cApL8mDO0uA
+  title: Could Automating AI Research Trigger an Intelligence Explosion? | Paper Club
+  where: Latent Space TV (see @LatentSpacePod for Pod)
+  date: null
+  role: discusses
+  engagement: 223
+- site: youtube
+  url: https://www.youtube.com/watch?v=kwSVtQ7dziU
+  title: 'Skill Issue: Andrej Karpathy on Code Agents, AutoResearch, and the Loopy Era of AI'
+  where: 'No Priors: AI, Machine Learning, Tech, & Startups'
+  date: null
+  role: discusses
+  engagement: 1067049
+- site: youtube
+  url: https://www.youtube.com/watch?v=1WcpN4ds0iY
+  title: 'The intelligence explosion: Nick Bostrom on the future of AI'
+  where: Big Think
+  date: null
+  role: discusses
+  engagement: 331060
+- site: youtube
+  url: https://www.youtube.com/watch?v=9VyHPrtuLkg
+  title: Superintelligence Is Impossible, Scientists Claim
+  where: Sabine Hossenfelder
+  date: null
+  role: discusses
+  engagement: 365633
+- site: youtube
+  url: https://www.youtube.com/watch?v=5PBGnASz_DQ
+  title: The AI Singularity May Have Already Started…
+  where: AI Copium
+  date: null
+  role: discusses
+  engagement: 143111

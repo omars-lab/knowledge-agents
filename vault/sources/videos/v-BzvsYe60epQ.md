@@ -11,6 +11,9 @@ speaker_spans:
 - start_seconds: 1
   end_seconds: 86
   speaker: sp-anil-seth
+- start_seconds: 118
+  end_seconds: 421
+  speaker: sp-anil-seth
 - start_seconds: 434
   end_seconds: 649
   speaker: sp-anil-seth

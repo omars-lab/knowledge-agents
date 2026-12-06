@@ -2,7 +2,7 @@
 id: v-BzvsYe60epQ-01
 statement: 'The speaker leans, without certainty, toward biological naturalism: the idea that consciousness is at root a property of living things, which would rule out consciousness in today''s AI.'
 source: v-BzvsYe60epQ
-speaker: unattributed
+speaker: sp-anil-seth
 answers:
 - question: q-ai-consciousness
   stance: disagrees

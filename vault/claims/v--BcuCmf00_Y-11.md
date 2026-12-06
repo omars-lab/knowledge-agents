@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-11
 statement: Arguments that a body is required for consciousness are weak, and language models already drive robot and virtual bodies, so the embodiment objection is fading.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-06
 statement: People finding a chatbot sentient counts for little, since humans readily attribute minds even to simple programs like ELIZA; what matters is the behavior behind the impression.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

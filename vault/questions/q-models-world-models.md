@@ -20,8 +20,8 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 49** (score 24): 3 separate speakers answer it; contested: 22 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 10th of 49** (score 26): 4 separate speakers answer it; contested: 22 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
 - **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
@@ -33,7 +33,7 @@ Some researchers say models already hold a working picture of how the world beha
 
 ### Agrees
 
-- [[v--BcuCmf00_Y-12]] Being trained only to minimize text prediction error does not limit what a model represents; like fitness maximization in evolution, it can produce deep models of the world. (unattributed)
+- [[v--BcuCmf00_Y-12]] Being trained only to minimize text prediction error does not limit what a model represents; like fitness maximization in evolution, it can produce deep models of the world. (sp-david-chalmers)
 - [[v-21EYKqUsPfg-02]] The interviewer argues that predicting trillions of tokens of internet text forces a model to build a world model, and that LLMs hold the strongest world models AI has produced so far. (unattributed)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-04]] The speaker holds that intelligence requires grounding in the physical world, against philosophers and language researchers who think text alone can suffice. (sp-yann-lecun)

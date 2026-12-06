@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-13
 statement: Language models' reasoning failures do not rule out sentience, since children and mice are sentient while reasoning poorly in many of the same ways.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

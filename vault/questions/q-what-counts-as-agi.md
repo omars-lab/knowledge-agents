@@ -21,8 +21,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 32nd of 49** (score 15): 5 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 25th of 49** (score 17): 6 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -41,8 +41,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 
 ### Adds nuance
 
-- [[v--BcuCmf00_Y-03]] Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI. (unattributed)
-- [[v--BcuCmf00_Y-07]] Language models show early domain-general intelligence, doing reasonably across math, science, literature and programming, and are closer to passing the Turing test than anyone expected. (unattributed)
+- [[v--BcuCmf00_Y-03]] Sentience, meaning subjective experience, is distinct from intelligence and from human-level general intelligence, so claiming an AI is sentient does not require claiming it has reached AGI. (sp-david-chalmers)
+- [[v--BcuCmf00_Y-07]] Language models show early domain-general intelligence, doing reasonably across math, science, literature and programming, and are closer to passing the Turing test than anyone expected. (sp-david-chalmers)
 - [[v-21EYKqUsPfg-04]] LLMs can forecast what a person would say but not what will actually happen; following Turing, the goal should be a machine that learns from the experience of acting and seeing results. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-11]] Having goals is the core of intelligence, following McCarthy's view that intelligence is the computational part of achieving goals; a system without goals merely behaves. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-22]] Understanding how a squirrel learns would get us most of the way to human intelligence; language is only a thin layer on top of what we share with animals. (unattributed)

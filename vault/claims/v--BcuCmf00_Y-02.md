@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-02
 statement: The speaker's gut says it would be very surprising if language models were sentient, but he holds that intuition is an unreliable guide and the question is not obvious either way.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

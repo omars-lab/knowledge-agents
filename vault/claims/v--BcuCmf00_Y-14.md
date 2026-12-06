@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-14
 statement: Language models lack stable goals and beliefs, shifting personas like an actor; they act more as engines that drive agents than as unified agents themselves.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-ai-consciousness
   stance: nuance

@@ -2,7 +2,7 @@
 id: v--BcuCmf00_Y-12
 statement: Being trained only to minimize text prediction error does not limit what a model represents; like fitness maximization in evolution, it can produce deep models of the world.
 source: v--BcuCmf00_Y
-speaker: unattributed
+speaker: sp-david-chalmers
 answers:
 - question: q-models-world-models
   stance: agrees

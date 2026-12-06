@@ -260,3 +260,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - Omar's yes (2026-12-05, in chat) to s-040..s-042. Hidden instructions are now read after safety
   guarantees; two new accepted questions: looking inside a model to catch unsafe behaviour
   (architect, Safety and risk) and AI building better AI (philosopher, What drives better models).
+- Speakers (2026-12-06): a talk that opens with a host's introduction in the same caption turn can
+  now be named with `from_words`, the speaker's own first words, the start-side twin of
+  `until_words`. David Chalmers is now named on 15 of 21 claims (the rest are the audience Q&A),
+  and Anil Seth on 19 of 22 (from 16).
