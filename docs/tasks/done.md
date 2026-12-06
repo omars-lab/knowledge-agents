@@ -294,3 +294,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Mahendrakar's video narrates his own paper in an AI recreation of his voice; it is named as his.
   Four new speakers; 68 of the 71 claims are named. Three claims refused for copying 10+ words.
   The Finn talk is cut where a sponsor ad breaks in; the part after the ad stays unnamed.
+- The organizer's twelfth round (2026-12-05) put four suggestions on the review page, from what
+  round 17 raised: two new questions, whether models learn to game their training rewards and
+  whether that can be caught (s-047), and whether a conscious AI would deserve moral consideration
+  (s-048); and two "answer this first" links: small local models after open models catching up
+  (s-049), and the safety check before release after what counts as an eval (s-050).
