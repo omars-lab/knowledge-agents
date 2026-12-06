@@ -284,3 +284,13 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   models), how far physical AI lags screen-based AI (philosopher, What drives better models),
   whether open weights let anyone strip out safety training (architect, Safety and risk), and
   whether training against caught misbehaviour teaches hiding (architect, Safety and risk).
+- Omar's yes (2026-12-05, in chat) to s-043..s-046 was applied; then round 17 (2026-12-05) gave
+  the four new questions their first answers. Web research for all four (6, 9, 19 and 14 links
+  kept; Reddit refused every search with HTTP 403 and is logged as not checked), then five videos,
+  71 claims: Will Brown of Prime Intellect (AQv3qRCG6Gw) on reinforcement learning without
+  checkable rewards; Chelsea Finn (a8-QsBHoH94) on general-purpose robots; Yoshua Bengio
+  (gSAYmPY7YYY) on open-weight models and safety; Stefan Heimersheim (qRcRrdtQcNY) and Pranay
+  Mahendrakar (KaMqK-YZUOg) on whether training against caught misbehaviour teaches hiding.
+  Mahendrakar's video narrates his own paper in an AI recreation of his voice; it is named as his.
+  Four new speakers; 68 of the 71 claims are named. Three claims refused for copying 10+ words.
+  The Finn talk is cut where a sponsor ad breaks in; the part after the ad stays unnamed.

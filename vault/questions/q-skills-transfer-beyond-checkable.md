@@ -22,15 +22,40 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 52nd of 53** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
-- **On the web:** not researched yet. Run `/research-questions q-skills-transfer-beyond-checkable`.
+- **Rank 53rd of 53** (score 4.8): 1 separate speaker answers it; discussed in 6 web links (YouTube 6).
+- **Answered here by** 1 speaker: [[sp-will-brown]].
+- **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
+- **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).
+- **What the links do:** 0 ask it, 2 discuss it, 4 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
-_No claims answer this yet._
+### Adds nuance
+
+- [[v-AQv3qRCG6Gw-01]] Reinforcement learning with checkable rewards has become the main way to scale RL, but messy real-world tasks rarely come with a rule for success, so RL must be extended beyond them. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-03]] Maths answers, code tests and tool-use database state can be checked by code, but most real agent work, like writing reports, booking or handling a refund, has no clean best answer to check. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-04]] Hand-built benchmarks of a few hundred expert tasks do not scale to open-ended work, generalizing outside the training distribution is ill-defined, and RL on a loose reward proxy invites reward hacking. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-10]] Supervision can come free by working backwards: start from a known solution, such as a document answer or a merged PR, then hide it so the model must find it, verifying the easy problem to train the hard one. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-11]] Simulators of tools and web apps, grounded in production traces, give full control of the back end, so the answer can be planted and checked even when the real deployment cannot be verified. (sp-will-brown)
 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-05 for: "rl generalization beyond verifiable domains", "verifiable rewards transfer", "does reasoning training transfer to other domains".
+
+### Discussed
+
+- [Reinforcement Learning without Verifiable Rewards — Will Brown, Prime Intellect](https://www.youtube.com/watch?v=AQv3qRCG6Gw) (YouTube, AI Engineer, 7,035 views)
+- [Why General Reasoning Beats Narrow Domain Training](https://www.youtube.com/watch?v=N7-0No3wQyc) (YouTube, English for Machines, 6 views)
+
+### Answered
+
+- [A Data-Centric Study on Multi-Domain Reasoning via Reinforcement Learning](https://www.youtube.com/watch?v=abqELdaatwk) (YouTube, Richard Aragon, 341 views)
+- [The Conditions of Reasoning: Generalization in Long-CoT SFT](https://www.youtube.com/watch?v=bXi-VnB_H8s) (YouTube, Research Paper Review, 96 views)
+- [LLM Math Skills: Do They Transfer?](https://www.youtube.com/watch?v=paXGR8IPX6c) (YouTube, AI Research Roundup, 89 views)
+- [LLMs Now Think Across All Domains (No Supervision) 🧠](https://www.youtube.com/watch?v=q6dMe4BuO-o) (YouTube, Agility AI, 29 views)
 <!-- catalog:generated:end -->

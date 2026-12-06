@@ -1,0 +1,67 @@
+# Written by research.py merge on 2026-12-05 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-skills-transfer-beyond-checkable
+researched_at: '2026-12-05'
+search_terms:
+- rl generalization beyond verifiable domains
+- verifiable rewards transfer
+- does reasoning training transfer to other domains
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 2
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: youtube
+  url: https://www.youtube.com/watch?v=AQv3qRCG6Gw
+  title: Reinforcement Learning without Verifiable Rewards — Will Brown, Prime Intellect
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 7035
+- site: youtube
+  url: https://www.youtube.com/watch?v=q6dMe4BuO-o
+  title: LLMs Now Think Across All Domains (No Supervision) 🧠
+  where: Agility AI
+  date: null
+  role: answers
+  engagement: 29
+- site: youtube
+  url: https://www.youtube.com/watch?v=N7-0No3wQyc
+  title: Why General Reasoning Beats Narrow Domain Training
+  where: English for Machines
+  date: null
+  role: discusses
+  engagement: 6
+- site: youtube
+  url: https://www.youtube.com/watch?v=paXGR8IPX6c
+  title: 'LLM Math Skills: Do They Transfer?'
+  where: AI Research Roundup
+  date: null
+  role: answers
+  engagement: 89
+- site: youtube
+  url: https://www.youtube.com/watch?v=abqELdaatwk
+  title: A Data-Centric Study on Multi-Domain Reasoning via Reinforcement Learning
+  where: Richard Aragon
+  date: null
+  role: answers
+  engagement: 341
+- site: youtube
+  url: https://www.youtube.com/watch?v=bXi-VnB_H8s
+  title: 'The Conditions of Reasoning: Generalization in Long-CoT SFT'
+  where: Research Paper Review
+  date: null
+  role: answers
+  engagement: 96

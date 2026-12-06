@@ -20,8 +20,8 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 53** (score 16): 4 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
+- **Rank 28th of 53** (score 18): 5 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).
 - **What the links do:** 1 ask it, 39 discuss it, 13 answer it.
@@ -58,6 +58,7 @@ Labs already use their own models to write code and run experiments. People ask 
 - [[v--RXD4bTuFTo-40]] As AI research gets automated, sloppy AIs that cheat on hard-to-check tasks still grow more capable, since capability work is verifiable, while humans understand development less and less. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-53]] Aligned AIs might take over safety work and make successors ever more aligned, but we are not clearly on track, and leaning on fast-improving alien minds to align their successors could easily fail. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-77]] The host ends convinced that reward hacking could become very destructive and that AI research can speed up a lot, but doubts five years in one and that takeover is very likely. (unattributed)
+- [[v-gSAYmPY7YYY-02]] Because progress is concentrated in reasoning, math, coding, science and agency, AI could increasingly be used to speed up AI research itself, which should make us think hard about the future. (sp-yoshua-bengio)
 - [[v-h_aA1-R70E8-03]] OpenAI's research chief sees recursive self-improvement mainly as an accelerator, using its coding agent to speed pre-training and RL, and says measured downstream markers already show the curve shifting. (sp-mark-chen)
 - [[v-h_aA1-R70E8-04]] Today's self-improvement means AI helping people make AI better; models producing new models entirely on their own is not yet possible. (sp-sarah-wang)
 - [[v-h_aA1-R70E8-08]] Measured by how well models feed back into and discover research ideas, recursive self-improvement is only about 25 to 50 percent of the way there, though early markers are visible. (sp-mark-chen)

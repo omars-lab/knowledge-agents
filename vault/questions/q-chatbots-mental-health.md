@@ -22,7 +22,7 @@ Some people spend hours a day talking with chatbots or AI companions. Early stud
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 34th of 53** (score 16): 2 separate speakers answer it; contested: 6 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 36 web links (YouTube 21, arXiv 10, Hacker News 5); discussed on the web in the year before it was researched.
+- **Rank 36th of 53** (score 16): 2 separate speakers answer it; contested: 6 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 36 web links (YouTube 21, arXiv 10, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-eugenia-kuyda]], [[sp-paul-bloom]].
 - **On the web** (checked 2026-12-05): 36 relevant links: Hacker News 5, arXiv 10, YouTube 21. First seen Aug 2025, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (5), arXiv cs.HC (4), arXiv cs.CY (2), arXiv cs.CL (2).

@@ -20,8 +20,8 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 53** (score 32): 7 separate speakers answer it; contested: 33 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 7th of 53** (score 36): 9 separate speakers answer it; contested: 34 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 9 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-will-brown]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
 - **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
@@ -46,6 +46,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-72Xj8k5WQX4-23]] V-JEPA's internal prediction error jumps when it is shown physically impossible events, such as a thrown ball vanishing, showing a self-supervised system picked up some common sense. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-24]] A small head trained on V-JEPA representations estimates depth from one image very well, suggesting filling in masked video in representation space teaches a system that the world is three-dimensional. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-27]] LLMs are helpless on high-dimensional, continuous, noisy problems such as robotics and industrial process control, so physical AI needs approaches other than LLMs or generative models. (sp-yann-lecun)
+- [[v-AQv3qRCG6Gw-17]] Training a model to predict the tokens an environment will return gives it a native world model of that environment, helping it navigate adaptively and absorb new information, not just refine skills. (sp-will-brown)
 - [[v-MKNbDYlFCFA-02]] LLMs excel at language-first, discrete tasks like maths, coding and information retrieval, but do poorly whenever a task is not language-first, as in robotics, healthcare or industry. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-03]] A world model learns straight from sensor data about the real world, as a baby does by seeing and touching, instead of from tens of trillions of text tokens. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-04]] Language models alone will not reach general intelligence; to be truly useful they need real-world experience, just as doctors need years of residency beyond book learning. (sp-alex-lebrun)
@@ -95,6 +96,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-G85qi0_17YE-06]] Like patterns of activity in brain imaging, language models represent concepts such as car, tree or dog as directions in their high-dimensional activation space rather than as single neurons. (sp-david-louapre)
 - [[v-MKNbDYlFCFA-01]] Framing LLMs against world models is a false contest staged for drama; the two can coexist, cooperate, and either might eventually grow out of the other. (unattributed)
 - [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
+- [[v-a8-QsBHoH94-14]] World-model objectives fit into robot action models, for example predicting a subgoal image before the action, but world models trained on successful demos may imagine success for actions that would fail. (sp-chelsea-finn)
 - [[v-ot_xLPW13cM-52]] AI may return to treating natural language as just an interface over a separate system where knowledge, reasoning and planning live, rather than the language model being the AI. (unattributed)
 
 ## Depended on by

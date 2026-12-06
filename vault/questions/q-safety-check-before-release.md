@@ -23,8 +23,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 53** (score 20.5): 7 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
-- **Answered here by** 7 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]].
+- **Rank 18th of 53** (score 22.5): 8 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Answered here by** 8 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
 - **What the links do:** 0 ask it, 9 discuss it, 1 answer it.
@@ -43,6 +43,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 - [[v-HPf3LeUWnxw-19]] Independent auditing of frontier labs is necessary, increasingly so now and more so in the future. (unattributed)
 - [[v-PB_y2A_K-18-15]] Because companies are incentivised to highlight capabilities and downplay risks, evaluations should be run and funded at least partly by public institutions and NGOs. (unattributed)
 - [[v-PB_y2A_K-18-16]] Industry can contribute money but should not set the agenda, and states should build their own capacity to evaluate systems through AI safety or security institutes, though some governments reject that role. (unattributed)
+- [[v-gSAYmPY7YYY-05]] Since scientific evidence lags AI progress and waiting could lead to catastrophe, policymakers should act on the precautionary principle and prepare for trends continuing, saturating or accelerating. (sp-yoshua-bengio)
 - [[v-qfg6aB3mDxA-12]] The speaker argues it should be illegal to open-source models that can hack into any computer system, and that the US and China both lose if either one releases such a model. (unattributed)
 - [[v-sqYLH72eCg0-05]] AI firms' claim that only already vulnerable people become psychotic is untested: none has run controlled studies screening users beforehand and measuring psychosis afterwards. (sp-alok-kanojia)
 - [[v-vBoKkUQuNJ8-07]] Because such a powerful technology came from private firms rather than government, regulation is needed so the public and its representatives have a say and company actions are constrained. (sp-dario-amodei)

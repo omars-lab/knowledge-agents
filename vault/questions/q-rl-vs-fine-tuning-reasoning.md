@@ -21,8 +21,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 53** (score 29): 10 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 10 speakers: [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-yann-lecun]].
+- **Rank 10th of 53** (score 33): 12 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-will-brown]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -51,6 +51,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-07]] When a new target mode must be learned, SFT stretches its distribution wide to avoid zero probability anywhere and can steal mass from existing behaviour, whereas RL can shift mass over to the new mode more cleanly. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-08]] The RL's Razor work reports that when RL and SFT reach similar task performance, the RL model has moved less in KL from the start and forgets less out-of-domain knowledge. (sp-nathan-lambert)
 - [[v-PB_y2A_K-18-03]] Recent gains in coding and maths came from two drivers: reinforcement-learning post-training on problem solving rather than imitating human text, and spending more compute at inference time. (unattributed)
+- [[v-a8-QsBHoH94-16]] Robotics' counterpart to LLM synthetic data is a robot learning from its own attempts, and that online data should play a critical role in post-training. (sp-chelsea-finn)
 
 ### Adds nuance
 
@@ -68,10 +69,14 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-AQZF_jJeMJs-18]] RL is both blessing and curse: it collapses the model's distribution onto a narrow set of training environments, lowering entropy and creativity while making outcomes very good. (unattributed)
 - [[v-AQZF_jJeMJs-19]] A base pretrained model is a creative genius that produces no outcomes, while RL produces outcomes but explores poorly; combining them may balance exploration and exploitation. (unattributed)
 - [[v-AQZF_jJeMJs-20]] RL takes a compute-optimal pretrained model and wrecks its next-token loss by optimizing a different objective, so choosing the right objective function is the hardest part of training. (sp-rohan-anil)
+- [[v-AQv3qRCG6Gw-02]] An environment (tasks, harness and rewards) is the same object as an eval, and can feed static data for supervised fine-tuning, RL, on-policy distillation or prompt optimization alike. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-06]] RL is good at refining skills but poor at adding dense new knowledge to a model, so it should be blended with other methods that bring world knowledge in. (sp-will-brown)
+- [[v-AQv3qRCG6Gw-16]] RL alone will not explore some information in the world, so agents also benefit from supervised learning on what the environment itself returns, alongside reinforcement learning. (sp-will-brown)
 - [[v-IwpYxANrpUs-01]] Supervised fine-tuning, which learns from a fixed dataset or teacher, amounts to minimizing forward KL, while KL-penalized RL that samples from the model itself amounts to minimizing reverse KL toward a reward-tilted reference. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-02]] Because the data entropy term is constant, the next-token SFT loss is proportional to forward KL, so SFT and RL are two directions of the same divergence aimed at different problems. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-04]] RL behaves like reverse KL and is mode seeking: the model is only pushed down where the reward-optimal policy disagrees, so it concentrates on high-reward modes, which is also why on-policy distillation fits the RL framing. (sp-nathan-lambert)
+- [[v-a8-QsBHoH94-12]] Good robot post-training data is consistent and completes tasks efficiently, and reinforcement learning on the robot's own online data could lift success and speed beyond imitation learning. (sp-chelsea-finn)
 - [[v-aI7XknJJC5Q-15]] Inference-time reasoning costs more GPU time and works best in closed domains like math and coding, where formally correct, checkable training data can be generated automatically. (sp-gary-marcus)
 - [[v-kwSVtQ7dziU-16]] Models that work for hours on agentic tasks still tell the same stale joke as years ago, because reinforcement learning only improves what is rewarded and humor lies outside it. (unattributed)
 - [[v-loXZk5uYWLE-04]] Recent methods such as RL fine-tuning and long-horizon agents have made models good at few-shot (in-context) learning and multi-step reasoning, two classic machine learning challenges. (unattributed)
