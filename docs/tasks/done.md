@@ -299,3 +299,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   whether that can be caught (s-047), and whether a conscious AI would deserve moral consideration
   (s-048); and two "answer this first" links: small local models after open models catching up
   (s-049), and the safety check before release after what counts as an eval (s-050).
+- Omar's yes (2026-12-06, in chat) to s-047..s-050. Two new accepted questions: whether models
+  game their training rewards and whether that can be caught (architect, Safety and risk), and
+  whether a conscious AI would deserve moral consideration (philosopher, Safety and risk). Small
+  local models are now read after open models catching up, and the safety check before release
+  after what counts as an eval.

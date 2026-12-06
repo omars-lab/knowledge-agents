@@ -20,7 +20,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 53** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 33rd of 55** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 

@@ -8,6 +8,7 @@ weight: 0
 tags: [role/philosopher]
 depends_on:
   - {id: q-biggest-ai-risks, reason: what a release check should look for rests on which risks matter most}
+  - {id: q-what-counts-as-eval, reason: 'a safety check before release is a test of the model, so whether one can work rests on what makes a test of a model trustworthy'}
 asked_by:
   - {source: v--IHgoWzVN2U, at: 1340}
   - {source: v-ot_xLPW13cM, at: 2627}
@@ -23,7 +24,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 53** (score 22.5): 8 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Rank 18th of 55** (score 22.5): 8 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
 - **Answered here by** 8 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).

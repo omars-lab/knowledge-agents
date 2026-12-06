@@ -21,7 +21,7 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 52nd of 53** (score 6.3): 1 separate speaker answers it; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 52nd of 55** (score 6.3): 1 separate speaker answers it; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-chelsea-finn]].
 - **On the web** (checked 2026-12-05): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Mar 2026, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (1), Microsoft Cloud (1), Albert Tan (1), Y Combinator (1).

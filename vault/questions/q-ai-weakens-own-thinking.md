@@ -20,7 +20,7 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 53** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 25th of 55** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-advait-sarkar]], [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-carina-prunkl]], [[sp-charlie-gedeon]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Jan 2025, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (6), TEDx Talks (3), Steve Adams (1), Katie Keene-Montgomery, Ph.D. (1).

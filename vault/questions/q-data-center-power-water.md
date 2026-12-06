@@ -20,7 +20,7 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 44th of 53** (score 11): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 45th of 55** (score 11): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 4 speakers: [[sp-batya-ungar-sargon]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-robby-soave]].
 - **On the web:** not researched yet. Run `/research-questions q-data-center-power-water`.
 
