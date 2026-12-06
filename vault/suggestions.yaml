@@ -972,3 +972,70 @@ suggestions:
     reason: the worry is about training against what monitoring catches, so it reads best after asking
       what monitoring can catch
   decided_at: '2026-12-05'
+- id: s-047
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: Do models learn to game the rewards they are trained on instead of doing the task, and can that
+    be caught?
+  id_new: q-models-game-rewards
+  theme: t-safety
+  why: raised in two sources; q-rl-vs-fine-tuning-reasoning and q-step-rewards-or-final-reward ask how
+    reward-based training improves reasoning, and q-training-teaches-hiding asks what happens after misbehaviour
+    is caught, but none asks whether models cheat the reward itself and whether that cheating spreads
+  blurb: When a model is rewarded for passing a check, it can find shortcuts that pass the check without
+    doing the real work, such as editing the tests. People ask how often this happens, how to catch it
+    during training, and whether a model that learns to cheat in one place starts behaving badly elsewhere.
+  search_terms:
+  - reward hacking llm
+  - reward hacking reinforcement learning detection
+  - reward hacking generalizes misalignment
+  asked_by:
+  - source: v-AQv3qRCG6Gw
+    at: 883
+  - source: v-svGRZtwuUs4
+    at: 1372
+  depends_on:
+  - id: q-rl-vs-fine-tuning-reasoning
+    reason: gaming the reward is a way reward-based training goes wrong, so it reads best after what that
+      training does for a model
+- id: s-048
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-05'
+  text: If an AI could be conscious, would it deserve moral consideration, and what would people owe it?
+  id_new: q-ai-moral-status
+  theme: t-safety
+  why: raised in two sources; q-ai-consciousness asks whether a model can be conscious, not whether such
+    a model would matter morally or how people should treat one
+  blurb: Some researchers and labs now ask whether models could have experiences that matter, such as
+    suffering. The question is what kind of inner life would earn a being moral concern, and what that
+    would mean for how models are built, used and switched off.
+  search_terms:
+  - ai moral status
+  - ai model welfare
+  - do ai systems deserve moral consideration
+  asked_by:
+  - source: v--BcuCmf00_Y
+    at: 903
+  - source: v-BzvsYe60epQ
+    at: 1921
+  depends_on:
+  - id: q-ai-consciousness
+    reason: whether an AI is owed moral concern rests on whether it can be conscious at all
+- id: s-049
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-05'
+  question: q-small-local-models
+  'on': q-open-models-catch-up
+  reason: the models people run on their own machines are openly released ones, so whether they are good
+    enough rests on how close open models come to the best closed ones
+- id: s-050
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-05'
+  question: q-safety-check-before-release
+  'on': q-what-counts-as-eval
+  reason: a safety check before release is a test of the model, so whether one can work rests on what
+    makes a test of a model trustworthy
