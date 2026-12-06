@@ -21,7 +21,7 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 49** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 19th of 53** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-adam-savage]], [[sp-andrew-huberman]], [[sp-fei-fei-li]], [[sp-john-schulman]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 18 relevant links: Hacker News 5, arXiv 1, YouTube 12. First seen Mar 2024, last seen Apr 2026.
 - **Where it comes up most:** Hacker News (5), TEDx Talks (2), arXiv cs.AI (1), Fast Company Middle East (1).
