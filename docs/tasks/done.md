@@ -304,3 +304,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   whether a conscious AI would deserve moral consideration (philosopher, Safety and risk). Small
   local models are now read after open models catching up, and the safety check before release
   after what counts as an eval.
+- When to stop adding questions (2026-12-06, Omar's pick: saturation). Each organizer round now
+  counts the newly raised questions as new or already covered (`catalog/saturation.py`,
+  `.claude/loop/saturation.json`); after two rounds in a row at 80%+ covered, new-question
+  suggestions close and the loop works on second speakers, thin questions and the evals. Baseline
+  written with the 166 questions raised so far. See `docs/issues/question-catalog-stop-adding-questions.md`.

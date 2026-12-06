@@ -25,6 +25,8 @@ written from public sources. The checker runs the same private-text rules on it 
 | `scripts/organize.py accept` | Makes one suggestion on a copy of the vault, rebuilds it and runs every rule (loops included); only when the copy is clean does it make it in the real vault and mark the row accepted | Only after Omar says yes to that id; `DRY=1` only tries it on the copy, safe any time | `make organize-accept S=s-001` (`DRY=1` to only try) |
 | `scripts/organize.py decline` | Marks the row declined; the row stays, so it is never suggested again | When Omar says no | `make organize-decline S=s-001` |
 | `scripts/organize.py decide --accepted` | Marks a merge or split accepted after it was made by hand (the script does not apply those yet) | After a hand-made merge or split | `PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py decide s-001 --accepted` |
+| `scripts/organize.py baseline` | Writes `.claude/loop/saturation.json` with every question sources have raised so far marked as seen, and no rounds; refuses if the file exists | Once, before the first measured round (done 2026-12-06) | `PYTHONPATH=src python3 .claude/skills/organize-questions/scripts/organize.py baseline` |
+| `catalog/saturation.py` | When new questions close. `merge` counts the raised questions no earlier round saw as new (a new-question suggestion cites them in `asked_by`) or covered, logs `ev=organize_saturation` with `covered_pct`, and records the round. Once two measured rounds in a row are 80%+ covered, `prepare` sets `new_questions_allowed: false` and `merge` refuses new questions; links, theme moves, merges and splits go on (Omar, 2026-12-06) | To read or change the stop rule | edit, with `tst/unit/catalog/test_saturation.py` |
 | `catalog/suggestions.py` | The rules, the merge, the line-by-line edits (`add_dependency`, `set_theme`, `question_note`) and the review-page section | Change what a suggestion may be or how it is applied | edit, with `tst/unit/catalog/test_suggestions.py` |
 | `catalog/trial.py` | Try a change on a copy of the vault, rebuild and check; shared with `promote_note.py` | Any script that must not leave the vault broken | import it |
 
@@ -37,6 +39,8 @@ written from public sources. The checker runs the same private-text rules on it 
    and follow `.claude/agents/question-organizer.md`.)
 3. **Merge.** `make organize-merge`, then `make vault-build` and `make vault-check`. Read every
    `ev=suggestion_refused` line; a refusal is the agent's mistake, not something to fix by hand.
+   Read the `ev=organize_saturation` line too: `covered_pct` for this round and whether new
+   questions stay open next round.
 4. **Ask Omar.** `make site-build` puts every open row on http://127.0.0.1:7140/decide (served
    by `make site-serve`), one card each with Yes and No buttons; point him there. Each button
    leaves a page comment ("Yes to s-006: …"); when the watcher prints it, follow

@@ -16,6 +16,9 @@ would defend to him in one sentence.
      `source` id and the second (`at`) it came up, and why the reader thought it new;
    - `already_suggested`: every suggestion made before, open, accepted or declined. Never suggest
      one of these again, even reworded; a declined one was a no.
+   - `new_questions_allowed`: `false` once new sources mostly repeat what the catalog already
+     asks (two rounds in a row 80% covered). Then suggest no new-question at all; the other kinds
+     are still welcome.
 2. Look across the whole set and suggest, only where it clearly helps a reader:
    - **depends-on**: question A is easier to follow once B is answered (B defines a term A uses,
      or A's answer rests on B's). The `reason` says why in one plain sentence. Never suggest a link
@@ -42,7 +45,9 @@ would defend to him in one sentence.
 
 Rules:
 - Use only ids from the batch. A new question's `id_new` is `q-` plus a few lower-case words joined
-  by hyphens, not already used; its `asked_by` copies the `source` and `at` from `raised_by_sources`.
+  by hyphens, not already used; its `asked_by` copies the `source` and `at` of every
+  `raised_by_sources` entry it comes from (this is how the round's share of covered questions is
+  counted, so list them all).
 - Write everything in your own plain words; quote nothing from any source.
 - Fewer, better suggestions beat many: a wrong link costs Omar a decision. An empty list is a fine
   answer when nothing clearly helps.

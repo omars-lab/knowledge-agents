@@ -51,6 +51,15 @@ make loop-score ITEM=<what this round did> USED=yes|no EVAL="studio=7/7" COST=<u
 | The agent answers from the catalog | `make claude-agent-eval-catalog URL=http://<studio>:8004`, after a deploy | every case passes | 7 of 7 (old vault) |
 | The site is current | `ev=site_publish` after the stretch; `ev=site_cards cards=` equals the public claim count | each stretch | published 2026-12-02 |
 | Nothing is wasted | `cost_usd`, `minutes`, `used` | rounds ending `used=no` are rare and named | — |
+| New questions close at saturation | `covered_pct` in each `ev=organize_saturation` line; `.claude/loop/saturation.json` | two rounds in a row at 80%+ covered, then no more new questions | baseline 2026-12-06 |
+
+**When the catalog stops adding questions (Omar, 2026-12-06).** Without a rule, each round's
+videos raised new questions faster than the loop answered them (16 questions on 12-02, 55 on
+12-06), so "done" kept moving. The stop is saturation, the usual rule when sorting what sources
+say: once two organizer rounds in a row find 80% or more of the newly raised questions already
+covered, new-question suggestions close (`catalog/saturation.py`). From then on the loop spends
+its rounds on second speakers, thin questions and the evals; reading-order links, theme moves,
+merges and splits stay open.
 
 ## Each round
 
