@@ -20,7 +20,7 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 53** (score 12.5): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
+- **Rank 41st of 55** (score 12.5): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
 - **Answered here by** 4 speakers: [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
 - **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).

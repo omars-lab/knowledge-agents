@@ -8,6 +8,7 @@ weight: 0
 tags: [role/practitioner]
 depends_on:
   - {id: q-what-counts-as-eval, reason: good enough is only knowable with an eval for your task}
+  - {id: q-open-models-catch-up, reason: 'the models people run on their own machines are openly released ones, so whether they are good enough rests on how close open models come to the best closed ones'}
 asked_by: []
 search_terms: [local llm, small language models, running llms locally]
 visibility: public
@@ -20,7 +21,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 42nd of 53** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 43rd of 55** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).

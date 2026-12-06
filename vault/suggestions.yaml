@@ -974,7 +974,7 @@ suggestions:
   decided_at: '2026-12-05'
 - id: s-047
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Do models learn to game the rewards they are trained on instead of doing the task, and can that
     be caught?
@@ -999,9 +999,10 @@ suggestions:
   - id: q-rl-vs-fine-tuning-reasoning
     reason: gaming the reward is a way reward-based training goes wrong, so it reads best after what that
       training does for a model
+  decided_at: '2026-12-06'
 - id: s-048
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: If an AI could be conscious, would it deserve moral consideration, and what would people owe it?
   id_new: q-ai-moral-status
@@ -1023,19 +1024,22 @@ suggestions:
   depends_on:
   - id: q-ai-consciousness
     reason: whether an AI is owed moral concern rests on whether it can be conscious at all
+  decided_at: '2026-12-06'
 - id: s-049
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   question: q-small-local-models
   'on': q-open-models-catch-up
   reason: the models people run on their own machines are openly released ones, so whether they are good
     enough rests on how close open models come to the best closed ones
+  decided_at: '2026-12-06'
 - id: s-050
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   question: q-safety-check-before-release
   'on': q-what-counts-as-eval
   reason: a safety check before release is a test of the model, so whether one can work rests on what
     makes a test of a model trustworthy
+  decided_at: '2026-12-06'

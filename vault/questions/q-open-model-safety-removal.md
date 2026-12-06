@@ -21,7 +21,7 @@ Once a model's weights are published, anyone can change them. Researchers have s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 49th of 53** (score 7): 1 separate speaker answers it; discussed in 19 web links (YouTube 15, Hacker News 3, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 49th of 55** (score 7): 1 separate speaker answers it; discussed in 19 web links (YouTube 15, Hacker News 3, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 19 relevant links: Hacker News 3, arXiv 1, YouTube 15. First seen Nov 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (1), Seth Chandler (1), Devsplainers (1).

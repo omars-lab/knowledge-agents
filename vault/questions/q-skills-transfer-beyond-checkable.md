@@ -22,7 +22,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 53rd of 53** (score 4.8): 1 separate speaker answers it; discussed in 6 web links (YouTube 6).
+- **Rank 53rd of 55** (score 4.8): 1 separate speaker answers it; discussed in 6 web links (YouTube 6).
 - **Answered here by** 1 speaker: [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
 - **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).

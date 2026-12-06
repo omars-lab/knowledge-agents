@@ -25,6 +25,8 @@ biggest real-world risks.
 11. [[q-ai-values-disagreement]] Which values should AI systems be given when people disagree about what is right?
 12. [[q-training-teaches-hiding]] When models are trained against the misbehaviour people catch, do they become honest or just better at hiding it?
 13. [[q-open-model-safety-removal]] Can the safety training of an openly released model be stripped out by anyone who has its weights?
+14. [[q-ai-moral-status]] If an AI could be conscious, would it deserve moral consideration, and what would people owe it?
+15. [[q-models-game-rewards]] Do models learn to game the rewards they are trained on instead of doing the task, and can that be caught?
 
 ## How they depend on each other
 
@@ -43,10 +45,13 @@ graph TD
   q_ai_values_disagreement["q-ai-values-disagreement"]
   q_training_teaches_hiding["q-training-teaches-hiding"]
   q_open_model_safety_removal["q-open-model-safety-removal"]
+  q_ai_moral_status["q-ai-moral-status"]
+  q_models_game_rewards["q-models-game-rewards"]
   q_biggest_ai_risks --> q_slow_down_ai_race
   q_biggest_ai_risks --> q_safety_check_before_release
   q_chatbots_flatter_users --> q_chatbots_mental_health
   q_see_inside_models --> q_training_teaches_hiding
   q_ai_safety_guarantees --> q_open_model_safety_removal
+  q_ai_consciousness --> q_ai_moral_status
 ```
 <!-- catalog:generated:end -->
