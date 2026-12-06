@@ -873,7 +873,7 @@ suggestions:
   decided_at: '2026-12-05'
 - id: s-043
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Do skills AI learns on tasks with checkable answers, like code and maths, carry over to open-ended
     work?
@@ -898,9 +898,10 @@ suggestions:
   - id: q-rl-vs-fine-tuning-reasoning
     reason: whether trained skill spreads to other work follows from what reward-based training does for
       reasoning in the first place
+  decided_at: '2026-12-05'
 - id: s-044
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: How far will robots and other physical AI lag behind AI that works on screens?
   id_new: q-physical-ai-lag
@@ -920,9 +921,10 @@ suggestions:
   - source: v-kwSVtQ7dziU
     at: 3266
   depends_on: []
+  decided_at: '2026-12-05'
 - id: s-045
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can the safety training of an openly released model be stripped out by anyone who has its weights?
   id_new: q-open-model-safety-removal
@@ -944,9 +946,10 @@ suggestions:
   - id: q-ai-safety-guarantees
     reason: stripping safety from open weights is one case of whether a model's limits can be made unbreakable
       at all
+  decided_at: '2026-12-05'
 - id: s-046
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: When models are trained against the misbehaviour people catch, do they become honest or just better
     at hiding it?
@@ -968,3 +971,4 @@ suggestions:
   - id: q-see-inside-models
     reason: the worry is about training against what monitoring catches, so it reads best after asking
       what monitoring can catch
+  decided_at: '2026-12-05'

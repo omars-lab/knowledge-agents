@@ -22,7 +22,7 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 49** (score 22): 6 separate speakers answer it; contested: 20 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Rank 17th of 53** (score 23.5): 6 separate speakers answer it; 1 question depends on it; contested: 20 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
@@ -83,7 +83,7 @@ Some models write out their reasoning before answering, and researchers can also
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-training-teaches-hiding]]
 
 ## Where it's discussed on the web
 

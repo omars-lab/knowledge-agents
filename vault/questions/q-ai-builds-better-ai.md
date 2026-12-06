@@ -20,7 +20,7 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 49** (score 16): 4 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Rank 31st of 53** (score 16): 4 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).

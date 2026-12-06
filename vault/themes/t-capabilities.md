@@ -23,6 +23,8 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 10. [[q-small-local-models]] When is a small model run on your own machine good enough?
 11. [[q-open-models-catch-up]] Can openly released models catch up with the best closed ones?
 12. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
+13. [[q-physical-ai-lag]] How far will robots and other physical AI lag behind AI that works on screens?
+14. [[q-skills-transfer-beyond-checkable]] Do skills AI learns on tasks with checkable answers, like code and maths, carry over to open-ended work?
 
 ## How they depend on each other
 
@@ -40,8 +42,11 @@ graph TD
   q_small_local_models["q-small-local-models"]
   q_open_models_catch_up["q-open-models-catch-up"]
   q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
+  q_physical_ai_lag["q-physical-ai-lag"]
+  q_skills_transfer_beyond_checkable["q-skills-transfer-beyond-checkable"]
   q_scaling_continues --> q_reasoning_models
   q_reasoning_models --> q_rl_vs_fine_tuning_reasoning
   q_rl_vs_fine_tuning_reasoning --> q_step_rewards_or_final_reward
+  q_rl_vs_fine_tuning_reasoning --> q_skills_transfer_beyond_checkable
 ```
 <!-- catalog:generated:end -->

@@ -279,3 +279,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   (s-043), how far robots and other physical AI lag behind screen-based AI (s-044), whether anyone
   holding an open model's weights can strip out its safety training (s-045), and whether training
   against caught misbehaviour teaches a model honesty or better hiding (s-046).
+- Omar's yes (2026-12-05, in chat) to s-043..s-046. Four new accepted questions: whether skill
+  learned on checkable tasks carries over to open-ended work (architect, What drives better
+  models), how far physical AI lags screen-based AI (philosopher, What drives better models),
+  whether open weights let anyone strip out safety training (architect, Safety and risk), and
+  whether training against caught misbehaviour teaches hiding (architect, Safety and risk).

@@ -20,7 +20,7 @@ Today's models stop learning once training ends, while people improve at a job w
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 49** (score 14): 3 separate speakers answer it; contested: 8 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
+- **Rank 39th of 53** (score 14): 3 separate speakers answer it; contested: 8 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-dario-amodei]], [[sp-ilija-lichkovski]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-04): 24 relevant links: Hacker News 9, arXiv 4, YouTube 11. First seen Apr 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (3), arXiv cs.CL (2), LangChain (2).
