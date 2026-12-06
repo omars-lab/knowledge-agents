@@ -321,3 +321,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   misspell his name where he introduces himself, and Seth Chandler's lecture (NA87QSvue6Q),
   where neither the details nor the words give his name. Ten new speakers. Three claims refused
   (two for copying 12+ words, one with its time outside its passage).
+- The organizer's thirteenth round (2026-12-06), the first one measured for saturation: of 23
+  newly raised questions, 22 were already covered (96%). Three suggestions on the review page:
+  read whether training teaches hiding after whether models game their rewards (s-051), read
+  whether AI builds better AI after whether skills transfer beyond checkable tasks (s-052), and
+  one new question, whether the most capable models should be released with open weights
+  (s-053). One more round at 80%+ closes new questions.
