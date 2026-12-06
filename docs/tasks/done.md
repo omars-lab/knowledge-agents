@@ -257,3 +257,6 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   round 15 raised: read hidden instructions after safety guarantees (s-040), and two new questions:
   whether looking inside a model or its reasoning can catch unsafe behaviour early (s-041), and
   whether AI building better AI sets off runaway progress (s-042).
+- Omar's yes (2026-12-05, in chat) to s-040..s-042. Hidden instructions are now read after safety
+  guarantees; two new accepted questions: looking inside a model to catch unsafe behaviour
+  (architect, Safety and risk) and AI building better AI (philosopher, What drives better models).

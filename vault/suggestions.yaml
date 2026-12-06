@@ -817,15 +817,16 @@ suggestions:
   decided_at: '2026-12-05'
 - id: s-040
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   question: q-agent-hidden-instructions
   'on': q-ai-safety-guarantees
   reason: whether hidden orders in what an agent reads can ever be fully blocked is one case of whether
     a model's limits can be made unbreakable at all
+  decided_at: '2026-12-05'
 - id: s-041
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Can reading a model's reasoning or looking inside it catch unsafe behaviour before it acts?
   id_new: q-see-inside-models
@@ -849,9 +850,10 @@ suggestions:
   - id: q-reasoning-models
     reason: watching a model's reasoning assumes you know what it means for a model to think in steps
       before it answers
+  decided_at: '2026-12-05'
 - id: s-042
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-05'
   text: Will AI speed up the building of better AI enough to set off runaway progress?
   id_new: q-ai-builds-better-ai
@@ -868,3 +870,4 @@ suggestions:
   - source: v-qfg6aB3mDxA
     at: 804
   depends_on: []
+  decided_at: '2026-12-05'

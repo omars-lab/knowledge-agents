@@ -21,7 +21,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 47** (score 37): 10 separate speakers answer it; contested: 6 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Rank 4th of 49** (score 38.5): 10 separate speakers answer it; 1 question depends on it; contested: 6 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
 - **Answered here by** 10 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-patricia-paskov]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
@@ -119,7 +119,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-agent-hidden-instructions]]
 
 ## Where it's discussed on the web
 
