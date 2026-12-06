@@ -20,8 +20,8 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 55** (score 36): 9 separate speakers answer it; contested: 34 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
-- **Answered here by** 9 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-will-brown]], [[sp-yann-lecun]].
+- **Rank 9th of 55** (score 38): 10 separate speakers answer it; contested: 36 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-sergey-levine]], [[sp-will-brown]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
 - **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
@@ -67,6 +67,8 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-fGKNUvivvnc-20]] For the capital of the state containing Dallas, the model internally represents Texas; replacing that concept with California or the Byzantine Empire yields Sacramento or Constantinople, showing real intermediate steps. (unattributed)
 - [[v-fGKNUvivvnc-26]] A chat model fills in a transcript for an assistant character; to predict that character well it must model the character's thought process, so 'thinking' is a functional claim, likely done differently than in brains. (unattributed)
 - [[v-ot_xLPW13cM-53]] Imitating the vast record of human language yields systems with broad knowledge and internal reasoning, because good imitation requires them; imitating only music videos would not. (unattributed)
+- [[v-qLgGYhZJkVs-06]] Robots can think in images instead of words: imagining a picture of progress toward the goal makes the right action easier, helped by image generators pretrained on internet data. (sp-sergey-levine)
+- [[v-qLgGYhZJkVs-07]] A large vision-language-action model that builds a lightweight world model into its decisions reasons in language and images before acting, and could operate an air fryer it was never trained on. (sp-sergey-levine)
 
 ### Disagrees
 
@@ -98,6 +100,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
 - [[v-a8-QsBHoH94-14]] World-model objectives fit into robot action models, for example predicting a subgoal image before the action, but world models trained on successful demos may imagine success for actions that would fail. (sp-chelsea-finn)
 - [[v-ot_xLPW13cM-52]] AI may return to treating natural language as just an interface over a separate system where knowledge, reasoning and planning live, rather than the language model being the AI. (unattributed)
+- [[v-qLgGYhZJkVs-09]] Robot thinking need not be in text; the physical world calls for picking the right modality, or several at once, such as picturing where a hand should press on a new appliance. (sp-sergey-levine)
 
 ## Depended on by
 

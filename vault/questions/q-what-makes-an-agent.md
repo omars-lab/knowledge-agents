@@ -20,8 +20,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 55** (score 31): 10 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 10 speakers: [[sp-andrej-karpathy]], [[sp-david-chalmers]], [[sp-ian-bremmer]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-sam-bhagwat]].
+- **Rank 11th of 55** (score 35): 12 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-david-chalmers]], [[sp-ian-bremmer]], [[sp-john-robert]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-roger-dearnaley]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -39,6 +39,7 @@ The other agent questions need a shared meaning first.
 - [[v-F8NKVhkZZWI-05]] Besides reasoning and tools, agents need memory: stored records of their own step-by-step thinking and past conversations with the user, which make the experience more personal. (sp-maya-murad)
 - [[v-F8NKVhkZZWI-06]] A popular agent design, ReAct, prompts the model to plan, act through tools, observe the result or error, and iterate on its plan until it reaches a final answer. (sp-maya-murad)
 - [[v-_P9UykEJ3eU-05]] Unlike a search engine that returns links or a chatbot that writes text, an AGI would carry a goal through to the end by itself, such as ordering food, hiring a cook and having dinner ready. (sp-ian-bremmer)
+- [[v-ayF1OJEU8mA-02]] An AI agent is simply an AI that can use tools, and every tool's output becomes more data fed back to it. (sp-john-robert)
 
 ### Adds nuance
 
@@ -51,6 +52,8 @@ The other agent questions need a shared meaning first.
 - [[v-F8NKVhkZZWI-08]] For narrow, well-defined problems a fixed programmed flow is more efficient than an agent, which may loop needlessly; agents pay off for complex, varied tasks like resolving GitHub issues on their own. (sp-maya-murad)
 - [[v-TlX_ft_PQIM-06]] One agent dispatching parallel tool calls still has a single context and frame of reference; the system becomes multi-agent when control flow runs in several places at once, though the line is blurry. (sp-michael-ryan)
 - [[v-UM6sFg_jdlE-03]] Retrieval is broader than vector lookup: it includes BM25 full-text search, grep, globbing, regex and filters, and agentic search means giving an agent such tools to iteratively find and reason over context. (sp-kuba-rogut)
+- [[v-g6pOGrwjSs8-08]] Agentic intelligence is defined here as the capacity to steer the world toward particular desired outcomes, which is what makes conflicting goals between two such systems likely to clash. (sp-roger-dearnaley)
+- [[v-g6pOGrwjSs8-09]] Because language models learn agentic behaviour by distilling vast amounts of human text, they inherit human psychology along with it, including traits like caring about others' goals. (sp-roger-dearnaley)
 - [[v-kwSVtQ7dziU-06]] The next layer beyond a single agent session is a persistent agent that keeps looping in its own sandbox, acts for you while you are not watching, and has richer memory. (unattributed)
 - [[v-kwSVtQ7dziU-08]] From a few prompts, an agent scanned the home network, found an unprotected Sonos system, looked up its API online and played music, all without step-by-step instructions. (sp-andrej-karpathy)
 - [[v-kwSVtQ7dziU-09]] People picture AI as a persona that remembers what they tell it; a raw LLM is just a token generator, so agent wrappers succeed by matching that human expectation. (unattributed)

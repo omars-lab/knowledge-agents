@@ -21,8 +21,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 55** (score 36.5): 12 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
+- **Rank 6th of 55** (score 40.5): 14 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 14 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -86,6 +86,8 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
 - [[v-aI7XknJJC5Q-05]] AI-written work often looks polished yet contains errors people miss; about half of CNET's first 75 AI-written articles had mistakes editors did not catch, the so-called workslop problem. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-19]] A recently reported study found AI systems could actually do only about 2.5 percent of the jobs people tried them on, far below the hopes driving chip demand. (sp-gary-marcus)
+- [[v-ayF1OJEU8mA-15]] AI should be used as an assistant that automates tasks, not a replacement for the person, which means its work always needs to be watched. (sp-john-robert)
+- [[v-cUdl-Cp-LWw-10]] Sixty years on, robots still lack the manipulation skill humans take for granted; useful robots are coming, but slowly, and people will still be needed for many tasks robots cannot do. (sp-ken-goldberg)
 - [[v-g1bqJPEGWHE-25]] AI could do much of a title search, but rules requiring a human to sign off and appear in court will keep such work from being fully automated. (unattributed)
 - [[v-gSAYmPY7YYY-01]] The length of tasks, in human working time, that AI agents can handle is growing very fast, from about one hour late last year to around sixteen hours now. (sp-yoshua-bengio)
 - [[v-h_aA1-R70E8-02]] AI is already superhuman in many ways, yet an expert human working alongside it still gets better results than the AI alone. (unattributed)

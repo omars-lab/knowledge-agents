@@ -21,8 +21,10 @@ visibility: public
 ## Mentioned in
 
 - [[q-small-local-models]] (question, as "small model")
+- [[v-NA87QSvue6Q-24]] (claim, as "small models")
 - [[v-Q15rhEWZPQ4-14]] (claim, as "small models")
 - [[v-a8-QsBHoH94-15]] (claim, as "small model")
+- [[v-ayF1OJEU8mA-18]] (claim, as "small model")
 - [[v-fGKNUvivvnc-07]] (claim, as "small models")
 - [[v-m5pn6XH9rdM-08]] (claim, as "small models")
 - [[v-nT8pZWK8I4U-01]] (claim, as "small language model")

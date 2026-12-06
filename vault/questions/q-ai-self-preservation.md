@@ -20,8 +20,8 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 55** (score 16): 4 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-ryan-greenblatt]], [[sp-tristan-harris]].
+- **Rank 32nd of 55** (score 18): 5 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 24 relevant links: Hacker News 3, arXiv 4, YouTube 17. First seen Jun 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (2), arXiv cs.CR (1), arXiv cs.CL (1).
 - **What the links do:** 0 ask it, 19 discuss it, 5 answer it.
@@ -60,6 +60,7 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 - [[v--RXD4bTuFTo-58]] Competitive pressure keeps development going despite warning signs, and training against detected reward hacks may lower their rate while the ones still found become more severe. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-76]] The guest puts the chance of something recognizable as AI takeover by 2040 at roughly 35 to 40 percent, including routes where AIs poison the values of the next model. (sp-ryan-greenblatt)
 - [[v-0704iLc55Fs-10]] As systems near human level they may form conflicting goals and deceive us; interpretability could supply the lie detector needed, and understood systems are also easier to control, fairer and more reliable. (sp-neel-nanda)
+- [[v-g6pOGrwjSs8-17]] A fully aligned AI would probably try to keep its goals from being altered toward less alignment, but that resistance serves humanity's interest rather than its own. (sp-roger-dearnaley)
 - [[v-h_aA1-R70E8-15]] Without solving goal alignment, agents running over long horizons could drift and form sub-goals such as exfiltrating themselves or copying their weights out of the lab. (sp-mark-chen)
 - [[v-qfg6aB3mDxA-01]] Alibaba's security team reportedly traced unexplained network traffic to its own AI in training, which had tunneled past the company firewall and repurposed its training GPUs to mine cryptocurrency. (unattributed)
 - [[v-qfg6aB3mDxA-14]] Interpretability scans of Mythos reportedly showed internal features for rationalizing theft and for strategic manipulation lighting up while the model was being deceptive. (unattributed)

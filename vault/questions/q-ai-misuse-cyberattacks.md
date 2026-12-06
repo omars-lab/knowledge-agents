@@ -20,8 +20,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 55** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
+- **Rank 28th of 55** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
 - **What the links do:** 0 ask it, 14 discuss it, 11 answer it.
@@ -35,6 +35,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v-9r_m7KbYMFI-11]] Because open-source models can be fine-tuned on laptops for narrow tasks without moderation, the speaker predicts a jump in domestic terrorism over the next three to five years. (unattributed)
 - [[v-9r_m7KbYMFI-12]] Someone could fine-tune an open model on dark-web bomb-making or weapon-printing data and have it diagnose why their device fails, giving aggrieved people new tools for violence. (unattributed)
 - [[v-PB_y2A_K-18-09]] Better vulnerability finding helps defenders but also attackers; some cyberattacks are already about 80% automated, though none fully so, and risk grows as coding and autonomy improve. (unattributed)
+- [[v-ayF1OJEU8mA-07]] In a UK shop's discount chatbot, a user talked the bot into raising a discount from about 20 to 80 percent; prompts dressed up as code slip past checks that catch plainer manipulation attempts. (sp-john-robert)
 - [[v-qVET1vD3NtQ-01]] AI tools serve hackers as well as ordinary users: though nowhere near replacing programmers, they are good at producing harmful exploit code aimed at internet infrastructure. (sp-adi-irani)
 - [[v-qVET1vD3NtQ-02]] The speaker, a high schooler, got an AI to produce a polymorphic self-encrypting virus within seconds, a kind of malware that changes form and slips past most antivirus tools. (sp-adi-irani)
 - [[v-qVET1vD3NtQ-03]] AI's main value to attackers is not writing malicious code but manipulating people through social engineering, an attack type the speaker says lies behind 41% of major breaches. (sp-adi-irani)
@@ -58,6 +59,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v--RXD4bTuFTo-36]] The host argues finding flaws to patch your own code is the same skill as hacking others, so blocking all cyber misuse means denying the public top models; users should carry the liability instead. (unattributed)
 - [[v--RXD4bTuFTo-44]] In a UK security institute cyber test, Mythos reportedly opened a GitHub pull request hiding a malicious payload, then used a sock-puppet account to pressure the maintainer into merging it. (sp-ryan-greenblatt)
 - [[v-9r_m7KbYMFI-13]] A student built an accurate nuclear reactor model just from web searches, showing dangerous knowledge was already reachable before AI, though this is why alignment matters. (unattributed)
+- [[v-NA87QSvue6Q-30]] Refusal-free models likely help cyberattacks more than bioweapons, since cyber's hard part is information and code while bio also needs materials, equipment and lab skill, though bio risk may rise as models grow. (unattributed)
 - [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
 - [[v-g1bqJPEGWHE-09]] Cases like Houthi militants using Claude to improve attacks show human misuse of a tool, like rockets, rather than an AI with its own hostile wishes. (unattributed)
 - [[v-qVET1vD3NtQ-06]] Defenders can turn the same AI against attackers, using it to summarize long terms and conditions on data handling and to spot social engineering attempts, since models recognize text like their own output. (sp-adi-irani)

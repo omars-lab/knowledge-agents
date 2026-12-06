@@ -30,6 +30,7 @@ visibility: public
 - [[v-AHajtuV2h8k-18]] (claim, as "AI agents")
 - [[v-AHajtuV2h8k-19]] (claim, as "AI agent")
 - [[v-RvkbPPZbPgc-01]] (claim, as "AI agents")
+- [[v-ayF1OJEU8mA-02]] (claim, as "AI agent")
 - [[v-gSAYmPY7YYY-01]] (claim, as "AI agents")
 - [[v-qe9QSCF-d88-11]] (claim, as "AI agent")
 - [[sp-maya-murad]] (speaker, as "AI agents")

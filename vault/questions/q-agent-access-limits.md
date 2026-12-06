@@ -22,8 +22,8 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 27th of 55** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
+- **Rank 26th of 55** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-john-robert]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
 - **What the links do:** 1 ask it, 4 discuss it, 32 answer it.
@@ -47,7 +47,15 @@ Agents that act for a business need logins, keys and permissions to its tools an
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-05]] Containment must come before alignment: even a well-aligned model that escapes into the open web and interacts with other agents and people may develop goals of its own. (sp-mustafa-suleyman)
+- [[v-FgxwCaL6UTA-08]] A proposed dual-model design gives tools only to a privileged model that never sees untrusted text, while a quarantined model reads emails and pages and passes results back as opaque variables. (unattributed)
+- [[v-FgxwCaL6UTA-11]] Hooking chatbots up through plugins to private company documents is a major worry, because injected instructions could then reach sensitive data. (unattributed)
 - [[v-X4w2Pkz5tDY-16]] Keeping a pre-built index fresh, including permission metadata from sources like SharePoint, is hard enough that it explains why Anthropic and others abandoned pre-indexing. (sp-george-he)
+- [[v-ayF1OJEU8mA-04]] Instead of running an agent as an autonomous system, treat it like an employee under role-based access, granting only the policies its role needs, as is done for cloud users. (sp-john-robert)
+- [[v-ayF1OJEU8mA-05]] Over-permission is a main way agents get attacked: people grant broad access like searching the whole laptop and web while watching only the result, not the steps taken; never grant delete rights. (sp-john-robert)
+- [[v-ayF1OJEU8mA-06]] Privilege inheritance is another risk: access granted to one resource, such as email, can extend the agent's reach into connected tools like the rest of a Google workspace. (sp-john-robert)
+- [[v-ayF1OJEU8mA-09]] Defending agents borrows cybersecurity's layers: prevent by cutting permissions and sandboxing, filter inputs, and detect through instruction hierarchy checks and constant monitoring. (sp-john-robert)
+- [[v-ayF1OJEU8mA-13]] The speaker starts agents with the least privilege possible and adds rights only when a task fails for lack of them, the way a new intern earns access over time. (sp-john-robert)
+- [[v-ayF1OJEU8mA-16]] Agents should be trusted the way code is: not for being clever, but because they are tested, reviewed and fenced in, with human approval required for finance or user-data actions. (sp-john-robert)
 - [[v-fKfwYXFJbKI-01]] MCP first shipped with no authentication to move fast, and months after auth was added around 2,000 servers still sat open on the internet; new agent protocols should never launch without authorization. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-02]] In a reported attack on Perplexity's Comet browser, a malicious Reddit post led the browsing agent to publicly reply with the user's Gmail address and a token granting access to the account. (sp-alexander-darby)
 - [[v-fKfwYXFJbKI-03]] Because a browser holds email, banking and crypto wallets, agentic browsers with spoofing and exfiltration flaws are unacceptable; such gaps arise mainly from pressure to ship fast, which pushes security aside. (sp-alexander-darby)

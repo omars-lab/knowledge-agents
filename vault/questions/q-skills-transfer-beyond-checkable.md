@@ -22,14 +22,18 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 53rd of 55** (score 4.8): 1 separate speaker answers it; discussed in 6 web links (YouTube 6).
-- **Answered here by** 1 speaker: [[sp-will-brown]].
+- **Rank 50th of 55** (score 9.8): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 6 web links (YouTube 6).
+- **Answered here by** 3 speakers: [[sp-chelsea-finn]], [[sp-nathan-lambert]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
 - **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).
 - **What the links do:** 0 ask it, 2 discuss it, 4 answer it.
 - **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
+
+### Disagrees
+
+- [[v-jQcsVk0KWiQ-03]] Current models can backtrack a little but struggle to restart a failing plan or split a hard task into tractable subtasks; training on math problem solving does not teach this, so it must be added deliberately. (sp-nathan-lambert)
 
 ### Adds nuance
 
@@ -38,6 +42,9 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 - [[v-AQv3qRCG6Gw-04]] Hand-built benchmarks of a few hundred expert tasks do not scale to open-ended work, generalizing outside the training distribution is ill-defined, and RL on a loose reward proxy invites reward hacking. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-10]] Supervision can come free by working backwards: start from a known solution, such as a document answer or a merged PR, then hide it so the model must find it, verifying the easy problem to train the hard one. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-11]] Simulators of tools and web apps, grounded in production traces, give full control of the back end, so the answer can be planted and checked even when the real deployment cannot be verified. (sp-will-brown)
+- [[v-h2E5jDR5OsY-10]] A robot trained with the same recipe folded laundry in a home it had never seen, handling new clothing items while staying reliable. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-15]] Coached step by step in language, the generalist robot model put a sweet potato in an air fryer, an appliance almost absent from its data, with no demonstrations of that task. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-16]] A robot arm with no laundry data at all folded a shirt using skills learned on a very different robot, which the team took as strong evidence of compositional generalization. (sp-chelsea-finn)
 
 ## Depended on by
 

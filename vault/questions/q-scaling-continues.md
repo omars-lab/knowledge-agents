@@ -19,7 +19,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 55** (score 49.5): 11 separate speakers answer it; 1 question depends on it; contested: 12 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 3rd of 55** (score 49.5): 11 separate speakers answer it; 1 question depends on it; contested: 12 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 11 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
