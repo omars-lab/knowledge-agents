@@ -1,20 +1,20 @@
 ---
 id: v-VWk3o3G4ym8-03
-statement: Open-weight models spread permanently with no central way to monitor them; external safeguards can be switched off trivially and safeguards built into the weights can be undone with enough effort.
+statement: Open-weight models spread power and make much safety research possible, perhaps necessary for a good AI future, but they spread permanently, cannot be centrally monitored, and have hard-to-track supply chains.
 source: v-VWk3o3G4ym8
 speaker: sp-stephen-casper
 answers:
-- question: q-open-model-safety-removal
-  stance: agrees
+- question: q-release-open-weights
+  stance: nuance
 new: true
-start_seconds: 190
+start_seconds: 181
 end_seconds: 215
-link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=190s
+link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=181s
 verified_at: '2026-12-06'
 passage_hash: 94e6cab3b851155e
 visibility: public
 ---
 
-# Open-weight models spread permanently with no central way to monitor them; external safeguards can be switched off trivially and safeguards built into the weights can be undone with enough effort.
+# Open-weight models spread power and make much safety research possible, perhaps necessary for a good AI future, but they spread permanently, cannot be centrally monitored, and have hard-to-track supply chains.
 
-[At 3:10 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=190s)
+[At 3:01 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=181s)

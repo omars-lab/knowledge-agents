@@ -1,6 +1,6 @@
 ---
 id: v-CPRS8Ng764Y-05
-statement: On Llama 3 8B-scale models, tamper-resistant training kept bio, chem and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost to general benchmark scores.
+statement: On Llama 3 8B-scale models, tamper-resistant training kept bio, chemical and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost in general benchmark performance.
 source: v-CPRS8Ng764Y
 speaker: sp-mantas-mazeika
 answers:
@@ -15,6 +15,6 @@ passage_hash: cdfc2880c1475ceb
 visibility: public
 ---
 
-# On Llama 3 8B-scale models, tamper-resistant training kept bio, chem and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost to general benchmark scores.
+# On Llama 3 8B-scale models, tamper-resistant training kept bio, chemical and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost in general benchmark performance.
 
 [At 4:01 in the video](https://www.youtube.com/watch?v=CPRS8Ng764Y&t=241s)

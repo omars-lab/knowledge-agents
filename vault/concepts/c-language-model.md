@@ -33,7 +33,7 @@ visibility: public
 - [[v-BzvsYe60epQ-07]] (claim, as "language models")
 - [[v-BzvsYe60epQ-09]] (claim, as "language models")
 - [[v-BzvsYe60epQ-17]] (claim, as "language models")
-- [[v-CPRS8Ng764Y-02]] (claim, as "large language model")
+- [[v-CPRS8Ng764Y-03]] (claim, as "language models")
 - [[v-F8NKVhkZZWI-03]] (claim, as "language model")
 - [[v-F8NKVhkZZWI-04]] (claim, as "language model")
 - [[v-FgxwCaL6UTA-06]] (claim, as "language models")

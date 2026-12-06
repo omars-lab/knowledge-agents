@@ -331,3 +331,10 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   after whether models game their rewards, and whether AI builds better AI after whether skills
   transfer beyond checkable tasks. New accepted question: whether the most capable models should
   be released with open weights (philosopher, Safety and risk).
+- Round 19 (2026-12-06): the new open-weights question has its first answers and two named
+  speakers, so all 56 accepted questions have two. Web research kept 3 links (Reddit refused
+  with HTTP 403). Stephen Casper's (VWk3o3G4ym8) and Mantas Mazeika's (CPRS8Ng764Y) talks were
+  read again with the new question offered: 5 new claims, 9 already had, 1 refused for a time
+  outside its passage. `prepare_batch.py` now removes a video's earlier answers file when it
+  writes a fresh batch, as `name_speakers.py --prepare` already did: the claim reader may not read
+  the old file, so it could not overwrite it on a re-read.

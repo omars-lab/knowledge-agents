@@ -1,20 +1,20 @@
 ---
 id: v-VWk3o3G4ym8-06
-statement: Assessing the risk of an open-weight release realistically requires tampering evaluations where red teamers get the weights, yet such evaluations are rarely adopted and the right benchmarks are unsettled.
+statement: Removing biohazard material from pretraining data made models about ten times more resistant to harmful fine-tuning than post-training baselines, though it is only a proof of concept and precise curation at scale is hard.
 source: v-VWk3o3G4ym8
 speaker: sp-stephen-casper
 answers:
-- question: q-safety-check-before-release
+- question: q-open-model-safety-removal
   stance: nuance
 new: true
-start_seconds: 445
-end_seconds: 478
-link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=445s
+start_seconds: 361
+end_seconds: 395
+link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=361s
 verified_at: '2026-12-06'
-passage_hash: f035a57dfbc21c9a
+passage_hash: 7143ac090c9301a6
 visibility: public
 ---
 
-# Assessing the risk of an open-weight release realistically requires tampering evaluations where red teamers get the weights, yet such evaluations are rarely adopted and the right benchmarks are unsettled.
+# Removing biohazard material from pretraining data made models about ten times more resistant to harmful fine-tuning than post-training baselines, though it is only a proof of concept and precise curation at scale is hard.
 
-[At 7:25 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=445s)
+[At 6:01 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=361s)

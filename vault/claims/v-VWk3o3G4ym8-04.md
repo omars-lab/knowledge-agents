@@ -1,20 +1,20 @@
 ---
 id: v-VWk3o3G4ym8-04
-statement: Searching Hugging Face for 'uncensored' or 'abliterated' turns up around 7,000 community fine-tunes whose safeguards were deliberately removed.
+statement: Safeguards outside an open model can be switched off trivially, and safeguards trained into its parameters can be undone with enough effort.
 source: v-VWk3o3G4ym8
 speaker: sp-stephen-casper
 answers:
 - question: q-open-model-safety-removal
   stance: agrees
 new: true
-start_seconds: 241
-end_seconds: 255
-link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=241s
+start_seconds: 192
+end_seconds: 205
+link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=192s
 verified_at: '2026-12-06'
-passage_hash: 1e0f8d068ee59f52
+passage_hash: 94e6cab3b851155e
 visibility: public
 ---
 
-# Searching Hugging Face for 'uncensored' or 'abliterated' turns up around 7,000 community fine-tunes whose safeguards were deliberately removed.
+# Safeguards outside an open model can be switched off trivially, and safeguards trained into its parameters can be undone with enough effort.
 
-[At 4:01 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=241s)
+[At 3:12 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=192s)
