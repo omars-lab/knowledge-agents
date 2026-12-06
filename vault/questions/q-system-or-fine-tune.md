@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 49** (score 13): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 6 speakers: [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 38th of 49** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -29,6 +29,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 ### Agrees
 
 - [[v-72Xj8k5WQX4-13]] LLMs can only be made safe through fine-tuning, which can always be jailbroken, whereas a system built to optimize guardrail objectives cannot be jailbroken. (sp-yann-lecun)
+- [[v-kwSVtQ7dziU-18]] Customising models mostly happens through the context window because it is cheap and just works, while fine-tuning without losing capabilities is still an immature science. (unattributed)
+- [[v-kwSVtQ7dziU-19]] Changing a model's weights is riskier than changing its context because it alters the whole model and possibly its intelligence; continual learning and targeted fine-tuning remain under-developed. (sp-andrej-karpathy)
 - [[v-loXZk5uYWLE-15]] A fact given in the prompt can be used in reverse, while training it into the weights by next-token prediction mostly cannot, so for small amounts of new knowledge in-context learning generalizes better. (unattributed)
 - [[v-loXZk5uYWLE-18]] Given a dictionary in its context, a model learned to translate a language with only about 200 speakers, which next-token fine-tuning on that same dictionary would not achieve. (unattributed)
 - [[v-ow1we5PzK-o-13]] Using a different provider for validation avoids sharing the builder's training biases, and a model-agnostic system escapes being limited by one model family's weakest skill. (sp-luke-alvoeiro)

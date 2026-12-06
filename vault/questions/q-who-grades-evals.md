@@ -21,8 +21,8 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 49** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 7 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]].
+- **Rank 30th of 49** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 8 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 
 ## Answers
@@ -49,6 +49,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 - [[v-kIvjiH8yJoU-05]] An LLM judge scoring single answers on its own is too optimistic compared with human annotations, tending to agree and find some tangential relevance in weak answers. (sp-fernando-rejon-barrera)
 - [[v-kIvjiH8yJoU-08]] Judge verdicts hide nuance: the judge may prefer one answer to an ambiguous query when what you actually want is a clarifying question, so humans must look at individual cases, not just numbers. (unattributed)
 - [[v-kIvjiH8yJoU-10]] Showing both answers side by side with their cited documents lets a subject-matter expert quickly check whether citations and the judge's explanation make sense, keeping a human in the loop. (unattributed)
+- [[v-kwSVtQ7dziU-13]] Autonomous research loops suit only tasks with objective, easy-to-check metrics, such as faster CUDA kernels with identical behaviour; if you cannot evaluate something, you cannot hand it to such a loop. (sp-andrej-karpathy)
 - [[v-lcl0eYM0w_w-06]] Across thousands of test questions, a model that guesses a birthday it does not know outscores a careful model that says it doesn't know, so accuracy-only scoreboards favor guessing. (unattributed)
 - [[v-ow1we5PzK-o-05]] Giving each feature to a worker with fresh context, and validating whole-system behaviour end to end rather than only linting and unit tests, is what keeps multi-day agent runs from drifting. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-06]] Tests an agent writes after building a feature mirror the code rather than the intent, so they confirm choices instead of catching bugs; correctness criteria should be fixed before any code is written. (sp-luke-alvoeiro)

@@ -21,8 +21,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 49** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]].
+- **Rank 17th of 49** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
@@ -61,10 +61,12 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-WJ-GMcvg1fs-23]] Relying on tools is old, as with maps and calculators; with AI, developers' mental work shifts from writing code toward specifying requirements and verification. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-32]] Like the industrial revolution, AI will shift roles, but she expects demand for software engineers to grow rather than shrink because more software capacity fuels appetite for more software. (unattributed)
 - [[v-WJ-GMcvg1fs-39]] A software system includes what its people know, not just the code, and AI is blurring the boundaries between program manager, developer and designer roles. (sp-margaret-anne-storey)
+- [[v-kwSVtQ7dziU-02]] The ordinary software engineer's default workflow changed completely within a few months, a shift most people outside the field have not noticed. (unattributed)
 - [[v-qfg6aB3mDxA-21]] Friends at AI labs reportedly say AI now writes essentially all of the code at those companies, which helps explain their rapid growth. (unattributed)
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-17]] Using swarms of subagents, an AI can now grasp a large codebase in under an hour about as well as a human does in weeks, though not with a two-year veteran's depth. (sp-ryan-greenblatt)
 - [[v-4kXxgpZo7lE-02]] Researchers writing in MIT Sloan Management Review argue AI-generated code piles up technical debt at a new scale, and that this debt is harder to spot and fix than ordinary coding problems. (unattributed)
 - [[v-4kXxgpZo7lE-03]] AI-written code tends to run but not fit the wider architecture, so while output speeds up, code quality falls and the ongoing cost of that debt is higher than for hand-written code. (unattributed)
 - [[v-4kXxgpZo7lE-04]] An early warning sign of AI-driven debt is fragility: unexplained bugs that pull senior engineers into root-cause hunts, after an initial burst of speed turns into tangled code that slows everything. (unattributed)
@@ -118,6 +120,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-WJ-GMcvg1fs-14]] AI can both amplify and erode understanding: with habits like pausing to read code, asking an assistant to explain unclear parts helps repair cognitive debt and can flag areas teammates have neglected. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-25]] Using token consumption as a performance metric repeats the lines-of-code mistake in worse form, especially when firms skip giving teams time, safety and cross-team sharing to learn the tools. (sp-margaret-anne-storey)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
+- [[v-kwSVtQ7dziU-24]] By the Jevons paradox, as with ATMs leading to more bank branches and tellers, cheaper software should raise demand for it, so he is cautiously optimistic about software engineering jobs. (sp-andrej-karpathy)
 - [[v-sf5g7ebcW0Y-01]] Developers face a choice between using AI everywhere, which floods maintainers and costs money and energy, and using it sparingly, which brings back the careful engineering work AI was meant to remove. (sp-gabe-goodhart)
 
 ## Depended on by

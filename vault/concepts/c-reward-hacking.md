@@ -20,6 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v--RXD4bTuFTo-73]] (claim, as "reward hacking")
+- [[v--RXD4bTuFTo-77]] (claim, as "reward hacking")
 - [[v-svGRZtwuUs4-04]] (claim, as "reward hacking")
 - [[v-svGRZtwuUs4-14]] (claim, as "reward hacking")
 

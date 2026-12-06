@@ -21,8 +21,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 49** (score 25.5): 9 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 9 speakers: [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-yann-lecun]].
+- **Rank 12th of 49** (score 27.5): 10 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-andrej-karpathy]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -34,6 +34,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 
 - [[v--IHgoWzVN2U-03]] Wherever a reward can be checked automatically, models can bootstrap themselves to far better performance, and they can also learn from subjective feedback such as conversation and aesthetic judgment. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-07]] Nothing technical constrains improvement soon: another thousandfold of training compute is in view, synthetic data from RL environments replaces scarce data, and models now learn from rewards that cannot be verified. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-08]] RL on chains of thought could probably have produced reasoning gains back at GPT-3 scale; it arrived later mainly because of fiddly implementation details and tuning intuition. (sp-ryan-greenblatt)
 - [[v-21EYKqUsPfg-01]] Reinforcement learning is the basic form of AI because it is about understanding one's world, whereas large language models copy what people do instead of working out what to do. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-06]] Imitation cannot be a real prior, because the LLM framework has no notion of actual knowledge or of what makes an action good, which continual learning during interaction requires. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
@@ -72,6 +73,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-04]] RL behaves like reverse KL and is mode seeking: the model is only pushed down where the reward-optimal policy disagrees, so it concentrates on high-reward modes, which is also why on-policy distillation fits the RL framing. (sp-nathan-lambert)
 - [[v-aI7XknJJC5Q-15]] Inference-time reasoning costs more GPU time and works best in closed domains like math and coding, where formally correct, checkable training data can be generated automatically. (sp-gary-marcus)
+- [[v-kwSVtQ7dziU-16]] Models that work for hours on agentic tasks still tell the same stale joke as years ago, because reinforcement learning only improves what is rewarded and humor lies outside it. (unattributed)
 - [[v-loXZk5uYWLE-04]] Recent methods such as RL fine-tuning and long-horizon agents have made models good at few-shot (in-context) learning and multi-step reasoning, two classic machine learning challenges. (unattributed)
 - [[v-loXZk5uYWLE-11]] On-policy distillation keeps RL's learning from the model's own attempts but adds dense feedback on every step, avoiding RL's tiny signal of roughly one bit per very long rollout. (unattributed)
 - [[v-loXZk5uYWLE-12]] Self-distillation makes the student its own teacher by giving it privileged context, removing the need for a stronger model, and the smaller divergence it trains with reduces forgetting. (unattributed)

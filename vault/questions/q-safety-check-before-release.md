@@ -23,8 +23,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 49** (score 16.5): 5 separate speakers answer it; contested: 12 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
-- **Answered here by** 5 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]].
+- **Rank 22nd of 49** (score 20.5): 7 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Answered here by** 7 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
 - **What the links do:** 0 ask it, 9 discuss it, 1 answer it.
@@ -34,6 +34,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 
 ### Agrees
 
+- [[v--RXD4bTuFTo-73]] Fixes may only overfit away visible incidents, and labs' current public transparency is too thin for outsiders to tell whether reward hacking has truly been solved. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-74]] Ordinary measures such as real remediation, evaluations, transparency outsiders can check and targeted government rules might suffice, but they slow things down, so a rushed race makes mismanagement likely. (sp-ryan-greenblatt)
 - [[v-HPf3LeUWnxw-01]] Running pilot audits of frontier AI feeds policy, standards and open-source tooling; standards matter most while there is no policy, and later shape it. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-05]] Frontier AI evaluation is young and entirely voluntary, so it lacks rules on who counts as a qualified evaluator and how to handle conflicts of interest, unlike financial auditing where the SEC sets clear rules. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-09]] A pilot ran a frontier Gemini model against a real ML Commons benchmark inside a secure enclave where neither side saw the other's asset, showing engineering can resolve the privacy and security barriers to independent audits. (sp-patricia-paskov)
@@ -53,6 +55,9 @@ Today labs mostly test their own models and decide for themselves when to launch
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-27]] The host reports Mythos was used inside Anthropic from February but reached the public only around June, with government involvement adding delay, as labs and governments hold back frontier models. (unattributed)
+- [[v-0704iLc55Fs-09]] A model that sees it is against its interest could deliberately underperform on dangerous-capability evaluations, and catching this by reading its reasoning relies on the model believing nobody is watching. (sp-neel-nanda)
+- [[v-0704iLc55Fs-16]] Promises or regulations requiring LLM products to be fully transparent or explainable are premature, because explaining these models is still an unsolved scientific problem. (sp-neel-nanda)
 - [[v-HPf3LeUWnxw-03]] The claim that only about 50 people can audit frontier AI counts only model-level evaluators; auditing also covers compute and governance, and many evaluators are invisible because their work was done under NDA. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-06]] Independence worries cut both ways, since even a big consultancy named as an outside evaluator has a business contract with the lab; use every evaluator now, but build standards and regulation so audits become credible to the public. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-07]] Auditors and evaluators should produce and verify evidence, while the power to decide rests with a separate external decision-maker, which keeps auditors from becoming an unaccountable layer. (sp-patricia-paskov)

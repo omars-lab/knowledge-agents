@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 49** (score 41.5): 8 separate speakers answer it; 1 question depends on it; contested: 12 agree, 9 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]].
+- **Rank 2nd of 49** (score 47.5): 10 separate speakers answer it; 1 question depends on it; contested: 12 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-alex-lebrun]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -45,6 +45,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 ### Disagrees
 
+- [[v--RXD4bTuFTo-21]] Labs keep models smaller than expected, trading some final performance for faster iteration, because several big runs like GPT-4.5 disappointed and algorithmic progress is so fast. (sp-ryan-greenblatt)
 - [[v-AQZF_jJeMJs-07]] Reasoning-model work like OpenAI's Strawberry kept AI progress going; with pretraining alone we would have only RLHF-tuned chatbots and no agentic capability. (unattributed)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-aI7XknJJC5Q-03]] Projecting scaling laws forward to reach intelligence is naive, like assuming a baby that doubled its weight in a month will keep doubling until it weighs a trillion pounds. (sp-gary-marcus)
@@ -58,6 +59,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-07]] Nothing technical constrains improvement soon: another thousandfold of training compute is in view, synthetic data from RL environments replaces scarce data, and models now learn from rewards that cannot be verified. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-13]] The host credits much recent model improvement to a multi-billion-dollar industry that turns expert human judgment into RL environments and fine-tuning traces, not just to bigger compute. (unattributed)
+- [[v--RXD4bTuFTo-19]] Most gains in pre-training data came from better curation, filtering and scraping, which is effectively algorithmic progress, rather than from paying human experts to write data. (sp-ryan-greenblatt)
 - [[v-21EYKqUsPfg-14]] LLMs both scale with compute and pack in human knowledge, so whether they fit the bitter lesson is open; they may hit the limits of internet data and be overtaken by systems that learn from experience. (unattributed)
 - [[v-21EYKqUsPfg-17]] Starting from human knowledge and adding scalable methods later is fine in principle, but historically researchers get stuck in the human-knowledge approach and lose out. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-18]] The scalable method is learning from experience toward a goal, trying things and seeing what works; LLMs try to do without a goal or sense of better and worse, which starts in the wrong place. (unattributed)
@@ -75,6 +78,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-Q15rhEWZPQ4-10]] Perplexity tracks parameter count very cleanly, but the model with the best perplexity is not always best on downstream tasks, so transfer from scaling-law gains to real ability is uncertain. (unattributed)
 - [[v-Q15rhEWZPQ4-13]] Kaplan's laws drove the GPT-3 era toward giant models, but DeepMind's Chinchilla work showed those models were far too big for their compute and that roughly 20 training tokens per parameter is optimal. (unattributed)
 - [[v-Q15rhEWZPQ4-14]] The gap between Kaplan's and Chinchilla's prescriptions came from small choices: excluding output-layer parameters, poor learning-rate warm-up for small models and one fixed batch size; fixing them reproduces Chinchilla. (unattributed)
+- [[v-h_aA1-R70E8-13]] Whether each new model can need less compute rather than more is unresolved; training compute keeps rising and some argue each increment of intelligence is getting less efficient. (sp-sarah-wang)
 - [[v-m5pn6XH9rdM-02]] Model quality comes from algorithmic efficiency multiplied by resources, so better results can come from smarter learning algorithms rather than only from more compute. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-03]] Algorithmic progress is real and underrated: image classifiers became about 44 times more efficient without extra compute, and language models need half the compute for the same result roughly every eight months. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-04]] Training choices matter enormously: in one experiment a merely suboptimal learning rate cost about a twofold difference in training speed. (sp-percy-liang)

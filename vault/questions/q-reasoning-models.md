@@ -20,7 +20,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 49** (score 17): 4 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 29th of 49** (score 17): 4 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
@@ -36,6 +36,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-21EYKqUsPfg-09]] The interviewer counters that in chain-of-thought a model will notice its approach to a math problem is wrong and restart with another, so some flexible self-correction exists within context. (unattributed)
 - [[v-F8NKVhkZZWI-03]] Letting a language model plan and break a hard problem into parts, adjusting the plan when stuck, gives better odds of success than taking its first quick answer. (sp-maya-murad)
 - [[v-aI7XknJJC5Q-14]] Reasoning models make several passes instead of one fixed-time pass, spending longer on harder problems, apparently by imitating people talking through steps, though nobody has made this work well everywhere. (unattributed)
+- [[v-fGKNUvivvnc-17]] A model can sometimes notice after giving an answer that it may be wrong, but it needs to write the answer out first to reflect on it. (unattributed)
 - [[v-loXZk5uYWLE-06]] Reasoning in token space gives a model a sense of steps unfolding in time, so it can compose operations instead of acting statelessly, and that makes it much more capable. (unattributed)
 - [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
@@ -54,6 +55,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-0dRouBLcvMs-07]] Even when explicitly allowed to say it didn't know, chatbots guessed several different wrong birthdays; only a thinking mode that searched for over a minute finally admitted it did not know. (unattributed)
 - [[v-72Xj8k5WQX4-11]] A stronger design than fixed forward passes searches at inference time for an action sequence whose outcome, predicted by an internal world model, best meets a task objective; it needs a world model. (sp-yann-lecun)
 - [[v-aI7XknJJC5Q-02]] In Kahneman's terms, neural networks resemble fast, reflexive System 1 thinking and have never been good at slow, deliberate System 2 reasoning, and they still are not. (sp-gary-marcus)
+- [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
 - [[v-xCRvOUykOX0-06]] Sampling many answers and returning the most common one buys accuracy only sometimes; on subtle tasks the gains plateau because the same reasoning mistakes recur across samples. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-12]] In practice both are combined: supervised fine-tuning bootstraps consistent formats and instruction following, while reinforcement learning makes reasoning generalize to new, unseen variants of a task. (sp-nikita-namjoshi)
 

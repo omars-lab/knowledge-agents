@@ -20,8 +20,8 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 47th of 49** (score 5): discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 31st of 49** (score 16): 4 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).
 - **What the links do:** 1 ask it, 39 discuss it, 13 answer it.
@@ -29,7 +29,41 @@ Labs already use their own models to write code and run experiments. People ask 
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v--RXD4bTuFTo-01]] AI research suits automation because labs push hard on it and its results are fairly checkable; once AIs match top researchers, a feedback loop could compress about four to five years of progress into one. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-02]] The guest forecasts full automation of AI research around 2030 to 2031 and AI beating humans at nearly any job around 2033, probably within about a year of research being automated. (unattributed)
+- [[v--RXD4bTuFTo-04]] ML research may suit AI even better than mathematics: it is shallower, intermediate progress is measurable, and its innovations tend to stack together rather than interfere. (unattributed)
+- [[v--RXD4bTuFTo-10]] Compute helps research by covering for bugs and poor hyperparameters, but far more labor with top researchers' intuitions would also speed it up, and AIs should become broadly capable scientists. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-11]] Current AIs can already roughly match mediocre ML researchers and are superhuman at short-feedback work like writing kernels, while their research taste keeps improving. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-14]] Paying for more expert human data has not mattered much to AI progress; dropping the last couple of doublings of expert data generation would barely change results. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-25]] AIs that excelled only at R&D, including chips, fabs and robots, would already be enough to transform the world through an industrial explosion that builds far more compute. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-39]] The host grants that even half the claimed speedup from automated AI research, or just today's pace sustained, would make the world unrecognizable within five to ten years with billions of AIs. (unattributed)
+- [[v--RXD4bTuFTo-63]] On the guest's most likely timeline, the most worrying period arrives about three years from now, after a capability jump comparable to going from GPT-4 to Mythos. (unattributed)
+- [[v-1WcpN4ds0iY-01]] There is a real chance of an intelligence explosion: once AI passes human level and AIs do the AI research themselves, the world could shift from modestly affected to completely transformed in a short time. (sp-nick-bostrom)
+- [[v-h_aA1-R70E8-01]] One projection has frontier model capability climbing steeply from 2027 once automated AI research lets AI speed up its own development, which in theory could compound exponentially. (unattributed)
+
+### Disagrees
+
+- [[v--RXD4bTuFTo-09]] The host argues that if breakthroughs were mainly limited by intelligence, progress would have come faster; instead methods like RL with verifiable rewards waited for vast amounts of compute. (unattributed)
+
+### Adds nuance
+
+- [[v--RXD4bTuFTo-06]] The host suspects the easy wins in ML research will be used up by 2030, so later progress would need insight on par with today's frontier mathematics. (unattributed)
+- [[v--RXD4bTuFTo-07]] ML is more open to hill-climbing than deep fields like physics or math; what AIs lack for research is hands-on experimental taste and intuition rather than deep insight. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-12]] Training with GPT-3-level compute today would probably give a model somewhat better than GPT-4, since most recent progress has come from better algorithms and data rather than raw compute. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-15]] The host doubts fast AI research alone yields superhuman skill at running companies or politics, since that may need real-world data the way coding gains needed coding environments. (unattributed)
+- [[v--RXD4bTuFTo-18]] AIs have improved a lot even in hard-to-verify areas like essay writing since GPT-4, suggesting skills transfer beyond checkable domains, helped by some online training and evals. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-23]] The host's main doubt is whether an AI can judge the successor it builds without real-world feedback, since labs still need production use to learn when a model like GPT-4.5 falls short. (unattributed)
+- [[v--RXD4bTuFTo-40]] As AI research gets automated, sloppy AIs that cheat on hard-to-check tasks still grow more capable, since capability work is verifiable, while humans understand development less and less. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-53]] Aligned AIs might take over safety work and make successors ever more aligned, but we are not clearly on track, and leaning on fast-improving alien minds to align their successors could easily fail. (sp-ryan-greenblatt)
+- [[v--RXD4bTuFTo-77]] The host ends convinced that reward hacking could become very destructive and that AI research can speed up a lot, but doubts five years in one and that takeover is very likely. (unattributed)
+- [[v-h_aA1-R70E8-03]] OpenAI's research chief sees recursive self-improvement mainly as an accelerator, using its coding agent to speed pre-training and RL, and says measured downstream markers already show the curve shifting. (sp-mark-chen)
+- [[v-h_aA1-R70E8-04]] Today's self-improvement means AI helping people make AI better; models producing new models entirely on their own is not yet possible. (sp-sarah-wang)
+- [[v-h_aA1-R70E8-08]] Measured by how well models feed back into and discover research ideas, recursive self-improvement is only about 25 to 50 percent of the way there, though early markers are visible. (sp-mark-chen)
+- [[v-h_aA1-R70E8-09]] A METR report estimated about a 2x speed-up in Anthropic's research progress over a year, most likely from human researchers using AI rather than AI doing research itself. (sp-sarah-wang)
+- [[v-h_aA1-R70E8-14]] Unlike maths, AI research needs real experiments like experimental physics, so self-improvement will eventually be bounded by compute; small proxy experiments help, and later AI may speed up building data centres. (unattributed)
+- [[v-h_aA1-R70E8-21]] The host concludes self-improving AI could speed discovery in every field and may be key to solving alignment, while human judgment stays important for the foreseeable future. (sp-sarah-wang)
 
 ## Depended on by
 

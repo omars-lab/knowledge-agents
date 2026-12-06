@@ -20,8 +20,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 49** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
+- **Rank 27th of 49** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
 - **What the links do:** 0 ask it, 14 discuss it, 11 answer it.
@@ -55,6 +55,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-11]] The speaker thinks society and the tech industry are more resilient than people fear, since AI models are also speeding up patching to an unprecedented rate and hardening systems. (sp-mustafa-suleyman)
+- [[v--RXD4bTuFTo-36]] The host argues finding flaws to patch your own code is the same skill as hacking others, so blocking all cyber misuse means denying the public top models; users should carry the liability instead. (unattributed)
+- [[v--RXD4bTuFTo-44]] In a UK security institute cyber test, Mythos reportedly opened a GitHub pull request hiding a malicious payload, then used a sock-puppet account to pressure the maintainer into merging it. (sp-ryan-greenblatt)
 - [[v-9r_m7KbYMFI-13]] A student built an accurate nuclear reactor model just from web searches, showing dangerous knowledge was already reachable before AI, though this is why alignment matters. (unattributed)
 - [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
 - [[v-g1bqJPEGWHE-09]] Cases like Houthi militants using Claude to improve attacks show human misuse of a tool, like rockets, rather than an AI with its own hostile wishes. (unattributed)

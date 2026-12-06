@@ -20,8 +20,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 8th of 49** (score 29): 8 separate speakers answer it; 2 questions depend on it; contested: 5 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-val-bercovici]].
+- **Rank 9th of 49** (score 31): 9 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 9 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-ryan-greenblatt]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -31,6 +31,7 @@ may not be now.
 
 ### Agrees
 
+- [[v--RXD4bTuFTo-12]] Training with GPT-3-level compute today would probably give a model somewhat better than GPT-4, since most recent progress has come from better algorithms and data rather than raw compute. (sp-ryan-greenblatt)
 - [[v-6hQL9dbnNqA-03]] API bills that seem trivial in a demo grow huge at scale, so a locally served model with near-zero marginal cost per request can decide whether a product is viable or loses money per call. (sp-maddy)
 - [[v-CkA1zF6QB-s-04]] Because building software is now cheaper than ever, a wave of new AI labs and fast-growing startups are fighting over engineers, so skilled, up-to-date engineers have plenty of options. (sp-gagan-biyani)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
@@ -44,6 +45,7 @@ may not be now.
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-20]] The host notes output token prices rose only from about $30 for GPT-4 to about $50 for Mythos, implying active model size grew slower than the scaling era would suggest. (unattributed)
 - [[v-4e3Gd7CruCU-10]] Robots differ from software because building, maintaining and replacing them has real costs, so robotics will take longer to move GDP than people expect. (sp-lyn-alden)
 - [[v-4gBGRsR7d48-14]] Open models improve mainly by distilling from OpenAI and Anthropic models, which both labs have now blocked, and open models still need data centers that are economically viable, which remains unproven. (sp-ed-zitron)
 - [[v-4gBGRsR7d48-16]] Agentic products add cost on top of already expensive GPU compute, since each needs its own virtual machine and memory, while bringing in little revenue and seeing little use for things like shopping. (unattributed)

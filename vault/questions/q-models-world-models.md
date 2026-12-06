@@ -20,8 +20,8 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 49** (score 26): 4 separate speakers answer it; contested: 22 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 8th of 49** (score 32): 7 separate speakers answer it; contested: 33 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
 - **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
@@ -34,6 +34,7 @@ Some researchers say models already hold a working picture of how the world beha
 ### Agrees
 
 - [[v--BcuCmf00_Y-12]] Being trained only to minimize text prediction error does not limit what a model represents; like fitness maximization in evolution, it can produce deep models of the world. (sp-david-chalmers)
+- [[v-0704iLc55Fs-07]] A tiny model trained on clock arithmetic learned on its own to add hours as rotations around a circle, an algorithm that could be read back out of its weights. (sp-neel-nanda)
 - [[v-21EYKqUsPfg-02]] The interviewer argues that predicting trillions of tokens of internet text forces a model to build a world model, and that LLMs hold the strongest world models AI has produced so far. (unattributed)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-04]] The speaker holds that intelligence requires grounding in the physical world, against philosophers and language researchers who think text alone can suffice. (sp-yann-lecun)
@@ -54,6 +55,16 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-MKNbDYlFCFA-11]] Because a world model builds a more deterministic internal picture of the world, it should allow accurate longer-term planning and unlock agent automation in industries that cannot tolerate mistakes. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-12]] World models are a decade-old idea that began working about a year ago with JEPA self-supervised training, putting them roughly where transformers stood in 2018 before being scaled. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-16]] World models and LLMs will work in tandem like brain regions: language areas handle speech while the prefrontal cortex models the world, and people with damaged language areas still act intelligently. (sp-alex-lebrun)
+- [[v-fGKNUvivvnc-01]] Next-word prediction is deceptively simple: to predict hard tokens, such as the result after an equals sign, a model must compute the answer itself and reason about the process that produced the text. (unattributed)
+- [[v-fGKNUvivvnc-02]] Just as evolution's goal of reproduction gave humans plans, concepts and goals, the next-word objective shapes models to develop intermediate goals and abstractions; the model need not see itself as predicting words. (unattributed)
+- [[v-fGKNUvivvnc-03]] Interpretability researchers aim to map a model's answer as a flowchart of concepts it passes through, from words and objects up to goals, emotional states and models of what the user is thinking. (unattributed)
+- [[v-fGKNUvivvnc-04]] Rather than guessing which concepts a model holds, hypothesis-free methods surface the abstractions it actually uses, and these often turn out surprising or odd from a human point of view. (unattributed)
+- [[v-fGKNUvivvnc-05]] Claude's Golden Gate Bridge feature fires for the name, for a drive from San Francisco to Marin and for a picture of the bridge, showing a robust concept rather than word autocompletion. (sp-josh-batson)
+- [[v-fGKNUvivvnc-06]] One addition circuit for numbers ending in 6 and 9 also fires when inferring a journal volume's year from its founding date, showing the model reuses general computation instead of memorizing each fact. (unattributed)
+- [[v-fGKNUvivvnc-07]] In larger models, concepts such as 'big' are shared across French, English and Japanese, a language-independent space of thought, while small models kept separate representations per language. (unattributed)
+- [[v-fGKNUvivvnc-19]] When writing a rhyming couplet the model picks the rhyme word before the second line; swapping that planned word for 'green' makes it write a different line that coherently ends in green. (unattributed)
+- [[v-fGKNUvivvnc-20]] For the capital of the state containing Dallas, the model internally represents Texas; replacing that concept with California or the Byzantine Empire yields Sacramento or Constantinople, showing real intermediate steps. (unattributed)
+- [[v-fGKNUvivvnc-26]] A chat model fills in a transcript for an assistant character; to predict that character well it must model the character's thought process, so 'thinking' is a functional claim, likely done differently than in brains. (unattributed)
 - [[v-ot_xLPW13cM-53]] Imitating the vast record of human language yields systems with broad knowledge and internal reasoning, because good imitation requires them; imitating only music videos would not. (unattributed)
 
 ### Disagrees
@@ -81,6 +92,7 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-72Xj8k5WQX4-19]] World models should work in an abstract space, not act as simulators, digital twins or generative video systems; video generators labelled world models are not world models. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-21]] Action-conditioned world models trained with SIGReg on a single GPU already plan simple simulated robot tasks decently, though the method still needs scaling up. (sp-yann-lecun)
 - [[v-72Xj8k5WQX4-25]] Researchers, especially in academia, should drop generative models and LLM work in favor of joint embedding architectures and energy-based models if they care about intelligence. (sp-yann-lecun)
+- [[v-G85qi0_17YE-06]] Like patterns of activity in brain imaging, language models represent concepts such as car, tree or dog as directions in their high-dimensional activation space rather than as single neurons. (sp-david-louapre)
 - [[v-MKNbDYlFCFA-01]] Framing LLMs against world models is a false contest staged for drama; the two can coexist, cooperate, and either might eventually grow out of the other. (unattributed)
 - [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
 - [[v-ot_xLPW13cM-52]] AI may return to treating natural language as just an interface over a separate system where knowledge, reasoning and planning live, rather than the language model being the AI. (unattributed)

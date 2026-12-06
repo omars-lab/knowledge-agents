@@ -21,8 +21,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 25th of 49** (score 17): 6 separate speakers answer it; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 24th of 49** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-mark-chen]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -78,6 +78,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-aI7XknJJC5Q-06]] Systems built on memorized training data fail when something falls far outside it, as when a summoned Tesla drove into a multimillion-dollar jet it had no category for. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-09]] An AAAI survey of mostly academic and industry researchers found about 85 percent believed large language models alone will not lead to artificial general intelligence. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-18]] Scaling LLMs produced useful but unreliable and very inefficient systems, needing the whole internet where a child needs far less data, and did not deliver general intelligence. (sp-gary-marcus)
+- [[v-h_aA1-R70E8-07]] AGI is a spectrum rather than a single moment, and by one lab research chief's estimate we are roughly 80 percent along it. (sp-mark-chen)
 - [[v-qe9QSCF-d88-12]] The real worry is agentic AI acting on its own rather than AGI as such; extending the task-length trend, agents might reach human level in about five years, leaving a little time. (unattributed)
 
 ## Depended on by

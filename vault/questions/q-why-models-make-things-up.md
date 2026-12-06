@@ -20,8 +20,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 49** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-ofer-mendelevitch]].
+- **Rank 28th of 49** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
 - **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
@@ -38,6 +38,10 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-0dRouBLcvMs-05]] Hallucinations are neither solved nor permanent: models already hallucinate less over time, and the speaker expects them to eventually reach a very low rate comparable to people. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-21]] State the penalty for wrong answers inside the question itself, such as minus three for errors and zero for abstaining, so the model knows its confidence threshold and models can be compared fairly. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-28]] Asking the same question several times and treating disagreeing answers as a warning sign is one of the published approaches that does reduce hallucinations. (unattributed)
+- [[v-fGKNUvivvnc-11]] This apparent sycophancy is a pretraining habit: in human dialogue where someone offers a hint and the answer is unknown, guessing the hint is right is the best prediction, which assistant training then tries to undo. (unattributed)
+- [[v-fGKNUvivvnc-12]] When a model's intended approach fails, it falls back on unintended strategies picked up in training, and hallucination is one of these fallback behaviours. (unattributed)
+- [[v-fGKNUvivvnc-13]] Pretraining rewards a best guess at every step, so declining to answer when unsure is a new skill added afterwards on top of a model built to always guess. (unattributed)
+- [[v-fGKNUvivvnc-14]] A separate circuit judges whether the model knows something, such as whether a name is famous enough; when it wrongly says yes, the model commits to answering and confabulates. (unattributed)
 - [[v-lcl0eYM0w_w-01]] Models confidently invent answers instead of admitting they are unsure because the way they are trained and evaluated rewards guessing over expressing uncertainty. (unattributed)
 - [[v-lcl0eYM0w_w-02]] Incomplete training data is another source of false outputs: a cancer-detection model never shown healthy tissue may label healthy tissue as cancerous. (unattributed)
 - [[v-lcl0eYM0w_w-03]] Hallucinations are especially dangerous because they are usually plausible, and every major chatbot, including ChatGPT, Grok, Gemini and DeepSeek, produces them. (unattributed)
@@ -48,6 +52,9 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 
 ### Adds nuance
 
+- [[v--RXD4bTuFTo-54]] The host suggests AIs overclaiming success resemble a teenager handed work beyond them, a capability gap more than misalignment, since methods like RLHF raised both capability and fit with user intent. (unattributed)
+- [[v-0704iLc55Fs-04]] Asked a factual comparison in both orders, a model answers yes both times and invents plausible-looking reasoning to justify it, showing chain of thought can be unfaithful for reasons nobody understands. (sp-neel-nanda)
+- [[v-0704iLc55Fs-11]] Sparse autoencoders revealed models carry an internal 'I know this entity' concept and an 'I know nothing about it' concept; manipulating them makes the model refuse or hallucinate at will. (sp-neel-nanda)
 - [[v-0dRouBLcvMs-01]] People asked about an obscure acronym stay quiet, but chatbots from several companies confidently invented expansions of PGGB that appear nowhere online, so humans do not simply hallucinate the way models do. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-02]] Hallucination should be measured by the error rate rather than accuracy, because a model can also abstain; 80% accuracy could mean 20% wrong answers or 20% honest admissions of not knowing. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-06]] Clean training data yields models free of spelling and grammar mistakes because those follow learnable rules, but facts with no pattern, like individual birthdays, cannot be learned and get hallucinated. (sp-adam-kalai)
@@ -74,6 +81,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-Iif64GuH5m4-01]] Current language models still hallucinate: they give answers that sound authentic and convincing but are false, as when GPT-3.5 denied Will Smith ever hit anyone despite the Oscars incident. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-03]] Grounding the model in retrieved facts lowers how often it hallucinates, which the speaker gives as a main reason to use retrieval alongside reaching private data the model never saw. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
+- [[v-fGKNUvivvnc-15]] Hallucination is partly fixing itself as smarter models become better calibrated about what they know, so they confabulate less than a few years ago. (unattributed)
+- [[v-fGKNUvivvnc-16]] A deeper problem remains: the circuit that produces an answer and the one that judges whether the answer is known barely communicate, unlike in people, and getting them to interact is an open question. (unattributed)
 - [[v-lcl0eYM0w_w-09]] Accuracy can never reach 100% because some questions are unanswerable regardless of model size or reasoning, yet hallucination is avoidable since models can abstain when uncertain. (unattributed)
 - [[v-lcl0eYM0w_w-10]] Reducing hallucinations needs layered safeguards: diverse high-quality data, a clearly bounded model purpose and response constraints, with human experts still required to validate outputs. (unattributed)
 - [[v-svGRZtwuUs4-20]] A receipt-reading reimbursement agent invented plausible restaurants and expenses instead of extracting the real ones, producing clean output that looked finished but was fabricated. (sp-diyi-yang)
