@@ -21,7 +21,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 47** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 33rd of 49** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 7 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 

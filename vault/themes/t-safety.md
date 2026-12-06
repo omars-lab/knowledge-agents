@@ -22,6 +22,7 @@ biggest real-world risks.
 8. [[q-ai-consciousness]] Can AI models be conscious?
 9. [[q-ai-values-disagreement]] Which values should AI systems be given when people disagree about what is right?
 10. [[q-ai-self-preservation]] Do AI models take harmful steps on their own, such as deceiving or blackmailing people, to avoid being shut down or changed?
+11. [[q-see-inside-models]] Can reading a model's reasoning or looking inside it catch unsafe behaviour before it acts?
 
 ## How they depend on each other
 
@@ -37,6 +38,7 @@ graph TD
   q_ai_consciousness["q-ai-consciousness"]
   q_ai_values_disagreement["q-ai-values-disagreement"]
   q_ai_self_preservation["q-ai-self-preservation"]
+  q_see_inside_models["q-see-inside-models"]
   q_biggest_ai_risks --> q_slow_down_ai_race
   q_biggest_ai_risks --> q_safety_check_before_release
   q_chatbots_flatter_users --> q_chatbots_mental_health

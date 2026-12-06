@@ -6,7 +6,8 @@ status: open
 state: accepted
 weight: 0
 tags: [role/architect]
-depends_on: []
+depends_on:
+  - {id: q-ai-safety-guarantees, reason: whether hidden orders in what an agent reads can ever be fully blocked is one case of whether a model's limits can be made unbreakable at all}
 asked_by:
   - {source: v-fKfwYXFJbKI, at: 1756}
 search_terms: [prompt injection ai agents, indirect prompt injection defense, can prompt injection be prevented]
@@ -20,7 +21,7 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 34th of 47** (score 13.5): 1 separate speaker answers it; 1 question depends on it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 34th of 49** (score 13.5): 1 separate speaker answers it; 1 question depends on it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 1 speaker: [[sp-diyi-yang]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
