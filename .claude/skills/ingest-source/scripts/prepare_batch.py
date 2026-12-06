@@ -123,6 +123,10 @@ def prepare(target: str, qvecs: Vectors, cvecs: tuple[Vectors, dict[str, str]], 
         })
     BATCHES.mkdir(parents=True, exist_ok=True)
     out = BATCHES / f"{vid}.json"
+    stale = BATCHES / f"{vid}.answers.json"
+    if stale.exists():  # the claim reader may not read it, so its Write can't overwrite it; a re-read starts clean
+        stale.unlink()
+        fc.log("answers_removed", video=vid, path=stale, msg="earlier answers removed for a fresh read")
     out.write_text(json.dumps({"video": vid, "embed_model": EMBED_MODEL,
                                "answers_file": str(BATCHES / f"{vid}.answers.json"),
                                "passages": rows}, indent=1))

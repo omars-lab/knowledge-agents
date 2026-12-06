@@ -1,0 +1,47 @@
+# Written by research.py merge on 2026-12-06 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-release-open-weights
+researched_at: '2026-12-06'
+search_terms:
+- open weights ai risks benefits
+- should frontier models be open sourced
+- open weight release threshold
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 9
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38107077
+  title: Open source AI need to look at Section 4.6 of Biden's Executive Order
+  where: Hacker News
+  date: '2023-11-01'
+  role: discusses
+  engagement: 8
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=lWMebfCc5f4
+  title: America Needs An Open-Source AI Strategy
+  where: CNBC
+  date: null
+  role: discusses
+  engagement: 210146
+- site: youtube
+  url: https://www.youtube.com/watch?v=v5ZpN_PR2kM
+  title: Is This the END of Open-Source AI?
+  where: Asian Dad Energy
+  date: null
+  role: discusses
+  engagement: 97404

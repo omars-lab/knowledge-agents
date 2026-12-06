@@ -1,24 +1,20 @@
 ---
 id: v-CPRS8Ng764Y-02
-statement: Before this work, no known method could shield a large language model's safeguards against a broad range of weight-tampering attacks such as fine-tuning.
+statement: Open-weight models spread AI's benefits, reduce concentration of power and enabled much safety research, but releasing an unguarded advanced model hands it to everyone, including terrorist groups, creating a hard trade-off.
 source: v-CPRS8Ng764Y
 speaker: sp-mantas-mazeika
 answers:
-- question: q-open-model-safety-removal
-  stance: agrees
+- question: q-release-open-weights
+  stance: nuance
 new: true
-start_seconds: 105
-end_seconds: 120
-link: https://www.youtube.com/watch?v=CPRS8Ng764Y&t=105s
+start_seconds: 60
+end_seconds: 100
+link: https://www.youtube.com/watch?v=CPRS8Ng764Y&t=60s
 verified_at: '2026-12-06'
 passage_hash: 997bd6147a80a2b2
 visibility: public
 ---
 
-# Before this work, no known method could shield a large language model's safeguards against a broad range of weight-tampering attacks such as fine-tuning.
+# Open-weight models spread AI's benefits, reduce concentration of power and enabled much safety research, but releasing an unguarded advanced model hands it to everyone, including terrorist groups, creating a hard trade-off.
 
-[At 1:45 in the video](https://www.youtube.com/watch?v=CPRS8Ng764Y&t=105s)
-
-<!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
-**Concepts:** [[c-language-model|large language model]] (term)
-<!-- catalog:generated:end -->
+[At 1:00 in the video](https://www.youtube.com/watch?v=CPRS8Ng764Y&t=60s)

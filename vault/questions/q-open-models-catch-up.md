@@ -28,8 +28,8 @@ The strongest models are mostly kept behind company services, while others publi
 
 ### Agrees
 
-- [[v-VWk3o3G4ym8-01]] Since DeepSeek's release in January, a new state-of-the-art open-weight model arrives every few weeks and briefly tops the leaderboards, so open models are now a major part of the frontier. (sp-stephen-casper)
-- [[v-VWk3o3G4ym8-02]] Open-weight model downloads on Hugging Face are growing exponentially, and benchmarks suggest open models trail the best closed models by only a few months. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-01]] Since DeepSeek's release in January, a new state-of-the-art open-weight model has arrived every few weeks and taken the top of the leaderboards until the next one. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-02]] Use of open-weight models on Hugging Face is growing exponentially, and benchmarks, imperfect as they are, put open models only a few months behind the best closed models. (sp-stephen-casper)
 - [[v-qfg6aB3mDxA-11]] A shared prediction holds that a Mythos-level model will be openly released within about a year, after which anyone could expose people's medical records, photos and private messages. (unattributed)
 
 ### Disagrees

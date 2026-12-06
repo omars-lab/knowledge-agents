@@ -1,20 +1,20 @@
 ---
 id: v-VWk3o3G4ym8-07
-statement: Making open-weight models safe will stay an uphill battle, partly because developers report little consistent detail about the safety steps they take, making it hard to tie their choices to later harms.
+statement: 'Tamper-resistant training methods have made very little progress: the best post-training techniques hold up against only a few dozen to a couple hundred steps of adversarial fine-tuning.'
 source: v-VWk3o3G4ym8
 speaker: sp-stephen-casper
 answers:
 - question: q-open-model-safety-removal
-  stance: nuance
+  stance: agrees
 new: true
-start_seconds: 565
-end_seconds: 600
-link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=565s
+start_seconds: 421
+end_seconds: 435
+link: https://www.youtube.com/watch?v=VWk3o3G4ym8&t=421s
 verified_at: '2026-12-06'
-passage_hash: 35553d33f2a9e88e
+passage_hash: f035a57dfbc21c9a
 visibility: public
 ---
 
-# Making open-weight models safe will stay an uphill battle, partly because developers report little consistent detail about the safety steps they take, making it hard to tie their choices to later harms.
+# Tamper-resistant training methods have made very little progress: the best post-training techniques hold up against only a few dozen to a couple hundred steps of adversarial fine-tuning.
 
-[At 9:25 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=565s)
+[At 7:01 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=421s)

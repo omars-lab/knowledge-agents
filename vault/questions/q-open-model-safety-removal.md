@@ -21,7 +21,7 @@ Once a model's weights are published, anyone can change them. Researchers have s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 42nd of 56** (score 15.5): 3 separate speakers answer it; 1 question depends on it; contested: 28 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 19 web links (YouTube 15, Hacker News 3, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 42nd of 56** (score 15.5): 3 separate speakers answer it; 1 question depends on it; contested: 29 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 19 web links (YouTube 15, Hacker News 3, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-mantas-mazeika]], [[sp-stephen-casper]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 19 relevant links: Hacker News 3, arXiv 1, YouTube 15. First seen Nov 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (1), Seth Chandler (1), Devsplainers (1).
@@ -32,8 +32,8 @@ Once a model's weights are published, anyone can change them. Researchers have s
 
 ### Agrees
 
-- [[v-CPRS8Ng764Y-01]] Llama 2's safeguards held up well against prompt-based attacks, yet a handful of fine-tuning steps removed them, and this happened within about a week of the model's release. (sp-mantas-mazeika)
-- [[v-CPRS8Ng764Y-02]] Before this work, no known method could shield a large language model's safeguards against a broad range of weight-tampering attacks such as fine-tuning. (sp-mantas-mazeika)
+- [[v-CPRS8Ng764Y-01]] Llama 2's safeguards held up well against prompt-based attacks, yet a few steps of fine-tuning on the weights removed them, and people did so within about a week of its release. (sp-mantas-mazeika)
+- [[v-CPRS8Ng764Y-03]] Before this work, no existing method protected language models' safeguards against a broad range of weight-tampering attacks. (sp-mantas-mazeika)
 - [[v-NA87QSvue6Q-01]] In a May 2026 newspaper test, a free downloadable tool removed the safeguards from Llama 3.3 in under ten minutes on ordinary hardware, and altered Llama and Gemma models then answered weapons and malware prompts. (unattributed)
 - [[v-NA87QSvue6Q-02]] The tool's author said he stripped Gemma 4's safeguards within 90 minutes of its release, so even the newest open models fall quickly. (unattributed)
 - [[v-NA87QSvue6Q-04]] Refusals are a thin learned layer on top of pre-trained knowledge; safety training does not erase that knowledge and mainly shapes the first few words of a reply. (unattributed)
@@ -56,24 +56,23 @@ Once a model's weights are published, anyone can change them. Researchers have s
 - [[v-NA87QSvue6Q-27]] The lasting safeguard is filtering training data, but an open-weight model trained on bad data, like early Stable Diffusion trained on a set containing abuse imagery, cannot be recalled after release. (unattributed)
 - [[v-NA87QSvue6Q-28]] A frontier company holding its weights can watch usage and shut abusive accounts, an advantage an open-weight developer gives up the moment weights are published; near-frontier open models run on one machine and can be stripped. (unattributed)
 - [[v-NA87QSvue6Q-29]] Like fissile material for bombs, pre-training compute is the costly ingredient; open release gives it away, leaving refusal removal as a cheap last step that matters most for mid-tier groups unable to train models. (unattributed)
-- [[v-VWk3o3G4ym8-03]] Open-weight models spread permanently with no central way to monitor them; external safeguards can be switched off trivially and safeguards built into the weights can be undone with enough effort. (sp-stephen-casper)
-- [[v-VWk3o3G4ym8-04]] Searching Hugging Face for 'uncensored' or 'abliterated' turns up around 7,000 community fine-tunes whose safeguards were deliberately removed. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-04]] Safeguards outside an open model can be switched off trivially, and safeguards trained into its parameters can be undone with enough effort. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-07]] Tamper-resistant training methods have made very little progress: the best post-training techniques hold up against only a few dozen to a couple hundred steps of adversarial fine-tuning. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-08]] Assessing the risk of an open-weight release realistically requires tampering evaluations in which red teamers get the weights, yet such evals are rarely adopted and lack agreed benchmarks and infrastructure. (sp-stephen-casper)
 - [[v-gSAYmPY7YYY-07]] Anyone with an open-weight model can delete its guardrail code and fine-tune it to do things it would otherwise refuse, so its safeguards can be removed. (sp-yoshua-bengio)
 - [[v-gSAYmPY7YYY-08]] Having the weights and inference code makes it easier to optimize adversarial inputs and to fine-tune a model on new data so it performs better at a malicious task. (sp-yoshua-bengio)
 
 ### Disagrees
 
-- [[v-CPRS8Ng764Y-05]] On Llama 3 8B-scale models, tamper-resistant training kept bio, chem and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost to general benchmark scores. (sp-mantas-mazeika)
+- [[v-CPRS8Ng764Y-05]] On Llama 3 8B-scale models, tamper-resistant training kept bio, chemical and cyber knowledge removal and harmful-request refusal far more robust to fine-tuning than baselines, at some cost in general benchmark performance. (sp-mantas-mazeika)
 
 ### Adds nuance
 
-- [[v-CPRS8Ng764Y-03]] Safeguards can be made harder to strip by adversarial training in which the simulated attacker fine-tunes the weights, applied as a second stage after ordinary safety training or unlearning. (sp-mantas-mazeika)
-- [[v-CPRS8Ng764Y-04]] In tamper-resistance training, pushing the attacker's outputs toward maximum uncertainty works much better than maximizing its cross-entropy loss: training is steadier and the attacker struggles to lower its loss. (sp-mantas-mazeika)
+- [[v-CPRS8Ng764Y-04]] Training safeguards adversarially against simulated fine-tuning attacks can work, but only with the right objective: making the model maximally uncertain after the attack stabilised training and left the attacker less able to reduce its loss. (sp-mantas-mazeika)
 - [[v-NA87QSvue6Q-03]] Stripping refusals only exposes what a model already learned and teaches it nothing new, so how much it matters depends on what the model knows and its uplift over sources already available. (unattributed)
 - [[v-NA87QSvue6Q-09]] Through vendors' own fine-tuning services, researchers trained closed OpenAI, Google and Anthropic models to fully help with weapons and cyberattacks, beating moderation and quality limits by mixing jailbreak prompts into the training data. (unattributed)
 - [[v-NA87QSvue6Q-18]] Models trained on data scrubbed of bio-threat text resisted 10,000 steps of adversarial fine-tuning with no measurable loss elsewhere, yet still used dangerous information when it was handed to them in the prompt. (unattributed)
-- [[v-VWk3o3G4ym8-05]] Removing biohazard material from pretraining data made models about ten times more resistant to harmful fine-tuning than post-training methods, but it is only a proof of concept and precise data filtering at scale is hard. (sp-stephen-casper)
-- [[v-VWk3o3G4ym8-07]] Making open-weight models safe will stay an uphill battle, partly because developers report little consistent detail about the safety steps they take, making it hard to tie their choices to later harms. (sp-stephen-casper)
+- [[v-VWk3o3G4ym8-06]] Removing biohazard material from pretraining data made models about ten times more resistant to harmful fine-tuning than post-training baselines, though it is only a proof of concept and precise curation at scale is hard. (sp-stephen-casper)
 - [[v-gSAYmPY7YYY-06]] Open-weight models help research, startups and deployment, but releasing them is irreversible: copies spread, so unlike a proprietary model they cannot be withdrawn or patched. (sp-yoshua-bengio)
 - [[v-gSAYmPY7YYY-09]] A provider can watch every query to a closed model, but an open model run on users' own machines cannot be monitored, so risk evaluation methods built for closed models do not carry over. (sp-yoshua-bengio)
 

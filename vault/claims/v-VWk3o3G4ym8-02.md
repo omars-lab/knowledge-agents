@@ -1,6 +1,6 @@
 ---
 id: v-VWk3o3G4ym8-02
-statement: Open-weight model downloads on Hugging Face are growing exponentially, and benchmarks suggest open models trail the best closed models by only a few months.
+statement: Use of open-weight models on Hugging Face is growing exponentially, and benchmarks, imperfect as they are, put open models only a few months behind the best closed models.
 source: v-VWk3o3G4ym8
 speaker: sp-stephen-casper
 answers:
@@ -15,6 +15,6 @@ passage_hash: a44773ddbfeb68b3
 visibility: public
 ---
 
-# Open-weight model downloads on Hugging Face are growing exponentially, and benchmarks suggest open models trail the best closed models by only a few months.
+# Use of open-weight models on Hugging Face is growing exponentially, and benchmarks, imperfect as they are, put open models only a few months behind the best closed models.
 
 [At 2:01 in the video](https://www.youtube.com/watch?v=VWk3o3G4ym8&t=121s)
