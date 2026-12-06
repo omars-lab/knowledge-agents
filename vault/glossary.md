@@ -6,7 +6,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Method
 
-- **[[c-human-in-the-loop|human in the loop]]** (also human-in-the-loop, human approval): Having a person check or approve some of a system's steps before they take effect. Mentioned in 6 notes.
+- **[[c-human-in-the-loop|human in the loop]]** (also human-in-the-loop, human approval): Having a person check or approve some of a system's steps before they take effect. Mentioned in 7 notes.
 - **[[c-local-inference|local inference]]** (also on-device inference, running models locally): Running a model on your own machine instead of calling a hosted service. Mentioned in 2 notes.
 - **[[c-rag|retrieval-augmented generation]]** (also RAG): Searching a store of documents for the passages that fit a question, and giving them to the model with it. Mentioned in 9 notes.
 - **[[c-test-time-compute|test-time compute]]** (also inference-time compute): Spending more computing while answering, such as thinking longer or trying several answers, to get a better one. Mentioned in 4 notes.
@@ -38,14 +38,14 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Term
 
-- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 14 notes.
+- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 15 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 3 notes.
 - **[[c-benchmark-saturation|benchmark saturation]]** (also saturated benchmark, saturated benchmarks): When top models score near the ceiling of a benchmark, so it can no longer tell them apart. Mentioned in 0 notes.
-- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 17 notes.
+- **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 18 notes.
 - **[[c-context-window|context window]]** (also context length, long context): How much text a model can read at once, counted in tokens. Mentioned in 19 notes.
-- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 34 notes.
+- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 38 notes.
 - **[[c-reasoning-model|reasoning model]]** (also reasoning models, thinking model): A language model trained to work through a problem step by step before it gives its answer. Mentioned in 5 notes.
-- **[[c-reward-hacking|reward hacking]]** (also specification gaming): When an AI system gets a high score by exploiting how it is checked rather than doing the task. Mentioned in 10 notes.
+- **[[c-reward-hacking|reward hacking]]** (also specification gaming): When an AI system gets a high score by exploiting how it is checked rather than doing the task. Mentioned in 13 notes.
 - **[[c-scaling-law|scaling law]]** (also scaling laws): A measured rule for how a model's quality grows as its size, data or compute grows. Mentioned in 7 notes.
-- **[[c-small-language-model|small language model]]** (also small model, small models, SLM): A language model small enough to run on one ordinary computer or phone. Mentioned in 7 notes.
+- **[[c-small-language-model|small language model]]** (also small model, small models, SLM): A language model small enough to run on one ordinary computer or phone. Mentioned in 9 notes.
 <!-- catalog:generated:end -->

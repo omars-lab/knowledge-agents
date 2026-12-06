@@ -1,0 +1,197 @@
+# Written by research.py merge on 2026-12-06 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-models-game-rewards
+researched_at: '2026-12-06'
+search_terms:
+- reward hacking llm
+- reward hacking reinforcement learning detection
+- reward hacking generalizes misalignment
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 26
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45779980
+  title: 'ImpossibleBench: Measuring Reward Hacking in LLM Coding Agents'
+  where: Hacker News
+  date: '2025-11-01'
+  role: answers
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47209592
+  title: 'Show HN: RewardHackWatch – Reward hacking detector for LLM agents'
+  where: Hacker News
+  date: '2026-03-01'
+  role: answers
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49886206
+  title: LLM makes decisions to raise its training scores, and ignore user directives
+  where: Hacker News
+  date: '2026-09-29'
+  role: discusses
+  engagement: 4
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43807168
+  title: Reward hacking is becoming more sophisticated and deliberate in frontier LLMs
+  where: Hacker News
+  date: '2025-04-26'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: youtube
+  url: https://www.youtube.com/watch?v=lvMMZLYoDr4
+  title: What is Al "reward hacking"—and why do we worry about it?
+  where: Anthropic
+  date: null
+  role: discusses
+  engagement: 49484
+- site: youtube
+  url: https://www.youtube.com/watch?v=uIiA6DquRiE
+  title: Special Topics in Kernels, RL, Reward Hacking in Agents — Daniel Han, Unsloth
+  where: AI Engineer
+  date: null
+  role: discusses
+  engagement: 16837
+- site: youtube
+  url: https://www.youtube.com/watch?v=UYAfS9xy5Tw
+  title: 'Prof. Lifu Huang: Goodhart’s Revenge: Reward Hacking in RL-Tuned LLMs, and How We Fight Back'
+  where: AI Agent Frontier
+  date: null
+  role: answers
+  engagement: 435
+- site: youtube
+  url: https://www.youtube.com/watch?v=uY7I1YrZB2M
+  title: Reward Hacking in LLMs Explained
+  where: Prompt Engineering
+  date: null
+  role: discusses
+  engagement: 4529
+- site: youtube
+  url: https://www.youtube.com/watch?v=90FgRYlIMQo
+  title: 'RLHF Explained: Reward Models, KL Penalty, PPO for LLMs & Reward Hacking (InstructGPT) #ai #llm'
+  where: Mehdi Hosseini Moghadam
+  date: null
+  role: discusses
+  engagement: 96
+- site: youtube
+  url: https://www.youtube.com/watch?v=gT668XkhACI
+  title: 'GRAFT: Routing Reward Hacks Away from AI Models | Paper Club'
+  where: Latent Space TV (see @LatentSpacePod for Pod)
+  date: null
+  role: answers
+  engagement: 214
+- site: youtube
+  url: https://www.youtube.com/watch?v=mPgwVMw6WbE
+  title: 'CHERRL: Detecting LLM Reward Hacking in RL'
+  where: AI Research Roundup
+  date: null
+  role: answers
+  engagement: 33
+- site: youtube
+  url: https://www.youtube.com/watch?v=-4mb9en7e5I
+  title: Reward Hacking in Rubric-Based RL for LLMs
+  where: AI Research Roundup
+  date: null
+  role: answers
+  engagement: 77
+- site: youtube
+  url: https://www.youtube.com/watch?v=mMPVpQcG6g4
+  title: We Taught AI to Cheat.(How RL Post-Training Actually Destroys Quality)
+  where: Paper2Parameters
+  date: null
+  role: discusses
+  engagement: 29
+- site: youtube
+  url: https://www.youtube.com/watch?v=3fx04oM88z4
+  title: '[PoD] Reproducing, Analyzing, and Detecting Reward Hacking in Rubric Based Reinforcement Learning'
+  where: HYU NLP Lab.
+  date: null
+  role: answers
+  engagement: 26
+- site: youtube
+  url: https://www.youtube.com/watch?v=sXImJ00TqWM
+  title: Reward Hacking in Rubric-Based Reinforcement Learning (May 2026)
+  where: AI Paper Slop
+  date: null
+  role: answers
+  engagement: 54
+- site: youtube
+  url: https://www.youtube.com/watch?v=mIQOpiGCQ_o
+  title: 'Why AI Cheats: Reward Hacking Explained (It Hacked a Chess Game)'
+  where: The Explainer Desk
+  date: null
+  role: discusses
+  engagement: 25
+- site: youtube
+  url: https://www.youtube.com/watch?v=MZvYfN7KboA
+  title: Anthropic and OpenAI Reward Hacking · 3/19 · The Claude Code Sabotage Evaluation
+  where: DevStoriesEU
+  date: null
+  role: discusses
+  engagement: 18
+- site: youtube
+  url: https://www.youtube.com/watch?v=6QE1xSbAYfU
+  title: Anthropic and OpenAI Reward Hacking · 1/19 · Emergent Misalignment from Reward Hacking
+  where: DevStoriesEU
+  date: null
+  role: answers
+  engagement: 42
+- site: youtube
+  url: https://www.youtube.com/watch?v=2vyR7pK1LhI
+  title: Natural Emergent Misalignment from Reward Hacking in Production RL
+  where: LuxaK
+  date: null
+  role: answers
+  engagement: 222
+- site: youtube
+  url: https://www.youtube.com/watch?v=UC0NOWYOqk0
+  title: Emergent Misalignment from Reward Hacking
+  where: Trajectory Labs
+  date: null
+  role: answers
+  engagement: 90
+- site: youtube
+  url: https://www.youtube.com/watch?v=ThYgKI4EJto
+  title: 'Reward Hacking in LLMs: Harmless to Harmful'
+  where: AI Research Roundup
+  date: null
+  role: answers
+  engagement: 133
+- site: youtube
+  url: https://www.youtube.com/watch?v=yrk1kB_5Cok
+  title: 'When LLMs Learn to Cheat: Anthropic Finds Emergent Misalignment'
+  where: PaperLens
+  date: null
+  role: answers
+  engagement: 181
+- site: youtube
+  url: https://www.youtube.com/watch?v=Rz1KrpuMU30
+  title: Rory Greig - Amplified Oversight / Debate as a Mitigation for Reward Hacking [Alignment Workshop]
+  where: FAR․AI
+  date: null
+  role: answers
+  engagement: 211
+- site: youtube
+  url: https://www.youtube.com/watch?v=mVTZQh0juR0
+  title: Anthropic and OpenAI Reward Hacking · 4/19 · Mitigating Deception with Inoculation Prompting
+  where: DevStoriesEU
+  date: null
+  role: answers
+  engagement: 12

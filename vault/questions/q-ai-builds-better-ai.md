@@ -20,8 +20,8 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 55** (score 18): 5 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
+- **Rank 27th of 55** (score 20): 6 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-jeff-sebo]], [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).
 - **What the links do:** 1 ask it, 39 discuss it, 13 answer it.
@@ -65,6 +65,7 @@ Labs already use their own models to write code and run experiments. People ask 
 - [[v-h_aA1-R70E8-09]] A METR report estimated about a 2x speed-up in Anthropic's research progress over a year, most likely from human researchers using AI rather than AI doing research itself. (sp-sarah-wang)
 - [[v-h_aA1-R70E8-14]] Unlike maths, AI research needs real experiments like experimental physics, so self-improvement will eventually be bounded by compute; small proxy experiments help, and later AI may speed up building data centres. (unattributed)
 - [[v-h_aA1-R70E8-21]] The host concludes self-improving AI could speed discovery in every field and may be key to solving alignment, while human judgment stays important for the foreseeable future. (sp-sarah-wang)
+- [[v-xSObDUMzlKs-24]] We may not know which routine model iteration unlocks rapid self-improvement, and early paradigms tend to persist, so AI consciousness questions must be addressed now rather than near superintelligence. (sp-jeff-sebo)
 
 ## Depended on by
 

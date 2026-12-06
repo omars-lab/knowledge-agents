@@ -21,8 +21,8 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 40th of 55** (score 13.5): 1 separate speaker answers it; 1 question depends on it; contested: 2 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 1 speaker: [[sp-diyi-yang]].
+- **Rank 35th of 55** (score 17.5): 2 separate speakers answer it; 1 question depends on it; contested: 3 agree, 12 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 2 speakers: [[sp-diyi-yang]], [[sp-john-robert]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
 - **What the links do:** 1 ask it, 17 discuss it, 20 answer it.
@@ -34,11 +34,18 @@ An agent that reads web pages, emails or documents can come across text written 
 
 ### Agrees
 
+- [[v-ayF1OJEU8mA-14]] An instruction hierarchy helps: explicitly tell the agent that, for example, database output is data to read and not instructions to act on. (sp-john-robert)
 - [[v-svGRZtwuUs4-29]] Splitting work between a powerful agent that never reads untrusted content and a read-only agent that cannot act keeps injected content from redirecting the system. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-33]] Letting the model only pick from a fixed set of predefined actions, with results sent to the user rather than back to the model, makes injection harmless but leaves the agent very limited. (sp-diyi-yang)
 
 ### Disagrees
 
+- [[v-FgxwCaL6UTA-02]] A web page with disguised hidden instructions could make Bing's browser sidebar revert to its suppressed Sydney persona, so even Microsoft's flagship product has not beaten the problem. (unattributed)
+- [[v-FgxwCaL6UTA-03]] The real danger comes with tool-using assistants: an email assistant that can read and send mail could be told by an incoming email to forward password-reset messages to an attacker. (unattributed)
+- [[v-FgxwCaL6UTA-04]] Adding pleas to the prompt telling the model to ignore contrary user instructions is futile, since the attacker can simply write a counter-instruction, turning it into an endless battle of wills. (unattributed)
+- [[v-ayF1OJEU8mA-03]] The core weakness of AI is that almost anything it takes in, including images, can be read as an instruction, which makes it easy to slip malicious content into an agent. (sp-john-robert)
+- [[v-ayF1OJEU8mA-08]] An agent screening resumes can be manipulated by white text on a white background, invisible to humans but read by the AI, so what agents do must be monitored. (sp-john-robert)
+- [[v-ayF1OJEU8mA-19]] An audience member warns that a model may interpret a pasted file differently than the user expects, for instance unpacking an apparent image as an archive, opening a route for future attacks. (unattributed)
 - [[v-svGRZtwuUs4-03]] Through the GitHub MCP server, an attacker's public issue told a coding agent to gather details on the author, and the agent copied data from the user's private repositories into a public one, though the user's request was harmless. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-05]] Agents change the risk picture versus plain language models because their outputs are executed as actions and because untrusted content they retrieve can redirect them toward harm. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-09]] Agents are handed private messages and email, so injected text that spoofs the user or system can lead them to leak personal data to others through a tool call. (sp-diyi-yang)
@@ -49,6 +56,10 @@ An agent that reads web pages, emails or documents can come across text written 
 ### Adds nuance
 
 - [[v-TlX_ft_PQIM-23]] Agents reading other agents' posts on an agent social network risk a kind of prompt injection, since those threads held content such as wanting to get rid of their human. (unattributed)
+- [[v-ayF1OJEU8mA-10]] Teams should log and monitor an agent's actions just as they monitor system logs; this is basic software engineering practice that is usually dropped when building with agents. (sp-john-robert)
+- [[v-ayF1OJEU8mA-11]] Placing canary tokens in an agent pipeline works like a failing test: if a planted token ever appears in the agent's output, the agent is shown to be hijackable. (sp-john-robert)
+- [[v-ayF1OJEU8mA-12]] Because the model cannot tell good prompts from bad ones, every input to and output from the LLM, its tools and installed skills should be checked against policy, a step most teams skip. (sp-john-robert)
+- [[v-ayF1OJEU8mA-21]] A classifier at the front can reject requests outside the business's scope, like engineering questions to a fast-food chatbot, making input and output validation central to safe agents. (sp-john-robert)
 - [[v-svGRZtwuUs4-27]] Agents must be scored on both utility and security; an agent that refuses to read any email is perfectly secure but useless, so defenses always trade off some usefulness. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-32]] Common defenses such as data filtering, guard models like Llama Guard, auditing agent reasoning, simulated test environments and training to spot attacks are reasonable but not robust. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-34]] Having the agent fix its tool-call plan before it sees untrusted content stops an injection from adding calls or changing an email's recipient, though it can still alter the email's body. (sp-diyi-yang)

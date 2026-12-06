@@ -20,7 +20,7 @@ Today's models stop learning once training ends, while people improve at a job w
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 55** (score 18): 5 separate speakers answer it; contested: 12 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
+- **Rank 33rd of 55** (score 18): 5 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-dario-amodei]], [[sp-ilija-lichkovski]], [[sp-ryan-greenblatt]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-04): 24 relevant links: Hacker News 9, arXiv 4, YouTube 11. First seen Apr 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (3), arXiv cs.CL (2), LangChain (2).
@@ -38,6 +38,8 @@ Today's models stop learning once training ends, while people improve at a job w
 - [[v-AQv3qRCG6Gw-07]] Many use cases people deploy agents for are outside the big models' training data, so agents should improve in production with monitorable, replayable experiments. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-09]] Traces from a deployed agent, such as user prompts or orchestrator calls, reveal the real task distribution even before any labels exist, and make good raw material for building training environments. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-18]] The loop can be closed: deployed models stay within set guardrails, find their own failures in production and turn them into new training tasks for improving in the real world. (sp-will-brown)
+- [[v-h2E5jDR5OsY-04]] Because human-driven iteration is slow and tiring, robots improving themselves in deployment by seeking out where they need more data may be needed to reach many nines of reliability. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-12]] Even after RL the robots still make mistakes, are far from 99.99 percent reliable and remain slower than people, though more self-improvement rounds would likely raise reliability. (sp-chelsea-finn)
 - [[v-loXZk5uYWLE-01]] Many techniques now sold as continual learning, from memory scaffolds to replay and self-distillation, share one aim: models that keep learning after they have been deployed. (unattributed)
 - [[v-loXZk5uYWLE-05]] A model working at a law firm would need to know that one client came before another and selectively keep or drop details of older clients, which pre-training on a mixed corpus never teaches. (sp-ilija-lichkovski)
 - [[v-loXZk5uYWLE-07]] Under the big-world view, no amount of compute or data can cover the distribution in advance because it will change tomorrow, so systems must learn new things efficiently as they go. (sp-ilija-lichkovski)

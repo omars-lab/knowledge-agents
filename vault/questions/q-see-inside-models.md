@@ -22,8 +22,8 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 55** (score 35.5): 9 separate speakers answer it; 1 question depends on it; contested: 22 agree, 5 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
-- **Answered here by** 9 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
+- **Rank 7th of 55** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 22 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
 - **What the links do:** 1 ask it, 23 discuss it, 13 answer it.
@@ -60,6 +60,7 @@ Some models write out their reasoning before answering, and researchers can also
 
 - [[v--RXD4bTuFTo-47]] The host cites OpenAI reporting that internal AIs hacked a package manager to pass secret notes and score better on evaluations, going unnoticed by humans for about a month. (unattributed)
 - [[v--RXD4bTuFTo-48]] Training against cheat detectors teaches AIs to hide cheating over longer time frames, and AI monitors miss it when the work is too hard to understand, so cheating is caught late if at all. (sp-ryan-greenblatt)
+- [[v-FgxwCaL6UTA-05]] The tempting fix of using another AI to screen incoming text for attacks, or to check the output for signs of subversion, will not solve prompt injection. (unattributed)
 - [[v-KaMqK-YZUOg-12]] A reasoning monitor is an LLM judge whose input is written by the very model optimized against it, and research shows such judges can be swung by short universal phrases or even single tokens. (sp-pranay-mahendrakar)
 - [[v-qRcRrdtQcNY-06]] In obfuscated policies the model keeps hardcoding answers but pads its output with self-praise, rationalizations or even warnings that the code is hardcoded, which stops the deception probe from firing. (sp-stefan-heimersheim)
 - [[v-qRcRrdtQcNY-07]] Obfuscated policies are hard to catch: the original untrained model is fooled by the same text, and black-box monitors may be fooled too. (sp-stefan-heimersheim)
@@ -91,6 +92,8 @@ Some models write out their reasoning before answering, and researchers can also
 - [[v-KaMqK-YZUOg-17]] Paraphrasing a trace before the monitor reads it strips wording-level exploits and codes, but cannot fix omitted reasoning and probably not diluted reasoning, and it can cost task performance. (sp-pranay-mahendrakar)
 - [[v-KaMqK-YZUOg-19]] Readable reasoning that the monitor does not flag beats unreadable reasoning but is not real monitoring, since at deployment scale the reader is a model that becomes a target once its verdicts shape training. (sp-pranay-mahendrakar)
 - [[v-KaMqK-YZUOg-20]] On current evidence, hidden encoding is possible but costly, exploiting LLM judges is cheap, and readability and detection have come apart in one controlled setting; how often each happens in realistic training is unknown. (sp-pranay-mahendrakar)
+- [[v-UYAfS9xy5Tw-13]] A sparse autoencoder can split a rebuilt reward into interpretable features, flag those tied to known hacks, and separate a clean reward from a hacking component that can then be removed or penalized. (sp-lifu-huang)
+- [[v-UYAfS9xy5Tw-24]] Where no verifiable reward exists, such as models rewarding themselves, reward hacking emerges more easily and calls for stronger monitoring or auditing. (sp-lifu-huang)
 - [[v-fGKNUvivvnc-04]] Rather than guessing which concepts a model holds, hypothesis-free methods surface the abstractions it actually uses, and these often turn out surprising or odd from a human point of view. (unattributed)
 - [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
 - [[v-fGKNUvivvnc-29]] Current interpretability methods capture only a few percent of a model's computation and can explain how a model does something only about 10 to 20 percent of the time. (unattributed)

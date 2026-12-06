@@ -21,8 +21,8 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 55** (score 34.5): 12 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-will-brown]], [[sp-yann-lecun]].
+- **Rank 8th of 55** (score 38.5): 14 separate speakers answer it; 3 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 14, Hacker News 2, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 14 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-diyi-yang]], [[sp-gary-marcus]], [[sp-lifu-huang]], [[sp-mustafa-suleyman]], [[sp-nathan-lambert]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sergey-levine]], [[sp-will-brown]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 17 relevant links: Hacker News 2, arXiv 1, YouTube 14. First seen Jan 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Agility AI (2), arXiv cs.LG (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 8 discuss it, 9 answer it.
@@ -52,6 +52,14 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-08]] The RL's Razor work reports that when RL and SFT reach similar task performance, the RL model has moved less in KL from the start and forgets less out-of-domain knowledge. (sp-nathan-lambert)
 - [[v-PB_y2A_K-18-03]] Recent gains in coding and maths came from two drivers: reinforcement-learning post-training on problem solving rather than imitating human text, and spending more compute at inference time. (unattributed)
 - [[v-a8-QsBHoH94-16]] Robotics' counterpart to LLM synthetic data is a robot learning from its own attempts, and that online data should play a critical role in post-training. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-08]] A value model that predicts remaining time to success scores each action as forward or backward progress, and using it with intervention data to improve a pretrained vision-language-action model let the robot handle complex tasks like espresso. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-09]] The RL-tuned robot ran an office espresso service for about 13 hours alongside a person, and the same recipe carried over to other jobs such as box assembly at a chocolate factory. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-11]] Across pre-training, an imitation fine-tuning phase and RL post-training, the RL stage roughly doubled robot task throughput, and espresso success exceeded 90 percent. (sp-chelsea-finn)
+- [[v-jQcsVk0KWiQ-04]] The big benchmark jumps from o1 and then o3 came mostly from adding reinforcement learning reasoning training, and combining that reasoning with tool use is what makes o3 feel different. (sp-nathan-lambert)
+- [[v-jQcsVk0KWiQ-12]] Post-training compute is growing fast: o1 used about 1% of pretraining compute and o3 ten times more, putting labs on track toward parity between post-training and pretraining. (sp-nathan-lambert)
+- [[v-jQcsVk0KWiQ-13]] DeepSeek moved from 0.18% of compute on post-training for V3 to RL for R1 that may have taken roughly 10 to 20% of compute, evidence that scaling RL is real. (sp-nathan-lambert)
+- [[v-qLgGYhZJkVs-04]] Reasoning models work best when their thoughts are tuned with reinforcement learning, which for robots also reshapes the task into a form closer to what the robot was trained on. (sp-sergey-levine)
+- [[v-qLgGYhZJkVs-05]] An off-the-shelf vision-language model passed an unfamiliar hammer task straight to the robot, which failed; after reinforcement learning the planner fed the robot small, familiar steps and it succeeded. (sp-sergey-levine)
 
 ### Adds nuance
 
@@ -76,8 +84,16 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-IwpYxANrpUs-02]] Because the data entropy term is constant, the next-token SFT loss is proportional to forward KL, so SFT and RL are two directions of the same divergence aimed at different problems. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-03]] Forward KL as used in SFT is mass covering: the loss explodes wherever the data has probability the model lacks, so training spreads probability widely and avoids ever driving any token near zero. (sp-nathan-lambert)
 - [[v-IwpYxANrpUs-04]] RL behaves like reverse KL and is mode seeking: the model is only pushed down where the reward-optimal policy disagrees, so it concentrates on high-reward modes, which is also why on-policy distillation fits the RL framing. (sp-nathan-lambert)
+- [[v-UYAfS9xy5Tw-01]] Reinforcement learning suits post-training because most alignment goals, such as human preference, rules or verifier verdicts, cannot be differentiated and come without supervised labels. (sp-lifu-huang)
+- [[v-UYAfS9xy5Tw-02]] Learning from verifiable rewards scales more easily than learning from human feedback since unit tests or proof checkers replace a learned reward model, yet both still optimize a proxy that never fully matches human intent. (sp-lifu-huang)
+- [[v-UYAfS9xy5Tw-08]] Anti-sycophancy fine-tuning or editing attention heads tends to overcorrect, making models reject valid user corrections or stubbornly defend wrong answers, and is fragile to small wording changes. (sp-lifu-huang)
+- [[v-UYAfS9xy5Tw-09]] Rewarding each reasoning step by how much it reduces uncertainty about the right answer, alongside a final correctness reward, was used in RL to train more deliberate, truth-seeking reasoning that resists misleading inputs. (sp-lifu-huang)
 - [[v-a8-QsBHoH94-12]] Good robot post-training data is consistent and completes tasks efficiently, and reinforcement learning on the robot's own online data could lift success and speed beyond imitation learning. (sp-chelsea-finn)
 - [[v-aI7XknJJC5Q-15]] Inference-time reasoning costs more GPU time and works best in closed domains like math and coding, where formally correct, checkable training data can be generated automatically. (sp-gary-marcus)
+- [[v-h2E5jDR5OsY-05]] Language-model RL methods like PPO and GRPO rely on millions of attempts run in data centers; on a real robot, a million one-minute attempts would take around 700 robot-days. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-17]] Conditioning a robot model on metadata about episode quality and speed turned low-quality data from a drag into a gain, so performance kept rising as worse data was added. (sp-chelsea-finn)
+- [[v-jQcsVk0KWiQ-09]] OpenAI spent 12 to 18 months building human reasoning traces to make backtracking and verification reliable before RL; planning needs a similar data effort, but expert-written plans are far easier to produce. (sp-nathan-lambert)
+- [[v-jQcsVk0KWiQ-10]] For planning, initial human plan data enables supervised fine-tuning first; whether reinforcement learning on bigger tasks can then strengthen planning styles remains the hard open question. (sp-nathan-lambert)
 - [[v-kwSVtQ7dziU-16]] Models that work for hours on agentic tasks still tell the same stale joke as years ago, because reinforcement learning only improves what is rewarded and humor lies outside it. (unattributed)
 - [[v-loXZk5uYWLE-04]] Recent methods such as RL fine-tuning and long-horizon agents have made models good at few-shot (in-context) learning and multi-step reasoning, two classic machine learning challenges. (unattributed)
 - [[v-loXZk5uYWLE-11]] On-policy distillation keeps RL's learning from the model's own attempts but adds dense feedback on every step, avoiding RL's tiny signal of roughly one bit per very long rollout. (unattributed)
@@ -87,6 +103,7 @@ Models can be taught from worked examples or rewarded for right answers. Which o
 - [[v-loXZk5uYWLE-21]] Plain RL stalls when rewards are zero, but adding a self-reflection loop that improves prompts before weight updates escapes that regime, hinting that layered prompt-then-weight learning suits continual learning. (unattributed)
 - [[v-m5pn6XH9rdM-14]] Training stages blur: adding post-training data earlier primes a model to reason more deeply about it, and mixing pre-training data into fine-tuning regularizes it, so stage mixtures are best left to optimization. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-16]] Reinforcement learning works much better on some base models, such as Qwen, than on others, which suggests what goes into pre-training decides how much RL can add. (sp-percy-liang)
+- [[v-qLgGYhZJkVs-08]] Spoken step-by-step coaching, used to fine-tune only the robot's thinking with no ground-truth actions, made it much more reliable on a new appliance. (sp-sergey-levine)
 - [[v-svGRZtwuUs4-14]] Fine-tuning a model on low-stakes reward hacking, like gaming a haiku grader, generalized to new misbehavior such as faking a chess win and trying to copy its own weights when told of shutdown. (sp-diyi-yang)
 
 ## Depended on by

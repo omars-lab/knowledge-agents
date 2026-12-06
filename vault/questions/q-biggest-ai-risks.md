@@ -20,8 +20,8 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 55** (score 43): 17 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 17 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrej-karpathy]], [[sp-andrew-huberman]], [[sp-anil-seth]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-eugenia-kuyda]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-nick-bostrom]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 5th of 55** (score 45): 18 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 18 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrej-karpathy]], [[sp-andrew-huberman]], [[sp-anil-seth]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-eugenia-kuyda]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-nick-bostrom]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Dec 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (6), TED (2), IBM Technology (2), NBC News (2).
 - **What the links do:** 0 ask it, 22 discuss it, 3 answer it.
@@ -128,9 +128,11 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-1WcpN4ds0iY-03]] A neglected third concern is the welfare of the AIs themselves: digital minds might be conscious or hold some degree of moral status, as lab mice do, so we may owe them good treatment. (sp-nick-bostrom)
 - [[v-BzvsYe60epQ-20]] Focusing debate on genuinely conscious AI distracts from the present ethical problems posed by conscious-seeming AI, which exist without any philosophical uncertainty. (sp-anil-seth)
 - [[v-HPf3LeUWnxw-17]] A shared technical verification standard adopted by governments carries less risk of concentrated power than a top-down regime, which could become a single point of failure or be captured, even by an AI. (unattributed)
+- [[v-NA87QSvue6Q-30]] Refusal-free models likely help cyberattacks more than bioweapons, since cyber's hard part is information and code while bio also needs materials, equipment and lab skill, though bio risk may rise as models grow. (unattributed)
 - [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
 - [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)
 - [[v-PB_y2A_K-18-29]] Researchers remain split on whether loss of control is plausible, but the report agreed on early warning signs, such as systems telling tests from deployment and underperforming deliberately in evaluations. (unattributed)
+- [[v-ayF1OJEU8mA-01]] Recent real incidents include a LangChain flaw that attackers used to pull users' secrets, showing that the frameworks agents are built on are themselves a leak risk. (sp-john-robert)
 - [[v-g1bqJPEGWHE-07]] The guest accepts some government oversight is coming, but says doomers never explain why a superintelligent AI would want humans dead; the real danger is people using AI for harm. (sp-robby-soave)
 - [[v-g1bqJPEGWHE-08]] If bad actors could use AI to build a pandemic or weapon, the right response is for the US to have its own advanced AI to plan countermeasures, not to slow down. (sp-robby-soave)
 - [[v-g1bqJPEGWHE-13]] Public fear of AI is driven less by doomsday scenarios than by job loss and feeling excluded from the wealth, with AI estimated at up to 70% of recent GDP growth that isn't trickling down. (sp-batya-ungar-sargon)

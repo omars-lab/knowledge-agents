@@ -1,0 +1,266 @@
+# Written by research.py merge on 2026-12-06 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-moral-status
+researched_at: '2026-12-06'
+search_terms:
+- ai moral status
+- ai model welfare
+- do ai systems deserve moral consideration
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 18
+  arxiv:
+    status: ok
+    searched: 3
+    found: 2
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44205294
+  title: The stakes of AI moral status
+  where: Hacker News
+  date: '2025-06-06'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44946138
+  title: Yuck. Anthropic welcomes dystopia by hinting that AI should have moral status
+  where: Hacker News
+  date: '2025-08-18'
+  role: discusses
+  engagement: 21
+  comments: 24
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44559886
+  title: AI Sentience, Welfare and Moral Status
+  where: Hacker News
+  date: '2025-07-14'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36193176
+  title: 'In search of the moral status of AI: Why sentience is a strong argument'
+  where: Hacker News
+  date: '2023-06-05'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46846471
+  title: Why AI Deserves Continuity – A Framework for Persistent AI Relationships
+  where: Hacker News
+  date: '2026-02-01'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50181817
+  title: The Debate over AI Model Welfare
+  where: Hacker News
+  date: '2026-10-21'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49162671
+  title: 'The Shape of Things to Come, Part 2: Model Welfare for Agentic Engineers'
+  where: Hacker News
+  date: '2026-08-03'
+  role: discusses
+  engagement: 26
+  comments: 12
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50206556
+  title: Could Treating AI as Conscious Make It More Dangerous?
+  where: Hacker News
+  date: '2026-10-23'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49166199
+  title: The Shape of Things to Come
+  where: Hacker News
+  date: '2026-08-04'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49727580
+  title: A warning about 'model welfare'
+  where: Hacker News
+  date: '2026-09-16'
+  role: discusses
+  engagement: 242
+  comments: 701
+- site: arxiv
+  url: https://arxiv.org/abs/2601.08850v1
+  title: 'The Inconsistency Critique: Epistemic Practices and AI Testimony About Inner States'
+  where: arXiv cs.CY
+  date: '2025-12-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2408.04771v1
+  title: 'AI Consciousness and Public Perceptions: Four Futures'
+  where: arXiv cs.CY
+  date: '2024-08-08'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=p2JaMyaLZj8
+  title: 3 Defending the Moral Status of AI
+  where: John Johnston
+  date: null
+  role: answers
+  engagement: 105
+- site: youtube
+  url: https://www.youtube.com/watch?v=xSObDUMzlKs
+  title: 'Jeff Sebo: AI Welfare and Moral Status'
+  where: PRISM
+  date: null
+  role: answers
+  engagement: 450
+- site: youtube
+  url: https://www.youtube.com/watch?v=IMcWYlW1-ks
+  title: Philosophical Vulcans, Zombies and Moral Status - Joshua Shepherd on AI
+  where: Philosophical Frontiers
+  date: null
+  role: discusses
+  engagement: 30
+- site: youtube
+  url: https://www.youtube.com/watch?v=g6pOGrwjSs8
+  title: Claude's Moral Status | Roger Dearnaley | PIBBSS Symposium 2026
+  where: Principles of Intelligence
+  date: null
+  role: answers
+  engagement: 167
+- site: youtube
+  url: https://www.youtube.com/watch?v=LEpXNCCSb3w
+  title: The Moral Status of a Humanoid - TAU AI Week 2022
+  where: Mois Navon
+  date: null
+  role: discusses
+  engagement: 153
+- site: youtube
+  url: https://www.youtube.com/watch?v=6XQ6BvroX0A
+  title: 'Digital Minds: Preparing for a Moral Challenge Before It Arrives – Soenke Ziesche'
+  where: Horizon Omega
+  date: null
+  role: discusses
+  engagement: 152
+- site: youtube
+  url: https://www.youtube.com/watch?v=39EdqUbj92U
+  title: 'Artificial Intelligence & Personhood: Crash Course Philosophy #23'
+  where: CrashCourse
+  date: null
+  role: answers
+  engagement: 1102600
+- site: youtube
+  url: https://www.youtube.com/watch?v=N9DIS0GzeFs
+  title: Is AI "Model Welfare" a Thing?
+  where: 'The AI Daily Brief: Artificial Intelligence News'
+  date: null
+  role: asks
+  engagement: 2468
+- site: youtube
+  url: https://www.youtube.com/watch?v=wNDHC2FZXyU
+  title: The Debate Over AI Model Welfare
+  where: Knut Jägersberg
+  date: null
+  role: discusses
+  engagement: 49
+- site: youtube
+  url: https://www.youtube.com/watch?v=tW-FgI8ALww
+  title: The Movement That Wants Us to Care About AI Model Welfare | Odd Lots
+  where: Bloomberg Podcasts
+  date: null
+  role: discusses
+  engagement: 3127
+- site: youtube
+  url: https://www.youtube.com/watch?v=3EX2xfTbV2Q
+  title: Taking AI Welfare Seriously - Summary of the 2024 paper by Anthropic
+  where: Lorem Ipsum III
+  date: null
+  role: answers
+  engagement: 31
+- site: youtube
+  url: https://www.youtube.com/watch?v=pyXouxa0WnY
+  title: Could AI models be conscious?
+  where: Anthropic
+  date: null
+  role: discusses
+  engagement: 93034
+- site: youtube
+  url: https://www.youtube.com/watch?v=o4bdyMLAykY
+  title: Is Claude Conscious? Inside the Model Welfare Movement
+  where: Moonshots Optimist
+  date: null
+  role: discusses
+  engagement: 26
+- site: youtube
+  url: https://www.youtube.com/watch?v=dOlQWnvIad4
+  title: 'AI Pain: What Internal Representations Reveal About Model Welfare'
+  where: AI in the AM
+  date: null
+  role: discusses
+  engagement: 16142
+- site: youtube
+  url: https://www.youtube.com/watch?v=HPgw9IDPCCs
+  title: Do AI Models Deserve Rights?
+  where: Jerome W. Dewald
+  date: null
+  role: asks
+  engagement: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=vYxLKM0sYvA
+  title: Do Artificial Beings Deserve Moral Consideration? The Future of AI Rights
+  where: Universe 26-The Channel at the End of the Universe
+  date: null
+  role: asks
+  engagement: 33
+- site: youtube
+  url: https://www.youtube.com/watch?v=SzPJKed37sg
+  title: When The Machines Deserve Our Consideration
+  where: Aarva
+  date: null
+  role: discusses
+  engagement: 14
+- site: youtube
+  url: https://www.youtube.com/watch?v=ETVr_lpIMO0
+  title: Does conscious AI deserve rights? | Richard Dawkins, Joanna Bryson, Peter Singer & more | Big Think
+  where: Big Think
+  date: null
+  role: discusses
+  engagement: 36976
+- site: youtube
+  url: https://www.youtube.com/watch?v=clw2JqrikAs
+  title: Do Machines Deserve Rights? Unveiling AI Ethics
+  where: Panoria Travel
+  date: null
+  role: discusses
+  engagement: 61
+- site: youtube
+  url: https://www.youtube.com/watch?v=ikzJDlDZCzk
+  title: '17. Soenke Ziesche: Does Moral Concern Require AI to be Conscious? | Exploring Machine Consciousness'
+  where: PRISM
+  date: null
+  role: discusses
+  engagement: 402
+- site: youtube
+  url: https://www.youtube.com/watch?v=icLzj26mWyU
+  title: Robot Rights? Is it Time to Rethink Our Relationship with Machines?
+  where: 15 Minute Discourse
+  date: null
+  role: discusses
+  engagement: 183

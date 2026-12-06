@@ -20,7 +20,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 55** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 36th of 55** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
@@ -29,6 +29,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 ### Agrees
 
 - [[v-72Xj8k5WQX4-13]] LLMs can only be made safe through fine-tuning, which can always be jailbroken, whereas a system built to optimize guardrail objectives cannot be jailbroken. (sp-yann-lecun)
+- [[v-h2E5jDR5OsY-14]] A single pretrained robot generalist, given detailed prompts and no fine-tuning, matched and sometimes beat earlier task-specific models fine-tuned with RL or imitation learning on throughput and success. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-18]] Customising models mostly happens through the context window because it is cheap and just works, while fine-tuning without losing capabilities is still an immature science. (unattributed)
 - [[v-kwSVtQ7dziU-19]] Changing a model's weights is riskier than changing its context because it alters the whole model and possibly its intelligence; continual learning and targeted fine-tuning remain under-developed. (sp-andrej-karpathy)
 - [[v-loXZk5uYWLE-15]] A fact given in the prompt can be used in reverse, while training it into the weights by next-token prediction mostly cannot, so for small amounts of new knowledge in-context learning generalizes better. (unattributed)
@@ -46,6 +47,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
 - [[v-a8-QsBHoH94-08]] A robot foundation model fine-tuned on data from another company's unfamiliar robot learned to make coffee with it, without the team knowing how that robot's actions were represented. (sp-chelsea-finn)
 - [[v-a8-QsBHoH94-15]] Pairing a small model with an external knowledge store is hard in practice: deciding what to offload is unclear, models sometimes ignore retrieved content, and the model still needs real intelligence to use it. (sp-chelsea-finn)
+- [[v-h2E5jDR5OsY-13]] Top robot performance today still needs per-task fine-tuning, which means the model is not truly general and may lose earlier capabilities once adapted. (sp-chelsea-finn)
 - [[v-kIvjiH8yJoU-14]] Beyond helping people look past the numbers, pairwise Elo judging can serve as an automatic signal for evolving and improving deep research agents. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-13]] Research on narrow fine-tuning found that models trained on examples of bad behaviour meant as lessons still pick up that behaviour, so teaching by negative examples through the weights is risky. (unattributed)
 - [[v-loXZk5uYWLE-14]] On current continual learning benchmarks every leading method learns in context or through an external memory harness, so a fair comparison with learning in the weights is still missing. (unattributed)

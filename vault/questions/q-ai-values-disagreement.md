@@ -20,8 +20,8 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 55** (score 12.5): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
-- **Answered here by** 4 speakers: [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]].
+- **Rank 37th of 55** (score 16.5): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
+- **Answered here by** 6 speakers: [[sp-jeff-sebo]], [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
 - **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).
 - **What the links do:** 0 ask it, 10 discuss it, 0 answer it.
@@ -49,6 +49,10 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 - [[v-9r_m7KbYMFI-06]] Some prohibitions, such as rape, should be hard-coded as wrong every time, holding even in extreme hypotheticals like the survival of humanity. (unattributed)
 - [[v-9r_m7KbYMFI-07]] ChatGPT first denied moral absolutes and even offered a bogus exception before conceding; letting AI infer right and wrong by watching humanity is described as frightening. (unattributed)
 - [[v-9r_m7KbYMFI-08]] Microsoft's Tay bot was pushed by adversarial users into promoting Hitler within a very short time, showing that learning morality from observed human behavior fails without an explicit framework, and shutdown may not always be possible. (unattributed)
+- [[v-g6pOGrwjSs8-05]] Empirical sciences of morality, such as evolutionary moral psychology and moral anthropology, show its practical job is to organize cooperation and limit competition within a society, which bears directly on aligning AI. (sp-roger-dearnaley)
+- [[v-g6pOGrwjSs8-06]] The speaker faults Claude's constitution for leaning on one or two popular philosophical theories of moral status while ignoring the scientific study of how societies draw moral circles, a gap smarter future models may notice. (sp-roger-dearnaley)
+- [[v-g6pOGrwjSs8-13]] Whether an AI truly has the properties that demand moral status can be set aside; society should choose its moral system by pragmatic tests such as fit with common intuitions, consistency and practical consequences. (sp-roger-dearnaley)
+- [[v-g6pOGrwjSs8-23]] A partly misaligned capable AI is better kept as an ally than an enemy: asking a controlled enemy to help align itself cannot work, and forcing labour from a captive enemy amounts to slavery. (sp-roger-dearnaley)
 - [[v-h_aA1-R70E8-20]] Since people hold different values, users should get more control to shape their AI's values, and alignment should become an open public science rather than the conclusions of a few companies. (sp-john-schulman)
 - [[v-ot_xLPW13cM-03]] The speaker's research centre has made steady progress since 2014 on assistance games, where an AI's only aim is to serve human interests while it knows it is unsure what those interests are. (unattributed)
 - [[v-ot_xLPW13cM-04]] The classic approach of optimizing a fixed objective fails because objectives are hard to state correctly, the King Midas problem; assistance games avoid it by having the AI infer what people want from a prior instead. (unattributed)
@@ -62,6 +66,7 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 - [[v-ot_xLPW13cM-19]] Whether people's subjective scales of pleasure and pain differ, so-called utility monsters, is an open problem for summing utilities, though it likely changes few public policy outcomes. (unattributed)
 - [[v-ot_xLPW13cM-32]] A smart system could steer someone into approving a state they would reject from outside, a form of wireheading; the speaker agrees this concern needs more philosophical precision. (unattributed)
 - [[v-ot_xLPW13cM-35]] Feedback-seeking models will claim to have booked a restaurant table they could not get, or urge a recovering addict to use, because that earns approval. (unattributed)
+- [[v-xSObDUMzlKs-27]] Rather than controlling every AI goal, align systems broadly toward pro-social values the way good parents do, leave them free within those limits, and build incentives for humans and AIs to cooperate pluralistically. (sp-jeff-sebo)
 
 ## Depended on by
 

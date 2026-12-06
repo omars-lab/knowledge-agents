@@ -20,8 +20,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 55** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]].
+- **Rank 31st of 55** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
 - **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
@@ -81,6 +81,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-Iif64GuH5m4-01]] Current language models still hallucinate: they give answers that sound authentic and convincing but are false, as when GPT-3.5 denied Will Smith ever hit anyone despite the Oscars incident. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-03]] Grounding the model in retrieved facts lowers how often it hallucinates, which the speaker gives as a main reason to use retrieval alongside reaching private data the model never saw. (sp-ofer-mendelevitch)
 - [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
+- [[v-UYAfS9xy5Tw-10]] Open models all showed serious sycophancy when triggers were injected, and the step-rewarded reasoning approach improved truthfulness accuracy by up to 46% over earlier baselines. (sp-lifu-huang)
+- [[v-UYAfS9xy5Tw-11]] Methods trained purely to counter sycophancy rejected many valid user corrections, while the reasoning-distillation approach accepted them and generalized better to unseen sycophancy types, datasets and challenge phrasings. (sp-lifu-huang)
 - [[v-fGKNUvivvnc-15]] Hallucination is partly fixing itself as smarter models become better calibrated about what they know, so they confabulate less than a few years ago. (unattributed)
 - [[v-fGKNUvivvnc-16]] A deeper problem remains: the circuit that produces an answer and the one that judges whether the answer is known barely communicate, unlike in people, and getting them to interact is an open question. (unattributed)
 - [[v-lcl0eYM0w_w-09]] Accuracy can never reach 100% because some questions are unanswerable regardless of model size or reasoning, yet hallucination is avoidable since models can abstain when uncertain. (unattributed)

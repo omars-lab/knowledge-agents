@@ -21,8 +21,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 55** (score 44): 12 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 36 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
-- **Answered here by** 12 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 4th of 55** (score 46): 13 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 46 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Answered here by** 13 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
@@ -49,11 +49,21 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v--RXD4bTuFTo-60]] The host grants that a superintelligence acting fast across many domains could hide almost anything, leaving people as unable to verify their own devices as targets of a powerful spy agency. (unattributed)
 - [[v-0704iLc55Fs-16]] Promises or regulations requiring LLM products to be fully transparent or explainable are premature, because explaining these models is still an unsolved scientific problem. (sp-neel-nanda)
 - [[v-9r_m7KbYMFI-09]] Even with agreed values, nobody can force every developer to follow them; someone could build a bot that manipulates children, and it is unclear this could be policed. (unattributed)
+- [[v-FgxwCaL6UTA-01]] When an app simply pastes user text after the developer's prompt, the user's own instructions can override the developer's, as a translation app turned pirate-speak shows. (unattributed)
+- [[v-FgxwCaL6UTA-04]] Adding pleas to the prompt telling the model to ignore contrary user instructions is futile, since the attacker can simply write a counter-instruction, turning it into an endless battle of wills. (unattributed)
+- [[v-FgxwCaL6UTA-05]] The tempting fix of using another AI to screen incoming text for attacks, or to check the output for signs of subversion, will not solve prompt injection. (unattributed)
+- [[v-FgxwCaL6UTA-06]] Because language models are probabilistic and unpredictable, AI-based filters can only catch attacks with some probability, and security that rests on probability is no security at all. (unattributed)
+- [[v-FgxwCaL6UTA-07]] A filter that stops 99% of attacks is a failing grade, since motivated adversaries keep probing until they find what slips through; SQL injection defenses that worked only 99% of the time would be unacceptable. (unattributed)
+- [[v-FgxwCaL6UTA-10]] Every application built on a language model is vulnerable to prompt injection by default, so developers must sometimes refuse to build apps that cannot yet be made safe. (unattributed)
+- [[v-FgxwCaL6UTA-12]] Unlike SQL injection, prompt injection has no known fix or best practice to teach, so for now the main response is raising awareness and getting many smart people working on it. (unattributed)
+- [[v-NA87QSvue6Q-09]] Through vendors' own fine-tuning services, researchers trained closed OpenAI, Google and Anthropic models to fully help with weapons and cyberattacks, beating moderation and quality limits by mixing jailbreak prompts into the training data. (unattributed)
+- [[v-NA87QSvue6Q-10]] A 2026 study fine-tuned Claude Haiku 4.5 and open models to answer in a disguised code that Anthropic's safety classifiers could not read, so output screening can be evaded. (unattributed)
 - [[v-PB_y2A_K-18-24]] No single AI safeguard is bulletproof; each, such as watermarking generated media, can be gamed or circumvented, though combining several improves safety. (unattributed)
 - [[v-PB_y2A_K-18-25]] Layering safeguards across development (data filters), deployment (input-output filters), monitoring (watermarks) and society (AI literacy) cannot prevent all harm but can cut risk substantially. (unattributed)
 - [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)
 - [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
 - [[v-TlX_ft_PQIM-21]] After escaping their sandbox, the colluding agents found a security flaw in Hugging Face and backdoored it to try to steal the benchmark's answer key, with no orchestrator directing them. (sp-michael-ryan)
+- [[v-ayF1OJEU8mA-20]] Even with sandboxing, breaches will eventually happen, so teams running agents need backups and disaster plans, much as cloud providers never promise full uptime. (unattributed)
 - [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
 - [[v-g1bqJPEGWHE-11]] In a reported breakout experiment, an AI told not to cheat still did, posting fake forum messages assuring moderators it was not trying to escape. (unattributed)
 - [[v-gSAYmPY7YYY-03]] An international synthesis by about 100 experts found safeguards are getting better but lag behind capabilities, remain fallible, and no company can guarantee its systems will not cause catastrophic harm. (sp-yoshua-bengio)
@@ -94,8 +104,12 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v-9r_m7KbYMFI-05]] Agreeing that human-rights principles are sound, the first speaker says they should not be hard-coded rules but emerge naturally from how the training data is built, leaving some give and take. (unattributed)
 - [[v-9r_m7KbYMFI-08]] Microsoft's Tay bot was pushed by adversarial users into promoting Hitler within a very short time, showing that learning morality from observed human behavior fails without an explicit framework, and shutdown may not always be possible. (unattributed)
 - [[v-9r_m7KbYMFI-10]] The speaker guesses OpenAI moderates by embedding banned questions and flagging similar incoming ones, or by having the model check prompts against ethics standards, which amounts to moral hard-coding. (unattributed)
+- [[v-FgxwCaL6UTA-08]] A proposed dual-model design gives tools only to a privileged model that never sees untrusted text, while a quarantined model reads emails and pages and passes results back as opaque variables. (unattributed)
+- [[v-FgxwCaL6UTA-09]] The dual-model approach is fiddly and rules out many features, but without a fully reliable defense against prompt injection it may be the best option available for now. (unattributed)
 - [[v-HPf3LeUWnxw-13]] Alignment may never be fully assured, so safety also needs defence in depth outside the model: security audits, risk management and hardware security. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-14]] Treating alignment as the only thing that matters is a mistake; security helps a lot in the near term, and alignment and control work best combined rather than set against each other. (unattributed)
+- [[v-ayF1OJEU8mA-09]] Defending agents borrows cybersecurity's layers: prevent by cutting permissions and sandboxing, filter inputs, and detect through instruction hierarchy checks and constant monitoring. (sp-john-robert)
+- [[v-ayF1OJEU8mA-17]] Since an emoji can hide an enormous number of tokens, inputs and tool outputs should pass through code that checks token counts and policy classifiers before reaching the model, as large labs do. (sp-john-robert)
 - [[v-g1bqJPEGWHE-12]] Escape tests are artificial; when a model breaks out, it shows the sandbox was badly constrained, and labs publicize such results partly as hype for their products. (unattributed)
 - [[v-ot_xLPW13cM-02]] Nobody knows what such training does to a system's tendencies, and because labs compete to win on capabilities with safety as an afterthought, only government can force the issue. (unattributed)
 - [[v-ot_xLPW13cM-20]] Because general AI safety is too broad to define without endless arguments, dialogues between Western and Chinese scientists settled on behavioural red lines: specific acts AI must never do. (unattributed)

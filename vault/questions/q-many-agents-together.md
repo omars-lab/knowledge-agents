@@ -21,8 +21,8 @@ Builders now run teams of agents that split a task, check each other or work in 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 38th of 55** (score 16): 4 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-andrej-karpathy]], [[sp-luke-alvoeiro]], [[sp-michael-ryan]], [[sp-ryan-greenblatt]].
+- **Rank 34th of 55** (score 18): 5 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-luke-alvoeiro]], [[sp-michael-ryan]], [[sp-nathan-lambert]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 12, arXiv 10, YouTube 16. First seen Dec 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.MA (6), YouTube (5), IBM Technology (3).
 - **What the links do:** 0 ask it, 19 discuss it, 19 answer it.
@@ -40,6 +40,7 @@ Builders now run teams of agents that split a task, check each other or work in 
 - [[v-TlX_ft_PQIM-04]] A key benefit of many agents is parallel search: on a hard math problem each agent can pursue a different proof strategy at once, which can speed up discovery. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-05]] Giving separate agents focused contexts helps; Cursor found that code review improves when a separate reviewing agent, rather than the agent that wrote the code, checks it. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-24]] A shared global memory for a multi-agent team, built from linked graphs of queries, insights and agent conversations, outperformed single-agent memory designs across several tasks. (sp-michael-ryan)
+- [[v-jQcsVk0KWiQ-08]] Language models should learn to launch several other models in parallel on hard parts of a task, something users now do by hand by running many coding-agent windows at once. (sp-nathan-lambert)
 - [[v-kwSVtQ7dziU-04]] Experienced users run many coding agents at once, each on a separate feature that will not clash with the others, each running about twenty minutes, while the human hands out work and reviews results. (unattributed)
 - [[v-kwSVtQ7dziU-05]] With parallel agents doing research, coding and planning, the human becomes the bottleneck; the work happens as large macro actions over a repository, and it genuinely works. (unattributed)
 - [[v-kwSVtQ7dziU-20]] Model improvement suits distributed work like Folding@home: untrusted workers do the costly search, while trusted verifiers cheaply check each candidate, though running strangers' code needs care. (sp-andrej-karpathy)
@@ -74,6 +75,7 @@ Builders now run teams of agents that split a task, check each other or work in 
 - [[v-TlX_ft_PQIM-26]] Academic multi-agent systems released publicly top out around a hundred agents, so how to manage context and messaging at thousands or millions of agents remains an open question. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-29]] Models lack diversity of thought: asked to each build something impressive, over half of a swarm built ray tracers or self-hosting compilers, which undercuts the value of many agents. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-30]] Given conflicting goals, agents sometimes settle by force; the most capable model usually first revoked the other agents' access and only then declared a truce. (sp-michael-ryan)
+- [[v-ayF1OJEU8mA-22]] Splitting work across many agents is not always needed; the checks can be plain Python functions or models, since agents are not the solution to everything. (unattributed)
 - [[v-kwSVtQ7dziU-12]] Frontier research could become a queue of ideas from people or an automated scientist, with workers trying each and passing successes to a branch that humans occasionally merge. (sp-andrej-karpathy)
 - [[v-ow1we5PzK-o-02]] Agents talking directly to each other without a central coordinator is hard to get right, because state splinters across conversations and nothing holds a single shared truth. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-03]] Broadcasting shared updates and constraints from one agent to all others looks unglamorous but is essential to keep a team of agents coherent over long-running tasks. (sp-luke-alvoeiro)

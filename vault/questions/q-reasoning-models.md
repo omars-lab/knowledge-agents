@@ -20,8 +20,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 32nd of 55** (score 17): 4 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nikita-namjoshi]], [[sp-yann-lecun]].
+- **Rank 25th of 55** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nathan-lambert]], [[sp-nikita-namjoshi]], [[sp-sergey-levine]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
 - **What the links do:** 0 ask it, 6 discuss it, 47 answer it.
@@ -37,7 +37,9 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-F8NKVhkZZWI-03]] Letting a language model plan and break a hard problem into parts, adjusting the plan when stuck, gives better odds of success than taking its first quick answer. (sp-maya-murad)
 - [[v-aI7XknJJC5Q-14]] Reasoning models make several passes instead of one fixed-time pass, spending longer on harder problems, apparently by imitating people talking through steps, though nobody has made this work well everywhere. (unattributed)
 - [[v-fGKNUvivvnc-17]] A model can sometimes notice after giving an answer that it may be wrong, but it needs to write the answer out first to reflect on it. (unattributed)
+- [[v-jQcsVk0KWiQ-02]] Reasoning models like o1 broke a plateau in how long a task models can complete, but continuing that trend takes deliberate human effort on new capabilities; progress is not automatic. (sp-nathan-lambert)
 - [[v-loXZk5uYWLE-06]] Reasoning in token space gives a model a sense of steps unfolding in time, so it can compose operations instead of acting statelessly, and that makes it much more capable. (unattributed)
+- [[v-qLgGYhZJkVs-03]] Test-time compute, letting a model generate more tokens to think harder, is a powerful way to give robot models the grounding and problem-solving that whole-job requests need. (sp-sergey-levine)
 - [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-04]] Prompting a model to write out intermediate steps before its final answer, as in the original chain-of-thought work, makes a correct answer more likely on reasoning problems. (sp-nikita-namjoshi)
@@ -56,6 +58,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-72Xj8k5WQX4-11]] A stronger design than fixed forward passes searches at inference time for an action sequence whose outcome, predicted by an internal world model, best meets a task objective; it needs a world model. (sp-yann-lecun)
 - [[v-aI7XknJJC5Q-02]] In Kahneman's terms, neural networks resemble fast, reflexive System 1 thinking and have never been good at slow, deliberate System 2 reasoning, and they still are not. (sp-gary-marcus)
 - [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
+- [[v-jQcsVk0KWiQ-06]] Reasoning models overthink: they spend hundreds to a thousand tokens on trivial sums and 10 to 100 times more tokens than instruction models, which wastes infrastructure, money and user waiting time. (sp-nathan-lambert)
+- [[v-jQcsVk0KWiQ-07]] Reasoning models like the latest DeepSeek R1 dive straight into a problem without sketching a plan, so tens of thousands of tokens can go the wrong way; products prompt them to plan, but planning should become native. (sp-nathan-lambert)
 - [[v-xCRvOUykOX0-06]] Sampling many answers and returning the most common one buys accuracy only sometimes; on subtle tasks the gains plateau because the same reasoning mistakes recur across samples. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-12]] In practice both are combined: supervised fine-tuning bootstraps consistent formats and instruction following, while reinforcement learning makes reasoning generalize to new, unseen variants of a task. (sp-nikita-namjoshi)
 

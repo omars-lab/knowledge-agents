@@ -309,3 +309,15 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   `.claude/loop/saturation.json`); after two rounds in a row at 80%+ covered, new-question
   suggestions close and the loop works on second speakers, thin questions and the evals. Baseline
   written with the 166 questions raised so far. See `docs/issues/question-catalog-stop-adding-questions.md`.
+- Round 18 (2026-12-06): every accepted question now has claims from two named speakers (55 of
+  55). Web research for the two new questions (whether models game their rewards, and AI moral
+  status), then thirteen videos, 207 claims, 161 named: Rory Greig (Rz1KrpuMU30) and Lifu Huang
+  (UYAfS9xy5Tw) on reward hacking; Roger Dearnaley (g6pOGrwjSs8) and Jeff Sebo (xSObDUMzlKs) on
+  AI moral status; John Robert (ayF1OJEU8mA) on indirect prompt injection; Mantas Mazeika
+  (CPRS8Ng764Y) and Stephen Casper (VWk3o3G4ym8) on stripping safety from open models; Chelsea
+  Finn (h2E5jDR5OsY), Sergey Levine (qLgGYhZJkVs) and Ken Goldberg (cUdl-Cp-LWw) on robots;
+  Nathan Lambert (jQcsVk0KWiQ) on whether reasoning skills carry beyond checkable tasks. Two
+  stay unnamed: Simon Willison's prompt injection talk (FgxwCaL6UTA), because the captions
+  misspell his name where he introduces himself, and Seth Chandler's lecture (NA87QSvue6Q),
+  where neither the details nor the words give his name. Ten new speakers. Three claims refused
+  (two for copying 12+ words, one with its time outside its passage).

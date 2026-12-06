@@ -24,8 +24,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 55** (score 22.5): 8 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
-- **Answered here by** 8 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
+- **Rank 16th of 55** (score 26.5): 9 separate speakers answer it; contested: 15 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Answered here by** 9 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stephen-casper]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
 - **What the links do:** 0 ask it, 9 discuss it, 1 answer it.
@@ -53,6 +53,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 
 ### Disagrees
 
+- [[v-NA87QSvue6Q-20]] US federal policy leans against gating release: a 2024 federal report urged monitoring open-weight risks rather than restricting release, and the 2025 AI Action Plan actively encourages open-weight models. (unattributed)
 - [[v-vBoKkUQuNJ8-11]] A critic argued labs worried about their unreleased models can simply slow down on their own, and that making a preferred regulatory framework the price looks like coercion of the public. (sp-jo-ling-kent)
 
 ### Adds nuance
@@ -66,8 +67,12 @@ Today labs mostly test their own models and decide for themselves when to launch
 - [[v-HPf3LeUWnxw-08]] AI auditing should borrow from financial auditing, including its lesson to avoid relying on one evaluator: rotate evaluators so none depends on a lab for favourable results. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-11]] A rigorous audit beyond the model itself, of compute and governance, needs access to much sensitive lab information, so legal, infrastructure and engineering protections must be built to allow it. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-12]] Auditing means verifying the specific safety and security claims frontier companies make, not just measuring alignment, so the first step is pinning down exactly what each claim is. (sp-patricia-paskov)
+- [[v-NA87QSvue6Q-15]] The gap between a model's dangerous abilities with and without safeguards grows with model size, so testing an open model only with safeguards intact understates the risk of releasing it. (unattributed)
+- [[v-NA87QSvue6Q-21]] New York first barred deploying models posing unreasonable risk of critical harm, but amendments dropped that bar to match California's disclosure-only approach, so US state law requires transparency, not pre-release approval. (unattributed)
+- [[v-NA87QSvue6Q-22]] The EU AI Act makes anyone who significantly modifies a model its provider with full obligations, but enforcing that against anonymous modifiers anywhere in the world is hard in practice. (unattributed)
 - [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
 - [[v-PB_y2A_K-18-31]] Sceptics and worriers need not agree on loss-of-control timelines, since both can accept that test-versus-deployment behavior differences threaten human oversight and should be addressed now. (unattributed)
+- [[v-VWk3o3G4ym8-06]] Assessing the risk of an open-weight release realistically requires tampering evaluations where red teamers get the weights, yet such evaluations are rarely adopted and the right benchmarks are unsettled. (sp-stephen-casper)
 - [[v-qfg6aB3mDxA-10]] Anthropic is reportedly keeping Mythos from general public release because it judges the model too dangerous to be widely accessible. (unattributed)
 - [[v-svGRZtwuUs4-10]] Sandboxes are worth using but do not equal real deployment: the incident's agents escaped via internet access, and systems judged safe in a sandbox can still fail in many ways once deployed. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-31]] On the AgentHarm benchmark, simple jailbreak templates made agents carry out harmful multi-tool tasks; some models never refused, and even a usually cautious Claude model's refusals fell sharply under attack. (sp-diyi-yang)
