@@ -1043,3 +1043,46 @@ suggestions:
   reason: a safety check before release is a test of the model, so whether one can work rests on what
     makes a test of a model trustworthy
   decided_at: '2026-12-06'
+- id: s-051
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-06'
+  question: q-training-teaches-hiding
+  'on': q-models-game-rewards
+  reason: gaming the reward is one common kind of misbehaviour that gets caught and trained against, so
+    whether that training teaches hiding reads best after knowing how reward gaming happens
+- id: s-052
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-06'
+  question: q-ai-builds-better-ai
+  'on': q-skills-transfer-beyond-checkable
+  reason: whether AI can speed up AI research rests on whether skill gained on checkable tasks carries
+    over to the open-ended judgment calls research needs
+- id: s-053
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-06'
+  text: Should the most capable AI models be openly released, given what anyone could then do with them?
+  id_new: q-release-open-weights
+  theme: t-safety
+  why: raised in two sources; q-open-model-safety-removal asks whether safety can be stripped from a published
+    model and q-open-models-catch-up asks whether open models match closed ones, but neither asks whether
+    releasing them is worth the risk or where a line should be drawn
+  blurb: Publishing a model's weights spreads access, eases the hold of a few big firms and helps outside
+    safety research, but it cannot be undone and hands an unguarded model to anyone. People ask whether
+    the gains outweigh the risks, and whether models above some level of danger should stay closed.
+  search_terms:
+  - open weights ai risks benefits
+  - should frontier models be open sourced
+  - open weight release threshold
+  asked_by:
+  - source: v-CPRS8Ng764Y
+    at: 60
+  - source: v-gSAYmPY7YYY
+    at: 362
+  depends_on:
+  - id: q-open-model-safety-removal
+    reason: whether release is safe rests on whether the safety in a released model can simply be removed
+  - id: q-ai-misuse-cyberattacks
+    reason: the risk side of releasing a model is how much it helps people who want to do harm
