@@ -115,10 +115,13 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-4. **15 concepts are found in no public note.** `make vault-build` lists them (mostly benchmark
-   names such as SWE-bench, GAIA and OSWorld, plus saturation, reward hacking, pass@k and coding
-   agent). Add the words notes use to their `aliases` once videos that name them are read in, or
-   note why a term stays unmatched.
+4. **13 concepts are found in no public note** (2026-12-06; reward hacking and coding agent now
+   match). `make vault-build` lists them: benchmark names (SWE-bench Pro and Verified, GAIA,
+   OSWorld, tau-bench, Terminal-bench, ARC-AGI, Humanity's Last Exam, GDPval, METR time horizon,
+   Chatbot Arena), plus benchmark saturation and pass@k. Misheard captions are not the cause: all
+   105 cached caption files name these benchmarks twice in total. The talks read so far rarely
+   name a benchmark, and claims paraphrase, so the name seldom reaches a note. Matching them needs
+   a talk that is about those benchmarks; otherwise ask Omar whether to drop the unmatched ones.
 5. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
    way in that keeps to the site's terms (its JSON search with a proper user agent, or an API
    key), or leave it saying "couldn't check".
