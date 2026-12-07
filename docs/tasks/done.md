@@ -338,3 +338,5 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   outside its passage. `prepare_batch.py` now removes a video's earlier answers file when it
   writes a fresh batch, as `name_speakers.py --prepare` already did: the claim reader may not read
   the old file, so it could not overwrite it on a re-read.
+- `make lm-studio-tunnel` sends an ssh keepalive, so a dead tunnel exits instead of hanging and
+  can be restarted (PR #19, de72555b). Recorded 2026-12-07 when the session's task list was archived.
