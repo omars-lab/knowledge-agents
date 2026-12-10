@@ -60,10 +60,14 @@ def glance_block(note: Note, d: Derived) -> list[str]:
     if disc.links:
         lines.append("- **What the links do:** " + ", ".join(
             f"{roles.get(r, 0)} {ROLE_VERBS[r]}" for r in ROLES) + ".")
-    missing = [f"{SITES.get(s, s)} ({disc.sites[s].get('reason', 'no reason given')})" for s in disc.couldnt_check()]
-    missing += [f"{SITES[s]} ({why})" for s, why in NOT_SEARCHABLE.items() if s not in disc.sites]
+    missing = [f"{SITES.get(s, s)} ({disc.sites[s].get('reason', 'no reason given')})"
+               for s in disc.couldnt_check() if s not in NOT_SEARCHABLE]
     if missing:
         lines.append("- **Couldn't check:** " + "; ".join(missing) + ".")
+    skipped = [f"{SITES[s]} ({why})" for s, why in NOT_SEARCHABLE.items()
+               if disc.sites.get(s, {}).get("status") != "ok"]
+    if skipped:
+        lines.append("- **Not searched:** " + "; ".join(skipped) + ".")
     return lines
 
 

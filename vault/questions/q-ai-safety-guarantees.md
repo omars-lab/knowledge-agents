@@ -26,7 +26,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
-- **Couldn't check:** arXiv (HTTP 429 from arxiv; arxiv did not answer: The read operation timed out); Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Couldn't check:** arXiv (HTTP 429 from arxiv; arxiv did not answer: The read operation timed out).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

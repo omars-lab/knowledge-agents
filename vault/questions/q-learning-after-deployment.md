@@ -25,7 +25,7 @@ Today's models stop learning once training ends, while people improve at a job w
 - **On the web** (checked 2026-12-04): 24 relevant links: Hacker News 9, arXiv 4, YouTube 11. First seen Apr 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (3), arXiv cs.CL (2), LangChain (2).
 - **What the links do:** 1 ask it, 11 discuss it, 12 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

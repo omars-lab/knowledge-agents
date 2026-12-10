@@ -24,7 +24,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

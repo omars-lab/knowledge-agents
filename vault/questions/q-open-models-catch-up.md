@@ -25,7 +25,7 @@ The strongest models are mostly kept behind company services, while others publi
 - **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 3, arXiv 0, YouTube 6. First seen Apr 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (3), Alex Smith (1), This Week in Startups Clips (1), Uplatz (1).
 - **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

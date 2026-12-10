@@ -26,7 +26,7 @@ AI tools let teams ship code faster. The open question is whether that code is h
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).
 - **What the links do:** 4 ask it, 17 discuss it, 3 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

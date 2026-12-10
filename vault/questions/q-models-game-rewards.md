@@ -27,7 +27,7 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 - **On the web** (checked 2026-12-06): 24 relevant links: Hacker News 4, arXiv 0, YouTube 20. First seen Apr 2025, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (4), AI Research Roundup (3), DevStoriesEU (3), Anthropic (1).
 - **What the links do:** 0 ask it, 9 discuss it, 15 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

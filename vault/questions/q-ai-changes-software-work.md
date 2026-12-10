@@ -26,7 +26,7 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

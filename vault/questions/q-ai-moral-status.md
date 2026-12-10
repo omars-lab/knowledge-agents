@@ -27,7 +27,7 @@ Some researchers and labs now ask whether models could have experiences that mat
 - **On the web** (checked 2026-12-06): 33 relevant links: Hacker News 10, arXiv 2, YouTube 21. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CY (2), PRISM (2), John Johnston (1).
 - **What the links do:** 3 ask it, 22 discuss it, 8 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

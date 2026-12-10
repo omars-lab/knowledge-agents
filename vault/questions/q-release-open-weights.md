@@ -28,7 +28,7 @@ Publishing a model's weights spreads access, eases the hold of a few big firms a
 - **On the web** (checked 2026-12-06): 3 relevant links: Hacker News 1, arXiv 0, YouTube 2. First seen Nov 2023, last seen Nov 2023.
 - **Where it comes up most:** Hacker News (1), CNBC (1), Asian Dad Energy (1).
 - **What the links do:** 0 ask it, 3 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

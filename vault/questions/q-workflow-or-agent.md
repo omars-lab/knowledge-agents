@@ -27,7 +27,7 @@ A scripted chain of model calls is cheaper and more predictable; an agent that p
 - **On the web** (checked 2026-12-02): 22 relevant links: Hacker News 10, arXiv 1, YouTube 11. First seen Oct 2024, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (10), IBM Technology (2), arXiv cs.SE (1), KodeKloud (1).
 - **What the links do:** 1 ask it, 8 discuss it, 13 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

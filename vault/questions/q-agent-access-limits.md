@@ -27,7 +27,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
 - **What the links do:** 1 ask it, 4 discuss it, 32 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-ai-agent|AI agent]] (term)
 

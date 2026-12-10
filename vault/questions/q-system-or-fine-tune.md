@@ -25,7 +25,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Jun 2024, last seen Jun 2024.
 - **Where it comes up most:** IBM Technology (4), YouTube (2), Hacker News (1), Tiny Technical Tutorials (1).
 - **What the links do:** 1 ask it, 1 discuss it, 7 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

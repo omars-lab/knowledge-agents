@@ -372,3 +372,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   app's client credentials (read-only) instead of the anonymous `search.json`, which Reddit
   refuses with 403. Off until `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET` are set; until then
   Reddit stays "couldn't check" and names the fix. Registering the app waits on Omar.
+- **Omar: leave Reddit out (2026-12-10).** Reddit is not searched; question pages list it under
+  "Not searched" with X, not "Couldn't check". The API code from PR #82 is removed (it stays in
+  that PR's history).
+- **Omar: one more reading round on the 9 unmatched benchmark concepts (2026-12-10).** Talks about
+  SWE-bench Verified, GAIA, OSWorld, tau-bench, Terminal-bench, GDPval, METR's time horizon and
+  pass@k; whatever is still unmatched comes back to Omar.

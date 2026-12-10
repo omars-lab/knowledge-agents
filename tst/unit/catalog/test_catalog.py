@@ -278,6 +278,7 @@ RESEARCH = (
     "sites:\n"
     "  hackernews: {status: ok, searched: 1, found: 40}\n"
     "  arxiv: {status: ok, searched: 1, found: 9}\n"
+    "  youtube: {status: couldnt_check, reason: yt-dlp timed out}\n"
     "  reddit: {status: couldnt_check, reason: HTTP 403 from reddit}\n"
     "links:\n"
     "  - {site: hackernews, url: 'https://example.org/hn/1', title: Ask about evals, where: Hacker News,"
@@ -314,7 +315,9 @@ def test_research_file_feeds_glance_web_section_and_rank(tmp_path):
     assert check_vault(load_vault(after)).problems == []
     text = (after / "questions/q-what-is-eval.md").read_text()
     assert "3 relevant links: Hacker News 2, arXiv 1" in text
-    assert "Reddit (HTTP 403 from reddit)" in text and "X (" in text  # couldn't check, never 0
+    assert "Couldn't check:** YouTube (yt-dlp timed out)" in text  # couldn't check, never 0
+    assert "Not searched:** X (" in text and "Reddit (Reddit's search needs" in text  # left out on purpose
+    assert "HTTP 403 from reddit" not in text  # an old Reddit entry reads as left out, not as a failure
     assert "1 ask it, 1 discuss it, 1 answer it" in text
     assert "### Asked" in text and "[Ask about evals](https://example.org/hn/1)" in text and "120 points" in text
     score = lambda root: generate.derive(load_vault(root)).ranks["q-what-is-eval"].score  # noqa: E731

@@ -26,7 +26,7 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 - **On the web** (checked 2026-12-05): 18 relevant links: Hacker News 5, arXiv 1, YouTube 12. First seen Mar 2024, last seen Apr 2026.
 - **Where it comes up most:** Hacker News (5), TEDx Talks (2), arXiv cs.AI (1), Fast Company Middle East (1).
 - **What the links do:** 2 ask it, 15 discuss it, 1 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

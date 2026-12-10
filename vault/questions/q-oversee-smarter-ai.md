@@ -26,7 +26,7 @@ As models take on work beyond what their overseers can verify, a wrong or mislea
 - **On the web** (checked 2026-12-09): 33 relevant links: Hacker News 5, arXiv 18, YouTube 10. First seen May 2018, last seen Oct 2026.
 - **Where it comes up most:** arXiv cs.AI (10), Hacker News (5), arXiv cs.LG (4), FAR․AI (3).
 - **What the links do:** 0 ask it, 5 discuss it, 28 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

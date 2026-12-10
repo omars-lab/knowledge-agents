@@ -25,7 +25,7 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 - **On the web** (checked 2026-12-05): 24 relevant links: Hacker News 3, arXiv 4, YouTube 17. First seen Jun 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (2), arXiv cs.CR (1), arXiv cs.CL (1).
 - **What the links do:** 0 ask it, 19 discuss it, 5 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

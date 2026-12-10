@@ -25,7 +25,8 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 - **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
 - **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).
 - **What the links do:** 0 ask it, 10 discuss it, 0 answer it.
-- **Couldn't check:** arXiv (HTTP 429 from arxiv; arxiv did not answer: The read operation timed out); Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Couldn't check:** arXiv (HTTP 429 from arxiv; arxiv did not answer: The read operation timed out).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

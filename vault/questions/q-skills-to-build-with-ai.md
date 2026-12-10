@@ -27,7 +27,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 - **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 7, arXiv 0, YouTube 16. First seen Mar 2024, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (7), Dan Martell (2), Ali Abdaal (1), Jasmin Lopez (1).
 - **What the links do:** 5 ask it, 2 discuss it, 16 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

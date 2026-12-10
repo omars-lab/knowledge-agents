@@ -1,6 +1,6 @@
 ---
 name: research-questions
-description: Find how much each public catalog question is asked, discussed and answered on the open web (Hacker News, arXiv, YouTube, Reddit), store the links in vault/research/, and put the counts on the question pages and into the rank. Use when asked how often a question comes up online, who is discussing it, to research or refresh one question or all of them, or to update the "At a glance" box.
+description: Find how much each public catalog question is asked, discussed and answered on the open web (Hacker News, arXiv, YouTube), store the links in vault/research/, and put the counts on the question pages and into the rank. Use when asked how often a question comes up online, who is discussing it, to research or refresh one question or all of them, or to update the "At a glance" box.
 user_invocable: true
 ---
 
@@ -29,11 +29,10 @@ asks, discusses, answers or unrelated. Numbers never come from a model.
    people would actually type ("llm evals", "benchmark contamination"), not the question's full
    sentence. If missing, write them on the question note; Omar can correct them there.
 2. **Fetch.** `make research-fetch Q=<id>`. Read the `ev=site_done` lines. A site that failed
-   is stored as `couldnt_check` with its reason, never as 0. Reddit refuses anonymous search
-   (403), so the script uses Reddit's API with an app's `REDDIT_CLIENT_ID` and
-   `REDDIT_CLIENT_SECRET` (environment or the git-ignored `.env`; read-only, no user login). Until
-   both are set, Reddit shows as "couldn't check" with that fix named. X has no open search and is
-   listed as not searchable.
+   is stored as `couldnt_check` with its reason, never as 0. Reddit and X are not searched
+   and show under "Not searched": Reddit refuses anonymous search and its API needs a registered
+   app, which Omar chose not to set up (2026-12-10; the API version is in PR #82); X has no open
+   search.
 3. **Judge.** Start one `discussion-judge` agent per question with the batch path
    (`~/Library/Caches/knowledge-agents/research/<id>/batch.json`). Several questions can run in
    parallel.
