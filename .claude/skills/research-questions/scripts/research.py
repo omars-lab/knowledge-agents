@@ -162,7 +162,7 @@ def youtube(term: str) -> tuple[list[dict], int]:
 # (client credentials, read-only, no user login) is the way its terms allow. The app is Omar's to
 # register; until REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET are set, Reddit says "couldn't check".
 REDDIT_KEYS = ("REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET")
-_reddit_token: dict[str, str] = {}
+_reddit_token: dict[str, object] = {}  # the app's token and when to fetch a new one (monotonic time)
 
 
 def reddit_credentials() -> tuple[str, str] | None:
@@ -171,15 +171,16 @@ def reddit_credentials() -> tuple[str, str] | None:
     env_file = REPO / ".env"
     if not all(found.values()) and env_file.exists():
         for line in env_file.read_text(encoding="utf-8").splitlines():
-            key, _, value = line.partition("=")
-            if key.strip() in REDDIT_KEYS and not found[key.strip()]:
-                found[key.strip()] = value.strip().strip("'\"")
+            key, _, value = line.strip().removeprefix("export ").partition("=")
+            key, value = key.strip(), value.split(" #", 1)[0].strip().strip("'\"")
+            if key in REDDIT_KEYS and not found[key]:
+                found[key] = value
     return (found[REDDIT_KEYS[0]], found[REDDIT_KEYS[1]]) if all(found.values()) else None
 
 
 def reddit_token() -> str:
-    if "token" in _reddit_token:
-        return _reddit_token["token"]
+    if "token" in _reddit_token and time.monotonic() < _reddit_token["renew_at"]:
+        return str(_reddit_token["token"])
     creds = reddit_credentials()
     if creds is None:
         raise ResearchError("Reddit refuses searches without an API app; register one (type 'script') and "
@@ -188,10 +189,12 @@ def reddit_token() -> str:
     body = get("https://www.reddit.com/api/v1/access_token", "reddit",
                headers={"Authorization": f"Basic {basic}"},
                data=urllib.parse.urlencode({"grant_type": "client_credentials"}).encode())
-    token = json.loads(body).get("access_token")
+    answer = json.loads(body)
+    token = answer.get("access_token")
     if not token:
         raise ResearchError("Reddit gave no access token; check REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET")
-    _reddit_token["token"] = token
+    # app tokens last about an hour; renew a minute early so a long --all run never sends a stale one
+    _reddit_token.update(token=token, renew_at=time.monotonic() + max(int(answer.get("expires_in", 3600)) - 60, 0))
     log("reddit_token_ok")
     return token
 
