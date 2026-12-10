@@ -21,8 +21,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 56** (score 24): 6 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-adam-savage]], [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-val-bercovici]].
+- **Rank 19th of 56** (score 28): 8 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-joel-becker]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-simon-willison]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 18 discuss it, 28 answer it.
@@ -74,7 +74,11 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 - [[v-Xx4pGPgTifc-08]] An AI-justified headcount cut is only credible with published internal tooling, adoption figures, productivity baselines and quality metrics; Block showed these, Snap did not, so its savings claim cannot be checked. (sp-paul-brzozowski)
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
 - [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)
+- [[v-_bW58o8l0os-12]] In fields like prose or legal briefs there is no quick, free way to verify output, so checking every detail sharply cuts the productivity gain, which is why software engineers are the most enthusiastic. (sp-simon-willison)
+- [[v-_bW58o8l0os-28]] AI gives roughly a 2 to 5 times speedup on the time spent typing code, plus smaller gains in research, prototyping and thinking through problems. (unattributed)
 - [[v-glttBBNorlQ-01]] Surveys of enterprise AI projects disagree sharply, one reporting most fail and a larger one reporting most succeed, partly because many projects are still experiments rather than production systems. (sp-val-bercovici)
+- [[v-k1t2xyWMUdY-05]] An unpublished randomized hackathon on greenfield projects found AI-allowed teams scored only about four percentile points higher by judges, an extremely noisy result suggesting at most a small effect. (sp-joel-becker)
+- [[v-lTSetFVnFcE-24]] Academic exam performance differs from practical know-how; the most economically useful people often aren't the smartest, so agentic task skills must be measured separately. (unattributed)
 - [[v-lcl0eYM0w_w-10]] Reducing hallucinations needs layered safeguards: diverse high-quality data, a clearly bounded model purpose and response constraints, with human experts still required to validate outputs. (unattributed)
 
 ## Depended on by

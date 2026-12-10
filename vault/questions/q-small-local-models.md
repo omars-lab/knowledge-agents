@@ -21,8 +21,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 45th of 56** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]].
+- **Rank 43rd of 56** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]], [[sp-ofir-press]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -49,6 +49,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-6hQL9dbnNqA-07]] On a 16 GB machine a 12 to 14 billion parameter model is a sweet spot good enough for much everyday work, while 24 to 32 GB opens up quantized 20 to 30 billion parameter models. (sp-maddy)
 - [[v-6hQL9dbnNqA-09]] Home-run models generally fall short of frontier cloud models on the hardest problems and run slowly as they grow, so local AI suits private data, offline use, simple scripts and high-volume per-token work, not sprawling hard tasks. (sp-maddy)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
+- [[v-cRZNwgvcWUg-22]] Even in constrained settings like an offline operating room with a weak GPU, open robot models can still run locally on a workstation, though large models get hard to use there. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-17]] Expect more specialised models: smaller ones that keep a competent cognitive core but focus on a domain, such as Lean mathematics, gaining speed and efficiency on that task. (unattributed)
 - [[v-nT8pZWK8I4U-01]] A small language model is defined by having fewer learned parameters, not by giving shorter answers, and there is no agreed size threshold; some, like a few-billion-parameter model, are built to run on phones and laptops. (unattributed)
 - [[v-nT8pZWK8I4U-03]] Being small does not make a model specialized or accurate by default, so it must be tested on real inputs, including messy and confusing ones, before trusting it. (unattributed)
@@ -60,6 +61,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-sf5g7ebcW0Y-03]] Small open models on commodity hardware work well until they fail: quantization can trap them in reasoning loops, they run out of context, or they are simply too small for the task, so validation and orchestration guardrails are needed. (sp-gabe-goodhart)
 - [[v-sf5g7ebcW0Y-04]] Even with guardrails, some jobs still need a very large frontier model too big to run yourself, so the aim is to offload those tasks to it while keeping the rest on smaller models without heavy configuration work. (sp-gabe-goodhart)
 - [[v-sf5g7ebcW0Y-05]] A hybrid setup can let a frontier model drive the main agent while local models handle speech-to-text on the device and a private workflow, so audio and private data never reach the frontier model. (sp-gabe-goodhart)
+- [[v-ubwAgxjEV1A-05]] A saturated benchmark stays useful for a long time, because after frontier models top it the competition moves to medium-sized and then small models, such as a 28B model scoring 60 to 70 percent. (sp-ofir-press)
 - [[v-ynJyIKwjonM-14]] Elastic's internal testing found a stronger model greatly cut errors in filling tool parameters for general-purpose search tools, though even a strong model still makes some mistakes. (sp-leonie-monigatti)
 
 ## Depended on by

@@ -20,8 +20,8 @@ Some researchers say models already hold a working picture of how the world beha
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 56** (score 38): 10 separate speakers answer it; contested: 36 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
-- **Answered here by** 10 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-sergey-levine]], [[sp-will-brown]], [[sp-yann-lecun]].
+- **Rank 8th of 56** (score 40): 11 separate speakers answer it; contested: 36 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 21, Hacker News 2); discussed on the web in the year before it was researched.
+- **Answered here by** 11 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-david-chalmers]], [[sp-david-louapre]], [[sp-francois-chollet]], [[sp-josh-batson]], [[sp-neel-nanda]], [[sp-richard-sutton]], [[sp-sergey-levine]], [[sp-will-brown]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-02): 23 relevant links: Hacker News 2, arXiv 0, YouTube 21. First seen Jan 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (2), Engineering Visualized (1), Neural Activation (1), Enkay Studio  (1).
 - **What the links do:** 1 ask it, 21 discuss it, 1 answer it.
@@ -99,6 +99,9 @@ Some researchers say models already hold a working picture of how the world beha
 - [[v-MKNbDYlFCFA-01]] Framing LLMs against world models is a false contest staged for drama; the two can coexist, cooperate, and either might eventually grow out of the other. (unattributed)
 - [[v-MKNbDYlFCFA-14]] The first world-model products will likely be video understanding, since today's practice of tokenizing video frame by frame only works for very simple applications. (sp-alex-lebrun)
 - [[v-a8-QsBHoH94-14]] World-model objectives fit into robot action models, for example predicting a subgoal image before the action, but world models trained on successful demos may imagine success for actions that would fail. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-17]] Combining concepts never seen together, like an avocado chair, suggests a model has some conceptual grasp of each concept and does not need training data covering every combination. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-27]] Letting the robot model imagine a future subgoal image gave a measurable gain in shirt folding, yet the model did surprisingly well without it, so imagination may not be essential. (sp-chelsea-finn)
+- [[v-k2ZLQC8P7dc-19]] Humans generalize well to novelty because they build symbolic, causal models of their surroundings made of objects, agents and relations, which resembles program synthesis. (sp-francois-chollet)
 - [[v-ot_xLPW13cM-52]] AI may return to treating natural language as just an interface over a separate system where knowledge, reasoning and planning live, rather than the language model being the AI. (unattributed)
 - [[v-qLgGYhZJkVs-09]] Robot thinking need not be in text; the physical world calls for picking the right modality, or several at once, such as picturing where a hand should press on a new appliance. (sp-sergey-levine)
 

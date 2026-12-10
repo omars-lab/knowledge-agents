@@ -20,8 +20,8 @@ The other agent questions need a shared meaning first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 56** (score 35): 12 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
-- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-david-chalmers]], [[sp-ian-bremmer]], [[sp-john-robert]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-roger-dearnaley]], [[sp-sam-bhagwat]].
+- **Rank 11th of 56** (score 37): 13 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 19, Hacker News 8, arXiv 1).
+- **Answered here by** 13 speakers: [[sp-andrej-karpathy]], [[sp-david-chalmers]], [[sp-francois-chollet]], [[sp-ian-bremmer]], [[sp-john-robert]], [[sp-kuba-rogut]], [[sp-maddy]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-michael-ryan]], [[sp-richard-sutton]], [[sp-roger-dearnaley]], [[sp-sam-bhagwat]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 8, arXiv 1, YouTube 19. First seen Sep 2024, last seen Jun 2025.
 - **Where it comes up most:** Hacker News (8), YouTube (7), arXiv cs.MA (1), Roboverse (1).
 - **What the links do:** 0 ask it, 3 discuss it, 25 answer it.
@@ -40,6 +40,7 @@ The other agent questions need a shared meaning first.
 - [[v-F8NKVhkZZWI-06]] A popular agent design, ReAct, prompts the model to plan, act through tools, observe the result or error, and iterate on its plan until it reaches a final answer. (sp-maya-murad)
 - [[v-_P9UykEJ3eU-05]] Unlike a search engine that returns links or a chatbot that writes text, an AGI would carry a goal through to the end by itself, such as ordering food, hiring a cook and having dinner ready. (sp-ian-bremmer)
 - [[v-ayF1OJEU8mA-02]] An AI agent is simply an AI that can use tools, and every tool's output becomes more data fed back to it. (sp-john-robert)
+- [[v-k2ZLQC8P7dc-12]] ARC-AGI-3 measures agentic intelligence: unlike passive pattern modeling, the agent must actively gather data in an unfamiliar game with no instructions, set its own goals, plan and act. (sp-francois-chollet)
 
 ### Adds nuance
 

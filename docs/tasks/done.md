@@ -340,3 +340,14 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   the old file, so it could not overwrite it on a re-read.
 - `make lm-studio-tunnel` sends an ssh keepalive, so a dead tunnel exits instead of hanging and
   can be restarted (PR #19, de72555b). Recorded 2026-12-07 when the session's task list was archived.
+- **Round 20 (2026-12-10): benchmark talks and third voices for thin questions.** 11 videos, 216
+  claims, all gates clean. Benchmark talks: Ofir Press on SWE-bench, François Chollet on ARC-AGI,
+  Joel Becker on METR, a fireside chat on Humanity's Last Exam (one turn, three voices, so
+  unnamed). Unmatched concepts went from 13 to 9: ARC-AGI, Humanity's Last Exam, Chatbot Arena and
+  benchmark saturation now match. Third named voice for q-agent-hidden-instructions (Simon
+  Willison) and q-physical-ai-lag (Chelsea Finn), more for q-chatbots-mental-health (Candice
+  Thompson, Andy Blackwell). Robert Long (moral status) and the two reward-hacking videos stayed
+  unnamed: voices alternate inside one turn, or the name is never written out. `prepare_batch.py`
+  now ranks passages with one numpy matrix (`catalog.match.Index`) instead of plain-Python
+  cosines, which took about 20 minutes a video at 1,800 claims and logged nothing; it now logs
+  `rank_start`/`rank_end`. 90 passages against 1,900 claims: 0.4 s.

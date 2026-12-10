@@ -22,8 +22,8 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 47th of 56** (score 11.3): 3 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 6 web links (YouTube 6).
-- **Answered here by** 3 speakers: [[sp-chelsea-finn]], [[sp-nathan-lambert]], [[sp-will-brown]].
+- **Rank 45th of 56** (score 15.3): 5 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 6 web links (YouTube 6).
+- **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-nathan-lambert]], [[sp-ofir-press]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
 - **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).
 - **What the links do:** 0 ask it, 2 discuss it, 4 answer it.
@@ -34,6 +34,8 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 ### Disagrees
 
 - [[v-jQcsVk0KWiQ-03]] Current models can backtrack a little but struggle to restart a failing plan or split a hard task into tractable subtasks; training on math problem solving does not teach this, so it must be added deliberately. (sp-nathan-lambert)
+- [[v-k2ZLQC8P7dc-03]] In unverifiable domains like essay writing, reasoning models will improve very slowly or stall, because the LLM stack depends on costly expert-annotated training data there. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-06]] The economic-automation version of AGI will probably arrive before human-level learning efficiency, since current technology can already automate verifiable domains, while efficient learning on arbitrary tasks needs a different approach. (sp-francois-chollet)
 
 ### Adds nuance
 
@@ -45,6 +47,10 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 - [[v-h2E5jDR5OsY-10]] A robot trained with the same recipe folded laundry in a home it had never seen, handling new clothing items while staying reliable. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-15]] Coached step by step in language, the generalist robot model put a sweet potato in an air fryer, an appliance almost absent from its data, with no demonstrations of that task. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-16]] A robot arm with no laundry data at all folded a shirt using skills learned on a very different robot, which the team took as strong evidence of compositional generalization. (sp-chelsea-finn)
+- [[v-k1t2xyWMUdY-07]] A practitioner's hypothesis: AI is great at writing SQL or Pandas snippets and fine on trivial analysis, but fails completely at complex data-science tasks, and no benchmark measures this. (unattributed)
+- [[v-k1t2xyWMUdY-21]] AIs can be superb on benchmark-shaped problems yet unable to substitute flexibly for workers, because real work, like running an AI company, needs scoping messy problems themselves. (unattributed)
+- [[v-lTSetFVnFcE-24]] Academic exam performance differs from practical know-how; the most economically useful people often aren't the smartest, so agentic task skills must be measured separately. (unattributed)
+- [[v-ubwAgxjEV1A-18]] Coding and maths lead AI progress because they can be run inside a computer for synthetic data and evaluation; law and medicine cannot simulate a courtroom or clinical study, so may lack data to lead. (sp-ofir-press)
 
 ## Depended on by
 

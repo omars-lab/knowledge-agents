@@ -20,7 +20,13 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-k2ZLQC8P7dc-07]] (claim, as "ARC-AGI-2")
+- [[v-k2ZLQC8P7dc-08]] (claim, as "ARC-AGI-2")
+- [[v-k2ZLQC8P7dc-12]] (claim, as "ARC-AGI-3")
+- [[v-k2ZLQC8P7dc-13]] (claim, as "ARC-AGI-3")
+- [[v-k2ZLQC8P7dc-14]] (claim, as "ARC-AGI-3")
+- [[v-k2ZLQC8P7dc-15]] (claim, as "ARC-AGI-3")
+- [[sp-francois-chollet]] (speaker, as "ARC Prize")
 
 ## Narrower
 

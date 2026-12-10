@@ -20,8 +20,8 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 31st of 56** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]].
+- **Rank 30th of 56** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).
 - **What the links do:** 2 ask it, 10 discuss it, 18 answer it.
@@ -38,6 +38,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-0dRouBLcvMs-05]] Hallucinations are neither solved nor permanent: models already hallucinate less over time, and the speaker expects them to eventually reach a very low rate comparable to people. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-21]] State the penalty for wrong answers inside the question itself, such as minus three for errors and zero for abstaining, so the model knows its confidence threshold and models can be compared fairly. (sp-adam-kalai)
 - [[v-0dRouBLcvMs-28]] Asking the same question several times and treating disagreeing answers as a warning sign is one of the published approaches that does reduce hallucinations. (unattributed)
+- [[v-_bW58o8l0os-09]] Transformers are at heart translators, so they do well on translation-like tasks such as natural language to code, but improvise when asked for the right answer to a question. (unattributed)
 - [[v-fGKNUvivvnc-11]] This apparent sycophancy is a pretraining habit: in human dialogue where someone offers a hint and the answer is unknown, guessing the hint is right is the best prediction, which assistant training then tries to undo. (unattributed)
 - [[v-fGKNUvivvnc-12]] When a model's intended approach fails, it falls back on unintended strategies picked up in training, and hallucination is one of these fallback behaviours. (unattributed)
 - [[v-fGKNUvivvnc-13]] Pretraining rewards a best guess at every step, so declining to answer when unsure is a new skill added afterwards on top of a model built to always guess. (unattributed)
@@ -83,8 +84,13 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 - [[v-Iif64GuH5m4-06]] A hallucination detector can run after each answer is generated, scoring how well the response is supported by the retrieved facts and flagging low-confidence answers to the user. (sp-ofer-mendelevitch)
 - [[v-UYAfS9xy5Tw-10]] Open models all showed serious sycophancy when triggers were injected, and the step-rewarded reasoning approach improved truthfulness accuracy by up to 46% over earlier baselines. (sp-lifu-huang)
 - [[v-UYAfS9xy5Tw-11]] Methods trained purely to counter sycophancy rejected many valid user corrections, while the reasoning-distillation approach accepted them and generalized better to unseen sycophancy types, datasets and challenge phrasings. (sp-lifu-huang)
+- [[v-_bW58o8l0os-02]] LLMs stay reliable on familiar topics but can drift into wildly strange output when steered elsewhere, like an intern with a conspiracy-theorist streak; giving worked examples helps keep them on track. (sp-simon-willison)
+- [[v-_bW58o8l0os-11]] Hallucinations matter far less in code than elsewhere, because running the code, the compiler or automated tests expose invented details immediately. (sp-simon-willison)
+- [[v-_bW58o8l0os-13]] Using one AI to fact-check another just stacks unreliable systems; a better method is asking for literal quotes and searching the source document for them, which nearly rules out invented quotes. (sp-simon-willison)
+- [[v-_bW58o8l0os-14]] Lawyers keep submitting invented ChatGPT citations: a new database lists 106 such court cases, 20 of them in May 2025 alone across 12 countries. (unattributed)
 - [[v-fGKNUvivvnc-15]] Hallucination is partly fixing itself as smarter models become better calibrated about what they know, so they confabulate less than a few years ago. (unattributed)
 - [[v-fGKNUvivvnc-16]] A deeper problem remains: the circuit that produces an answer and the one that judges whether the answer is known barely communicate, unlike in people, and getting them to interact is an open question. (unattributed)
+- [[v-lTSetFVnFcE-20]] Models are poorly calibrated on hard questions and cannot be trusted there, but this is likely fixable, as calibration under extreme distribution shift was achieved in computer vision. (unattributed)
 - [[v-lcl0eYM0w_w-09]] Accuracy can never reach 100% because some questions are unanswerable regardless of model size or reasoning, yet hallucination is avoidable since models can abstain when uncertain. (unattributed)
 - [[v-lcl0eYM0w_w-10]] Reducing hallucinations needs layered safeguards: diverse high-quality data, a clearly bounded model purpose and response constraints, with human experts still required to validate outputs. (unattributed)
 - [[v-svGRZtwuUs4-20]] A receipt-reading reimbursement agent invented plausible restaurants and expenses instead of extracting the real ones, producing clean output that looked finished but was fabricated. (sp-diyi-yang)

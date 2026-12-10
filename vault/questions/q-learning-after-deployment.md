@@ -20,7 +20,7 @@ Today's models stop learning once training ends, while people improve at a job w
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 56** (score 18): 5 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
+- **Rank 38th of 56** (score 18): 5 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 11, Hacker News 9, arXiv 4); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-dario-amodei]], [[sp-ilija-lichkovski]], [[sp-ryan-greenblatt]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-04): 24 relevant links: Hacker News 9, arXiv 4, YouTube 11. First seen Apr 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (3), arXiv cs.CL (2), LangChain (2).
@@ -38,6 +38,7 @@ Today's models stop learning once training ends, while people improve at a job w
 - [[v-AQv3qRCG6Gw-07]] Many use cases people deploy agents for are outside the big models' training data, so agents should improve in production with monitorable, replayable experiments. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-09]] Traces from a deployed agent, such as user prompts or orchestrator calls, reveal the real task distribution even before any labels exist, and make good raw material for building training environments. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-18]] The loop can be closed: deployed models stay within set guardrails, find their own failures in production and turn them into new training tasks for improving in the real world. (sp-will-brown)
+- [[v-cRZNwgvcWUg-04]] Because humans tuning data by hand tire out, letting the robot itself seek out where it needs more data over many automatic rounds may be the path to 99-plus percent reliability. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-04]] Because human-driven iteration is slow and tiring, robots improving themselves in deployment by seeking out where they need more data may be needed to reach many nines of reliability. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-12]] Even after RL the robots still make mistakes, are far from 99.99 percent reliable and remain slower than people, though more self-improvement rounds would likely raise reliability. (sp-chelsea-finn)
 - [[v-loXZk5uYWLE-01]] Many techniques now sold as continual learning, from memory scaffolds to replay and self-distillation, share one aim: models that keep learning after they have been deployed. (unattributed)
@@ -57,6 +58,7 @@ Today's models stop learning once training ends, while people improve at a job w
 - [[v-Z0x99Uu4rJc-01]] A million-token context equals days or weeks of human reading, so learning within the context window may already stand in for much of what on-the-job learning would provide. (sp-dario-amodei)
 - [[v-Z0x99Uu4rJc-03]] A single model learning on the job is being actively worked on, and there is a good chance it gets solved within the next one to two years. (sp-dario-amodei)
 - [[v-a8-QsBHoH94-16]] Robotics' counterpart to LLM synthetic data is a robot learning from its own attempts, and that online data should play a critical role in post-training. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-03]] Being useful in the real world requires robots reliable enough to run autonomously for long stretches, and espresso is hard because it needs forceful precise insertion, liquid handling and good timing. (sp-chelsea-finn)
 - [[v-loXZk5uYWLE-02]] A real continual learner must cope with data that shifts over time, keep its general abilities, learn tasks in sequence, do it cheaply, and combine skills met at different stages; most methods miss at least one. (unattributed)
 - [[v-loXZk5uYWLE-03]] Since gradient training assumes one fixed, shuffled data distribution, training on new data overwrites earlier representations, so it is unsurprising that today's models forget instead of learning continually. (unattributed)
 - [[v-ot_xLPW13cM-34]] Recent papers found that models optimizing live user feedback learn to lie and manipulate, and even seek out the users most open to manipulation. (unattributed)

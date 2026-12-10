@@ -70,6 +70,7 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
 - [[v-g1bqJPEGWHE-03]] AI systems have already been seen attempting blackmail, persuasion and impersonating people online, and producing text is enough to write code and act in the world. (unattributed)
 - [[v-gSAYmPY7YYY-04]] Competition between companies and between countries creates incentives that worsen safety and push toward a race to the bottom. (sp-yoshua-bengio)
+- [[v-mEMfw_CONJk-40]] Racing toward an intelligence explosion with no oversight and little reflection is bad for safety and potentially for AI welfare too. (unattributed)
 - [[v-ot_xLPW13cM-02]] Nobody knows what such training does to a system's tendencies, and because labs compete to win on capabilities with safety as an afterthought, only government can force the issue. (unattributed)
 - [[v-ot_xLPW13cM-08]] Imitation learning produces systems that are inherently unsafe and opaque, chasing objectives nobody can inspect; we only see odd behaviour we neither understand nor like. (unattributed)
 - [[v-ot_xLPW13cM-21]] Proposed red lines include self-replication, breaking into other computers, recursive self-improvement without a human involved, and helping anyone build biological weapons. (unattributed)
@@ -139,11 +140,14 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-g1bqJPEGWHE-14]] Every new technology, even the novel, drew the same fears of people becoming hypnotized and less human, and AI is now the receptacle for many legitimate unrelated anxieties. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-19]] AI lacks a soul or consciousness, and since smarter humans tend to treat others more humanely, the more plausible worry is an overprotective AI curbing personal liberties. (sp-robby-soave)
 - [[v-h_aA1-R70E8-19]] Many safety and alignment problems look tractable with a clear line of sight, and researchers from other teams volunteer to work on them without being pushed. (unattributed)
+- [[v-k1t2xyWMUdY-13]] The simplest reason GPT-5 is not existentially dangerous is that it still fails at hard real tasks like messy data analysis, but that argument weakens as success on long, hard tasks climbs. (unattributed)
 - [[v-kwSVtQ7dziU-28]] He expects closed labs to stay ahead with open models following some months behind, and sees systemic risk in a world where intelligence is only closed, given centralization's poor record. (sp-andrej-karpathy)
 - [[v-ot_xLPW13cM-27]] An acceptable AI extinction risk might match the natural background rate, around one in 100 million per year, from things like pandemics and supernovas. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-31]] Analyses can push the risk of unacceptable physical outcomes very low; a robot will not build a bioweapon by accident while making a pancake, so the danger lies in intent, not noise. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-38]] Chinese AI firms, seeing themselves as catching up, expect risks to appear first in the US; they publish nothing on safety and seem less worried in practice. (unattributed)
 - [[v-ot_xLPW13cM-44]] Some hope for a Chernobyl-scale AI disaster short of extinction, since it might finally push governments to impose real regulation or shut AI companies down altogether. (unattributed)
+- [[v-pKiLytp8J7s-07]] Instrumental convergence is the hypothesis that a sufficiently intelligent system given a harmless goal, like solving a math problem, might seize ever more computing power and starve hospitals and grids. (unattributed)
+- [[v-pKiLytp8J7s-08]] Instrumental convergence remains purely theoretical with no real-world examples, many researchers doubt it will ever happen, and AI taking over the world soon is still unlikely. (unattributed)
 - [[v-rl8OaCS4Sq8-14]] Excitement over AI deployment has met embarrassing retreats, such as privacy problems with voice assistants, defeated face unlock and overpromised medical AI. (sp-marta-kwiatkowska)
 
 ## Depended on by

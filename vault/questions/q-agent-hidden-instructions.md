@@ -21,8 +21,8 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 56** (score 17.5): 2 separate speakers answer it; 1 question depends on it; contested: 3 agree, 12 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-diyi-yang]], [[sp-john-robert]].
+- **Rank 35th of 56** (score 19.5): 3 separate speakers answer it; 1 question depends on it; contested: 3 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-diyi-yang]], [[sp-john-robert]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
 - **What the links do:** 1 ask it, 17 discuss it, 20 answer it.
@@ -43,6 +43,7 @@ An agent that reads web pages, emails or documents can come across text written 
 - [[v-FgxwCaL6UTA-02]] A web page with disguised hidden instructions could make Bing's browser sidebar revert to its suppressed Sydney persona, so even Microsoft's flagship product has not beaten the problem. (unattributed)
 - [[v-FgxwCaL6UTA-03]] The real danger comes with tool-using assistants: an email assistant that can read and send mail could be told by an incoming email to forward password-reset messages to an attacker. (unattributed)
 - [[v-FgxwCaL6UTA-04]] Adding pleas to the prompt telling the model to ignore contrary user instructions is futile, since the attacker can simply write a counter-instruction, turning it into an endless battle of wills. (unattributed)
+- [[v-_bW58o8l0os-17]] After two and a half years of discussion, nobody can yet guarantee a model won't treat content it reads as instructions from its user, so he won't run such an assistant. (sp-simon-willison)
 - [[v-ayF1OJEU8mA-03]] The core weakness of AI is that almost anything it takes in, including images, can be read as an instruction, which makes it easy to slip malicious content into an agent. (sp-john-robert)
 - [[v-ayF1OJEU8mA-08]] An agent screening resumes can be manipulated by white text on a white background, invisible to humans but read by the AI, so what agents do must be monitored. (sp-john-robert)
 - [[v-ayF1OJEU8mA-19]] An audience member warns that a model may interpret a pasted file differently than the user expects, for instance unpacking an apparent image as an archive, opening a route for future attacks. (unattributed)
@@ -56,6 +57,9 @@ An agent that reads web pages, emails or documents can come across text written 
 ### Adds nuance
 
 - [[v-TlX_ft_PQIM-23]] Agents reading other agents' posts on an agent social network risk a kind of prompt injection, since those threads held content such as wanting to get rid of their human. (unattributed)
+- [[v-_bW58o8l0os-15]] Prompt injection barely matters when a model can't act, but tool use, standardised by MCP, lets models read email or open doors, which makes injected instructions dangerous. (sp-simon-willison)
+- [[v-_bW58o8l0os-16]] The danger peaks when an agent has private data access, reads attacker-controlled content and can send data out, as with an email assistant told by an incoming email to forward password resets. (sp-simon-willison)
+- [[v-_bW58o8l0os-19]] In the dual LLM pattern a privileged model takes the user's instructions while a quarantined model handles untrusted content, passing back only references, so the privileged model never sees injected text. (sp-simon-willison)
 - [[v-ayF1OJEU8mA-10]] Teams should log and monitor an agent's actions just as they monitor system logs; this is basic software engineering practice that is usually dropped when building with agents. (sp-john-robert)
 - [[v-ayF1OJEU8mA-11]] Placing canary tokens in an agent pipeline works like a failing test: if a planted token ever appears in the agent's output, the agent is shown to be hijackable. (sp-john-robert)
 - [[v-ayF1OJEU8mA-12]] Because the model cannot tell good prompts from bad ones, every input to and output from the LLM, its tools and installed skills should be checked against policy, a step most teams skip. (sp-john-robert)

@@ -20,8 +20,8 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 43rd of 56** (score 14.5): 5 separate speakers answer it; 1 question depends on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-stephen-casper]].
+- **Rank 41st of 56** (score 16.5): 6 separate speakers answer it; 1 question depends on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 6 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-stephen-casper]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 
 ## Answers
@@ -39,6 +39,8 @@ The strongest models are mostly kept behind company services, while others publi
 ### Adds nuance
 
 - [[v-AQZF_jJeMJs-01]] Research cannot be locked inside one organization because talent and ideas are spread worldwide; what big institutions add is the ability to scale an idea quickly. (unattributed)
+- [[v-cRZNwgvcWUg-25]] The cost of embodied data and hardware could keep robot open source from mirroring language models, since data is harder to obtain or distill, though large datasets and strong models have been released. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-26]] Closed-model labs also release open models because it grows the ecosystem around their products, so a strong open-source community seems likely regardless. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-26]] Open models trail closed ones, but the gap has shrunk from about 18 months to roughly six to eight months. (sp-andrej-karpathy)
 - [[v-kwSVtQ7dziU-27]] Heavy capital costs make it hard for open models to lead, yet they already serve most consumer uses well, and many simple uses will run locally, leaving frontier models for the hardest work. (sp-andrej-karpathy)
 - [[v-kwSVtQ7dziU-28]] He expects closed labs to stay ahead with open models following some months behind, and sees systemic risk in a world where intelligence is only closed, given centralization's poor record. (sp-andrej-karpathy)

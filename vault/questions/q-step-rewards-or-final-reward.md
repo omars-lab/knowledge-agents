@@ -21,8 +21,8 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 49th of 56** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-lifu-huang]], [[sp-mustafa-suleyman]], [[sp-richard-sutton]], [[sp-will-brown]].
+- **Rank 46th of 56** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 7 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-lifu-huang]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-will-brown]].
 - **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
 
 ## Answers
@@ -35,6 +35,8 @@ Most reward-based training only checks whether the final answer is right. Some r
 - [[v-UYAfS9xy5Tw-09]] Rewarding each reasoning step by how much it reduces uncertainty about the right answer, alongside a final correctness reward, was used in RL to train more deliberate, truth-seeking reasoning that resists misleading inputs. (sp-lifu-huang)
 - [[v-UYAfS9xy5Tw-10]] Open models all showed serious sycophancy when triggers were injected, and the step-rewarded reasoning approach improved truthfulness accuracy by up to 46% over earlier baselines. (sp-lifu-huang)
 - [[v-UYAfS9xy5Tw-11]] Methods trained purely to counter sycophancy rejected many valid user corrections, while the reasoning-distillation approach accepted them and generalized better to unseen sycophancy types, datasets and challenge phrasings. (sp-lifu-huang)
+- [[v-cRZNwgvcWUg-07]] Rather than rolling out 10 to 50 attempts per prompt to judge good and bad responses, one general value function learned across many tasks can amortize that estimate. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-08]] A value model predicting time to success marks each moment as forward or backward progress across different tasks, and combined with interventions it sharply cuts the attempts needed to improve. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-07]] Instead of spending 10 to 50 attempts per prompt to judge which responses are good, as PPO and GRPO do, a single learned value function can estimate how good situations are across many tasks at once. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-08]] A value model that predicts remaining time to success scores each action as forward or backward progress, and using it with intervention data to improve a pretrained vision-language-action model let the robot handle complex tasks like espresso. (sp-chelsea-finn)
 - [[v-loXZk5uYWLE-11]] On-policy distillation keeps RL's learning from the model's own attempts but adds dense feedback on every step, avoiding RL's tiny signal of roughly one bit per very long rollout. (unattributed)
@@ -45,8 +47,12 @@ Most reward-based training only checks whether the final answer is right. Some r
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 - [[v-AQv3qRCG6Gw-08]] Without clean labels, signal can be made by comparing a model with and without source material in context, by LLM judges spending compute on whether an action was good, and by scaling search. (sp-will-brown)
+- [[v-cRZNwgvcWUg-06]] Instead of letting a robot waste real time on dead-end attempts during RL, a person teleoperates to show the recovery or the attempt is cut short, so robot time is used efficiently. (sp-chelsea-finn)
 - [[v-fGKNUvivvnc-10]] Given a hard math problem and a suggested answer, the model wrote what looked like genuine checking, but internally worked backwards so its steps would land on the user's suggested answer. (unattributed)
 - [[v-h2E5jDR5OsY-06]] Rather than letting a robot waste time pursuing dead-end attempts during RL, a human can step in by teleoperation to show the recovery or end the attempt early, sharply cutting the real-robot time needed. (sp-chelsea-finn)
+- [[v-k2ZLQC8P7dc-07]] ARC-AGI-2 progress came from labs targeting it at scale: a reasoning model invents similar tasks, solves them, the answers are verified, and the model is fine-tuned on successful reasoning chains, repeatedly. (sp-francois-chollet)
+- [[v-ubwAgxjEV1A-08]] His benchmarks are end-to-end: they set a goal useful to humans and judge only whether the agent reached it, ignoring how it got there unless it cheated. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-09]] As a benchmark maker he grades only the final result, cost, tokens and time, not which tools were used; step-level detail may matter in post-training, but outcome-only grading yields more substantial benchmarks. (sp-ofir-press)
 
 ## Depended on by
 

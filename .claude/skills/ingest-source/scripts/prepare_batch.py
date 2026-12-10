@@ -27,7 +27,7 @@ sys.path.insert(0, str(HERE))
 import fetch_captions as fc  # noqa: E402  (same folder; it also puts src/ on the path)
 
 from knowledge_agents.catalog.captions import passages, words_from_json3  # noqa: E402
-from knowledge_agents.catalog.match import TOP_K, closest  # noqa: E402
+from knowledge_agents.catalog.match import TOP_K, Index  # noqa: E402
 from knowledge_agents.catalog.vault import load_vault  # noqa: E402
 
 CACHE_ROOT = fc.CACHE.parent
@@ -97,7 +97,7 @@ def claim_vectors() -> tuple[Vectors, dict[str, str]]:
             {n.id: str(n.meta.get("source")) for n in claims})
 
 
-def prepare(target: str, qvecs: Vectors, cvecs: tuple[Vectors, dict[str, str]], refresh: bool) -> bool:
+def prepare(target: str, qindex: Index, cvecs: tuple[Vectors, dict[str, str]], refresh: bool) -> bool:
     try:
         vid = fc.video_id(target)
         # a video's own earlier claims are not repeats of it; a rerun replaces them
@@ -105,9 +105,11 @@ def prepare(target: str, qvecs: Vectors, cvecs: tuple[Vectors, dict[str, str]], 
         path, end_ms = fc.fetch(vid, refresh)
         cut = passages(words_from_json3(json.loads(path.read_text(encoding="utf-8"))), end_ms)
         vecs = embed([p.text for p in cut])
+        cindex = Index(others) if others else None
     except (fc.FetchError, fc.CaptionFormatError, json.JSONDecodeError) as exc:
         fc.log("error", target=target, msg=str(exc))
         return False
+    fc.log("rank_start", video=vid, passages=len(cut), questions=len(qindex), claims=len(others))
     rows = []
     for n, (p, vec) in enumerate(zip(cut, vecs), start=1):
         rows.append({
@@ -117,10 +119,11 @@ def prepare(target: str, qvecs: Vectors, cvecs: tuple[Vectors, dict[str, str]], 
             "marks": p.marks,
             "link": f"https://www.youtube.com/watch?v={vid}&t={int(p.start_seconds)}s",
             "text": p.text,
-            "candidates": [c.__dict__ for c in closest(vec, qvecs, TOP_K)],
+            "candidates": [c.__dict__ for c in qindex.closest(vec, TOP_K)],
             "similar_claims": [{"id": c.id, "statement": c.question, "score": c.score}
-                               for c in closest(vec, others, TOP_K)] if others else [],
+                               for c in cindex.closest(vec, TOP_K)] if cindex else [],
         })
+    fc.log("rank_end", video=vid, passages=len(rows))
     BATCHES.mkdir(parents=True, exist_ok=True)
     out = BATCHES / f"{vid}.json"
     stale = BATCHES / f"{vid}.answers.json"
@@ -143,7 +146,8 @@ def main() -> int:
     except fc.FetchError as exc:
         fc.log("error", target="vectors", msg=str(exc))
         return 1
-    ok = [prepare(t, qvecs, cvecs, args.refresh) for t in args.targets]
+    qindex = Index(qvecs)
+    ok = [prepare(t, qindex, cvecs, args.refresh) for t in args.targets]
     fc.log("done", videos=len(ok), failed=ok.count(False))
     return 0 if all(ok) else 1
 

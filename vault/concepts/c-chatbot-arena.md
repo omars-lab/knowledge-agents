@@ -20,7 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-_bW58o8l0os-25]] (claim, as "LM Arena")
+- [[v-lTSetFVnFcE-02]] (claim, as "Chatbot Arena")
 
 ## Narrower
 

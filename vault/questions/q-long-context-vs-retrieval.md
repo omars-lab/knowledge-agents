@@ -20,8 +20,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 56** (score 35.5): 11 separate speakers answer it; 1 question depends on it; contested: 3 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 11 speakers: [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-george-he]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]], [[sp-roudy-khoury]].
+- **Rank 10th of 56** (score 37.5): 12 separate speakers answer it; 1 question depends on it; contested: 3 agree, 29 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 12 speakers: [[sp-chelsea-finn]], [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-george-he]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]], [[sp-roudy-khoury]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
@@ -89,6 +89,8 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - [[v-Z0x99Uu4rJc-05]] Context windows grew from about 2,000 tokens with GPT-3 to 128K with GPT-4 Turbo between 2020 and 2023, then stayed roughly flat, and beyond that users report the model handles the full context worse. (unattributed)
 - [[v-Z0x99Uu4rJc-06]] Serving long context is an inference and memory problem, since the whole KV cache must be held and shuffled across GPUs, rather than an open research question. (sp-dario-amodei)
 - [[v-Z0x99Uu4rJc-07]] Quality loss at long context may come from training at a short length and serving at a longer one; training at long lengths is harder but would reduce that degradation. (sp-dario-amodei)
+- [[v-cRZNwgvcWUg-13]] Most robot foundation models have no memory, which suffices for short repetitive skills, but multi-step tasks need memory; naively feeding ten seconds of multi-camera video would cost about half a million tokens. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-14]] Rather than one huge context, robot memory can work at several time scales: a compact ten-second video memory plus text summaries of what happened over minutes or hours. (sp-chelsea-finn)
 - [[v-kIvjiH8yJoU-02]] Retrieval-augmented generation never required vector search; vector lookup was just the simplest early option, and today the model itself picks among search tools such as BM25, vector or hybrid. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-09]] Memory built into the weights gives automatic recall that improves as memory grows, whereas an external memory store tends to get harder to retrieve from the bigger it becomes. (sp-ilija-lichkovski)
 - [[v-pj4V994ub-Y-23]] Retrieval for agents carries running costs: indices, code graphs and embeddings must be kept in sync with the agent's edits or it acts on stale code, plus extra storage, hosting and search latency. (unattributed)

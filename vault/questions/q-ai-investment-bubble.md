@@ -21,7 +21,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 56** (score 28): 7 separate speakers answer it; contested: 77 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
+- **Rank 18th of 56** (score 28): 7 separate speakers answer it; contested: 77 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
 - **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).
@@ -146,6 +146,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - [[v-MKNbDYlFCFA-19]] Markets back whatever makes the most money, which is not necessarily the technically right approach to AI. (unattributed)
 - [[v-MKNbDYlFCFA-21]] Unlike OpenAI in 2018, world-model companies face entrenched rivals spending about a trillion dollars a year on infrastructure, so they must prove returns to win any share. (unattributed)
 - [[v-SHiZJf6hfjk-39]] A trailer voice says AI isn't overhyped and not using it is dangerous, but people will overestimate how fast change comes, while about 30 percent of the US market sits in seven firms. (unattributed)
+- [[v-k2ZLQC8P7dc-01]] Building on the LLM stack is sensible because it pays off, but having nearly the whole industry pour money into one approach is counterproductive; alternatives deserve funding too. (unattributed)
 - [[v-ot_xLPW13cM-43]] The remaining scenario is that capabilities jump enough to deliver or promise value that keeps the bubble intact, which could also bring a loss-of-control event. (unattributed)
 - [[v-ot_xLPW13cM-49]] A burst would resemble the late-1980s AI winter or the dotcom crash: a huge loss of inflated market value with knock-on effects for the real economy. (sp-stuart-russell)
 - [[v-ot_xLPW13cM-51]] When the 1980s bubble burst, expert-system technology lived on under other names such as business rules, so a burst now would not make the technology disappear. (unattributed)

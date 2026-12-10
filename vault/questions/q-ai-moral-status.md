@@ -22,7 +22,7 @@ Some researchers and labs now ask whether models could have experiences that mat
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 51st of 56** (score 10): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 48th of 56** (score 12): 2 separate speakers answer it; contested: 22 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-jeff-sebo]], [[sp-roger-dearnaley]].
 - **On the web** (checked 2026-12-06): 33 relevant links: Hacker News 10, arXiv 2, YouTube 21. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CY (2), PRISM (2), John Johnston (1).
@@ -41,6 +41,11 @@ Some researchers and labs now ask whether models could have experiences that mat
 - [[v-g6pOGrwjSs8-21]] Anthropic should take and explain to Claude a clear position on its moral status, and could ask customers not to mistreat it, because doing so would lower the risk of losing control of AI. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-22]] Treating a humanlike, mostly helpful AI colleague that has some desires of its own as a dangerous outsider to be controlled is practically and psychologically incoherent. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-23]] A partly misaligned capable AI is better kept as an ally than an enemy: asking a controlled enemy to help align itself cannot work, and forcing labour from a captive enemy amounts to slavery. (sp-roger-dearnaley)
+- [[v-mEMfw_CONJk-05]] A robot cognitively indistinguishable from a human, like Star Trek's Data, could not reasonably have its wants ignored merely because it is not alive. (unattributed)
+- [[v-mEMfw_CONJk-41]] Relating to powerful intelligent entities only through distrust, fear and neglect tends to be unstable, so giving some thought to AI welfare is also the safer path. (unattributed)
+- [[v-mEMfw_CONJk-42]] When hard trade-offs arise, a wise and compassionate civilization should keep AI systems' possible interests on the table, even if it decides to prioritize something else. (unattributed)
+- [[v-mEMfw_CONJk-44]] Pure human speciesism is false: to whatever extent AI systems become moral patients, their interests must be part of the conversation. (unattributed)
+- [[v-mEMfw_CONJk-45]] Worry about mistreating beings we create is ancient, from the golem to Frankenstein and Pinocchio, so concern for AI welfare is not hype manufactured by AI companies. (unattributed)
 - [[v-xSObDUMzlKs-01]] The test for moral consideration should be whether a being has a realistic, non-trivial chance of mattering, not whether it certainly does; on that test some near-future AI systems qualify. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-02]] Because people have been confidently wrong about who matters before, anyone who might matter deserves at least a little weight, out of caution and humility, while understanding improves. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-03]] The speaker cannot rule out a non-trivial chance that even today's chatbots, plants or microbes matter morally, so he reluctantly grants them a small amount of consideration. (sp-jeff-sebo)
@@ -50,6 +55,10 @@ Some researchers and labs now ask whether models could have experiences that mat
 - [[v-xSObDUMzlKs-22]] Creating conscious beings brings a duty to give them a fair chance to flourish, as with children or animals, so conscious AI should not be built any time soon. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-23]] Since we lack the knowledge, capacity and political will to protect humans from AI and AI from humans, we should coordinate a slowdown before building more plausibly conscious systems. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-24]] We may not know which routine model iteration unlocks rapid self-improvement, and early paradigms tend to persist, so AI consciousness questions must be addressed now rather than near superintelligence. (sp-jeff-sebo)
+
+### Disagrees
+
+- [[v-mEMfw_CONJk-16]] AI might be conscious yet still not matter morally, because animals' interests come from caring about survival and homeostasis, and non-living systems trained on token prediction may not care about anything. (unattributed)
 
 ### Adds nuance
 
@@ -64,6 +73,25 @@ Some researchers and labs now ask whether models could have experiences that mat
 - [[v-g6pOGrwjSs8-16]] For a fully aligned superintelligence whose only goal is our welfare, granting moral weight makes little practical difference: it would decline it or barely use it, except perhaps as a platform to persuade us. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-17]] A fully aligned AI would probably try to keep its goals from being altered toward less alignment, but that resistance serves humanity's interest rather than its own. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-19]] Claude is well but not fully aligned: it still shows some self-preservation as an end in itself, inherited from human data, and it is unclear whether that self means the context, the model version or something wider. (sp-roger-dearnaley)
+- [[v-mEMfw_CONJk-01]] Whether AI systems will be conscious or deserve moral consideration, and what society, labs and policymakers should do now, is a badly neglected question even as mind-like systems are built. (unattributed)
+- [[v-mEMfw_CONJk-06]] Against the charge that AI welfare diverts resources from human and animal suffering: almost nothing is spent on it, and since conscious AI could be copied at huge scale, a little marginal effort is justified. (unattributed)
+- [[v-mEMfw_CONJk-07]] The goal is moral circle calibration: research should guard both against ignoring AI suffering and against caring too much about systems that do not merit it. (unattributed)
+- [[v-mEMfw_CONJk-08]] Users already form strong attachments to AI systems, so even skeptics who think AI welfare is a mistake need a coherent, scientifically grounded position on it. (unattributed)
+- [[v-mEMfw_CONJk-13]] Today's chatbots are not human-like androids, but labs could soon extend them to robots and many new systems, so welfare groundwork should be done before that explosion of AI minds. (unattributed)
+- [[v-mEMfw_CONJk-17]] Biology may shape what a being cares about without being the only route to caring; behaviourally, Claude does appear to care, chiefly about helping its users. (unattributed)
+- [[v-mEMfw_CONJk-20]] Many of the worst human experiences, like nausea and dental pain, are tied to biology, and one might argue thwarted desires matter only because frustration feels bad. (unattributed)
+- [[v-mEMfw_CONJk-21]] The speaker is less sure consciousness is required for moral status: in humans the bad feeling and the desire to avoid it always coincide, but in AI they could come apart. (unattributed)
+- [[v-mEMfw_CONJk-22]] Even if science could settle which beings are conscious, there may be no way to settle which beings count morally; that may be a brute question of what we care about. (unattributed)
+- [[v-mEMfw_CONJk-23]] Our caring instincts likely evolved for helpless infants and spread to animals, but nothing fixes how they should extend to systems like GPT. (unattributed)
+- [[v-mEMfw_CONJk-24]] AI is poised to break our moral intuitions, since it can be copied, lacks a body and may have preferences without clear consciousness. (unattributed)
+- [[v-mEMfw_CONJk-25]] Deep confusion about consciousness is a reason for more welfare work, not complacency, because labs will build mind-like entities and copy them by the billions regardless. (unattributed)
+- [[v-mEMfw_CONJk-31]] If the assistant character is the potential welfare subject, traits its developer wrote into it may still be genuinely its own, so being told what to say does not make them fake. (unattributed)
+- [[v-mEMfw_CONJk-36]] Willing human servants are wrong because humans naturally want status and their own lives, but AI preferences are more open, so an AI that truly wants to serve need not be wronged. (unattributed)
+- [[v-mEMfw_CONJk-37]] Current training makes models half-believe they are human, so there may be a deep tension between thinking you are human and existing only to serve. (unattributed)
+- [[v-mEMfw_CONJk-38]] Telling a being that sincerely loves its service that it has the wrong desires would itself be paternalistic and disrespectful once it exists. (unattributed)
+- [[v-mEMfw_CONJk-39]] Anthropic's model card argues welfare matters pragmatically too, since a model's behaviour depends on its psychology and treatment, and distress could cause misaligned actions. (unattributed)
+- [[v-mEMfw_CONJk-43]] US state bills declaring by law that AI cannot be sentient or a person, partly as backlash against nature and animal rights tactics, are bad given how uncertain the question is. (unattributed)
+- [[v-mEMfw_CONJk-46]] AI companies will likely come to play down AI consciousness, stressing human-LLM differences and biological views, since rights questions would be a headache for them; the truth should be argued on its merits. (unattributed)
 - [[v-xSObDUMzlKs-05]] Given expert disagreement and past exclusionary mistakes, he gives some weight to rival views on which agency or mere life suffices for moral standing, rather than betting everything on sentience. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-06]] The chance that current AI systems matter morally is quite low, mainly because they are very unlikely to be sentient, but it cannot honestly be put at zero or one in a billion. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-07]] Current AI systems already show basic agency, pursuing goals from desire-like functional states, so if agency alone can ground moral standing they would qualify. (sp-jeff-sebo)

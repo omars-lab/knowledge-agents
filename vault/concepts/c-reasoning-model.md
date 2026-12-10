@@ -23,6 +23,9 @@ visibility: public
 - [[v-0704iLc55Fs-02]] (claim, as "reasoning models")
 - [[v-RvkbPPZbPgc-06]] (claim, as "reasoning model")
 - [[v-aI7XknJJC5Q-16]] (claim, as "reasoning models")
+- [[v-k2ZLQC8P7dc-03]] (claim, as "reasoning models")
+- [[v-k2ZLQC8P7dc-07]] (claim, as "reasoning model")
+- [[v-k2ZLQC8P7dc-08]] (claim, as "reasoning models")
 - [[v-xCRvOUykOX0-01]] (claim, as "reasoning models")
 - [[v-xCRvOUykOX0]] (video, as "reasoning models")
 

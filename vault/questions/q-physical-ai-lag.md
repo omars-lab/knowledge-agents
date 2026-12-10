@@ -21,8 +21,8 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 52nd of 56** (score 9.3): 2 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-chelsea-finn]], [[sp-ken-goldberg]].
+- **Rank 50th of 56** (score 11.3): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-chelsea-finn]], [[sp-joel-becker]], [[sp-ken-goldberg]].
 - **On the web** (checked 2026-12-05): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Mar 2026, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (1), Microsoft Cloud (1), Albert Tan (1), Y Combinator (1).
 - **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
@@ -44,15 +44,27 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 - [[v-cUdl-Cp-LWw-08]] Deformable objects remain hard: a cable-untangling robot reaches about 80 percent success, and earlier laundry-folding robots managed only three to six folds an hour. (sp-ken-goldberg)
 - [[v-cUdl-Cp-LWw-09]] Opening a shopping bag, easy for people, is tricky for robots; even after self-supervised training with fluorescent-painted bags, a robot succeeds only about half the time. (sp-ken-goldberg)
 - [[v-cUdl-Cp-LWw-10]] Sixty years on, robots still lack the manipulation skill humans take for granted; useful robots are coming, but slowly, and people will still be needed for many tasks robots cannot do. (sp-ken-goldberg)
+- [[v-k1t2xyWMUdY-25]] Manufacturing iterates far more slowly than software; a developer who moved into it found it an order of magnitude harder, so physical automation is tougher than software people assume. (unattributed)
 
 ### Adds nuance
 
 - [[v-a8-QsBHoH94-04]] Today's largest real robot datasets are tiny compared with the robot data expected in coming years, so current robot learning is still at an early scale. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-01]] Screen-based AI can afford mistakes because a person makes the final call, but robots act directly on the world and are only valuable when fully autonomous, so they must err far less often. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-02]] Waymo passing a quarter of a million weekly driverless rides shows a learned system can act autonomously and be trusted in the physical world, giving hope for other physical AI. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-19]] Within just a few years robotics has moved from bespoke per-project training into an era of out-of-the-box generalist models comparable to the GPT and DALL-E era for language and images. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-20]] Startups already post-train these robot models for deployed work like laundry folding and warehouse packing, and the models adapt to drones, surgical robots and tractors. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-21]] Robotics probably won't get a ChatGPT-style overnight adoption because every user needs a physical robot, but ChatGPT-level robot capabilities look likely within the next few years. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-23]] Robotics' equivalent of internet-scale data is robot experience in real settings, gathered first by teleoperation and later mostly by deployed robots' own attempts, much as language models now generate synthetic data. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-24]] Human videos and captioned web images help, but nothing replaces a robot's experience on its own body, just as watching a tennis champion does not teach you to play. (sp-chelsea-finn)
 - [[v-cUdl-Cp-LWw-06]] Warehouse order picking for e-commerce is a sweet spot for robots: demand keeps growing, every order differs, and the work is still done almost wholly by people who dislike it and quit often. (sp-ken-goldberg)
 - [[v-cUdl-Cp-LWw-07]] Grasping robots built from university research now run 80 machines across the US sorting over a million packages weekly, real progress that still falls far short of a home robot. (sp-ken-goldberg)
 - [[v-h2E5jDR5OsY-01]] Getting robots to perform impressive-looking tricks for a video is now fairly easy; the real gap is turning those demos into general-purpose robots that deliver value when deployed. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-02]] Being useful in the real world requires robots reliable enough to run autonomously for long stretches, and a task like espresso is hard because it needs forceful precise insertion, liquid handling and a sense of when to wait. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-18]] Robot models have moved within a few years from bespoke per-project training to out-of-the-box generalists, and partner companies now deploy them in warehouses, laundry folding and even excavators. (sp-chelsea-finn)
+- [[v-k1t2xyWMUdY-22]] Weak evidence suggests capability doubling times are similar across domains, while current levels differ greatly, with vision and especially physical abilities far behind text. (unattributed)
+- [[v-k1t2xyWMUdY-24]] Even compute-limited progress could turn into a tight loop if robots automate chip production, yielding a self-sustaining robots-plus-AI economy; whether robotics lags from data or hardware limits is unclear. (sp-joel-becker)
+- [[v-k1t2xyWMUdY-27]] One participant expects robots building robots at mass-production scale to take far longer than people think, while the other notes GPT-2 was only 2019 and robotics may be at a similar early moment. (unattributed)
+- [[v-k1t2xyWMUdY-28]] Training compute for robotics models grows at about the same rate as for language models but sits roughly two orders of magnitude lower, a gap whose closing could make robots much more capable. (unattributed)
 
 ## Depended on by
 
