@@ -33,3 +33,18 @@ def test_same_title_on_two_sites_is_two_links():
     kept, repeats = research.drop_repeats([link(1, "Scaling laws"), link(2, "Scaling laws", site="youtube")])
     assert repeats == 0
     assert len(kept) == 2
+
+
+@pytest.mark.unit
+def test_reddit_credentials_come_from_env_then_dot_env_and_are_refused_when_missing(tmp_path, monkeypatch):
+    for key in research.REDDIT_KEYS:
+        monkeypatch.delenv(key, raising=False)
+    monkeypatch.setattr(research, "REPO", tmp_path)
+    monkeypatch.setattr(research, "_reddit_token", {})
+    assert research.reddit_credentials() is None
+    with pytest.raises(research.ResearchError, match="REDDIT_CLIENT_ID"):
+        research.reddit("made-up term")
+    (tmp_path / ".env").write_text('OTHER=1\nREDDIT_CLIENT_ID="fake-id"\nREDDIT_CLIENT_SECRET=fake-secret\n')
+    assert research.reddit_credentials() == ("fake-id", "fake-secret")
+    monkeypatch.setenv("REDDIT_CLIENT_ID", "env-id")
+    assert research.reddit_credentials() == ("env-id", "fake-secret")
