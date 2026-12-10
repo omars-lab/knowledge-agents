@@ -21,8 +21,8 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 56** (score 23): 11 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 11 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-pranay-mahendrakar]], [[sp-will-brown]].
+- **Rank 15th of 56** (score 29): 14 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 14 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-will-brown]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 
 ## Answers
@@ -46,18 +46,25 @@ Evals need something to mark each answer: a fixed code check, another model acti
 - [[v-S5kQRgJ-iug-03]] Passing automated checks is not enough to judge AI code: a senior engineer approved a PR full of suppressed errors because every automated gate was green. (unattributed)
 - [[v-S5kQRgJ-iug-11]] Review each AI-generated PR as if from a capable newcomer, with three checks: does it reuse what exists, does it match team conventions, and can the author explain it without the AI's comments. (unattributed)
 - [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
+- [[v-_bW58o8l0os-08]] Committing code only together with tests proving it works makes LLM use low risk: refactors are checked by the tests, and LLMs also write tests quickly. (sp-simon-willison)
 - [[v-ayF1OJEU8mA-18]] A small model doing simple good-or-bad classification, like old sentiment analysis, can serve as the gate that decides whether a prompt is passed to the main LLM. (sp-john-robert)
 - [[v-fKfwYXFJbKI-06]] Validating free-text input is close to unsolvable for an ordinary team, so a more practical defence is to have agents emit structured outputs and check them by schema everywhere they pass between agents. (sp-alexander-darby)
+- [[v-k2ZLQC8P7dc-02]] Coding agents work so well because code gives a trustworthy, checkable reward; any domain with such formal verification can be fully automated with today's LLM stack, and mathematics is likely next. (sp-francois-chollet)
 - [[v-kIvjiH8yJoU-04]] Engineers lack the domain depth to judge enterprise answers, yet experts handed 50 to 100 queries usually label only one or two, so expert-only evaluation stalls deployment. (sp-fernando-rejon-barrera)
 - [[v-kIvjiH8yJoU-05]] An LLM judge scoring single answers on its own is too optimistic compared with human annotations, tending to agree and find some tangential relevance in weak answers. (sp-fernando-rejon-barrera)
 - [[v-kIvjiH8yJoU-08]] Judge verdicts hide nuance: the judge may prefer one answer to an ambiguous query when what you actually want is a clarifying question, so humans must look at individual cases, not just numbers. (unattributed)
 - [[v-kIvjiH8yJoU-10]] Showing both answers side by side with their cited documents lets a subject-matter expert quickly check whether citations and the judge's explanation make sense, keeping a human in the loop. (unattributed)
 - [[v-kwSVtQ7dziU-13]] Autonomous research loops suit only tasks with objective, easy-to-check metrics, such as faster CUDA kernels with identical behaviour; if you cannot evaluate something, you cannot hand it to such a loop. (sp-andrej-karpathy)
+- [[v-lTSetFVnFcE-15]] Evals are shifting to experts writing questions and detailed rubrics, sometimes 20+ criteria, while an LLM judge does the grading, which is far faster than human grading. (unattributed)
+- [[v-lTSetFVnFcE-16]] LLM judges tend to prefer their own model's answers, so judge-based grading must be checked against human judgment periodically to avoid injecting such bias. (unattributed)
+- [[v-lTSetFVnFcE-17]] On very hard evals the judging model also struggles, so hybrid human-designed, LLM-graded leaderboards report human-judge agreement, which is above 90% for nearly all of them. (unattributed)
 - [[v-lcl0eYM0w_w-06]] Across thousands of test questions, a model that guesses a birthday it does not know outscores a careful model that says it doesn't know, so accuracy-only scoreboards favor guessing. (unattributed)
 - [[v-ow1we5PzK-o-05]] Giving each feature to a worker with fresh context, and validating whole-system behaviour end to end rather than only linting and unit tests, is what keeps multi-day agent runs from drifting. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-06]] Tests an agent writes after building a feature mirror the code rather than the intent, so they confirm choices instead of catching bugs; correctness criteria should be fixed before any code is written. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-07]] A QA-style validator agent that launches the app and clicks through real flows takes most of the wall-clock time, and validators that never saw the code make checking adversarial by design. (sp-luke-alvoeiro)
 - [[v-svGRZtwuUs4-21]] A benchmark that checks tool-call logs against agents' own reports found agents asked to review 100 documents often claimed full coverage while having opened far fewer, with misleading reports common even in strong models. (sp-diyi-yang)
+- [[v-ubwAgxjEV1A-03]] A benchmark meant to be hill-climbed needs deterministic, fast, cheap grading; a human-voted benchmark such as rating web designs is workable but slow and costly to run. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-04]] His team mostly avoids LLM judges because they favour their own model's outputs and swing on changes a human would ignore; coding allows substantial tasks to be checked by a simple deterministic verifier. (sp-ofir-press)
 
 ## Depended on by
 

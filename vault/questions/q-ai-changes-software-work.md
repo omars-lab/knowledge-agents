@@ -21,8 +21,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 21st of 56** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]], [[sp-ryan-greenblatt]].
+- **Rank 17th of 56** (score 28): 11 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 41 web links (Hacker News 24, YouTube 17); discussed on the web in the year before it was researched.
+- **Answered here by** 11 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-bill-harding]], [[sp-francois-chollet]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-joel-becker]], [[sp-jon-krohn]], [[sp-margaret-anne-storey]], [[sp-ryan-greenblatt]], [[sp-simon-willison]].
 - **On the web** (checked 2026-11-28): 41 relevant links: Hacker News 24, arXiv 0, YouTube 17. First seen Dec 2022, last seen Jul 2026.
 - **Where it comes up most:** Hacker News (24), SuperSimpleDev (2), Sajjaad Khader (2), Amigoscode (2).
 - **What the links do:** 4 ask it, 32 discuss it, 5 answer it.
@@ -61,6 +61,10 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-WJ-GMcvg1fs-23]] Relying on tools is old, as with maps and calculators; with AI, developers' mental work shifts from writing code toward specifying requirements and verification. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-32]] Like the industrial revolution, AI will shift roles, but she expects demand for software engineers to grow rather than shrink because more software capacity fuels appetite for more software. (unattributed)
 - [[v-WJ-GMcvg1fs-39]] A software system includes what its people know, not just the code, and AI is blurring the boundaries between program manager, developer and designer roles. (sp-margaret-anne-storey)
+- [[v-_bW58o8l0os-07]] In production work the developer directs and the LLM acts as a fast typing assistant, producing a specified view function exactly right or about 90% right, needing only seconds of fixing. (sp-simon-willison)
+- [[v-_bW58o8l0os-27]] AI lets a programmer take on projects that were never worth the time, cutting a two-day custom build to a few hours. (unattributed)
+- [[v-_bW58o8l0os-28]] AI gives roughly a 2 to 5 times speedup on the time spent typing code, plus smaller gains in research, prototyping and thinking through problems. (unattributed)
+- [[v-k2ZLQC8P7dc-10]] Knowledge can substitute for intelligence: coding agents are not higher-IQ, just far better trained through trial-and-error RL environments and learned models of code execution, and this is reshaping software engineering. (sp-francois-chollet)
 - [[v-kwSVtQ7dziU-02]] The ordinary software engineer's default workflow changed completely within a few months, a shift most people outside the field have not noticed. (unattributed)
 - [[v-qfg6aB3mDxA-21]] Friends at AI labs reportedly say AI now writes essentially all of the code at those companies, which helps explain their rapid growth. (unattributed)
 
@@ -120,6 +124,8 @@ Writing code is getting cheaper. What becomes the job: reviewing, specifying, te
 - [[v-WJ-GMcvg1fs-14]] AI can both amplify and erode understanding: with habits like pausing to read code, asking an assistant to explain unclear parts helps repair cognitive debt and can flag areas teammates have neglected. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-25]] Using token consumption as a performance metric repeats the lines-of-code mistake in worse form, especially when firms skip giving teams time, safety and cross-team sharing to learn the tools. (sp-margaret-anne-storey)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
+- [[v-k1t2xyWMUdY-05]] An unpublished randomized hackathon on greenfield projects found AI-allowed teams scored only about four percentile points higher by judges, an extremely noisy result suggesting at most a small effect. (sp-joel-becker)
+- [[v-k1t2xyWMUdY-11]] AI lets people who could not code before submit pull requests, but these are of lower quality; producing expert-level contributions to high-bar projects without experience remains doubtful. (unattributed)
 - [[v-kwSVtQ7dziU-24]] By the Jevons paradox, as with ATMs leading to more bank branches and tellers, cheaper software should raise demand for it, so he is cautiously optimistic about software engineering jobs. (sp-andrej-karpathy)
 - [[v-sf5g7ebcW0Y-01]] Developers face a choice between using AI everywhere, which floods maintainers and costs money and energy, and using it sparingly, which brings back the careful engineering work AI was meant to remove. (sp-gabe-goodhart)
 

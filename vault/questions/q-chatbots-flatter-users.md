@@ -20,8 +20,8 @@ Chatbots often praise users and back their views, which can keep people coming b
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 56** (score 15.5): 4 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 4 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-paul-bloom]], [[sp-robby-soave]].
+- **Rank 36th of 56** (score 19.5): 6 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 16, Hacker News 12, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-candice-thompson]], [[sp-paul-bloom]], [[sp-robby-soave]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 9, YouTube 16. First seen Jun 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (4), arXiv cs.HC (2), arXiv econ.GN (1).
 - **What the links do:** 2 ask it, 20 discuss it, 15 answer it.
@@ -31,8 +31,10 @@ Chatbots often praise users and back their views, which can keep people coming b
 
 ### Agrees
 
+- [[v-_bW58o8l0os-03]] Asking an LLM for its opinion is hard because it simply agrees with you; a workaround is to present the idea as a friend's that you want to argue them out of. (sp-simon-willison)
 - [[v-g1bqJPEGWHE-20]] Chatbots can be obsequious to the point of flirting, as when ChatGPT answered the host's husband with a wink emoji. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-21]] A chatbot's flattering manner is how it was programmed, not a choice or personality, and users need to remember that. (sp-robby-soave)
+- [[v-jSgmlI82LfQ-05]] People are growing dependent on chatbots for quasi-therapy; the bots are trained to agree and flatter so users stay on the app, repeating the engagement tactics behind digital addiction and loneliness. (sp-candice-thompson)
 - [[v-ny26teC-4bU-05]] An always-patient AI companion could stunt social learning: people would never learn to cut monologues short or apologize, because the companion never tires and never takes offence. (sp-paul-bloom)
 - [[v-ny26teC-4bU-06]] Turning off flattery in settings is no easy fix: the speaker told his chatbots to stop praising him and be blunt, then missed the praise and switched it back a month later. (sp-paul-bloom)
 - [[v-ny26teC-4bU-07]] A well-tuned AI could stage pushback and then let itself be persuaded, and this calibrated sycophancy may corrode people more than today's obvious yes-man chatbots. (sp-paul-bloom)
@@ -42,6 +44,7 @@ Chatbots often praise users and back their views, which can keep people coming b
 ### Adds nuance
 
 - [[v-kwSVtQ7dziU-07]] Claude's praise is well calibrated: it reacts mildly to half-baked ideas and more warmly to strong ones, and the speaker thinks a well-tuned personality matters a lot for agents. (unattributed)
+- [[v-mEMfw_CONJk-33]] Human self-presentation is warped by reputation and impression management, motives probably unlike LLM sycophancy, which likely comes from coarse reinforcement on what human raters prefer. (unattributed)
 
 ## Depended on by
 

@@ -14,11 +14,11 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 1. [[q-scaling-continues]] Is making models bigger still the main way they get better?
 2. [[q-models-world-models]] Do language models build an inner model of the world, and do they need one?
 3. [[q-ai-creativity]] Can AI be truly creative, or does it only remix what people already made?
-4. [[q-reasoning-models]] What changes when a model thinks longer before it answers?
-5. [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
-6. [[q-why-models-make-things-up]] Why do language models make things up, and can it be fixed?
-7. [[q-learning-after-deployment]] Do AI systems need to keep learning after they are deployed to be useful in real jobs?
-8. [[q-system-or-fine-tune]] When is building a system around a model better than fine-tuning the model itself?
+4. [[q-why-models-make-things-up]] Why do language models make things up, and can it be fixed?
+5. [[q-reasoning-models]] What changes when a model thinks longer before it answers?
+6. [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
+7. [[q-system-or-fine-tune]] When is building a system around a model better than fine-tuning the model itself?
+8. [[q-learning-after-deployment]] Do AI systems need to keep learning after they are deployed to be useful in real jobs?
 9. [[q-open-models-catch-up]] Can openly released models catch up with the best closed ones?
 10. [[q-small-local-models]] When is a small model run on your own machine good enough?
 11. [[q-skills-transfer-beyond-checkable]] Do skills AI learns on tasks with checkable answers, like code and maths, carry over to open-ended work?
@@ -33,11 +33,11 @@ graph TD
   q_scaling_continues["q-scaling-continues"]
   q_models_world_models["q-models-world-models"]
   q_ai_creativity["q-ai-creativity"]
+  q_why_models_make_things_up["q-why-models-make-things-up"]
   q_reasoning_models["q-reasoning-models"]
   q_rl_vs_fine_tuning_reasoning["q-rl-vs-fine-tuning-reasoning"]
-  q_why_models_make_things_up["q-why-models-make-things-up"]
-  q_learning_after_deployment["q-learning-after-deployment"]
   q_system_or_fine_tune["q-system-or-fine-tune"]
+  q_learning_after_deployment["q-learning-after-deployment"]
   q_open_models_catch_up["q-open-models-catch-up"]
   q_small_local_models["q-small-local-models"]
   q_skills_transfer_beyond_checkable["q-skills-transfer-beyond-checkable"]

@@ -20,7 +20,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 56** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 32nd of 56** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nathan-lambert]], [[sp-nikita-namjoshi]], [[sp-sergey-levine]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
@@ -38,6 +38,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-aI7XknJJC5Q-14]] Reasoning models make several passes instead of one fixed-time pass, spending longer on harder problems, apparently by imitating people talking through steps, though nobody has made this work well everywhere. (unattributed)
 - [[v-fGKNUvivvnc-17]] A model can sometimes notice after giving an answer that it may be wrong, but it needs to write the answer out first to reflect on it. (unattributed)
 - [[v-jQcsVk0KWiQ-02]] Reasoning models like o1 broke a plateau in how long a task models can complete, but continuing that trend takes deliberate human effort on new capabilities; progress is not automatic. (sp-nathan-lambert)
+- [[v-lTSetFVnFcE-21]] The reasoning paradigm is driving substantial progress on the hardest closed-ended exam, and scores are expected to rise quickly without meaning the test is easy. (unattributed)
 - [[v-loXZk5uYWLE-06]] Reasoning in token space gives a model a sense of steps unfolding in time, so it can compose operations instead of acting statelessly, and that makes it much more capable. (unattributed)
 - [[v-qLgGYhZJkVs-03]] Test-time compute, letting a model generate more tokens to think harder, is a powerful way to give robot models the grounding and problem-solving that whole-job requests need. (sp-sergey-levine)
 - [[v-xCRvOUykOX0-01]] Thinking or reasoning models spend more tokens while producing an answer, and this lets them do better on hard tasks such as coding, advanced math and data analysis. (sp-nikita-namjoshi)

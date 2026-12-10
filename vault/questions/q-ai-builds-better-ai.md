@@ -21,8 +21,8 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 56** (score 20): 6 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-jeff-sebo]], [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
+- **Rank 16th of 56** (score 28): 8 separate speakers answer it; contested: 11 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-francois-chollet]], [[sp-jeff-sebo]], [[sp-joel-becker]], [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).
 - **What the links do:** 1 ask it, 39 discuss it, 13 answer it.
@@ -47,6 +47,8 @@ Labs already use their own models to write code and run experiments. People ask 
 ### Disagrees
 
 - [[v--RXD4bTuFTo-09]] The host argues that if breakthroughs were mainly limited by intelligence, progress would have come faster; instead methods like RL with verifiable rewards waited for vast amounts of compute. (unattributed)
+- [[v-k1t2xyWMUdY-23]] A software-only intelligence explosion is doubtful because with fixed hardware only so many productive experiments can be run, so automated AI research would soon hit a compute bottleneck. (sp-joel-becker)
+- [[v-k2ZLQC8P7dc-23]] Deep learning is not recursively self-improving; its real strength is that gains came from adding compute and data, decoupling improvement from the human effort put in. (sp-francois-chollet)
 
 ### Adds nuance
 
@@ -66,6 +68,12 @@ Labs already use their own models to write code and run experiments. People ask 
 - [[v-h_aA1-R70E8-09]] A METR report estimated about a 2x speed-up in Anthropic's research progress over a year, most likely from human researchers using AI rather than AI doing research itself. (sp-sarah-wang)
 - [[v-h_aA1-R70E8-14]] Unlike maths, AI research needs real experiments like experimental physics, so self-improvement will eventually be bounded by compute; small proxy experiments help, and later AI may speed up building data centres. (unattributed)
 - [[v-h_aA1-R70E8-21]] The host concludes self-improving AI could speed discovery in every field and may be key to solving alignment, while human judgment stays important for the foreseeable future. (sp-sarah-wang)
+- [[v-k1t2xyWMUdY-01]] Straight-line trends on log-scale charts have forecast AI well across many orders of magnitude, so the default is that they continue unless inputs break, with upside risk from automated AI research or a transformer-like breakthrough. (unattributed)
+- [[v-k1t2xyWMUdY-04]] Because developers report feeling faster even when they are not, asking researchers how much AI speeds them up is a poor way to tell whether AI R&D is being automated. (unattributed)
+- [[v-k1t2xyWMUdY-09]] In the randomized study, experienced developers predicted AI would cut their task time, yet tasks randomized to allow AI actually took somewhat longer, a measured slowdown. (unattributed)
+- [[v-k1t2xyWMUdY-29]] AI could help chip fabs soon by handling costly computation in mask design and spotting drifting process parameters early, which could substantially raise manufacturing yield. (unattributed)
+- [[v-k2ZLQC8P7dc-18]] The aim for the new lab's system is compounding self-improvement, where each gain in capability also raises the rate at which capability grows. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-22]] An AI approach is a non-starter if every capability gain needs engineers' time, because capability stays bounded by human investment; promising approaches improve with no human in the loop. (sp-francois-chollet)
 - [[v-xSObDUMzlKs-24]] We may not know which routine model iteration unlocks rapid self-improvement, and early paradigms tend to persist, so AI consciousness questions must be addressed now rather than near superintelligence. (sp-jeff-sebo)
 
 ## Depended on by

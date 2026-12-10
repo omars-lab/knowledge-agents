@@ -20,8 +20,8 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 56** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
+- **Rank 25th of 56** (score 23.5): 8 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 13, Hacker News 12); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adi-irani]], [[sp-diyi-yang]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-ryan-greenblatt]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
 - **What the links do:** 0 ask it, 14 discuss it, 11 answer it.
@@ -52,6 +52,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - [[v-svGRZtwuUs4-07]] Compared with a single model, an agent exposes many more attack points, including its planning, memory and tool use, and the resulting actions can be harmful and sometimes irreversible. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-26]] Even an empty, unoptimized pop-up box can distract computer-use agents from their task, showing how little effort some attacks on agents take. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-30]] AI makes misinformation cheaper and better targeted and helps with cyberattacks, fraud and scams; these harms are not new, but agents can now carry out the steps rather than only write text. (sp-diyi-yang)
+- [[v-ubwAgxjEV1A-20]] AI tools will bring much more AI-assisted hacking and vulnerability hunting, so the key defence is models that find and fix issues before any human acts. (sp-ofir-press)
 
 ### Adds nuance
 

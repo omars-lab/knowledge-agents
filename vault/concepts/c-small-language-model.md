@@ -29,6 +29,7 @@ visibility: public
 - [[v-m5pn6XH9rdM-08]] (claim, as "small models")
 - [[v-nT8pZWK8I4U-01]] (claim, as "small language model")
 - [[v-nT8pZWK8I4U-08]] (claim, as "small model")
+- [[v-ubwAgxjEV1A-05]] (claim, as "small models")
 
 ## Narrower
 

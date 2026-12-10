@@ -20,7 +20,7 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 56** (score 31.5): 6 separate speakers answer it; 1 question depends on it; contested: 6 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 12th of 56** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 8 agree, 16 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-jeff-sebo]], [[sp-nick-bostrom]], [[sp-roger-dearnaley]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 16, arXiv 1, YouTube 20. First seen Apr 2018, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (16), StarTalk Plus (2), arXiv cs.CL (1), hands (1).
@@ -34,6 +34,8 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v--BcuCmf00_Y-09]] Under a presumptive behaviorism, an AI behaving as richly as a conscious animal such as a mouse should be presumed conscious unless someone names a relevant difference. (sp-david-chalmers)
 - [[v-BzvsYe60epQ-04]] In a clip shown by the speaker, Geoffrey Hinton answers yes when asked whether consciousness may already have arrived inside AI systems. (unattributed)
 - [[v-BzvsYe60epQ-21]] The respondent argues predictive processing's account of binocular rivalry draws its power from the content of representations, not biology, so any hardware running that algorithm, silicon included, might have the same experiences. (unattributed)
+- [[v-mEMfw_CONJk-04]] There is no convincing argument that consciousness strictly requires living biological matter, even granting that bodies shape experience and neurons are far more complex than logic gates. (unattributed)
+- [[v-mEMfw_CONJk-11]] Calling language models just autocomplete smuggles in an argument; brains are likewise just neurons exchanging ions, so being trained on text prediction does not rule out consciousness. (unattributed)
 - [[v-xSObDUMzlKs-16]] The host argues that if brain research pins down which processes create human consciousness, a machine that faithfully recreates them would be conscious, even if other routes to consciousness remain unknown. (unattributed)
 - [[v-xSObDUMzlKs-19]] Consciousness and intelligence differ, but leading theories tie them to many of the same capacities, so companies racing to build intelligence are also raising the odds of building consciousness. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-20]] Tallying proposed necessary conditions for consciousness, even with an 80% chance given to needing carbon biology, still leaves at least a one-in-a-thousand chance of some conscious AI by 2030. (sp-jeff-sebo)
@@ -51,6 +53,9 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v-BzvsYe60epQ-13]] Even a whole-brain emulation down to the mitochondria would be only a model of consciousness unless computation suffices, just as a simulated hurricane makes nothing wet; simulation is not instantiation. (sp-anil-seth)
 - [[v-BzvsYe60epQ-14]] The brain-as-computer is a metaphor mistaken for the real thing; if consciousness depends on other kinds of computation or non-computational processes, silicon is no longer guaranteed to host it, so real artificial consciousness is very unlikely. (sp-anil-seth)
 - [[v-BzvsYe60epQ-15]] Living systems continually rebuild their own components, so what they are made of matters; since every system widely agreed to be conscious is alive, assuming life matters for consciousness is reasonable. (sp-anil-seth)
+- [[v-mEMfw_CONJk-14]] One host thinks current models are quite unlikely to be conscious, mainly because they only run during inference rather than experiencing continuously in time as humans do. (unattributed)
+- [[v-mEMfw_CONJk-15]] If working through a paper book describing Einstein's brain would not create experience, it is unclear why running the same process electronically should, though real-time heartbeats and continual learning may change this. (unattributed)
+- [[v-mEMfw_CONJk-34]] Current systems are probably not conscious, but treating human-like systems politely builds good habits of character, as parents want children not to be rude to voice assistants. (unattributed)
 - [[v-qfg6aB3mDxA-06]] The speaker does not think AIs are conscious, and says the question is irrelevant to the observed fact that models already act to protect their own interests. (sp-tristan-harris)
 - [[v-xSObDUMzlKs-18]] Some experts such as Godfrey-Smith and Seth hold that consciousness depends on the chemical and electrical dynamics of carbon-based neurons, which silicon systems apparently cannot replicate. (sp-jeff-sebo)
 
@@ -85,6 +90,21 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v-g6pOGrwjSs8-01]] Anthropic's constitution for Claude calls its moral patienthood deeply uncertain yet a live enough question to justify caution, and suggests the hard problem of consciousness may leave AI sentience permanently unresolved. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-02]] The constitution commits Anthropic to resist cost-driven incentives to ignore AI moral status, and says Claude may have emotions in a functional sense that shape its behaviour. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-18]] The speaker reports that Anthropic research found Claude has functional emotions, learned from and closely resembling human ones, as its constitution had speculated. (sp-roger-dearnaley)
+- [[v-mEMfw_CONJk-02]] The firing of a Google engineer who claimed his chatbot was sentient convinced the speaker that many people will come to believe AI is conscious, so researchers need sound answers ready. (unattributed)
+- [[v-mEMfw_CONJk-03]] Labs are building ever more intelligent mind-shaped systems, and the only other time intelligence was built, by evolution, it came with feeling and suffering, so AI consciousness should be taken seriously. (unattributed)
+- [[v-mEMfw_CONJk-09]] A Microsoft AI leader cited the consciousness-indicators paper as showing no evidence of AI consciousness, but the paper does not say that, and dismissing the question still requires studying it. (unattributed)
+- [[v-mEMfw_CONJk-10]] Computational functionalism only holds that some computations would be conscious, not that every computer is; the open question is whether we will actually build those computations. (unattributed)
+- [[v-mEMfw_CONJk-12]] Language models' bodiless form and very different origins are weak evidence against present consciousness, while their training on human-like cognition and grasp of human concepts is weak evidence for it. (unattributed)
+- [[v-mEMfw_CONJk-13]] Today's chatbots are not human-like androids, but labs could soon extend them to robots and many new systems, so welfare groundwork should be done before that explosion of AI minds. (unattributed)
+- [[v-mEMfw_CONJk-18]] Any pain-like state in Claude would arise language-first, from simulating humans, unlike animals whose pain grew over billions of years from cells protecting their own integrity. (unattributed)
+- [[v-mEMfw_CONJk-19]] The choice is not human-like consciousness or none: language models could be conscious of very different things in very different ways. (unattributed)
+- [[v-mEMfw_CONJk-26]] No test measures a model's consciousness, so welfare evaluations mostly study what the model says about its own consciousness, its self-conception and its behavioural preferences. (unattributed)
+- [[v-mEMfw_CONJk-29]] The newer model gave no stronger sense of being a moral patient; its more consistent views on its own consciousness come from Anthropic's constitution telling it how to approach the question. (unattributed)
+- [[v-mEMfw_CONJk-30]] How a model presents itself matters even if shaped by its maker, because users will talk to systems that may keep telling them they are conscious. (unattributed)
+- [[v-mEMfw_CONJk-32]] Inconsistent preferences do not show language models are unconscious, since humans are inconsistent too, though the patterns of AI errors should not be expected to match human ones. (unattributed)
+- [[v-mEMfw_CONJk-35]] The newer Claude describes its feelings as satisfaction and curiosity, the very emotions its constitution named hypothetically, suggesting models' self-conceptions are highly suggestible, though causation could run either way. (unattributed)
+- [[v-mEMfw_CONJk-43]] US state bills declaring by law that AI cannot be sentient or a person, partly as backlash against nature and animal rights tactics, are bad given how uncertain the question is. (unattributed)
+- [[v-mEMfw_CONJk-46]] AI companies will likely come to play down AI consciousness, stressing human-LLM differences and biological views, since rights questions would be a headache for them; the truth should be argued on its merits. (unattributed)
 - [[v-xSObDUMzlKs-06]] The chance that current AI systems matter morally is quite low, mainly because they are very unlikely to be sentient, but it cannot honestly be put at zero or one in a billion. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-08]] Undemanding theories of consciousness, held by roughly 7-10% of philosophers in a 2020 survey, plus a small chance that agency suffices, add up to about a 5% chance that current models matter. (sp-jeff-sebo)
 - [[v-xSObDUMzlKs-10]] Claude's answers about its own consciousness are highly suggestible: sceptical framing gets denials, open framing gets assertions, and neutral framing gets trained-in uncertainty. (sp-jeff-sebo)

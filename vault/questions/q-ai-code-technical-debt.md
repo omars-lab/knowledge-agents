@@ -21,8 +21,8 @@ AI tools let teams ship code faster. The open question is whether that code is h
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 38th of 56** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-luke-alvoeiro]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]].
+- **Rank 34th of 56** (score 20): 6 separate speakers answer it; contested: 45 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 15, Hacker News 9); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-bill-harding]], [[sp-diyi-yang]], [[sp-luke-alvoeiro]], [[sp-margaret-anne-storey]], [[sp-rohan-anil]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-02): 24 relevant links: Hacker News 9, arXiv 0, YouTube 15. First seen Feb 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (8), The Serious CTO (1), Dev Tools Made Simple (1).
 - **What the links do:** 4 ask it, 17 discuss it, 3 answer it.
@@ -75,7 +75,12 @@ AI tools let teams ship code faster. The open question is whether that code is h
 - [[v-WJ-GMcvg1fs-20]] Interview research found that troubleshooting code developers do not understand drains heavy cognitive effort, so AI-generated code that breaks unexpectedly is a major source of fatigue. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-22]] Cognitive surrender, accepting AI output while giving up understanding and the chance to learn, feeds cognitive debt and erodes skills. (unattributed)
 - [[v-WJ-GMcvg1fs-24]] Warning signs of mounting cognitive and intent debt include burnout, less talk among teammates, changes breaking with nobody knowing who can fix them, surprises, and unhappier users despite faster delivery. (sp-margaret-anne-storey)
+- [[v-k1t2xyWMUdY-10]] AI often moves a fix in the right direction but ignores how the project usually solves problems and how its parts fit, so experts must spend costly time verifying and cleaning up its work. (unattributed)
 - [[v-svGRZtwuUs4-23]] When trying to improve after losses, coding agents bolted on new code for each corner case instead of refining what worked or rethinking the strategy, unlike an experienced human player. (sp-diyi-yang)
+
+### Disagrees
+
+- [[v-_bW58o8l0os-08]] Committing code only together with tests proving it works makes LLM use low risk: refactors are checked by the tests, and LLMs also write tests quickly. (sp-simon-willison)
 
 ### Adds nuance
 
@@ -98,6 +103,9 @@ AI tools let teams ship code faster. The open question is whether that code is h
 - [[v-WJ-GMcvg1fs-28]] She is building cognitive tours: shareable paths of annotated waypoints through code, commits, requirements and decisions that record why and how a feature was built, to rebuild understanding later. (unattributed)
 - [[v-WJ-GMcvg1fs-29]] AI should remove needless friction but keep necessary friction: working slowly enough to understand decisions, user insights, abstractions and dependencies, for example by documenting them by hand as you build. (sp-margaret-anne-storey)
 - [[v-WJ-GMcvg1fs-30]] Teams can add friction through inspection meetings where authors explain how they built something, since a review checkbox does not show anyone actually understood the code. (sp-margaret-anne-storey)
+- [[v-_bW58o8l0os-04]] Critics who say LLM-written code can't be trusted are wrong if the user can read code well, since using them is fundamentally code review, which favours experienced developers. (sp-simon-willison)
+- [[v-_bW58o8l0os-06]] Mature, well-documented frameworks like Django pair well with LLMs because their bugs and pitfalls are already known and written up, letting developers move fast. (sp-simon-willison)
+- [[v-k1t2xyWMUdY-12]] Open-source maintainers reject pull requests that make the project harder to maintain, unlike businesses that prize getting things done, so mature open-source repos hold AI-assisted code to a stricter bar. (unattributed)
 - [[v-ow1we5PzK-o-06]] Tests an agent writes after building a feature mirror the code rather than the intent, so they confirm choices instead of catching bugs; correctness criteria should be fixed before any code is written. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-15]] In building a Slack clone, validation never passed on the first attempt and follow-up features were almost always needed; half of the final code was tests, covering about 90% of it. (sp-luke-alvoeiro)
 

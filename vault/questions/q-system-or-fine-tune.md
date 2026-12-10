@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 36th of 56** (score 17): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 37th of 56** (score 19): 9 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 9 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -47,7 +47,10 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
 - [[v-a8-QsBHoH94-08]] A robot foundation model fine-tuned on data from another company's unfamiliar robot learned to make coffee with it, without the team knowing how that robot's actions were represented. (sp-chelsea-finn)
 - [[v-a8-QsBHoH94-15]] Pairing a small model with an external knowledge store is hard in practice: deciding what to offload is unclear, models sometimes ignore retrieved content, and the model still needs real intelligence to use it. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-16]] Top robot performance on a given task still requires per-task fine-tuning, which means the model is not truly general purpose for what you want it to do. (sp-chelsea-finn)
+- [[v-cRZNwgvcWUg-18]] A single pretrained generalist robot model, used out of the box, matched or beat earlier specialists fine-tuned with RL or imitation for coffee making and box building. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-13]] Top robot performance today still needs per-task fine-tuning, which means the model is not truly general and may lose earlier capabilities once adapted. (sp-chelsea-finn)
+- [[v-k1t2xyWMUdY-20]] Agents do better when tasks are reshaped to suit them, for example through a command line rather than a browser, so building harnesses and interfaces closer to their training is a promising direction. (unattributed)
 - [[v-kIvjiH8yJoU-14]] Beyond helping people look past the numbers, pairwise Elo judging can serve as an automatic signal for evolving and improving deep research agents. (sp-fernando-rejon-barrera)
 - [[v-loXZk5uYWLE-13]] Research on narrow fine-tuning found that models trained on examples of bad behaviour meant as lessons still pick up that behaviour, so teaching by negative examples through the weights is risky. (unattributed)
 - [[v-loXZk5uYWLE-14]] On current continual learning benchmarks every leading method learns in context or through an external memory harness, so a fair comparison with learning in the weights is still missing. (unattributed)
@@ -57,6 +60,7 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-ow1we5PzK-o-16]] To avoid being made obsolete by the next model, they put almost all orchestration logic in prompts and skills instead of a hard-coded state machine, so the system improves as models do. (sp-luke-alvoeiro)
 - [[v-pj4V994ub-Y-14]] Cursor's benchmarks held the model and harness fixed and only added semantic search, and every model performed better, showing that how the agent sees the code is a lever separate from the model. (unattributed)
 - [[v-pj4V994ub-Y-22]] The gain from better retrieval depends on model and task: one Codex model used fewer tokens and less time, while another showed no improvement at all. (unattributed)
+- [[v-ubwAgxjEV1A-01]] Progress on SWE-bench came in stages: first people tweaked the agent scaffolding and added tools, then they fine-tuned models for it, and finally they built pre-training and post-training data aimed at it. (sp-ofir-press)
 
 ## Depended on by
 

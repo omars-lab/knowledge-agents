@@ -21,8 +21,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 56** (score 40.5): 14 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 14 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
+- **Rank 6th of 56** (score 42.5): 15 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 15 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-ofir-press]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -92,7 +92,12 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-gSAYmPY7YYY-01]] The length of tasks, in human working time, that AI agents can handle is growing very fast, from about one hour late last year to around sixteen hours now. (sp-yoshua-bengio)
 - [[v-h_aA1-R70E8-02]] AI is already superhuman in many ways, yet an expert human working alongside it still gets better results than the AI alone. (unattributed)
 - [[v-h_aA1-R70E8-05]] Labs have built the equivalent of AI research interns: given a tightly scoped experiment, the model can implement, run and report on it, or monitor runs, but it is not left to generate its own ideas. (sp-mark-chen)
+- [[v-k1t2xyWMUdY-06]] Corporate data is so messy, with thousands of similarly named tables and trillions of rows, that data scientists will get far less from AI than software engineers do, even though models now write SQL well. (unattributed)
+- [[v-k1t2xyWMUdY-19]] Workplaces and tasks are sized for humans, and AI's very uneven abilities clash with them, so today's systems still need human assistance to accomplish anything real in the world. (unattributed)
+- [[v-k1t2xyWMUdY-21]] AIs can be superb on benchmark-shaped problems yet unable to substitute flexibly for workers, because real work, like running an AI company, needs scoping messy problems themselves. (unattributed)
 - [[v-kwSVtQ7dziU-22]] Jobs that handle digital information will change first and most, while physical work lags; whether those jobs grow or shrink depends on demand elasticity and other factors. (sp-andrej-karpathy)
+- [[v-lTSetFVnFcE-26]] An intermediate stage is expected where agents automate maybe 80% of virtual work and humans review the rest, which makes good calibration essential so confidently wrong output can be caught. (unattributed)
+- [[v-ubwAgxjEV1A-17]] Programming is not close to solved: only easy-to-specify tasks are done, and engineers now work harder than ever because they must also supervise many running agents. (sp-ofir-press)
 - [[v-xqcl9dAAkC0-09]] It is still early for agents in production: few companies beyond big tech and top startups have deployed them successfully at scale. (sp-sabrina-ramonov)
 
 ## Depended on by

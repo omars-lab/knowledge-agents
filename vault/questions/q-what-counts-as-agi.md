@@ -21,8 +21,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 56** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-mark-chen]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 29th of 56** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-francois-chollet]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-mark-chen]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
@@ -38,6 +38,8 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-BTQhhj0NLe0-06]] Inside AI labs AGI usually names a capability threshold: quickly learning new domains, chaining reasoning across fields, working autonomously for long stretches and improving from feedback instead of retraining. (unattributed)
 - [[v-BTQhhj0NLe0-08]] Humans can learn to drive in a new place, fly a plane or pilot a boat with little training, and AI is still very far from that, so far from AGI as first envisioned. (unattributed)
 - [[v-_P9UykEJ3eU-05]] Unlike a search engine that returns links or a chatbot that writes text, an AGI would carry a goal through to the end by itself, such as ordering food, hiring a cook and having dinner ready. (sp-ian-bremmer)
+- [[v-k2ZLQC8P7dc-05]] Defining AGI as automating most economically valuable work describes automation, not intelligence; AGI should mean picking up any new task or domain with human-level efficiency in data and compute. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-21]] The AGI moment will be when it becomes effectively impossible to measure any gap between human learning efficiency and frontier AI. (sp-francois-chollet)
 
 ### Adds nuance
 
@@ -79,6 +81,13 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - [[v-aI7XknJJC5Q-09]] An AAAI survey of mostly academic and industry researchers found about 85 percent believed large language models alone will not lead to artificial general intelligence. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-18]] Scaling LLMs produced useful but unreliable and very inefficient systems, needing the whole internet where a child needs far less data, and did not deliver general intelligence. (sp-gary-marcus)
 - [[v-h_aA1-R70E8-07]] AGI is a spectrum rather than a single moment, and by one lab research chief's estimate we are roughly 80 percent along it. (sp-mark-chen)
+- [[v-k2ZLQC8P7dc-06]] The economic-automation version of AGI will probably arrive before human-level learning efficiency, since current technology can already automate verifiable domains, while efficient learning on arbitrary tasks needs a different approach. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-16]] AGI will separate a tiny fluid-intelligence engine, likely megabytes and under 10,000 lines of code, from a much larger knowledge base it draws on. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-17]] In hindsight, the speaker predicts, AGI could have been built with 1980s computing resources had the right ideas been known then. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-20]] The ARC series is not a pass-and-it's-AGI test; each version targets the remaining gap between frontier AI and human abilities, so it is a moving target, with ARC-4 aimed at continual learning. (sp-francois-chollet)
+- [[v-lTSetFVnFcE-05]] Acing a hard closed-ended exam would show AI can answer known questions like a world-class expert, an oracle of sorts, but not that it is capable at everything. (unattributed)
+- [[v-lTSetFVnFcE-23]] Being very good at maths and reasoning questions is not AGI; AGI would mean doing practical work, such as being as good as a human virtual assistant across many jobs. (unattributed)
+- [[v-lTSetFVnFcE-25]] AGI is a misleading label because the capability frontier is jagged; high exam scores plus agent skills would amount to a digital AGI for remote work, not physical tasks like laundry. (unattributed)
 - [[v-qe9QSCF-d88-12]] The real worry is agentic AI acting on its own rather than AGI as such; extending the task-length trend, agents might reach human level in about five years, leaving a little time. (unattributed)
 
 ## Depended on by

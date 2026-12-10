@@ -115,13 +115,13 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-4. **13 concepts are found in no public note** (2026-12-06; reward hacking and coding agent now
-   match). `make vault-build` lists them: benchmark names (SWE-bench Pro and Verified, GAIA,
-   OSWorld, tau-bench, Terminal-bench, ARC-AGI, Humanity's Last Exam, GDPval, METR time horizon,
-   Chatbot Arena), plus benchmark saturation and pass@k. Misheard captions are not the cause: all
-   105 cached caption files name these benchmarks twice in total. The talks read so far rarely
-   name a benchmark, and claims paraphrase, so the name seldom reaches a note. Matching them needs
-   a talk that is about those benchmarks; otherwise ask Omar whether to drop the unmatched ones.
+4. **9 concepts are found in no public note** (2026-12-10, round 20: talks about the benchmarks
+   matched ARC-AGI, Humanity's Last Exam, Chatbot Arena and benchmark saturation). `make
+   vault-build` lists the rest: SWE-bench Pro and Verified, GAIA, OSWorld, tau-bench,
+   Terminal-bench, GDPval, METR time horizon and pass@k. Even Joel Becker's METR talk left "METR
+   time horizon" at 0: claims paraphrase, so a benchmark's exact name seldom reaches a note. One
+   more round on talks about these benchmarks (or the concept's own aliases) may match some;
+   otherwise ask Omar whether to drop the unmatched ones.
 5. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
    way in that keeps to the site's terms (its JSON search with a proper user agent, or an API
    key), or leave it saying "couldn't check".

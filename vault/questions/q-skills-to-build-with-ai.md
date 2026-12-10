@@ -22,14 +22,16 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 55th of 56** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 3 speakers: [[sp-alex-lebrun]], [[sp-john-hempton]], [[sp-patricia-paskov]].
+- **Rank 54th of 56** (score 9): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-patricia-paskov]].
 - **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
 
 ## Answers
 
 ### Agrees
 
+- [[v-k2ZLQC8P7dc-24]] Fears of mass unemployment overlook that deeper expertise, in programming for example, lets people use AI tools better; with the right skills AI progress is empowerment. (sp-francois-chollet)
+- [[v-k2ZLQC8P7dc-25]] Since AI progress cannot be stopped and will keep accelerating, people should learn as much as possible about AI and about the domain they want to apply it to, and use it to their advantage. (sp-francois-chollet)
 - [[v-kwSVtQ7dziU-23]] The first step for workers is to keep up with these tools rather than dismiss or fear them; jobs are bundles of tasks, some of which AI speeds up, so treat it as an empowering tool for now. (unattributed)
 
 ### Adds nuance

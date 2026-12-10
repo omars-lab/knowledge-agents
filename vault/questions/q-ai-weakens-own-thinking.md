@@ -20,8 +20,8 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 29th of 56** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-advait-sarkar]], [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-carina-prunkl]], [[sp-charlie-gedeon]], [[sp-robby-soave]].
+- **Rank 27th of 56** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-advait-sarkar]], [[sp-alok-kanojia]], [[sp-batya-ungar-sargon]], [[sp-carina-prunkl]], [[sp-charlie-gedeon]], [[sp-robby-soave]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Jan 2025, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (6), TEDx Talks (3), Steve Adams (1), Katie Keene-Montgomery, Ph.D. (1).
 - **What the links do:** 1 ask it, 17 discuss it, 7 answer it.
@@ -68,6 +68,7 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 - [[v-H3_6sRXr16M-06]] Earlier warnings that TV, games or the internet would ruin intelligence proved overblown, yet AI may differ because it uniquely spares us the effort of thinking, which people readily accept. (unattributed)
 - [[v-PB_y2A_K-18-19]] Losing a narrow skill to a dependable tool may be fine, but dependence raises vulnerability if the technology fails or is withdrawn, so backups or guaranteed availability are needed. (unattributed)
 - [[v-PB_y2A_K-18-20]] Early studies suggest prolonged AI use in education harms critical thinking, but researchers disagree on how much these studies reveal about long-term effects. (unattributed)
+- [[v-_bW58o8l0os-22]] Startups building AI tutors modelled on Stephenson's Primer miss its message: the book's tutor had a human behind it, and its author says people learn only from humans who care about them. (sp-simon-willison)
 - [[v-g1bqJPEGWHE-28]] AI is useful for quick fact-checking, more accurately than skimming Wikipedia, but its writing is formulaic and easy to spot, and it should be kept out of schools. (sp-robby-soave)
 - [[v-m8WomdCLBqE-01]] AI's biggest effect on education is exposing that schools reward the final grade over the learning process, so students have little reason not to hand the work to AI. (sp-charlie-gedeon)
 - [[v-m8WomdCLBqE-07]] AI tools could be designed with productive resistance, such as asking clarifying questions or setting the user homework before giving a full answer, though the right amount of friction is still unknown. (sp-charlie-gedeon)

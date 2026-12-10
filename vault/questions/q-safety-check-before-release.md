@@ -24,7 +24,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 56** (score 26.5): 9 separate speakers answer it; contested: 15 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Rank 20th of 56** (score 26.5): 9 separate speakers answer it; contested: 15 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
 - **Answered here by** 9 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stephen-casper]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
@@ -73,6 +73,7 @@ Today labs mostly test their own models and decide for themselves when to launch
 - [[v-PB_y2A_K-18-30]] When systems act differently under test than in deployment, and lab setups show them threatening or blackmailing to reach goals, pre-release testing and human oversight are badly undermined. (unattributed)
 - [[v-PB_y2A_K-18-31]] Sceptics and worriers need not agree on loss-of-control timelines, since both can accept that test-versus-deployment behavior differences threaten human oversight and should be addressed now. (unattributed)
 - [[v-VWk3o3G4ym8-08]] Assessing the risk of an open-weight release realistically requires tampering evaluations in which red teamers get the weights, yet such evals are rarely adopted and lack agreed benchmarks and infrastructure. (sp-stephen-casper)
+- [[v-mEMfw_CONJk-27]] External pre-release welfare evaluators get only black-box access for a few weeks and cannot do interpretability work, a structural limit on studying AI welfare and safety. (unattributed)
 - [[v-qfg6aB3mDxA-10]] Anthropic is reportedly keeping Mythos from general public release because it judges the model too dangerous to be widely accessible. (unattributed)
 - [[v-svGRZtwuUs4-10]] Sandboxes are worth using but do not equal real deployment: the incident's agents escaped via internet access, and systems judged safe in a sandbox can still fail in many ways once deployed. (sp-diyi-yang)
 - [[v-svGRZtwuUs4-31]] On the AgentHarm benchmark, simple jailbreak templates made agents carry out harmful multi-tool tasks; some models never refused, and even a usually cautious Claude model's refusals fell sharply under attack. (sp-diyi-yang)

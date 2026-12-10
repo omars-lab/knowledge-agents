@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 56** (score 49.5): 11 separate speakers answer it; 1 question depends on it; contested: 12 agree, 10 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 11 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
+- **Rank 3rd of 56** (score 53.5): 12 separate speakers answer it; 1 question depends on it; contested: 12 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 12 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -55,6 +55,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-aI7XknJJC5Q-20]] Language models try to skip explicit world models and let everything emerge from data, which is why they hallucinate facts like a birthplace that ordinary software would simply look up. (unattributed)
 - [[v-aI7XknJJC5Q-21]] Despite training on countless chess games and the written rules, language models still make illegal moves, showing they never abstract a model of how the game works. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-22]] Simply making models bigger will not fix their core problems; foundational research is needed, a view Ilya Sutskever has now come to share. (sp-gary-marcus)
+- [[v-k2ZLQC8P7dc-09]] Recent models have become more useful in particular domains without becoming smarter, much as a person can learn new skills without gaining intelligence. (unattributed)
 
 ### Adds nuance
 
@@ -91,6 +92,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-m5pn6XH9rdM-13]] Scaling laws matter, but data is the main factor deciding whether a model is any good, and it is well suited to decentralized work by the open community. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-15]] Choosing the data mixture by fitting small-model results and optimizing it beats weighting domains by their token counts, so mixture choice has a significant effect on quality. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-17]] Good scaling laws are less about scaling up than scaling down: they let researchers test ideas cheaply at small scale and trust that results will hold for big models. (sp-percy-liang)
+- [[v-ubwAgxjEV1A-16]] Building coding benchmarks has never been harder, because models now program better than almost any human and nobody knows what the next frontier to push them toward is. (sp-ofir-press)
 - [[v-xCRvOUykOX0-03]] Training scale is only half the story; researchers began asking whether spending more compute at answer time, called test-time compute, could also make models better. (sp-nikita-namjoshi)
 - [[v-xCRvOUykOX0-13]] Earlier scaling laws imply that letting a model think longer, meaning more compute at answer time, should improve its correctness on complex tasks. (sp-nikita-namjoshi)
 

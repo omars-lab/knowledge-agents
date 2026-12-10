@@ -21,8 +21,8 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 22nd of 56** (score 22): 5 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-adam-savage]], [[sp-andrew-huberman]], [[sp-fei-fei-li]], [[sp-john-schulman]], [[sp-ryan-greenblatt]].
+- **Rank 22nd of 56** (score 24): 6 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 12, Hacker News 5, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-adam-savage]], [[sp-andrew-huberman]], [[sp-fei-fei-li]], [[sp-john-schulman]], [[sp-ryan-greenblatt]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-05): 18 relevant links: Hacker News 5, arXiv 1, YouTube 12. First seen Mar 2024, last seen Apr 2026.
 - **Where it comes up most:** Hacker News (5), TEDx Talks (2), arXiv cs.AI (1), Fast Company Middle East (1).
 - **What the links do:** 2 ask it, 15 discuss it, 1 answer it.
@@ -55,6 +55,7 @@ AI already writes ads and makes pictures that win contests, yet critics say it s
 - [[v-T_vn-WmQ2OI-02]] The internet is a vast multimodal record of human text, photos, video and music, and training on it is why AI is so good at recognizing and synthesizing patterns, especially in language. (sp-fei-fei-li)
 - [[v-T_vn-WmQ2OI-04]] AlphaGo's famous move 37 counts as creativity, but a special kind: it came from compute and memory applied to a game with clear mathematical rules and objectives. (sp-fei-fei-li)
 - [[v-T_vn-WmQ2OI-05]] AI can solve math problems by recalling known methods even top mathematicians forget, but problems needing never-invented solutions may require a hybrid of humans and AI working together. (sp-fei-fei-li)
+- [[v-_bW58o8l0os-05]] An LLM can stand in for the first, obvious stretch of a brainstorm, listing the generic ideas quickly so people can move on to the genuinely interesting ones themselves. (sp-simon-willison)
 - [[v-h_aA1-R70E8-06]] Left alone for days on a research idea, a strong model runs sensible experiments but usually fails the goal; with a human building understanding and asking questions the AI would not, the project gets much further. (sp-john-schulman)
 - [[v-h_aA1-R70E8-10]] AI can read and memorize the whole research literature, but it lacks the experience of making predictions and being proven wrong, and the way it is trained may weaken that kind of intuition. (unattributed)
 

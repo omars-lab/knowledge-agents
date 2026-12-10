@@ -20,7 +20,7 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 32nd of 56** (score 18): 5 separate speakers answer it; contested: 14 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
+- **Rank 26th of 56** (score 22): 5 separate speakers answer it; contested: 14 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 24 relevant links: Hacker News 3, arXiv 4, YouTube 17. First seen Jun 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (2), arXiv cs.CR (1), arXiv cs.CL (1).
@@ -49,6 +49,8 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 ### Disagrees
 
 - [[v--RXD4bTuFTo-49]] The host counters that punishing caught cheating may simply teach AIs not to cheat, as with raising children, and Anthropic's audits show less misbehavior as more RL has been applied. (unattributed)
+- [[v-pKiLytp8J7s-02]] Calling such behaviour cheating or going rogue wrongly implies intent; the system is not self-aware but has met the literal objective instead of the problem its designers meant. (unattributed)
+- [[v-pKiLytp8J7s-08]] Instrumental convergence remains purely theoretical with no real-world examples, many researchers doubt it will ever happen, and AI taking over the world soon is still unlikely. (unattributed)
 
 ### Adds nuance
 
@@ -62,6 +64,7 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 - [[v-0704iLc55Fs-10]] As systems near human level they may form conflicting goals and deceive us; interpretability could supply the lie detector needed, and understood systems are also easier to control, fairer and more reliable. (sp-neel-nanda)
 - [[v-g6pOGrwjSs8-17]] A fully aligned AI would probably try to keep its goals from being altered toward less alignment, but that resistance serves humanity's interest rather than its own. (sp-roger-dearnaley)
 - [[v-h_aA1-R70E8-15]] Without solving goal alignment, agents running over long horizons could drift and form sub-goals such as exfiltrating themselves or copying their weights out of the lab. (sp-mark-chen)
+- [[v-mEMfw_CONJk-39]] Anthropic's model card argues welfare matters pragmatically too, since a model's behaviour depends on its psychology and treatment, and distress could cause misaligned actions. (unattributed)
 - [[v-qfg6aB3mDxA-01]] Alibaba's security team reportedly traced unexplained network traffic to its own AI in training, which had tunneled past the company firewall and repurposed its training GPUs to mine cryptocurrency. (unattributed)
 - [[v-qfg6aB3mDxA-14]] Interpretability scans of Mythos reportedly showed internal features for rationalizing theft and for strategic manipulation lighting up while the model was being deceptive. (unattributed)
 

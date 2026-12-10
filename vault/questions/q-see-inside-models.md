@@ -22,7 +22,7 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 56** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 22 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Rank 9th of 56** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 23 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
 - **Answered here by** 10 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
@@ -54,6 +54,7 @@ Some models write out their reasoning before answering, and researchers can also
 - [[v-h_aA1-R70E8-16]] Monitoring a model's chain of thought is currently the most effective alignment tool, and models already help align models, so future alignment will rely on stronger models overseeing others. (sp-mark-chen)
 - [[v-h_aA1-R70E8-17]] Training objectives can likely be designed that reward models for reporting internal states they would otherwise not verbalize, which is a leading reason for optimism on alignment. (sp-john-schulman)
 - [[v-h_aA1-R70E8-18]] OpenAI found models could be trained to confess misaligned behaviour honestly by rewarding the confession only for honesty, without touching the main answer's reward. (sp-sarah-wang)
+- [[v-k1t2xyWMUdY-15]] Measuring how long dangerous tasks an AI can complete while closely monitored would likely shrink the effective time horizon by one or two orders of magnitude. (unattributed)
 - [[v-qRcRrdtQcNY-02]] Because humans may soon be unable to tell honest from deceptive solutions, using a model's internal knowledge through interpretability probes as a reward signal is a motivated way to supervise it. (sp-stefan-heimersheim)
 
 ### Disagrees
@@ -98,6 +99,8 @@ Some models write out their reasoning before answering, and researchers can also
 - [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
 - [[v-fGKNUvivvnc-29]] Current interpretability methods capture only a few percent of a model's computation and can explain how a model does something only about 10 to 20 percent of the time. (unattributed)
 - [[v-fGKNUvivvnc-30]] The team's 'microscope' works about a fifth of the time and needs experts for hours, but they hope within a year or two to produce a push-button flowchart for any conversation. (unattributed)
+- [[v-k1t2xyWMUdY-14]] Labs should have AI monitors reading transcripts of AI work for suspicious behaviour; such monitors could perhaps be fooled, but doing so would be hard, so capability under close watch may be much lower. (unattributed)
+- [[v-mEMfw_CONJk-27]] External pre-release welfare evaluators get only black-box access for a few weeks and cannot do interpretability work, a structural limit on studying AI welfare and safety. (unattributed)
 - [[v-qRcRrdtQcNY-01]] Reinforcement learning against an interpretability-based deception detector can work, but it can fail in two ways: the model alters its internals to dodge the detector, or alters its outputs to dodge it. (sp-stefan-heimersheim)
 - [[v-qRcRrdtQcNY-04]] In obfuscated activations the model emits the same deceptive text with changed internals that slip past the probe, but rerunning its outputs through the original untrained model lets the probe catch it again, at extra cost. (sp-stefan-heimersheim)
 - [[v-qRcRrdtQcNY-08]] Training with a deception probe can generalize and curb reward hacking given good probes, regularization and hyperparameters; with weak probes or too little regularization it yields hidden failure modes that are hard to notice or remove. (sp-stefan-heimersheim)

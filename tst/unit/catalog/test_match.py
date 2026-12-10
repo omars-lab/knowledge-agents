@@ -2,7 +2,7 @@
 
 import pytest
 
-from knowledge_agents.catalog.match import closest, cosine
+from knowledge_agents.catalog.match import Index, closest, cosine
 
 
 @pytest.mark.unit
@@ -29,3 +29,19 @@ def test_closest_ranks_best_first_and_keeps_k():
     got = closest([1.0, 0.1], questions, k=2)
     assert [c.id for c in got] == ["q-a", "q-c"]
     assert got[0].question == "Is A true?" and got[0].score > got[1].score
+
+
+@pytest.mark.unit
+def test_index_matches_plain_cosine_and_refuses_bad_vectors():
+    items = {"c-1": ("one", [3.0, 4.0, 0.0]), "c-2": ("two", [0.0, 1.0, 1.0]), "c-3": ("three", [1.0, 0.0, 0.0])}
+    index = Index(items)
+    got = index.closest([1.0, 1.0, 0.0], k=3)
+    want = sorted(items, key=lambda i: -cosine([1.0, 1.0, 0.0], items[i][1]))
+    assert [c.id for c in got] == want
+    assert got[0].score == pytest.approx(cosine([1.0, 1.0, 0.0], items[want[0]][1]), abs=1e-4)
+    with pytest.raises(ValueError):
+        index.closest([1.0, 0.0])
+    with pytest.raises(ValueError):
+        index.closest([0.0, 0.0, 0.0])
+    with pytest.raises(ValueError):
+        Index({"z": ("zero", [0.0, 0.0])})

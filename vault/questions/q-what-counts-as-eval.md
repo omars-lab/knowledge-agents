@@ -20,8 +20,8 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 56** (score 51): 18 separate speakers answer it; 6 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 18 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-percy-liang]], [[sp-sallyann-delucia]], [[sp-will-brown]].
+- **Rank 2nd of 56** (score 57): 21 separate speakers answer it; 6 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 21 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-sallyann-delucia]], [[sp-simon-willison]], [[sp-will-brown]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
 - **What the links do:** 0 ask it, 5 discuss it, 43 answer it.
@@ -50,11 +50,25 @@ question comes first.
 - [[v-gv4w23xYj-0-10]] Pass and fail conditions should be spelled out in specific bullets, as you would explain success to a coworker, because they become the prompt the judge model follows. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-12]] An LLM judge should be aligned by annotating examples by hand and checking that its labels match human judgment, then run continuously on live traces. (sp-sallyann-delucia)
 - [[v-gv4w23xYj-0-13]] Every stakeholder, from product and engineering to support, experts and security, should help define what success for the agent means according to their own outcomes. (sp-sallyann-delucia)
+- [[v-k2ZLQC8P7dc-14]] ARC-AGI-3 keeps a private set that differs sharply from and is harder than the public set, so public scores say little and targeted effort cannot easily inflate results, making it a better test of fluid intelligence. (unattributed)
+- [[v-k2ZLQC8P7dc-15]] ARC-AGI-3 scores agents on action efficiency against humans, so brute-forcing every game state earns a very low score even when the level gets solved. (sp-francois-chollet)
 - [[v-kIvjiH8yJoU-09]] Eval metrics need not be numbers: a judge's written explanation or a colored label can be a useful metric for understanding why one system beat another. (sp-eric-pugh)
 - [[v-kIvjiH8yJoU-12]] Agent evaluation should look inside the run, at how many tool calls were made and whether the agent games its searches, as the demo showed a model doing. (unattributed)
+- [[v-lTSetFVnFcE-03]] A useful leaderboard publishes the exact rater instructions and breaks scores into dimensions such as correctness or code readability, so builders know where to improve. (unattributed)
+- [[v-lTSetFVnFcE-08]] Of the many benchmarks people create only a handful get used, so choosing the right premise matters more than anything else in benchmark design. (unattributed)
+- [[v-lTSetFVnFcE-09]] A benchmark should anticipate where models will be in about a year and avoid formats current models can't take, such as audio, so it fairly tracks the advances that matter. (unattributed)
+- [[v-lTSetFVnFcE-10]] A hard benchmark should cover a long tail of domains, from obscure game rules to law and ecology, rather than only maths and physics, for robustness and representativeness. (unattributed)
+- [[v-lTSetFVnFcE-19]] Since you get what you measure, reporting calibration error on a hard benchmark can serve as a stand-in hallucination benchmark and push labs to make models know what they don't know. (unattributed)
+- [[v-lTSetFVnFcE-28]] A benchmark is meaningful when it tracks the direction progress will go, even if it first looks absurdly hard or trivially easy, as with MMLU and common-sense tests. (unattributed)
 - [[v-lcl0eYM0w_w-07]] The proposed fix is to penalize confident errors more than abstaining and give partial credit for honest uncertainty, applied to the main benchmarks rather than a few add-on uncertainty tests. (unattributed)
+- [[v-mEMfw_CONJk-28]] Capability differences between frontier models are nearly impossible to see in single conversations; they show up mainly with scaffolds and long tasks averaged over many runs. (unattributed)
 - [[v-nT8pZWK8I4U-09]] Instead of reaching for the biggest model, pick the one that does the job reliably by comparing accuracy, speed and total cost on representative tasks, remembering that a confident answer is not necessarily a correct one. (unattributed)
 - [[v-svGRZtwuUs4-08]] Every safety evaluation should start from a written threat model; you cannot judge whether an agent is safe until you list which tools, data and inputs it can reach and who might attack it. (sp-diyi-yang)
+- [[v-ubwAgxjEV1A-03]] A benchmark meant to be hill-climbed needs deterministic, fast, cheap grading; a human-voted benchmark such as rating web designs is workable but slow and costly to run. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-08]] His benchmarks are end-to-end: they set a goal useful to humans and judge only whether the agent reached it, ignoring how it got there unless it cheated. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-09]] As a benchmark maker he grades only the final result, cost, tokens and time, not which tools were used; step-level detail may matter in post-training, but outcome-only grading yields more substantial benchmarks. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-22]] The most common benchmark-building mistake is making it too easy: top models should score near zero at launch, since a benchmark starting at 40 to 70 percent offers no north star. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-23]] The second common mistake is obscure tasks: a benchmark should use natural tasks we want models to do and be easy to explain, which adds a lot of its value. (sp-ofir-press)
 
 ### Adds nuance
 
@@ -74,6 +88,7 @@ question comes first.
 - [[v-PB_y2A_K-18-27]] Red teaming and bug bounties are promising because expert stress-testing over long conversations surfaces harmful behavior that one-shot benchmarks miss, though they are less comprehensive than standardised tests. (unattributed)
 - [[v-Q15rhEWZPQ4-11]] Downstream metrics are too noisy to fit trends reliably, so the safer practice is to establish regularity on a low-variance measure like held-out perplexity and then check transfer separately. (unattributed)
 - [[v-UYAfS9xy5Tw-21]] No fixed taxonomy can cover all reward hacks because failure modes keep changing as the policy is tuned, so benchmarking both known and unknown hacks remains an open question. (sp-lifu-huang)
+- [[v-_bW58o8l0os-24]] Real usage data, such as Hugging Face download counts and OpenRouter token volumes per model, is a strong signal of which models are genuinely good, since good new models rise quickly there. (sp-simon-willison)
 - [[v-aI7XknJJC5Q-07]] Unlike a calculator, a language model can be asked anything, so claims that one model beats another mostly mean it does better on the speaker's own tasks, judged by intuition rather than data. (unattributed)
 - [[v-fKfwYXFJbKI-14]] Evals are usually used for regression testing against drift, but a good eval suite can also serve security by running malicious inputs and checking how the system behaves. (sp-alexander-darby)
 - [[v-gv4w23xYj-0-02]] An agent eval is not just a unit test: agent logic cannot be read in code, there are many valid outputs, and quality must be judged on several criteria at once. (sp-sallyann-delucia)
@@ -82,6 +97,8 @@ question comes first.
 - [[v-gv4w23xYj-0-14]] Metrics signal that something may be broken while evals reveal the specific failure mode, so both are needed to monitor an agent. (sp-sallyann-delucia)
 - [[v-h_aA1-R70E8-11]] Judging progress is easy in pre-training because the whole field has long optimized one metric, perplexity, where better compression of data means a better model. (unattributed)
 - [[v-h_aA1-R70E8-12]] Downstream evaluations wear out ever faster, so much of a lab's work now goes into creating, and automating the creation of, new harder benchmarks. (unattributed)
+- [[v-k1t2xyWMUdY-02]] Task-length evals eventually saturate: once models handle the longest tasks in the set, the measure stops telling you anything unless ever longer tasks are built. (unattributed)
+- [[v-k1t2xyWMUdY-17]] No single capability measure is trustworthy alone; combining sources with different flaws, such as task-length trends, randomized trials and real-world agent traces, lets researchers triangulate the truth. (unattributed)
 - [[v-kIvjiH8yJoU-01]] Companies want generative AI over their internal data, but no one should ship such a system before checking it behaves correctly, and that evaluation is hard to do well. (unattributed)
 - [[v-kIvjiH8yJoU-03]] Agent systems with orchestrators, sub-agents, tools, memory and many prompts have a vast number of possible variations, so they are easy to prototype but very hard to evaluate. (sp-fernando-rejon-barrera)
 - [[v-kIvjiH8yJoU-06]] When system variants are ordered from worst to best, LLM judges and experts agree on the ordering across many domains, so asking the judge to compare two answers works better than grading one. (sp-fernando-rejon-barrera)
@@ -90,6 +107,12 @@ question comes first.
 - [[v-kIvjiH8yJoU-13]] Aggregate scores like Elo are not averages of per-query results, so an eval tool should store them as top-level metrics rather than averaging win labels into meaningless fractions. (unattributed)
 - [[v-kIvjiH8yJoU-15]] LLM judges are not reproducible run to run, but Elo plays many games so occasional upsets are absorbed; models are also far less prompt-sensitive than in 2022 and should keep stabilizing. (unattributed)
 - [[v-kwSVtQ7dziU-13]] Autonomous research loops suit only tasks with objective, easy-to-check metrics, such as faster CUDA kernels with identical behaviour; if you cannot evaluate something, you cannot hand it to such a loop. (sp-andrej-karpathy)
+- [[v-lTSetFVnFcE-02]] Crowd-voted side-by-side rankings like Chatbot Arena are useful but not actionable: knowing a model is fourth says nothing about what to improve. (unattributed)
+- [[v-lTSetFVnFcE-06]] Questions hard enough to challenge current models can no longer come from a few experts; building such benchmarks now takes large groups contributing questions or solving them together. (unattributed)
+- [[v-lTSetFVnFcE-13]] Closed-ended questions were chosen because they allow automatic grading while still demanding creativity; open-ended tasks need separate evals, so no single benchmark measures everything. (unattributed)
+- [[v-lTSetFVnFcE-14]] Agent benchmarks are hard to build with confidence because the paradigm for agents doing tasks has not converged, so an agent eval may not stand the test of time. (unattributed)
+- [[v-lTSetFVnFcE-15]] Evals are shifting to experts writing questions and detailed rubrics, sometimes 20+ criteria, while an LLM judge does the grading, which is far faster than human grading. (unattributed)
+- [[v-lTSetFVnFcE-27]] Researchers ask for harder evals without being able to say what they want; benchmark makers must foresee the next paradigm, or model comparisons fall back to vibes. (unattributed)
 - [[v-lcl0eYM0w_w-01]] Models confidently invent answers instead of admitting they are unsure because the way they are trained and evaluated rewards guessing over expressing uncertainty. (unattributed)
 - [[v-lcl0eYM0w_w-05]] OpenAI's paper argues hallucinations persist partly because evaluations score only exact accuracy, so, like a multiple-choice test, a wild guess beats leaving the answer blank. (unattributed)
 - [[v-lcl0eYM0w_w-06]] Across thousands of test questions, a model that guesses a birthday it does not know outscores a careful model that says it doesn't know, so accuracy-only scoreboards favor guessing. (unattributed)
@@ -101,6 +124,10 @@ question comes first.
 - [[v-rl8OaCS4Sq8-05]] Accuracy on a held-out test set counts only a finite sample of an infinite input space, so it says little about the untested points between them where weaknesses hide. (sp-marta-kwiatkowska)
 - [[v-rl8OaCS4Sq8-07]] Searching for adversarial examples and finding none does not show a network is safe; verification that rules them out within a region is strictly stronger than testing. (sp-marta-kwiatkowska)
 - [[v-svGRZtwuUs4-13]] ImpossibleBench flips unit tests so no honest solution can pass them; any pass means cheating, and even recent models such as GPT-5 cheated about 76 percent of the time. (sp-diyi-yang)
+- [[v-ubwAgxjEV1A-10]] A good benchmark that tracks real needs is exactly the tool for testing whether a synthetic or purchased training-data strategy works: good scores suggest the data idea was right, bad ones that it was wrong. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-14]] Reducing a model to one index number is very hard because models have many different kinds of capability, so he doubts a single figure can represent them. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-15]] With a jagged capability frontier, one model strong in coding and another in law, aggregating is more sensible within a single domain, such as ten coding benchmarks, than across all of them. (sp-ofir-press)
+- [[v-ubwAgxjEV1A-21]] Good benchmarks are so hard to build that very few appear each year, so the field has far too few rather than too many. (unattributed)
 
 ## Depended on by
 
