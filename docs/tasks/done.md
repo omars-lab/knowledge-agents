@@ -397,3 +397,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   volume). The copied login most likely dies because this Mac renews the shared refresh token.
   PR #86 (waits for Omar) passes a long-lived `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token`;
   until it is set, the loop re-seeds before each eval run. `docs/issues/studio-login-expires.md`.
+- **Trends over time** (2026-12-10). `research.py merge` keeps the run it replaces under `runs`
+  (date, search terms, each site's match count, link count). A question page then says rising,
+  falling or steady since the earlier run, when both used the same search terms; only the sites'
+  own match counts are compared, since kept links are capped per term. No page shows it yet: all
+  59 questions were researched in the past week, so the loop re-runs research monthly (task 4).

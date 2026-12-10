@@ -324,7 +324,31 @@ def test_research_file_feeds_glance_web_section_and_rank(tmp_path):
     assert score(after) == score(before) + 2 + 1  # log2(1+3) = 2, plus 1 for the Sep 2026 link
 
 
+EARLIER = "runs:\n  - {researched_at: 2026-10-01, search_terms: [made up term], found: {hackernews: 20, arxiv: 9}, links: 2}\n"
+
+
+def test_earlier_run_with_the_same_terms_shows_a_trend(tmp_path):
+    root = make_vault(tmp_path, {"research/q-what-is-eval.yaml": RESEARCH + EARLIER})
+    assert check_vault(load_vault(root)).problems == []
+    text = (root / "questions/q-what-is-eval.md").read_text()
+    # 20 + 9 then, 40 + 9 now: up by more than 10%
+    assert "**Over time:** rising since 2026-10-01" in text and "Hacker News 20 → 40, arXiv 9 → 9" in text
+    other_terms = EARLIER.replace("[made up term]", "[another term]")
+    root = make_vault(tmp_path / "o", {"research/q-what-is-eval.yaml": RESEARCH + other_terms})
+    assert "Over time" not in (root / "questions/q-what-is-eval.md").read_text()  # different searches don't compare
+    steady = EARLIER.replace("hackernews: 20", "hackernews: 38")
+    root = make_vault(tmp_path / "s", {"research/q-what-is-eval.yaml": RESEARCH + steady})
+    assert "**Over time:** steady" in (root / "questions/q-what-is-eval.md").read_text()
+
+
+def test_one_run_shows_no_trend(tmp_path):
+    root = make_vault(tmp_path, {"research/q-what-is-eval.yaml": RESEARCH})
+    assert "Over time" not in (root / "questions/q-what-is-eval.md").read_text()
+
+
 @pytest.mark.parametrize("change, rule", [
+    (("links:\n", "runs: [{found: {hackernews: 1}}]\nlinks:\n"), "research"),  # an earlier run with no date
+    (("links:\n", "runs: {a: 1}\nlinks:\n"), "research"),
     (("question: q-what-is-eval", "question: q-evals-trusted"), "research"),
     (("https://example.org/hn/1", "http://example.org/hn/1"), "research"),
     (("role: asks", "role: shouts"), "research"),

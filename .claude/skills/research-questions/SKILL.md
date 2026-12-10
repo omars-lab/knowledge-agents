@@ -19,7 +19,7 @@ asks, discusses, answers or unrelated. Numbers never come from a model.
 | Script | What it does | When to reach for it | Command |
 |---|---|---|---|
 | `scripts/research.py fetch` | Searches each site with the question's `search_terms`, keeps the raw answers in `~/Library/Caches/knowledge-agents/research/<id>/raw/<date>/`, writes `batch.json` there. Refuses a private question | Step 2, for each question | `make research-fetch Q=<id>` (or `ALL=1`) |
-| `scripts/research.py merge` | Reads `batch.json` and the judge's `answers.json`, refuses unknown or unlabelled candidates, writes `vault/research/<id>.yaml` | Step 4, after the judge | `make research-merge Q=<id>` (or `ALL=1`) |
+| `scripts/research.py merge` | Reads `batch.json` and the judge's `answers.json`, refuses unknown or unlabelled candidates, writes `vault/research/<id>.yaml`, keeping the run it replaces (date, terms, each site's match count) under `runs` when that run is from an earlier day, so the page can say rising or falling | Step 4, after the judge | `make research-merge Q=<id>` (or `ALL=1`) |
 | `catalog/discussion.py` | Reads and checks research files; used by `vault-check`, the rank and the page | Change the file's shape or rules | edit `src/knowledge_agents/catalog/discussion.py` |
 | `catalog/generate.py` (`glance_block`, `web_block`) | Writes "At a glance" and "Where it's discussed on the web" on each question | Change what the page shows | edit, then `make vault-build` |
 

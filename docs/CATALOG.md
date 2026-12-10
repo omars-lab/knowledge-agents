@@ -88,7 +88,13 @@ sites:
 links:   # only links the judge kept; titles at most 140 characters
   - {site: hackernews, url: https://news.ycombinator.com/item?id=1, title: ..., where: Hacker News,
      date: 2026-03-02, role: asks, engagement: 120}   # role: asks | discusses | answers
+runs:    # earlier runs, oldest first; each merge on a later day adds the run it replaces
+  - {researched_at: 2026-10-01, search_terms: [llm evals, llm evaluation], found: {hackernews: 1210}, links: 14}
 ```
+
+A question page says whether talk is **rising, falling or steady** ("Over time") only when an
+earlier run used the same search terms. It compares the sites' own match counts (`found`), not
+the kept links, which are capped per term. A change under 10% either way reads as steady.
 
 ### Suggestions file (`vault/suggestions.yaml`)
 

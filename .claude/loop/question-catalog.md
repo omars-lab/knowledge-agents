@@ -116,8 +116,11 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-4. **Trends over time.** Store several research runs side by side so a question page can say
-   whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
+4. **Re-run each question's research once it is 30 days old** so its page's "Over time" line
+   has a second point: `make research-fetch Q=<id>`, the judge, `make research-merge Q=<id>` for
+   each `vault/research/<id>.yaml` whose `researched_at` is 30 or more days back (the first fall
+   due in early January 2027). Keep its search terms unchanged, or the runs can't be compared.
+   Each merge keeps the run it replaces. Re-running sooner buys a flat line.
 
 ## What the loop may do alone (Omar, 2026-12-01 and 2026-12-02)
 

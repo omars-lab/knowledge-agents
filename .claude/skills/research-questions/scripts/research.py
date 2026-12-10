@@ -37,7 +37,8 @@ import yaml
 REPO = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
 sys.path.insert(0, str(REPO / "src"))
 
-from knowledge_agents.catalog.discussion import MAX_TITLE, ROLES, problems  # noqa: E402
+from knowledge_agents.catalog.discussion import MAX_TITLE, ROLES, problems, run_summary  # noqa: E402
+from knowledge_agents.catalog.dates import as_date  # noqa: E402
 from knowledge_agents.catalog.vault import RESEARCH_DIR, Note, Vault, load_vault  # noqa: E402
 
 CACHE = Path.home() / "Library" / "Caches" / "knowledge-agents" / "research"
@@ -271,10 +272,13 @@ def merge_one(vault: Vault, note: Note) -> Path:
     links, repeats = drop_repeats(links)
     data = {"question": note.id, "researched_at": batch["researched_at"], "search_terms": batch["search_terms"],
             "sites": batch["sites"], "links": links}
+    path = vault.root / RESEARCH_DIR / f"{note.id}.yaml"
+    runs = earlier_runs(path, as_date(batch["researched_at"]))
+    if runs:
+        data["runs"] = runs
     found = problems(note.id, data)
     if found:
         raise ResearchError("the research file would not pass the checker: " + "; ".join(m for m, _ in found[:5]))
-    path = vault.root / RESEARCH_DIR / f"{note.id}.yaml"
     path.parent.mkdir(parents=True, exist_ok=True)
     head = (f"# Written by research.py merge on {batch['researched_at']} from the batch in the cache.\n"
             f"# Edit search_terms on the question and re-run; hand edits here are overwritten.\n")
@@ -283,6 +287,20 @@ def merge_one(vault: Vault, note: Note) -> Path:
     log("merged", q=note.id, candidates=len(by_id), kept=kept, repeats=repeats,
         unrelated=len(by_id) - kept - repeats, path=str(path))
     return path
+
+
+def earlier_runs(path: Path, today: date | None) -> list[dict]:
+    """The runs to keep beside a new one: the stored file's own earlier runs, plus the stored run
+    itself when it is from an earlier day. A second merge on the same day replaces that day's run."""
+    if not path.exists():
+        return []
+    old = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    runs = [r for r in old.get("runs") or [] if isinstance(r, dict)]
+    old_day = as_date(old.get("researched_at"))
+    if old_day and today and old_day < today:
+        runs.append(run_summary(old))
+    log("runs_kept", q=old.get("question"), runs=len(runs), previous=old_day)
+    return runs
 
 
 def drop_repeats(links: list[dict]) -> tuple[list[dict], int]:
