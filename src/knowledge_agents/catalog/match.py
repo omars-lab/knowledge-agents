@@ -46,6 +46,9 @@ class Index:
     def __init__(self, items: dict[str, tuple[str, Sequence[float]]]):
         self.ids = list(items)
         self.texts = [items[i][0] for i in self.ids]
+        if not self.ids:  # nothing to rank against: every lookup returns []
+            self.unit = np.empty((0, 0))
+            return
         mat = np.asarray([items[i][1] for i in self.ids], dtype=np.float64)
         if mat.ndim != 2:
             raise ValueError("vectors differ in length; were they made by one model?")
@@ -59,6 +62,8 @@ class Index:
 
     def closest(self, vector: Sequence[float], k: int = TOP_K) -> list[Candidate]:
         """The `k` items most like `vector`, best first (ties by id)."""
+        if not self.ids:
+            return []
         vec = np.asarray(vector, dtype=np.float64)
         if vec.shape != (self.unit.shape[1],):
             raise ValueError(f"vectors differ in length ({vec.shape[0]} vs {self.unit.shape[1]}); "

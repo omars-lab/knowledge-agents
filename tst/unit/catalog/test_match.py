@@ -45,3 +45,9 @@ def test_index_matches_plain_cosine_and_refuses_bad_vectors():
         index.closest([0.0, 0.0, 0.0])
     with pytest.raises(ValueError):
         Index({"z": ("zero", [0.0, 0.0])})
+
+
+@pytest.mark.unit
+def test_empty_set_ranks_to_nothing():
+    assert Index({}).closest([1.0, 0.0]) == []
+    assert closest([1.0, 0.0], {}) == []
