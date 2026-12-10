@@ -21,7 +21,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 56** (score 29): 14 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 15th of 59** (score 30.5): 14 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 14 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-will-brown]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 
@@ -68,5 +68,5 @@ Evals need something to mark each answer: a fixed code check, another model acti
 
 ## Depended on by
 
-_Nothing depends on this yet._
+- [[q-oversee-smarter-ai]]
 <!-- catalog:generated:end -->

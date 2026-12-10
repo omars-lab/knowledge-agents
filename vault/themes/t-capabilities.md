@@ -25,6 +25,7 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 12. [[q-ai-builds-better-ai]] Will AI speed up the building of better AI enough to set off runaway progress?
 13. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
 14. [[q-physical-ai-lag]] How far will robots and other physical AI lag behind AI that works on screens?
+15. [[q-model-made-training-data]] Can models keep improving on data made by other models, or do they still need people to write it?
 
 ## How they depend on each other
 
@@ -44,11 +45,13 @@ graph TD
   q_ai_builds_better_ai["q-ai-builds-better-ai"]
   q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
   q_physical_ai_lag["q-physical-ai-lag"]
+  q_model_made_training_data["q-model-made-training-data"]
   q_scaling_continues --> q_reasoning_models
   q_reasoning_models --> q_rl_vs_fine_tuning_reasoning
   q_open_models_catch_up --> q_small_local_models
   q_rl_vs_fine_tuning_reasoning --> q_skills_transfer_beyond_checkable
   q_skills_transfer_beyond_checkable --> q_ai_builds_better_ai
   q_rl_vs_fine_tuning_reasoning --> q_step_rewards_or_final_reward
+  q_scaling_continues --> q_model_made_training_data
 ```
 <!-- catalog:generated:end -->

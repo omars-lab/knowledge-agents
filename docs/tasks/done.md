@@ -351,3 +351,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   now ranks passages with one numpy matrix (`catalog.match.Index`) instead of plain-Python
   cosines, which took about 20 minutes a video at 1,800 claims and logged nothing; it now logs
   `rank_start`/`rank_end`. 90 passages against 1,900 claims: 0.4 s.
+- **Organizer round 14 and Omar's yes to s-054..s-057 (2026-12-10).** Saturation reached: the 19
+  newly raised questions were all covered (100%), the second round in a row at 80%+, so
+  new-question suggestions close from the next round (PR #78). Omar said yes to all four:
+  q-ai-power-few-labs (philosopher), q-model-made-training-data (architect) and
+  q-oversee-smarter-ai (architect) are accepted, and q-what-counts-as-agi now reads after
+  q-what-counts-as-eval. Each new question needs two named speakers next.

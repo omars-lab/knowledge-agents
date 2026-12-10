@@ -23,7 +23,7 @@ Publishing a model's weights spreads access, eases the hold of a few big firms a
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 56th of 56** (score 6): 2 separate speakers answer it; discussed in 3 web links (YouTube 2, Hacker News 1).
+- **Rank 56th of 59** (score 6): 2 separate speakers answer it; discussed in 3 web links (YouTube 2, Hacker News 1).
 - **Answered here by** 2 speakers: [[sp-mantas-mazeika]], [[sp-stephen-casper]].
 - **On the web** (checked 2026-12-06): 3 relevant links: Hacker News 1, arXiv 0, YouTube 2. First seen Nov 2023, last seen Nov 2023.
 - **Where it comes up most:** Hacker News (1), CNBC (1), Asian Dad Energy (1).

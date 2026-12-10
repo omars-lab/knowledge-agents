@@ -20,7 +20,7 @@ question comes first.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 56** (score 57): 21 separate speakers answer it; 6 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
+- **Rank 2nd of 59** (score 58.5): 21 separate speakers answer it; 7 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 48 web links (Hacker News 17, arXiv 16, YouTube 15); discussed on the web in the year before it was researched.
 - **Answered here by** 21 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-bogdan-kostic]], [[sp-carina-prunkl]], [[sp-diyi-yang]], [[sp-eric-pugh]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-ilija-lichkovski]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-luke-alvoeiro]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-ofer-mendelevitch]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-sallyann-delucia]], [[sp-simon-willison]], [[sp-will-brown]].
 - **On the web** (checked 2026-11-28): 48 relevant links: Hacker News 17, arXiv 16, YouTube 15. First seen May 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), YouTube (8), arXiv cs.CL (7), arXiv cs.AI (5).
@@ -136,6 +136,7 @@ question comes first.
 - [[q-measure-real-work]]
 - [[q-safety-check-before-release]]
 - [[q-small-local-models]]
+- [[q-what-counts-as-agi]]
 - [[q-who-grades-evals]]
 
 ## Where it's discussed on the web
