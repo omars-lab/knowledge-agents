@@ -20,7 +20,7 @@ Models can now read whole books at once. Is search-then-answer still worth build
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 59** (score 39.5): 13 separate speakers answer it; 1 question depends on it; contested: 3 agree, 30 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 14th of 59** (score 39.5): 13 separate speakers answer it; 1 question depends on it; contested: 3 agree, 30 disagree; answered by a source from the last 90 days of the catalog; discussed in 29 web links (YouTube 15, Hacker News 13, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 13 speakers: [[sp-chelsea-finn]], [[sp-dario-amodei]], [[sp-fernando-rejon-barrera]], [[sp-george-he]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-kuba-rogut]], [[sp-leonie-monigatti]], [[sp-martin-keen]], [[sp-maya-murad]], [[sp-ofer-mendelevitch]], [[sp-pedram-razavi]], [[sp-roudy-khoury]].
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).

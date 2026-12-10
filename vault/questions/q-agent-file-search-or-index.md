@@ -23,7 +23,7 @@ Some coding agents search the files fresh each session with plain text matching,
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 57th of 59** (score 11.8): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 13 web links (YouTube 11, Hacker News 2); discussed on the web in the year before it was researched.
+- **Rank 58th of 59** (score 11.8): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 13 web links (YouTube 11, Hacker News 2); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-george-he]], [[sp-leonie-monigatti]], [[sp-roudy-khoury]].
 - **On the web** (checked 2026-12-05): 13 relevant links: Hacker News 2, arXiv 0, YouTube 11. First seen Feb 2026, last seen Feb 2026.
 - **Where it comes up most:** AI Engineer (3), Hacker News (2), takara-ai (1), The Hidden Layer: Decoding Artificial Intelligence (1).

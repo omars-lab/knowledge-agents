@@ -20,7 +20,7 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 59** (score 33): 10 separate speakers answer it; 2 questions depend on it; contested: 7 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 17th of 59** (score 33): 10 separate speakers answer it; 2 questions depend on it; contested: 8 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 10 speakers: [[sp-anton-korinek]], [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-ryan-greenblatt]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
@@ -36,6 +36,7 @@ may not be now.
 - [[v-CkA1zF6QB-s-04]] Because building software is now cheaper than ever, a wave of new AI labs and fast-growing startups are fighting over engineers, so skilled, up-to-date engineers have plenty of options. (sp-gagan-biyani)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 - [[v-aI7XknJJC5Q-12]] Because every lab follows the same recipe, models became commodities and a price war cut the price per token by roughly a factor of 100. (unattributed)
+- [[v-bKdc0vpezw8-37]] Tuning the serving setup, such as speculative decoding for small models, lifted generation throughput to about 9,200 tokens per second per GPU, cutting GPU cost per experiment substantially. (unattributed)
 - [[v-k1t2xyWMUdY-08]] Legal discovery is the most expensive part of a lawsuit, so making it cheap, instant and reliable with AI could have large social consequences. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
 

@@ -20,8 +20,8 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 26th of 59** (score 24.3): 7 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 6, Hacker News 3); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-robert-mchardy]], [[sp-stephen-casper]].
+- **Rank 24th of 59** (score 26.3): 8 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 6, Hacker News 3); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-joel-niklaus]], [[sp-luke-alvoeiro]], [[sp-robert-mchardy]], [[sp-stephen-casper]].
 - **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 3, arXiv 0, YouTube 6. First seen Apr 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (3), Alex Smith (1), This Week in Startups Clips (1), Uplatz (1).
 - **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
@@ -41,10 +41,12 @@ The strongest models are mostly kept behind company services, while others publi
 
 ### Adds nuance
 
+- [[v-8ZXPD1oORh8-04]] Because frontier AI is so costly, cheaper good-enough open-weight models are central to how businesses build AI, yet the leading ones are Chinese and no trusted US alternative exists. (unattributed)
 - [[v-AQZF_jJeMJs-01]] Research cannot be locked inside one organization because talent and ideas are spread worldwide; what big institutions add is the ability to scale an idea quickly. (unattributed)
 - [[v-KhYifX22yhE-09]] Their 33-billion-parameter open-weight model is claimed to be among the most competitive for its size, especially at agentic coding. (sp-robert-mchardy)
 - [[v-KhYifX22yhE-11]] Their upcoming 118B-total, 8B-active open model beats larger open models such as a recent DeepSeek release on coding benchmarks at the base-model stage, while only nearing the top on general reasoning. (sp-robert-mchardy)
 - [[v-KhYifX22yhE-13]] Their model trails others on knowledge benchmarks like MMLU-Pro, which they attribute to a data gap they chose not to close because they focus on agentic coding. (sp-robert-mchardy)
+- [[v-bKdc0vpezw8-08]] Training data is arguably the most important ingredient of a top model, yet even labs releasing open weights keep their data recipes secret, so without the data others cannot rebuild the model. (sp-joel-niklaus)
 - [[v-cRZNwgvcWUg-25]] The cost of embodied data and hardware could keep robot open source from mirroring language models, since data is harder to obtain or distill, though large datasets and strong models have been released. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-26]] Closed-model labs also release open models because it grows the ecosystem around their products, so a strong open-source community seems likely regardless. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-26]] Open models trail closed ones, but the gap has shrunk from about 18 months to roughly six to eight months. (sp-andrej-karpathy)

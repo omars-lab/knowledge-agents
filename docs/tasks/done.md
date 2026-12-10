@@ -385,3 +385,15 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Mia Glaese, Olivia Watkins, the SWE-bench Pro team (Brad Kenstler, Chetan Rane, Edwin Pan, Jeff
   Da), Mengqi Yuan, Pedram Razavi, Alex Shaw and Ryan Marten. Three narrated or unnamed videos
   (METR's paper read aloud, pass@k, GDPval) stay unattributed.
+
+- **Round 23: a third named voice for every question** (2026-12-10). `scripts/loop_score.py` now
+  logs `named_three`, and `--thin N` lists the N top-ranked questions with fewer than 3 named
+  speakers. Three were short of three named voices: q-ai-moral-status, q-model-made-training-data and q-release-open-weights. Three talks read with `--offer`:
+  Soenke Ziesche on PRISM (32 claims), Joël Niklaus on synthetic pretraining data (40) and
+  Michelle Giuda on Bloomberg Tech (7). named_three is now 59 of 59. Joshua Shepherd's
+  "Philosophical Vulcans" was read and taken out again: two unnamed hosts summarise his paper, so
+  it went on the skip list.
+- **Why the Studio login ran out after deploys** (2026-12-10). The login survives a deploy (named
+  volume). The copied login most likely dies because this Mac renews the shared refresh token.
+  PR #86 (waits for Omar) passes a long-lived `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token`;
+  until it is set, the loop re-seeds before each eval run. `docs/issues/studio-login-expires.md`.

@@ -21,7 +21,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 59** (score 21): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 16).
+- **Rank 40th of 59** (score 21): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 16).
 - **Answered here by** 8 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-lifu-huang]], [[sp-mengqi-yuan]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-09): 16 relevant links: Hacker News 0, arXiv 0, YouTube 16.
 - **Where it comes up most:** YouTube (3), Paper Explained (1), Adsorp AI - Hindi (1), Vishwastam Shukla (1).

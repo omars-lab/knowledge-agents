@@ -21,8 +21,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 40th of 59** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-loubna-ben-allal]], [[sp-maddy]], [[sp-ofir-press]], [[sp-robert-mchardy]].
+- **Rank 36th of 59** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-joel-niklaus]], [[sp-leonie-monigatti]], [[sp-loubna-ben-allal]], [[sp-maddy]], [[sp-ofir-press]], [[sp-robert-mchardy]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -46,6 +46,11 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-AjmdDy7Rzx0-23]] Small models run fast on laptops and phones, keeping data local for privacy, and when fine-tuned on a task like text extraction they come close to much larger models. (sp-loubna-ben-allal)
 - [[v-AjmdDy7Rzx0-24]] Instead of fine-tuning a small model for extraction, structured generation can force its output to follow a JSON schema, for example turning a free-text complaint into a formatted GitHub issue in the browser. (sp-loubna-ben-allal)
 - [[v-AjmdDy7Rzx0-25]] Companies often default to large models, but on many tasks a fine-tuned small model is already decent, so paying much more for a few points of accuracy is unnecessary. (sp-loubna-ben-allal)
+- [[v-bKdc0vpezw8-19]] A 1B generator produced rephrased data at least as good as a model nearly 30 times larger, though this was measured with a small 1.7B student model. (sp-joel-niklaus)
+- [[v-bKdc0vpezw8-20]] Rephrasing low-quality web text gave only slightly worse results than rephrasing high-quality text, and using bigger generator models did not improve the low-quality case. (sp-joel-niklaus)
+- [[v-bKdc0vpezw8-21]] Since larger generators bring no better pre-training data, a 1B rephraser wins on cost: it can produce far more data for the same compute than a 27B one. (sp-joel-niklaus)
+- [[v-bKdc0vpezw8-30]] Small generators dominate the cost-quality frontier: one rephrasing run with a large model cost about a GPU-year and still did worse than a week-long run with a small model. (unattributed)
+- [[v-bKdc0vpezw8-34]] Restyling a document into a template involves little unknown, so it suits a small model; fine-tuning a tiny generator for rephrasing is a promising, untested direction. (unattributed)
 - [[v-nT8pZWK8I4U-02]] With equal numeric precision, a model with fewer parameters needs less memory for its weights, which depending on setup can bring quicker replies and cheaper operation. (unattributed)
 - [[v-nT8pZWK8I4U-04]] Small models suit support teams with repetitive requests, offline mobile apps, field crews with patchy connectivity, and banks or hospitals processing sensitive documents in controlled settings. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
@@ -58,6 +63,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-AjmdDy7Rzx0-21]] For an on-device 3B model, Apple found pruning then distilling from a larger model worked much better than training from scratch; for sub-1B models, more depth beats more width. (sp-loubna-ben-allal)
 - [[v-KhYifX22yhE-09]] Their 33-billion-parameter open-weight model is claimed to be among the most competitive for its size, especially at agentic coding. (sp-robert-mchardy)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
+- [[v-bKdc0vpezw8-33]] Larger student models can tell good generated data from bad: with 2.9B and 6.2B students, bigger generators like 12B helped, whereas small students squash the differences between generators. (sp-joel-niklaus)
 - [[v-cRZNwgvcWUg-22]] Even in constrained settings like an offline operating room with a weak GPU, open robot models can still run locally on a workstation, though large models get hard to use there. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-17]] Expect more specialised models: smaller ones that keep a competent cognitive core but focus on a domain, such as Lean mathematics, gaining speed and efficiency on that task. (unattributed)
 - [[v-nT8pZWK8I4U-01]] A small language model is defined by having fewer learned parameters, not by giving shorter answers, and there is no agreed size threshold; some, like a few-billion-parameter model, are built to run on phones and laptops. (unattributed)

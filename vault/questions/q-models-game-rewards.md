@@ -22,7 +22,7 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 37th of 59** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
+- **Rank 38th of 59** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
 - **Answered here by** 7 speakers: [[sp-colin-raffel]], [[sp-geoffrey-hinton]], [[sp-lifu-huang]], [[sp-paul-christiano]], [[sp-rory-greig]], [[sp-ryan-marten]], [[sp-sam-bowman]].
 - **On the web** (checked 2026-12-06): 24 relevant links: Hacker News 4, arXiv 0, YouTube 20. First seen Apr 2025, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (4), AI Research Roundup (3), DevStoriesEU (3), Anthropic (1).
