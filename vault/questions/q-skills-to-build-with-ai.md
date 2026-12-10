@@ -22,7 +22,7 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 53rd of 59** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 16, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 54th of 59** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 16, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-patricia-paskov]].
 - **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 7, arXiv 0, YouTube 16. First seen Mar 2024, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (7), Dan Martell (2), Ali Abdaal (1), Jasmin Lopez (1).

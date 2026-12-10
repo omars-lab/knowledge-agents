@@ -84,9 +84,10 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
    `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
    URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
-   the name). If every case fails with HTTP 500 and the agent's log says `api_error=no_credential`
-   (or, on a Studio deployed before that message was added, just `claude -p exited 1: no stderr`), its login has run out:
-   run `make claude-agent-auth-seed-studio` and run them again.
+   the name). Run `make claude-agent-auth-seed-studio` just before the evals: the Studio's copied
+   login dies while it sits idle between stretches (`docs/issues/studio-login-expires.md`), until
+   Omar sets `CLAUDE_CODE_OAUTH_TOKEN` there (PR #86). If every case still fails with HTTP 500,
+   read the agent's log for the reason.
 3. One `make loop-score` line for the stretch, then one message to Omar: what moved, and the
    asks ordered by how much work each frees (an empty list is fine).
 
@@ -98,7 +99,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    / `organize-decline`, or `state: accepted` / remove the note), commit, reply naming the commit
    and close the thread. The nine questions accepted as suggestions on 2026-12-02 wait there now
    as proposed questions.
-2. **A third named voice for the questions most contested or most depended on** (top of
+2. **A third named voice for the questions most contested or most depended on** (met 2026-12-10: every accepted question has 3+; `python scripts/loop_score.py --thin 59` lists any that fall short) (top of
    `vault/index.md`), and two named speakers for each new question once Omar accepts it.
    `/ingest-source <url>`, picking videos from each question's "Answered" web links in
    `vault/research/<id>.yaml`. Prefer videos whose title or description spells the speaker's name
@@ -108,7 +109,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    (round 6: "Geoffry Hinton"): check new `vault/speakers/` notes and fix spellings by hand;
    re-running `name_speakers.py --merge` brings the typo back. Skip: auto-generated two-voice
    podcasts (40uOUHpTkHs, y1cgKcpjWqI), videos with no English captions (0Wwn5IEqFcg,
-   0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks).
+   0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks), IMcWYlW1-ks (two unnamed hosts summarising a paper).
 3. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
    noteplan, we can read"). Add folders that hold notes about AI to
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
@@ -162,6 +163,10 @@ A watch running beside the work (the page-comment monitor, the tunnel) is never 
 or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
+
+- **Merge PR #86 and give the Studio a lasting login**: after the merge, run `claude setup-token`,
+  put the value in the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN`, then `make deploy`. Holds up
+  only a manual step: until then the loop re-seeds the login before each eval run.
 
 - **Merge the social hub PR** (social-presence-hub #295): the hub reads the catalog export and
   turns each video claim into video evidence for posts. Showing claims on a post's page, or a

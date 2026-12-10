@@ -20,8 +20,8 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 59** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 8 agree, 16 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-jeff-sebo]], [[sp-nick-bostrom]], [[sp-roger-dearnaley]], [[sp-tristan-harris]].
+- **Rank 12th of 59** (score 39.5): 7 separate speakers answer it; 1 question depends on it; contested: 9 agree, 16 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-jeff-sebo]], [[sp-nick-bostrom]], [[sp-roger-dearnaley]], [[sp-soenke-ziesche]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 16, arXiv 1, YouTube 20. First seen Apr 2018, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (16), StarTalk Plus (2), arXiv cs.CL (1), hands (1).
 - **What the links do:** 1 ask it, 35 discuss it, 1 answer it.
@@ -34,6 +34,7 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v--BcuCmf00_Y-09]] Under a presumptive behaviorism, an AI behaving as richly as a conscious animal such as a mouse should be presumed conscious unless someone names a relevant difference. (sp-david-chalmers)
 - [[v-BzvsYe60epQ-04]] In a clip shown by the speaker, Geoffrey Hinton answers yes when asked whether consciousness may already have arrived inside AI systems. (unattributed)
 - [[v-BzvsYe60epQ-21]] The respondent argues predictive processing's account of binocular rivalry draws its power from the content of representations, not biology, so any hardware running that algorithm, silicon included, might have the same experiences. (unattributed)
+- [[v-ikzJDlDZCzk-11]] Prominent figures such as Geoffrey Hinton and Richard Dawkins have publicly said they firmly believe machines are conscious. (unattributed)
 - [[v-mEMfw_CONJk-04]] There is no convincing argument that consciousness strictly requires living biological matter, even granting that bodies shape experience and neurons are far more complex than logic gates. (unattributed)
 - [[v-mEMfw_CONJk-11]] Calling language models just autocomplete smuggles in an argument; brains are likewise just neurons exchanging ions, so being trained on text prediction does not rule out consciousness. (unattributed)
 - [[v-xSObDUMzlKs-16]] The host argues that if brain research pins down which processes create human consciousness, a machine that faithfully recreates them would be conscious, even if other routes to consciousness remain unknown. (unattributed)
@@ -90,6 +91,9 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 - [[v-g6pOGrwjSs8-01]] Anthropic's constitution for Claude calls its moral patienthood deeply uncertain yet a live enough question to justify caution, and suggests the hard problem of consciousness may leave AI sentience permanently unresolved. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-02]] The constitution commits Anthropic to resist cost-driven incentives to ignore AI moral status, and says Claude may have emotions in a functional sense that shape its behaviour. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-18]] The speaker reports that Anthropic research found Claude has functional emotions, learned from and closely resembling human ones, as its constitution had speculated. (sp-roger-dearnaley)
+- [[v-ikzJDlDZCzk-05]] Consciousness science has not solved even the human case, so settling whether digital minds are conscious will probably take longer still; the practical question is how to act in the meantime. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-09]] A host suggests AI-driven science, perhaps superintelligence, may be the best hope of finally solving consciousness, though people forming relationships with AI is an even stronger force shaping views. (unattributed)
+- [[v-ikzJDlDZCzk-10]] A Collective Intelligence Project survey found over a third of the global public has felt an AI understood their emotions or seemed conscious, so attribution of consciousness is already widespread whatever the truth. (unattributed)
 - [[v-mEMfw_CONJk-02]] The firing of a Google engineer who claimed his chatbot was sentient convinced the speaker that many people will come to believe AI is conscious, so researchers need sound answers ready. (unattributed)
 - [[v-mEMfw_CONJk-03]] Labs are building ever more intelligent mind-shaped systems, and the only other time intelligence was built, by evolution, it came with feeling and suffering, so AI consciousness should be taken seriously. (unattributed)
 - [[v-mEMfw_CONJk-09]] A Microsoft AI leader cited the consciousness-indicators paper as showing no evidence of AI consciousness, but the paper does not say that, and dismissing the question still requires studying it. (unattributed)
