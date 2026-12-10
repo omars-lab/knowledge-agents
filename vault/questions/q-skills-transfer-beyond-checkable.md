@@ -27,7 +27,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 - **On the web** (checked 2026-12-05): 6 relevant links: Hacker News 0, arXiv 0, YouTube 6.
 - **Where it comes up most:** AI Engineer (1), Agility AI (1), English for Machines (1), AI Research Roundup (1).
 - **What the links do:** 0 ask it, 2 discuss it, 4 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

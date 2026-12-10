@@ -27,7 +27,7 @@ Some people spend hours a day talking with chatbots or AI companions. Early stud
 - **On the web** (checked 2026-12-05): 36 relevant links: Hacker News 5, arXiv 10, YouTube 21. First seen Aug 2025, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (5), arXiv cs.HC (4), arXiv cs.CY (2), arXiv cs.CL (2).
 - **What the links do:** 0 ask it, 25 discuss it, 11 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

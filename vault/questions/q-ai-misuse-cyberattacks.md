@@ -25,7 +25,7 @@ Hackers, scammers and hostile states can use the same models everyone else does.
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 12, arXiv 0, YouTube 13. First seen Feb 2018, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (12), IBM Technology (1), WION (1), Mint (1).
 - **What the links do:** 0 ask it, 14 discuss it, 11 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

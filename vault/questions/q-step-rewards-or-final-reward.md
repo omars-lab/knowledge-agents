@@ -26,7 +26,7 @@ Most reward-based training only checks whether the final answer is right. Some r
 - **On the web** (checked 2026-12-09): 16 relevant links: Hacker News 0, arXiv 0, YouTube 16.
 - **Where it comes up most:** YouTube (3), Paper Explained (1), Adsorp AI - Hindi (1), Vishwastam Shukla (1).
 - **What the links do:** 0 ask it, 1 discuss it, 15 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

@@ -25,7 +25,7 @@ Models can now read whole books at once. Is search-then-answer still worth build
 - **On the web** (checked 2026-11-28): 29 relevant links: Hacker News 13, arXiv 1, YouTube 15. First seen Feb 2024, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (13), IBM Technology (3), arXiv cs.CL (1), What's AI by Louis-François Bouchard (1).
 - **What the links do:** 0 ask it, 23 discuss it, 6 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-context-window|context window]] (term) · [[c-rag|search-then-answer]] (method)
 

@@ -26,7 +26,7 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 - **On the web** (checked 2026-12-05): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Mar 2026, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (1), Microsoft Cloud (1), Albert Tan (1), Y Combinator (1).
 - **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

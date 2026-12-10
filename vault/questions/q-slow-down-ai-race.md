@@ -27,7 +27,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
 - **What the links do:** 2 ask it, 29 discuss it, 1 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

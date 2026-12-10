@@ -28,7 +28,7 @@ Some coding agents search the files fresh each session with plain text matching,
 - **On the web** (checked 2026-12-05): 13 relevant links: Hacker News 2, arXiv 0, YouTube 11. First seen Feb 2026, last seen Feb 2026.
 - **Where it comes up most:** AI Engineer (3), Hacker News (2), takara-ai (1), The Hidden Layer: Decoding Artificial Intelligence (1).
 - **What the links do:** 0 ask it, 8 discuss it, 5 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-coding-agent|coding agents]] (term)
 

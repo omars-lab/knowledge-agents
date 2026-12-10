@@ -26,7 +26,7 @@ Once a model's weights are published, anyone can change them. Researchers have s
 - **On the web** (checked 2026-12-05): 19 relevant links: Hacker News 3, arXiv 1, YouTube 15. First seen Nov 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (1), Seth Chandler (1), Devsplainers (1).
 - **What the links do:** 0 ask it, 6 discuss it, 13 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

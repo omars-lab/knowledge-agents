@@ -27,7 +27,7 @@ Labs train on data written by paid experts and, more and more, on data produced 
 - **On the web** (checked 2026-12-09): 20 relevant links: Hacker News 9, arXiv 0, YouTube 11. First seen Mar 2024, last seen Feb 2026.
 - **Where it comes up most:** Hacker News (9), YouTube (2), TrainEarnAi (2), Mutual Information (1).
 - **What the links do:** 3 ask it, 13 discuss it, 4 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

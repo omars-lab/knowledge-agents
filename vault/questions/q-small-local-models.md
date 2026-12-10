@@ -26,7 +26,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-small-language-model|small model]] (term) · [[c-local-inference|run on your own machine]] (method)
 

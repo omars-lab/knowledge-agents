@@ -26,7 +26,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 1, arXiv 0, YouTube 22. First seen Dec 2026, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (1), AI Insider (1), Pinnacle Digest (1), CBS Mornings (1).
 - **What the links do:** 1 ask it, 19 discuss it, 3 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

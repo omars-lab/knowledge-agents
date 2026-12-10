@@ -27,7 +27,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).
 - **What the links do:** 1 ask it, 11 discuss it, 13 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

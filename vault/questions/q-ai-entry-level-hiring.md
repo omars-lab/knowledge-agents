@@ -26,7 +26,7 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 - **On the web** (checked 2026-12-09): 18 relevant links: Hacker News 4, arXiv 0, YouTube 14. First seen Mar 2017, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (4), Financial Times (2), CNBC Television (1), Urgently Firing (1).
 - **What the links do:** 1 ask it, 17 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

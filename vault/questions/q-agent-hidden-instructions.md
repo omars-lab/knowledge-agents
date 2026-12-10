@@ -26,7 +26,7 @@ An agent that reads web pages, emails or documents can come across text written 
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).
 - **What the links do:** 1 ask it, 17 discuss it, 20 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-ai-agent|AI agent]] (term)
 

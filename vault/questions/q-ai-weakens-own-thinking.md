@@ -25,7 +25,7 @@ Handing routine thinking to a tool can free time, or it can mean people stop und
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Jan 2025, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (6), TEDx Talks (3), Steve Adams (1), Katie Keene-Montgomery, Ph.D. (1).
 - **What the links do:** 1 ask it, 17 discuss it, 7 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

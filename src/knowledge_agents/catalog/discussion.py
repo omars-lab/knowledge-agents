@@ -25,7 +25,10 @@ from knowledge_agents.catalog.dates import as_date
 
 SITES = {"hackernews": "Hacker News", "reddit": "Reddit", "arxiv": "arXiv", "youtube": "YouTube", "x": "X"}
 ENGAGEMENT = {"hackernews": "points", "reddit": "upvotes", "youtube": "views"}  # what `engagement` counts
-NOT_SEARCHABLE = {"x": "X has no open search without a paid API key"}
+# Sites left out on purpose. Reddit refuses anonymous search and its API needs a registered app;
+# Omar chose to leave it out (2026-12-10). A research file may still hold an old Reddit entry.
+NOT_SEARCHABLE = {"x": "X has no open search without a paid API key",
+                  "reddit": "Reddit's search needs a registered app, so it is left out"}
 ROLES = ("asks", "discusses", "answers")
 ROLE_TITLES = {"asks": "Asked", "discusses": "Discussed", "answers": "Answered"}
 STATUSES = {"ok", "couldnt_check"}

@@ -26,7 +26,7 @@ Builders now run teams of agents that split a task, check each other or work in 
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 12, arXiv 10, YouTube 16. First seen Dec 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.MA (6), YouTube (5), IBM Technology (3).
 - **What the links do:** 0 ask it, 19 discuss it, 19 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 **Concepts:** [[c-ai-agent|AI agents]] (term)
 

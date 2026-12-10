@@ -25,7 +25,7 @@ Chatbots often praise users and back their views, which can keep people coming b
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 9, YouTube 16. First seen Jun 2025, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (4), arXiv cs.HC (2), arXiv econ.GN (1).
 - **What the links do:** 2 ask it, 20 discuss it, 15 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

@@ -26,7 +26,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).
 - **What the links do:** 0 ask it, 44 discuss it, 3 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

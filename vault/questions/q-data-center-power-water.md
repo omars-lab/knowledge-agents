@@ -25,7 +25,7 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 - **On the web** (checked 2026-12-09): 59 relevant links: Hacker News 29, arXiv 7, YouTube 23. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (29), YouTube (14), arXiv cs.CY (4), arXiv cs.AI (3).
 - **What the links do:** 1 ask it, 52 discuss it, 6 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

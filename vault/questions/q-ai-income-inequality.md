@@ -26,7 +26,7 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 - **On the web** (checked 2026-12-09): 15 relevant links: Hacker News 7, arXiv 0, YouTube 8. First seen Jan 2017, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), VisualEconomik EN (1), World Economic Forum (1), Harvard Business School (1).
 - **What the links do:** 2 ask it, 13 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

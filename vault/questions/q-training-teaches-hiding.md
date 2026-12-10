@@ -27,7 +27,7 @@ A natural fix for bad behaviour spotted in testing is to train the model not to 
 - **On the web** (checked 2026-12-05): 14 relevant links: Hacker News 0, arXiv 1, YouTube 13. First seen Mar 2025, last seen Mar 2025.
 - **Where it comes up most:** arXiv cs.AI (1), AI Paper Slop (1), Discover AI (1), vijay reddy (1).
 - **What the links do:** 0 ask it, 8 discuss it, 6 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 

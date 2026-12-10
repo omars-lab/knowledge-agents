@@ -27,7 +27,7 @@ Some worry that one lab's model could take over much of the office work other fi
 - **On the web** (checked 2026-12-09): 13 relevant links: Hacker News 3, arXiv 0, YouTube 10. First seen Aug 2026, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (3), Caleb Writes Code (1), CNBC Television (1), Wall Street Truthbombs (1).
 - **What the links do:** 1 ask it, 12 discuss it, 0 answer it.
-- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
+- **Not searched:** X (X has no open search without a paid API key); Reddit (Reddit's search needs a registered app, so it is left out).
 
 ## Answers
 
