@@ -104,7 +104,7 @@ def main() -> None:
     parser.add_argument("--thin", type=int, metavar="N",
                         help="list the N highest-ranked questions with under 3 named speakers, and log nothing")
     args = parser.parse_args()
-    if args.thin:
+    if args.thin is not None:
         if not EXPORT.exists():
             sys.exit(f"ev=loop_score_error msg=\"{EXPORT.relative_to(ROOT)} is missing; run make catalog-export\"")
         export = json.loads(EXPORT.read_text(encoding="utf-8"))
