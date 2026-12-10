@@ -58,3 +58,11 @@ def test_a_new_run_keeps_the_stored_run_beside_the_earlier_ones(tmp_path):
     assert runs[-1]["found"] == {"hackernews": 40} and runs[-1]["links"] == 1
     # a second merge on the same day replaces that day's run instead of adding it
     assert len(research.earlier_runs(path, date(2026, 11, 1))) == 1
+
+
+@pytest.mark.unit
+def test_an_older_batch_is_not_merged_over_a_newer_run(tmp_path):
+    path = tmp_path / "q-made-up.yaml"
+    path.write_text(STORED)
+    with pytest.raises(research.ResearchError, match="newer than this batch"):
+        research.earlier_runs(path, date(2026, 10, 15))
