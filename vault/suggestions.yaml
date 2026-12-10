@@ -1089,3 +1089,86 @@ suggestions:
   - id: q-ai-misuse-cyberattacks
     reason: the risk side of releasing a model is how much it helps people who want to do harm
   decided_at: '2026-12-06'
+- id: s-054
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-09'
+  text: Will AI put economic power in the hands of the few labs that build the leading models?
+  id_new: q-ai-power-few-labs
+  theme: t-adoption
+  why: raised in two sources from opposite sides; q-biggest-ai-risks names power held by a few firms only
+    as one item in its overview, q-open-models-catch-up asks about ability, and q-ai-investment-bubble
+    asks whether spending pays off, but none asks whether the market ends up in a few hands
+  blurb: Some worry that one lab's model could take over much of the office work other firms now do, leaving
+    great economic power with a few companies. Others argue models and the computing behind them will
+    become interchangeable, so no one keeps an edge for long.
+  search_terms:
+  - ai market concentration
+  - will ai models become commodities
+  - ai power concentration big tech
+  asked_by:
+  - source: v--RXD4bTuFTo
+    at: 2893
+  - source: v-GY5YyPLfqp0
+    at: 2421
+  depends_on:
+  - id: q-open-models-catch-up
+    reason: whether a few labs can hold on to their lead rests on whether freely released models catch
+      up with theirs
+- id: s-055
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-09'
+  text: Can models keep improving on data made by other models, or do they still need people to write
+    it?
+  id_new: q-model-made-training-data
+  theme: t-capabilities
+  why: raised in two sources; q-scaling-continues asks whether more size still brings gains, not whether
+    the data behind those gains can come from models instead of paid human experts
+  blurb: Labs train on data written by paid experts and, more and more, on data produced by other models.
+    People ask whether model-made data keeps helping or slowly makes models worse, and whether expert
+    human data still drives progress.
+  search_terms:
+  - synthetic data model collapse
+  - synthetic data llm training
+  - expert human data ai training
+  asked_by:
+  - source: v-loXZk5uYWLE
+    at: 5488
+  - source: v--RXD4bTuFTo
+    at: 1218
+  depends_on:
+  - id: q-scaling-continues
+    reason: the kind of data used matters because more data has been one of the main drivers of better
+      models
+- id: s-056
+  kind: new-question
+  decision: open
+  suggested_at: '2026-12-09'
+  text: How can people check an AI's work on tasks too hard for them to judge directly?
+  id_new: q-oversee-smarter-ai
+  theme: t-safety
+  why: raised in a source; q-who-grades-evals asks which grader suits an ordinary test and q-see-inside-models
+    asks about watching a model's insides, but none asks how to supervise answers that people cannot check
+    themselves
+  blurb: As models take on work beyond what their overseers can verify, a wrong or misleading answer can
+    slip through. Researchers try ideas such as having models argue both sides for a judge, and ask whether
+    any of them keep the judge from being fooled.
+  search_terms:
+  - scalable oversight
+  - ai safety via debate
+  - supervising superhuman ai
+  asked_by:
+  - source: v-Rz1KrpuMU30
+    at: 120
+  depends_on:
+  - id: q-who-grades-evals
+    reason: supervising hard tasks is a harder case of choosing who or what marks an AI's answers
+- id: s-057
+  kind: depends-on
+  decision: open
+  suggested_at: '2026-12-09'
+  question: q-what-counts-as-agi
+  'on': q-what-counts-as-eval
+  reason: the question asks what test would show AGI was reached, so it rests on what makes a test of
+    a model trustworthy
