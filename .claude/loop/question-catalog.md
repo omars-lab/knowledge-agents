@@ -25,7 +25,8 @@ catalog, on a slim stack on the Mac Studio.
    local review page, where he decides it with a Yes or No button.
 3. The **site online matches main** (published at the end of the stretch, every card drawn).
 4. The **Studio agent runs the current vault and passes every catalog eval.**
-5. The **social hub reads `build/catalog/export.json`** (its PR opened; Omar merges it).
+5. The **social hub reads a current `build/catalog/export.json`**: its reader (hub #302, merged
+   2026-12-03) opens the export in the main checkout, so `make ai-catalog` there shows today's counts.
 
 ## How we know it is working
 
@@ -81,6 +82,11 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 
 1. `make cards`, then `make site-publish` (cards first, or the site shows the old set). Say what
    changed since the last publish.
+   Then refresh the export the social hub reads, which is the main checkout's, not this worktree's:
+   fast-forward the main checkout (`git merge --ff-only origin/main`, only when it is on `main`
+   with no changed tracked files), copy `build/cards/` over to it, and run `make catalog-export`
+   there. Check with the hub's `make ai-catalog`: its `ev=ai_catalog_read` line must show today's
+   question and claim counts. (Until 2026-12-10 the hub read a week-old copy: 31 questions, 756 claims.)
 2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
    `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
    URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
@@ -171,9 +177,9 @@ or pause; restart it quietly when it expires.
   put the value in the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN`, then `make deploy`. Holds up
   only a manual step: until then the loop re-seeds the login before each eval run.
 
-- **Merge the social hub PR** (social-presence-hub #295): the hub reads the catalog export and
-  turns each video claim into video evidence for posts. Showing claims on a post's page, or a
-  card as a post's picture, waits on where Omar wants them.
+- **Where the hub shows catalog claims**: the hub reads the export (hub #302) and turns each
+  video claim into video evidence for posts. Showing claims on a post's page, or a card as a
+  post's picture, waits on where Omar wants them.
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.
 - **Check the Studio address picker at home**: `.claude/skills/deploy/scripts/studio_host.sh`

@@ -402,3 +402,9 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   falling or steady since the earlier run, when both used the same search terms; only the sites'
   own match counts are compared, since kept links are capped per term. No page shows it yet: all
   59 questions were researched in the past week, so the loop re-runs research monthly (task 4).
+- **The social hub reads the current catalog** (2026-12-10). Hub PR #295 had been folded into hub
+  #302 and merged on 2026-12-03, at Omar's ask; the loop kept listing it as waiting. The hub's
+  reader opens the main checkout's export, which every stretch had left at 31 questions and 756
+  claims. Fast-forwarded the main checkout, copied the cards and exported again: the hub reads 59
+  questions and 2,459 claims, each with a card. The end-of-stretch steps now refresh it. All five
+  "done" conditions hold.
