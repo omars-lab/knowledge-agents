@@ -20,7 +20,14 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-0HaUD_olwQU-01]] (claim, as "SWE-bench Verified")
+- [[v-0HaUD_olwQU-13]] (claim, as "SWE-bench Verified")
+- [[v-0HaUD_olwQU-15]] (claim, as "SWE-bench Verified")
+- [[v-MgCh6Mosb8c-08]] (claim, as "SWE-bench Verified")
+- [[v-NUd8fZvGC7A-14]] (claim, as "SWE-bench Verified")
+- [[v-NUd8fZvGC7A-17]] (claim, as "SWE-bench Verified")
+- [[v-NUd8fZvGC7A-29]] (claim, as "SWE-bench Verified")
+- [[v-0HaUD_olwQU]] (video, as "SWE-Bench Verified")
 
 ## Narrower
 

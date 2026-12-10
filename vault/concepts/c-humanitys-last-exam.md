@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v-cb-5al2__wA-14]] (claim, as "Humanity's Last Exam")
 - [[v-lTSetFVnFcE]] (video, as "Humanity's Last Exam")
 
 ## Narrower

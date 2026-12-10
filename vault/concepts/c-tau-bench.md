@@ -20,7 +20,13 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-AsBl48Wj6rs-01]] (claim, as "Tau-bench")
+- [[v-AsBl48Wj6rs-03]] (claim, as "Tau-bench")
+- [[v-AsBl48Wj6rs-08]] (claim, as "Tau-bench")
+- [[v-AsBl48Wj6rs-10]] (claim, as "Tau2-bench")
+- [[v-AsBl48Wj6rs-11]] (claim, as "Tau-bench")
+- [[v-AsBl48Wj6rs]] (video, as "τ-bench")
+- [[v-XcuGS5vcPdU]] (video, as "τ-bench")
 
 ## Narrower
 

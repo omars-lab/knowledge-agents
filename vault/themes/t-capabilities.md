@@ -19,8 +19,8 @@ Where the gains come from: scale, reasoning at answer time, and what smaller mod
 6. [[q-why-models-make-things-up]] Why do language models make things up, and can it be fixed?
 7. [[q-reasoning-models]] What changes when a model thinks longer before it answers?
 8. [[q-rl-vs-fine-tuning-reasoning]] Does reinforcement learning or supervised fine-tuning do more to improve a model's reasoning?
-9. [[q-small-local-models]] When is a small model run on your own machine good enough?
-10. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
+9. [[q-step-rewards-or-final-reward]] Do models learn to reason better when each step is judged, rather than only the final answer?
+10. [[q-small-local-models]] When is a small model run on your own machine good enough?
 11. [[q-learning-after-deployment]] Do AI systems need to keep learning after they are deployed to be useful in real jobs?
 12. [[q-skills-transfer-beyond-checkable]] Do skills AI learns on tasks with checkable answers, like code and maths, carry over to open-ended work?
 13. [[q-ai-builds-better-ai]] Will AI speed up the building of better AI enough to set off runaway progress?
@@ -39,8 +39,8 @@ graph TD
   q_why_models_make_things_up["q-why-models-make-things-up"]
   q_reasoning_models["q-reasoning-models"]
   q_rl_vs_fine_tuning_reasoning["q-rl-vs-fine-tuning-reasoning"]
-  q_small_local_models["q-small-local-models"]
   q_step_rewards_or_final_reward["q-step-rewards-or-final-reward"]
+  q_small_local_models["q-small-local-models"]
   q_learning_after_deployment["q-learning-after-deployment"]
   q_skills_transfer_beyond_checkable["q-skills-transfer-beyond-checkable"]
   q_ai_builds_better_ai["q-ai-builds-better-ai"]
@@ -48,8 +48,8 @@ graph TD
   q_model_made_training_data["q-model-made-training-data"]
   q_scaling_continues --> q_reasoning_models
   q_reasoning_models --> q_rl_vs_fine_tuning_reasoning
-  q_open_models_catch_up --> q_small_local_models
   q_rl_vs_fine_tuning_reasoning --> q_step_rewards_or_final_reward
+  q_open_models_catch_up --> q_small_local_models
   q_rl_vs_fine_tuning_reasoning --> q_skills_transfer_beyond_checkable
   q_skills_transfer_beyond_checkable --> q_ai_builds_better_ai
   q_scaling_continues --> q_model_made_training_data

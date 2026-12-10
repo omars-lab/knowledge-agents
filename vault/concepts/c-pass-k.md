@@ -20,7 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-AsBl48Wj6rs-05]] (claim, as "pass^k")
 
 ## Narrower
 

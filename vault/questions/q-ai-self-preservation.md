@@ -20,7 +20,7 @@ In staged tests, some models picked harmful moves like blackmail when told they 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 28th of 59** (score 24): 6 separate speakers answer it; contested: 19 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
+- **Rank 29th of 59** (score 24): 6 separate speakers answer it; contested: 19 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 17, arXiv 4, Hacker News 3); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-paul-christiano]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 24 relevant links: Hacker News 3, arXiv 4, YouTube 17. First seen Jun 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (3), arXiv cs.AI (2), arXiv cs.CR (1), arXiv cs.CL (1).

@@ -21,7 +21,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 59** (score 30): 9 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 22nd of 59** (score 30): 9 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 9 speakers: [[sp-adam-savage]], [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-jodie-wallis]], [[sp-joel-becker]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-simon-willison]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).
@@ -46,6 +46,8 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 ### Adds nuance
 
 - [[v--Ef0ocEoBCs-65]] An insurer reports that AI delivered about $300 million in enterprise value last year and that over nine in ten staff now use AI tools at work. (sp-jodie-wallis)
+- [[v-0HaUD_olwQU-21]] Measuring agents in dollars earned or in hours a human would need amounts to the same thing, since both track how complex and long-running a task we can entrust to an agent. (unattributed)
+- [[v-0HaUD_olwQU-24]] Beyond benchmarks, the field needs real-world metrics on how much AI is actually used, how many jobs it replaces, and how much it speeds people up. (unattributed)
 - [[v-0Iqqy3nCp54-01]] A survey figure is cited saying about three in four employees find AI tools have added to their workload instead of reducing it. (unattributed)
 - [[v-0Iqqy3nCp54-03]] Agent output at work often looks polished but is full of errors, and on anything unusual the agents tend to make things up, leaving people fixing it all day. (unattributed)
 - [[v-0Iqqy3nCp54-04]] When an agent succeeds it is counted as a company productivity win, but the worker gains no time back and faces higher output expectations, so company metrics overstate the benefit to staff. (unattributed)

@@ -20,7 +20,13 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-0HaUD_olwQU-17]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys-02]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys-03]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys-05]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys-08]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys-11]] (claim, as "GDPval")
+- [[v-R1O-lUKlAys]] (video, as "GDPval")
 
 ## Narrower
 

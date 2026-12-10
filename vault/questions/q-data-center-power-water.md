@@ -20,7 +20,7 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 46th of 59** (score 16): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog; discussed in 59 web links (Hacker News 29, YouTube 23, arXiv 7); discussed on the web in the year before it was researched.
+- **Rank 47th of 59** (score 16): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog; discussed in 59 web links (Hacker News 29, YouTube 23, arXiv 7); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-batya-ungar-sargon]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-robby-soave]].
 - **On the web** (checked 2026-12-09): 59 relevant links: Hacker News 29, arXiv 7, YouTube 23. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (29), YouTube (14), arXiv cs.CY (4), arXiv cs.AI (3).

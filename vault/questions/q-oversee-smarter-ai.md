@@ -49,6 +49,7 @@ As models take on work beyond what their overseers can verify, a wrong or mislea
 ### Adds nuance
 
 - [[v--Ef0ocEoBCs-54]] If AIs produce output tuned to please people rather than their best work, then as humans rely on them and understand less, AI-led research may drift away from reliable, trustworthy results. (sp-paul-christiano)
+- [[v-0HaUD_olwQU-09]] Flaws in a benchmark problem are much easier to spot when comparing it against a very capable agent's best attempt than when reviewing the problem in the abstract. (unattributed)
 - [[v-Dnj2Gx-GSqo-02]] Fact-checking makes a good testbed for scalable oversight because it is hard for people yet has fairly objective ground truth; a search-using AI assistant is tested on whether it lifts weaker raters toward expert accuracy. (sp-sophie-bridgers)
 - [[v-Dnj2Gx-GSqo-03]] An AI fact-checking aid can raise average rater accuracy while hiding harm: on cases where the AI is wrong, assisted raters do worse than they would alone, a sign of over-trust. (sp-sophie-bridgers)
 - [[v-bkZsjmyF00k-07]] In a months-long study with human debaters, judges reached about 84% accuracy yet still confidently chose the wrong answer on roughly 6 to 7% of questions, so making debate robust has no easy fixes. (sp-sam-bowman)

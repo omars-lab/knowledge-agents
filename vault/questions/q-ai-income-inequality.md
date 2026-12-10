@@ -21,7 +21,7 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 45th of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 15 web links (YouTube 8, Hacker News 7); discussed on the web in the year before it was researched.
+- **Rank 46th of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 15 web links (YouTube 8, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-anton-korinek]], [[sp-batya-ungar-sargon]], [[sp-daron-acemoglu]], [[sp-john-hempton]], [[sp-mustafa-suleyman]].
 - **On the web** (checked 2026-12-09): 15 relevant links: Hacker News 7, arXiv 0, YouTube 8. First seen Jan 2017, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), VisualEconomik EN (1), World Economic Forum (1), Harvard Business School (1).

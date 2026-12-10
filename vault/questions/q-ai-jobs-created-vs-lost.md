@@ -21,7 +21,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 10th of 59** (score 39.5): 11 separate speakers answer it; 1 question depends on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 22, Hacker News 1); discussed on the web in the year before it was researched.
+- **Rank 11th of 59** (score 39.5): 11 separate speakers answer it; 1 question depends on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 22, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 11 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-daron-acemoglu]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 1, arXiv 0, YouTube 22. First seen Dec 2026, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (1), AI Insider (1), Pinnacle Digest (1), CBS Mornings (1).

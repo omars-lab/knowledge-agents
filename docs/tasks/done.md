@@ -378,3 +378,10 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - **Omar: one more reading round on the 9 unmatched benchmark concepts (2026-12-10).** Talks about
   SWE-bench Verified, GAIA, OSWorld, tau-bench, Terminal-bench, GDPval, METR's time horizon and
   pass@k; whatever is still unmatched comes back to Omar.
+- **Round 22 (2026-12-10): every glossary concept now matches a note.** Omar chose one more
+  reading round on the 9 unmatched benchmarks. 9 talks, 184 claims, each batch offering
+  q-benchmarks-trusted (`--offer`). SWE-bench Pro 10, Verified 8, GAIA 11, GDPval 7, tau-bench 7,
+  Terminal-bench 5, OSWorld 2, METR time horizon 1, pass@k 1: unmatched 0. New named speakers:
+  Mia Glaese, Olivia Watkins, the SWE-bench Pro team (Brad Kenstler, Chetan Rane, Edwin Pan, Jeff
+  Da), Mengqi Yuan, Pedram Razavi, Alex Shaw and Ryan Marten. Three narrated or unnamed videos
+  (METR's paper read aloud, pass@k, GDPval) stay unattributed.

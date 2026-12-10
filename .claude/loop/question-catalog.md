@@ -115,14 +115,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-4. **9 concepts are found in no public note** (2026-12-10, round 20: talks about the benchmarks
-   matched ARC-AGI, Humanity's Last Exam, Chatbot Arena and benchmark saturation). `make
-   vault-build` lists the rest: SWE-bench Pro and Verified, GAIA, OSWorld, tau-bench,
-   Terminal-bench, GDPval, METR time horizon and pass@k. Even Joel Becker's METR talk left "METR
-   time horizon" at 0: claims paraphrase, so a benchmark's exact name seldom reaches a note. One
-   more round on talks about these benchmarks (or the concept's own aliases) may match some;
-   otherwise ask Omar whether to drop the unmatched ones.
-5. **Trends over time.** Store several research runs side by side so a question page can say
+4. **Trends over time.** Store several research runs side by side so a question page can say
    whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
 
 ## What the loop may do alone (Omar, 2026-12-01 and 2026-12-02)

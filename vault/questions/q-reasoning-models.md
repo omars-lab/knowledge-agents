@@ -20,7 +20,7 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 36th of 59** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
+- **Rank 38th of 59** (score 21): 6 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 21, YouTube 20, arXiv 12); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-gary-marcus]], [[sp-maya-murad]], [[sp-nathan-lambert]], [[sp-nikita-namjoshi]], [[sp-sergey-levine]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-28): 53 relevant links: Hacker News 21, arXiv 12, YouTube 20. First seen Oct 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (21), arXiv cs.AI (5), arXiv cs.LG (3), arXiv cs.CL (2).
@@ -58,6 +58,8 @@ Spending more compute at answer time helps on some tasks and not others. Which, 
 - [[v-0dRouBLcvMs-07]] Even when explicitly allowed to say it didn't know, chatbots guessed several different wrong birthdays; only a thinking mode that searched for over a minute finally admitted it did not know. (unattributed)
 - [[v-72Xj8k5WQX4-11]] A stronger design than fixed forward passes searches at inference time for an action sequence whose outcome, predicted by an internal world model, best meets a task objective; it needs a world model. (sp-yann-lecun)
 - [[v-aI7XknJJC5Q-02]] In Kahneman's terms, neural networks resemble fast, reflexive System 1 thinking and have never been good at slow, deliberate System 2 reasoning, and they still are not. (sp-gary-marcus)
+- [[v-cb-5al2__wA-11]] The team's agent scaffold pushes the model to double-check and keep working rather than exit early, which improves verification but can also make it loop on an answer that was already right. (unattributed)
+- [[v-cb-5al2__wA-19]] Their agent runs several independent attempts and takes a majority vote on the answer, with diversity coming only from sampling temperature and no smart merging of the runs. (unattributed)
 - [[v-fGKNUvivvnc-08]] The visible reasoning a model writes out is thinking out loud, not its real internal process, so calling it the model's thought process is misleading. (unattributed)
 - [[v-jQcsVk0KWiQ-06]] Reasoning models overthink: they spend hundreds to a thousand tokens on trivial sums and 10 to 100 times more tokens than instruction models, which wastes infrastructure, money and user waiting time. (sp-nathan-lambert)
 - [[v-jQcsVk0KWiQ-07]] Reasoning models like the latest DeepSeek R1 dive straight into a problem without sketching a plan, so tens of thousands of tokens can go the wrong way; products prompt them to plan, but planning should become native. (sp-nathan-lambert)

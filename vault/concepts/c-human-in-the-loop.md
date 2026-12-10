@@ -24,6 +24,7 @@ visibility: public
 - [[v-F8NKVhkZZWI-09]] (claim, as "in the loop")
 - [[v-GY5YyPLfqp0-11]] (claim, as "in the loop")
 - [[v-HPf3LeUWnxw-02]] (claim, as "in the loop")
+- [[v-NUd8fZvGC7A-07]] (claim, as "in the loop")
 - [[v-ayF1OJEU8mA-16]] (claim, as "human approval")
 - [[v-k2ZLQC8P7dc-22]] (claim, as "human in the loop")
 - [[v-kIvjiH8yJoU-10]] (claim, as "human in the loop")
