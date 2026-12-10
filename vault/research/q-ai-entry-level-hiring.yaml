@@ -1,0 +1,155 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-entry-level-hiring
+researched_at: '2026-12-09'
+search_terms:
+- ai entry level jobs decline
+- ai graduate hiring
+- ai junior developer hiring talent pipeline
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 8
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45052423
+  title: 'AI adoption linked to 13% decline in jobs for young U.S. workers: study'
+  where: Hacker News
+  date: '2025-08-28'
+  role: discusses
+  engagement: 443
+  comments: 629
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=14000945
+  title: AI could destroy hiring in one of the biggest industries for graduates
+  where: Hacker News
+  date: '2017-03-31'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48381507
+  title: Cognizant CEO is hiring 20K+ graduates and says AI tokenmaxxing is vanity metric
+  where: Hacker News
+  date: '2026-06-03'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50446617
+  title: 'Ask HR: Systems Engineering''s Senior Pipeline Crisis'
+  where: Hacker News
+  date: '2026-11-10'
+  role: asks
+  engagement: 7
+  comments: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=IeTFpsuCor8
+  title: 'The graduate ''jobpocalypse'': Where have all the entry-level jobs gone? | FT Working It'
+  where: Financial Times
+  date: null
+  role: discusses
+  engagement: 1485471
+- site: youtube
+  url: https://www.youtube.com/watch?v=EYtJ0_uQtI8
+  title: The impact of AI on young workers and entry-level jobs
+  where: CNBC Television
+  date: null
+  role: discusses
+  engagement: 40653
+- site: youtube
+  url: https://www.youtube.com/watch?v=ajqioio3qiM
+  title: Entry-Level Jobs are Dead... Now What?
+  where: Urgently Firing
+  date: null
+  role: discusses
+  engagement: 99396
+- site: youtube
+  url: https://www.youtube.com/watch?v=pQjz5r5telc
+  title: U.S. young workers are facing a decline in hiring; AI is affecting entry-level jobs
+  where: TeleSUR English
+  date: null
+  role: discusses
+  engagement: 538
+- site: youtube
+  url: https://www.youtube.com/watch?v=KW067woSxws
+  title: How AI Is Killing The Value Of A College Degree
+  where: CNBC
+  date: null
+  role: discusses
+  engagement: 1855106
+- site: youtube
+  url: https://www.youtube.com/watch?v=4_LPJt6eK8M
+  title: AI is Killing Entry-Level Jobs
+  where: World of Work
+  date: null
+  role: discusses
+  engagement: 2
+- site: youtube
+  url: https://www.youtube.com/watch?v=naqV7Ic9x5o
+  title: WTF Is Happening To Entry Level Jobs
+  where: Damon Cassidy
+  date: null
+  role: discusses
+  engagement: 1595074
+- site: youtube
+  url: https://www.youtube.com/watch?v=EsdqCEuoI8M
+  title: Are graduates prepared for the AI era? | FT Working It
+  where: Financial Times
+  date: null
+  role: discusses
+  engagement: 575300
+- site: youtube
+  url: https://www.youtube.com/watch?v=WIzzNVxA30Q
+  title: 'Student Lost His Graduate Job To AI Before He Started: ‘No Career Is Safe’'
+  where: Times Radio
+  date: null
+  role: discusses
+  engagement: 163754
+- site: youtube
+  url: https://www.youtube.com/watch?v=TGAxagfSSKw
+  title: The AI Talent Hollow — What Cutting Junior Developer Roles Actually Costs You
+  where: TechShift
+  date: null
+  role: discusses
+  engagement: 9
+- site: youtube
+  url: https://www.youtube.com/watch?v=g26OoHtkwws
+  title: AI Didn’t Kill Coding. It Killed Entry-Level Engineering (What To Do Now)
+  where: TechDost by Vikendra
+  date: null
+  role: discusses
+  engagement: 90
+- site: youtube
+  url: https://www.youtube.com/watch?v=By2RMmqwHtQ
+  title: 'AI Junior Developer Jobs: Who Pays for the Lost Pipeline?'
+  where: The Fickle Mind Project
+  date: null
+  role: discusses
+  engagement: 28
+- site: youtube
+  url: https://www.youtube.com/watch?v=ZxwsNJjaJb8
+  title: Junior Developer Jobs Are Down 60% — Here's What Comes Next
+  where: The Serious CTO
+  date: null
+  role: discusses
+  engagement: 71922
+- site: youtube
+  url: https://www.youtube.com/watch?v=-df5j3aVciw
+  title: Why Fresh Graduates Can't Find Jobs Anymore (AI's Impact)
+  where: AI CatchUp
+  date: null
+  role: discusses
+  engagement: 22

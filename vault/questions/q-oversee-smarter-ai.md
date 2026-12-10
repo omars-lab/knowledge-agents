@@ -21,9 +21,12 @@ As models take on work beyond what their overseers can verify, a wrong or mislea
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 57th of 59** (score 7): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 56th of 59** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (arXiv 18, YouTube 10, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-paul-christiano]], [[sp-sam-bowman]], [[sp-sophie-bridgers]].
-- **On the web:** not researched yet. Run `/research-questions q-oversee-smarter-ai`.
+- **On the web** (checked 2026-12-09): 33 relevant links: Hacker News 5, arXiv 18, YouTube 10. First seen May 2018, last seen Oct 2026.
+- **Where it comes up most:** arXiv cs.AI (10), Hacker News (5), arXiv cs.LG (4), FAR․AI (3).
+- **What the links do:** 0 ask it, 5 discuss it, 28 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -60,4 +63,28 @@ As models take on work beyond what their overseers can verify, a wrong or mislea
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "scalable oversight", "ai safety via debate", "supervising superhuman ai".
+
+### Discussed
+
+- [This is what happens when you let AIs debate](https://www.youtube.com/watch?v=WlWAhjPfROU) (YouTube, Machine Learning Street Talk, 11,338 views)
+- [166. AI Safety Via Debate 1/2](https://www.youtube.com/watch?v=pFvRDrVzEZ0) (YouTube, AI Safety Reading Group, 270 views)
+- [AI Self-Critique: The Key to Safe Superhuman Intelligence?](https://www.youtube.com/watch?v=xDMRK0RrFW4) (YouTube, Samer's AI News, 214 views)
+- [Panel: Scalable Oversight of Agents in Regulated Industries](https://www.youtube.com/watch?v=RKVsDcFQfIY) (YouTube, Xoogler, 81 views)
+- [No Agent Autonomy Without Scalable Oversight](https://news.ycombinator.com/item?id=47849336) (Hacker News, Apr 2026, 12 points)
+
+### Answered
+
+- [How to Align AI: Put It in a Sandwich](https://www.youtube.com/watch?v=5mco9zAamRk) (YouTube, Rational Animations, 183,056 views)
+- [Sam Bowman - Adversarial Scalable Oversight for Truthfulness: Work in Progress](https://www.youtube.com/watch?v=bkZsjmyF00k) (YouTube, FAR․AI, 1,600 views)
+- [Zachary Kenton - A Vision for Scalable Oversight (Alignment Workshop)](https://www.youtube.com/watch?v=KgtTpcGT3PU) (YouTube, FAR․AI, 882 views)
+- [Scalable Oversight (Cheaper Validations) for Language Models](https://www.youtube.com/watch?v=XbsLmuTbKRk) (YouTube, Ruiqi Zhong, 811 views)
+- [Sarah Schwettmann - Scalable Oversight and Understanding (Alignment Workshop)](https://www.youtube.com/watch?v=8oJW7hdbc2I) (YouTube, FAR․AI, 673 views)
+- [Scalable Oversight: Building Better AI Judges (Rishub Jain)](https://www.youtube.com/watch?v=vUfUzCJDmow) (YouTube, Carnegie AI Safety Initiative, 602 views)
+- [AI Safety via Debate](https://news.ycombinator.com/item?id=16994406) (Hacker News, May 2018, 4 points)
+- [Scaling Laws for Scalable Oversight](https://news.ycombinator.com/item?id=43945154) (Hacker News, May 2025, 2 points)
+- and 20 more in `vault/research/q-oversee-smarter-ai.yaml`
 <!-- catalog:generated:end -->

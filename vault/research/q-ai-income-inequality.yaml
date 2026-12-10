@@ -1,0 +1,137 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-income-inequality
+researched_at: '2026-12-09'
+search_terms:
+- ai income inequality
+- ai effect on wages
+- ai wage gap high earners
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 17
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=31900366
+  title: Automation technology has been the primary driver in US income inequality (2021)
+  where: Hacker News
+  date: '2022-06-27'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36564380
+  title: How do you think AI will impact income inequality in first world countries
+  where: Hacker News
+  date: '2023-07-02'
+  role: asks
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46269023
+  title: Most people aren't fretting about an AI bubble. What they fear is mass layoffs
+  where: Hacker News
+  date: '2025-12-15'
+  role: discusses
+  engagement: 5
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40772804
+  title: Anthropic CEO says we need to think bigger than a universal basic income
+  where: Hacker News
+  date: '2024-06-24'
+  role: discusses
+  engagement: 4
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=13522963
+  title: Will AI lead to mass unemployment and greater income inequality?
+  where: Hacker News
+  date: '2017-01-30'
+  role: asks
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=37270343
+  title: Will AI soon cause job loss, lower incomes, and higher inequality – or opposite?
+  where: Hacker News
+  date: '2023-08-26'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49729502
+  title: A.I.'S Effect on the Work Force Is Showing Up in Wages
+  where: Hacker News
+  date: '2026-09-16'
+  role: discusses
+  engagement: 3
+  comments: 12
+- site: youtube
+  url: https://www.youtube.com/watch?v=Jsy0OQ2J9nw
+  title: Could AI Destroy the Middle Class and Unleash Inequality? | @visualeconomiken
+  where: VisualEconomik EN
+  date: null
+  role: discusses
+  engagement: 18699
+- site: youtube
+  url: https://www.youtube.com/watch?v=DxCkbNvzm0g
+  title: 'AI and Inequality: Nobel-Winning Economist Daron Acemoglu on How to Get AI Right'
+  where: World Economic Forum
+  date: null
+  role: discusses
+  engagement: 74251
+- site: youtube
+  url: https://www.youtube.com/watch?v=FLzgjCAXoks
+  title: 'AI & Inequality | Daron Acemoglu: Big Tech poses risks as AI reshapes society'
+  where: Harvard Business School
+  date: null
+  role: discusses
+  engagement: 14423
+- site: youtube
+  url: https://www.youtube.com/watch?v=zgXllNeb4kM
+  title: Can AI play a role in reducing inequality? • FRANCE 24 English
+  where: FRANCE 24 English
+  date: null
+  role: discusses
+  engagement: 2831
+- site: youtube
+  url: https://www.youtube.com/watch?v=irLamwlLCBQ
+  title: South Korea's AI boom could widen income inequality, former BOK governor warns
+  where: CNBC International Live
+  date: null
+  role: discusses
+  engagement: 6768
+- site: youtube
+  url: https://www.youtube.com/watch?v=KW067woSxws
+  title: How AI Is Killing The Value Of A College Degree
+  where: CNBC
+  date: null
+  role: discusses
+  engagement: 1855106
+- site: youtube
+  url: https://www.youtube.com/watch?v=WTFt099MnBk
+  title: The effect of AI on wages
+  where: Steef Peters
+  date: null
+  role: discusses
+  engagement: 3
+- site: youtube
+  url: https://www.youtube.com/watch?v=fi5ZbsLGXZg
+  title: AI is Creating a Wealth Gap We Can’t Fix
+  where: sa7man
+  date: null
+  role: discusses
+  engagement: 483

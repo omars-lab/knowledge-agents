@@ -22,9 +22,12 @@ Students and people starting out ask what to learn when AI can do more of the ro
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 56th of 59** (score 9): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 53rd of 59** (score 14): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 16, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-alex-lebrun]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-patricia-paskov]].
-- **On the web:** not researched yet. Run `/research-questions q-skills-to-build-with-ai`.
+- **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 7, arXiv 0, YouTube 16. First seen Mar 2024, last seen Jun 2026.
+- **Where it comes up most:** Hacker News (7), Dan Martell (2), Ali Abdaal (1), Jasmin Lopez (1).
+- **What the links do:** 5 ask it, 2 discuss it, 16 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -44,4 +47,33 @@ Students and people starting out ask what to learn when AI can do more of the ro
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "skills to learn in the age of ai", "future proof skills ai", "what should students learn because of ai".
+
+### Asked
+
+- [Ask HN: What skills are future proof in an AI driven job market?](https://news.ycombinator.com/item?id=47845050) (Hacker News, Apr 2026, 46 points)
+- [Ask HN: What/how are you teaching your kids in the age of AI?](https://news.ycombinator.com/item?id=48320698) (Hacker News, May 2026, 5 points)
+- [Ask HN: Is writing code by hand still a necessary skill for developers?](https://news.ycombinator.com/item?id=48034901) (Hacker News, May 2026, 3 points)
+- [Ask HN: Should I stick to my programmer job in the age of LLMs?](https://news.ycombinator.com/item?id=39558758) (Hacker News, Mar 2024, 2 points)
+- [Ask HN: I am a junior CS and math major. I have no hope for SWE or math. Advice?](https://news.ycombinator.com/item?id=48531538) (Hacker News, Jun 2026, 2 points)
+
+### Discussed
+
+- [AI Experts: These Are The Only 5 Jobs That Will Remain in 2030!](https://www.youtube.com/watch?v=GCjmK66x_Yk) (YouTube, Motivation2Study, 1,640,155 views)
+- [Is Learning Programming Still Worthwhile in the Age of AI?](https://news.ycombinator.com/item?id=48405544) (Hacker News, Jun 2026, 1 points)
+
+### Answered
+
+- [9 AI Skills You MUST Have to Become Rich in 2026](https://www.youtube.com/watch?v=Eq8JgI3HmjI) (YouTube, Dan Martell, 2,238,850 views)
+- [The Only Trait for Success in the AI Era—How to Build It | Carnegie Mellon University Po-Shen Loh](https://www.youtube.com/watch?v=xWYb7tImErI) (YouTube, EO, 1,118,315 views)
+- [The most human skill in the age of AI | Bryan Hughes | TEDxBountiful](https://www.youtube.com/watch?v=CN-ZGUzl0yY) (YouTube, TEDx Talks, 1,006,187 views)
+- [9 AI Skills You MUST Have to Get Ahead of 99% of People](https://www.youtube.com/watch?v=BuwPnrMmhzQ) (YouTube, Dan Martell, 610,679 views)
+- [Matt Pocock: The Most Valuable Skill to Learn in the Age of AI](https://www.youtube.com/watch?v=Z8lf5oWKfj0) (YouTube, Nate Herk | AI Automation and Matt Pocock, 590,259 views)
+- [7 AI Skills You Actually Need](https://www.youtube.com/watch?v=q90cWKfItQU) (YouTube, IBM Technology, 515,892 views)
+- [Andrew Ng: One Skill to Stay Relevant in the Age of AI](https://www.youtube.com/watch?v=HTlf3KNNez0) (YouTube, Stanford Online, 396,698 views)
+- [Why Intelligence Outlasts Skills | The Future-Proof Way to Learn in the Age of AI](https://www.youtube.com/watch?v=l_1PWkiNMls) (YouTube, EverLearning Growth, 219,230 views)
+- and 8 more in `vault/research/q-skills-to-build-with-ai.yaml`
 <!-- catalog:generated:end -->

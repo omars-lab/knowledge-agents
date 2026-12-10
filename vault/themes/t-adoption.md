@@ -21,8 +21,8 @@ What AI costs, how that is changing, and how it changes day-to-day work.
 8. [[q-ai-weakens-own-thinking]] Does leaning on AI weaken people's own understanding and ability to learn?
 9. [[q-ai-code-technical-debt]] Does AI-written code pile up technical debt that costs more later?
 10. [[q-ai-income-inequality]] Will AI widen or narrow the gap between high and low earners?
-11. [[q-ai-power-few-labs]] Will AI put economic power in the hands of the few labs that build the leading models?
-12. [[q-data-center-power-water]] Are the power and water costs of AI data centers worth what they deliver?
+11. [[q-data-center-power-water]] Are the power and water costs of AI data centers worth what they deliver?
+12. [[q-ai-power-few-labs]] Will AI put economic power in the hands of the few labs that build the leading models?
 13. [[q-ai-entry-level-hiring]] Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
 14. [[q-skills-to-build-with-ai]] What skills should people build to stay useful at work as AI spreads?
 
@@ -40,8 +40,8 @@ graph TD
   q_ai_weakens_own_thinking["q-ai-weakens-own-thinking"]
   q_ai_code_technical_debt["q-ai-code-technical-debt"]
   q_ai_income_inequality["q-ai-income-inequality"]
-  q_ai_power_few_labs["q-ai-power-few-labs"]
   q_data_center_power_water["q-data-center-power-water"]
+  q_ai_power_few_labs["q-ai-power-few-labs"]
   q_ai_entry_level_hiring["q-ai-entry-level-hiring"]
   q_skills_to_build_with_ai["q-skills-to-build-with-ai"]
   q_share_of_jobs_agents_do --> q_ai_jobs_created_vs_lost

@@ -22,7 +22,7 @@ A natural fix for bad behaviour spotted in testing is to train the model not to 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 48th of 59** (score 14.9): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 14 web links (YouTube 13, arXiv 1).
+- **Rank 51st of 59** (score 14.9): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 14 web links (YouTube 13, arXiv 1).
 - **Answered here by** 5 speakers: [[sp-lifu-huang]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-rory-greig]], [[sp-stefan-heimersheim]].
 - **On the web** (checked 2026-12-05): 14 relevant links: Hacker News 0, arXiv 1, YouTube 13. First seen Mar 2025, last seen Mar 2025.
 - **Where it comes up most:** arXiv cs.AI (1), AI Paper Slop (1), Discover AI (1), vijay reddy (1).

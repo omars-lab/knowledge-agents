@@ -22,9 +22,12 @@ Labs train on data written by paid experts and, more and more, on data produced 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 59th of 59** (score 4): 2 separate speakers answer it.
+- **Rank 58th of 59** (score 9): 2 separate speakers answer it; discussed in 20 web links (YouTube 11, Hacker News 9); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-loubna-ben-allal]], [[sp-marah-abdin]].
-- **On the web:** not researched yet. Run `/research-questions q-model-made-training-data`.
+- **On the web** (checked 2026-12-09): 20 relevant links: Hacker News 9, arXiv 0, YouTube 11. First seen Mar 2024, last seen Feb 2026.
+- **Where it comes up most:** Hacker News (9), YouTube (2), TrainEarnAi (2), Mutual Information (1).
+- **What the links do:** 3 ask it, 13 discuss it, 4 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -57,4 +60,33 @@ Labs train on data written by paid experts and, more and more, on data produced 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "synthetic data model collapse", "synthetic data llm training", "expert human data ai training".
+
+### Asked
+
+- [Ask HN: Is synthetic data generation practical outside academia?](https://news.ycombinator.com/item?id=44206198) (Hacker News, Jun 2025, 5 points)
+- [LLM Synthetic Conversations Unlock?](https://news.ycombinator.com/item?id=42387852) (Hacker News, Dec 2024, 1 points)
+- [Ask HN: Is "Perfect" Synthetic Data the only way startups break the data moat?](https://news.ycombinator.com/item?id=46328046) (Hacker News, Dec 2025, 1 points)
+
+### Discussed
+
+- [‘This smells like model collapse’ | David Gerard](https://www.youtube.com/watch?v=03_BFv_7qd4) (YouTube, The Tech Report, 377,109 views)
+- [What Happens When All Training Data is AI Generated?](https://www.youtube.com/watch?v=Bs_VjCqyDfU) (YouTube, Mutual Information, 52,003 views)
+- [What Is AI Model Collapse? Why AI Could Forget Reality](https://www.youtube.com/watch?v=uhWFLmr7xao) (YouTube, IBM Technology, 19,325 views)
+- [What is AI Model Collapse? (in about a minute)](https://www.youtube.com/watch?v=iHdMMVaMBj0) (YouTube, Eye on Tech, 14,094 views)
+- [AI Model Collapse Explained By Andrej Karpathy](https://www.youtube.com/watch?v=OcjPr5Gyhs0) (YouTube, AI as is, 4,564 views)
+- [Nemotron-4-340B](https://news.ycombinator.com/item?id=40682000) (Hacker News, Jun 2024, 137 points)
+- [Mercor Co-Founder Explains Human Data, Experts and AI Labs (Adarsh Hiremath)](https://www.youtube.com/watch?v=5GbibtnIqyo) (YouTube, TrainEarnAi, 36 views)
+- [Synthetic Data, Model Collapse & The Road to Singularity — Visual Explainer](https://www.youtube.com/watch?v=KwpJx1ZKeHo) (YouTube, Arc Genesis, 35 views)
+- and 5 more in `vault/research/q-model-made-training-data.yaml`
+
+### Answered
+
+- [Stopping LLM Model Collapse on Synthetic Data Without Model Access: No Model Required | NeurIPS 2026](https://www.youtube.com/watch?v=MA4E-aO0j5o) (YouTube, Lewis Mitchell, 200 views)
+- [Avoiding Model Collapse via Accumulating Real and Synthetic Data](https://news.ycombinator.com/item?id=41061085) (Hacker News, Jul 2024, 5 points)
+- [Is Model Collapse Inevitable? Breaking the Curse with Real and Synthetic Data](https://news.ycombinator.com/item?id=39972589) (Hacker News, Apr 2024, 3 points)
+- [Synthetic Data for LLM Training](https://news.ycombinator.com/item?id=39558702) (Hacker News, Mar 2024, 1 points)
 <!-- catalog:generated:end -->

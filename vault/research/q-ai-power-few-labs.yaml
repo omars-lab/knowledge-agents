@@ -1,0 +1,119 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-power-few-labs
+researched_at: '2026-12-09'
+search_terms:
+- ai market concentration
+- will ai models become commodities
+- ai power concentration big tech
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 10
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50348591
+  title: How AI is creating a lopsided US economy
+  where: Hacker News
+  date: '2026-11-03'
+  role: discusses
+  engagement: 24
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50172133
+  title: 'Ask HN: Will AI = extreme concentration of power?'
+  where: Hacker News
+  date: '2026-10-20'
+  role: asks
+  engagement: 3
+  comments: 8
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49178393
+  title: Do You Think OpenAI Is Apple Circa the 1980s?
+  where: Hacker News
+  date: '2026-08-05'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=I4jbVyOqZgA
+  title: AI is a commodity?
+  where: Caleb Writes Code
+  date: null
+  role: discusses
+  engagement: 20056
+- site: youtube
+  url: https://www.youtube.com/watch?v=QtItFCAsC24
+  title: 'AI models race to commoditization: Here''s what to expect'
+  where: CNBC Television
+  date: null
+  role: discusses
+  engagement: 13046
+- site: youtube
+  url: https://www.youtube.com/watch?v=OCXSzNNMZXs
+  title: 'THE AI COMMODITY TRAP: Why Smarter Models Aren''t Making Money!'
+  where: Wall Street Truthbombs
+  date: null
+  role: discusses
+  engagement: 11812
+- site: youtube
+  url: https://www.youtube.com/watch?v=WzsDzqShgbQ
+  title: AI Models Are Becoming a Commodity
+  where: Pro Sessions Clips
+  date: null
+  role: discusses
+  engagement: 44
+- site: youtube
+  url: https://www.youtube.com/watch?v=e-gcm9bL1Vk
+  title: Can AI Compute Become The Next Big Futures Market?
+  where: CNBC
+  date: null
+  role: discusses
+  engagement: 32530
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q66JJ7Ap1IE
+  title: The AI Model Just Became a Commodity
+  where: Ground Truth — AI News for Engineers
+  date: null
+  role: discusses
+  engagement: 17
+- site: youtube
+  url: https://www.youtube.com/watch?v=6tKhnn1bkEQ
+  title: 'The Dangers of the AI Divide: Is Big Tech''s Power Concentration Scary?'
+  where: AIAW Podcast
+  date: null
+  role: discusses
+  engagement: 26
+- site: youtube
+  url: https://www.youtube.com/watch?v=BxI_3L40sqY
+  title: 'Big Tech''s AI Oligopoly: Lords Reveal the Power Grab'
+  where: CXOTalk
+  date: null
+  role: discusses
+  engagement: 20598
+- site: youtube
+  url: https://www.youtube.com/watch?v=b7JmMXYNSg8
+  title: Elon Musk, AI, and the End of the Middle Class
+  where: Pete Sacco
+  date: null
+  role: discusses
+  engagement: 772
+- site: youtube
+  url: https://www.youtube.com/watch?v=NodlowslOIg
+  title: Rising AI and the Concentration of Corporate Power
+  where: SPUI 25
+  date: null
+  role: discusses
+  engagement: 68

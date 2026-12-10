@@ -21,9 +21,12 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 47th of 59** (score 15): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 42nd of 59** (score 19): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 16).
 - **Answered here by** 7 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-lifu-huang]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-will-brown]].
-- **On the web:** not researched yet. Run `/research-questions q-step-rewards-or-final-reward`.
+- **On the web** (checked 2026-12-09): 16 relevant links: Hacker News 0, arXiv 0, YouTube 16.
+- **Where it comes up most:** YouTube (3), Paper Explained (1), Adsorp AI - Hindi (1), Vishwastam Shukla (1).
+- **What the links do:** 0 ask it, 1 discuss it, 15 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -57,4 +60,24 @@ Most reward-based training only checks whether the final answer is right. Some r
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "process reward model vs outcome reward", "step level reward reasoning", "process supervision llm".
+
+### Discussed
+
+- [Decoding Q*: The Fusion of Language and Reasoning through Tree-of-Thoughts and Process Reward Models](https://www.youtube.com/watch?v=9FiNfucRzIM) (YouTube)
+
+### Answered
+
+- [AlphaMath Almost Zero: process Supervision without process | LLM + Planning = Better Maths Reasoning](https://www.youtube.com/watch?v=YH4x0gwIEBQ) (YouTube, First Principles AI, 606 views)
+- [The Lessons of Developing Process Reward Models in Mathematical Reasoning](https://www.youtube.com/watch?v=jaQwtlixSFk) (YouTube, Xiaol.x, 448 views)
+- [Process Rewards and Test-Time Search, Derived: Who Deserves the Credit?](https://www.youtube.com/watch?v=r47BgcrD18Y) (YouTube, vijay reddy, 142 views)
+- [Process Reward Models: Grading Every Step RL for LLMs](https://www.youtube.com/watch?v=14CynD6LqL8) (YouTube, AI WITH Rithesh, 97 views)
+- [RATIONALYST Pre-training Process Supervision for Improving Reasoning - Google Illuminate Podcast](https://www.youtube.com/watch?v=D1_lGu4lxO8) (YouTube, Rohan-Paul-AI, 88 views)
+- [(2024 Best AI Paper) AlphaMath Almost Zero: Process Supervision without Process](https://www.youtube.com/watch?v=piSwxwott7o) (YouTube, Paper With Video, 56 views)
+- [Grade Every Step, Not Just the Answer | Process Reward Models (Let's Verify Step by Step)](https://www.youtube.com/watch?v=8e2D84wQxZg) (YouTube, Paper Explained, 44 views)
+- [GRPO is Secretly a Process Reward Model](https://www.youtube.com/watch?v=W6ZDFAq3nQI) (YouTube, Mayuresh Shilotri, 39 views)
+- and 7 more in `vault/research/q-step-rewards-or-final-reward.yaml`
 <!-- catalog:generated:end -->

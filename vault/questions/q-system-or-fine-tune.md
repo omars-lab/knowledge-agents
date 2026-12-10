@@ -20,9 +20,12 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 25th of 59** (score 25): 11 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 20th of 59** (score 28.3): 11 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1).
 - **Answered here by** 11 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-loubna-ben-allal]], [[sp-luke-alvoeiro]], [[sp-marah-abdin]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-yann-lecun]].
-- **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
+- **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Jun 2024, last seen Jun 2024.
+- **Where it comes up most:** IBM Technology (4), YouTube (2), Hacker News (1), Tiny Technical Tutorials (1).
+- **What the links do:** 1 ask it, 1 discuss it, 7 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -74,4 +77,26 @@ A team can improve results by retraining a model on its own data, or by wrapping
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "compound ai systems vs fine-tuning", "fine-tuning vs rag and tools", "when to fine-tune an llm".
+
+### Asked
+
+- [Ask HN: Help me understand RAG vs. fine tuning for building a coding partner](https://news.ycombinator.com/item?id=40687491) (Hacker News, Jun 2024, 11 points)
+
+### Discussed
+
+- [Stanford Webinar - Large Language Models Get the Hype, but Compound Systems Are the Future of AI](https://www.youtube.com/watch?v=vRTcE19M-KE) (YouTube)
+
+### Answered
+
+- [Is RAG Still Needed? Choosing the Best Approach for LLMs](https://www.youtube.com/watch?v=UabBYexBD4k) (YouTube, IBM Technology, 1,160,708 views)
+- [RAG vs Fine-Tuning vs Prompt Engineering: Optimizing AI Models](https://www.youtube.com/watch?v=zYGDpG-pTho) (YouTube, IBM Technology, 754,524 views)
+- [RAG vs. Fine Tuning](https://www.youtube.com/watch?v=00Q0G84kq3M) (YouTube, IBM Technology, 473,754 views)
+- [Is Fine-Tuning Still Needed? LLMs, RAG, & LoRA](https://www.youtube.com/watch?v=-W2JdSl1v48) (YouTube, IBM Technology, 192,938 views)
+- [RAG vs Fine Tuning vs Prompt Engineering](https://www.youtube.com/watch?v=Q-_D_2NWECE) (YouTube, codebasics, 21,555 views)
+- [Fine-Tuning vs. RAG Explained in 4 Minutes | AI for Beginners](https://www.youtube.com/watch?v=L7PfLk4a2oY) (YouTube, Tiny Technical Tutorials, 9,246 views)
+- [Databricks RAG: Compound AI vs Single Models Explained](https://www.youtube.com/watch?v=YXyfQo1Ukgk) (YouTube)
 <!-- catalog:generated:end -->

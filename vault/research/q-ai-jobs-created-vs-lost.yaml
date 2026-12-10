@@ -1,0 +1,187 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-ai-jobs-created-vs-lost
+researched_at: '2026-12-09'
+search_terms:
+- does ai create more jobs than it destroys
+- ai job displacement where workers go
+- ai net job creation
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 7
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50812892
+  title: 'Ask HN: Will AI open up a realm of new jobs like computing and internet did?'
+  where: Hacker News
+  date: '2026-12-08'
+  role: asks
+  engagement: 3
+  comments: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=aYRAIvEyEl4
+  title: Will AI Create More Jobs Than It Destroys?
+  where: AI Insider
+  date: null
+  role: discusses
+  engagement: 416
+- site: youtube
+  url: https://www.youtube.com/watch?v=Hf2NPMc0iZU
+  title: AI Will Create More Jobs Than It Kills | Jim Bianco
+  where: Pinnacle Digest
+  date: null
+  role: discusses
+  engagement: 4433
+- site: youtube
+  url: https://www.youtube.com/watch?v=EmO6dBcqQ2w
+  title: Artificial intelligence could create more jobs than it displaces
+  where: CBS Mornings
+  date: null
+  role: discusses
+  engagement: 16132
+- site: youtube
+  url: https://www.youtube.com/watch?v=MYB0SVTGRj4
+  title: If AI Takes All Of Our Jobs... Who's Going To Buy Everything?
+  where: How Money Works
+  date: null
+  role: discusses
+  engagement: 3259744
+- site: youtube
+  url: https://www.youtube.com/watch?v=wSuWuPUTC10
+  title: 'Every Generation Thinks This Time Is Different: The AI Job Myth'
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 134724
+- site: youtube
+  url: https://www.youtube.com/watch?v=JGcnC6CAO7I
+  title: “AI Will Destroy More Jobs Than It Creates” – Hinton’s Warning
+  where: UBI Works
+  date: null
+  role: discusses
+  engagement: 372
+- site: youtube
+  url: https://www.youtube.com/watch?v=PlhyamqJPiU
+  title: AI Is Creating More Jobs Than It Destroys — Here's the Data
+  where: FutureDecoded
+  date: null
+  role: answers
+  engagement: 3
+- site: youtube
+  url: https://www.youtube.com/watch?v=qflh4GKbmVQ
+  title: Economist explains what happens after AI takes all jobs
+  where: Future of Life Institute
+  date: null
+  role: discusses
+  engagement: 835775
+- site: youtube
+  url: https://www.youtube.com/watch?v=J-sMqnzHwI0
+  title: 'AI won’t steal your job: Andrew Ng interview | The Economist'
+  where: The Economist
+  date: null
+  role: discusses
+  engagement: 324533
+- site: youtube
+  url: https://www.youtube.com/watch?v=2eXfqovkim4
+  title: The AI Jobs Apocalypse Is Here (Just Not Where You Think)
+  where: Econ Nerds
+  date: null
+  role: discusses
+  engagement: 218513
+- site: youtube
+  url: https://www.youtube.com/watch?v=DA_IhG1ZFl4
+  title: How AI is causing an unemployment crisis among middle aged job seekers | 60 Minutes Australia
+  where: 60 Minutes Australia
+  date: null
+  role: discusses
+  engagement: 1468237
+- site: youtube
+  url: https://www.youtube.com/watch?v=MhZK1bOqkE4
+  title: Workday CEO Predicts AI Job Displacement And Which Roles May Be Safe | Titans and Disruptors
+  where: Fortune Magazine
+  date: null
+  role: discusses
+  engagement: 92226
+- site: youtube
+  url: https://www.youtube.com/watch?v=yqRUhSFO0uo
+  title: Are we on the verge of massive AI job displacement?
+  where: Mark Warner
+  date: null
+  role: discusses
+  engagement: 2157
+- site: youtube
+  url: https://www.youtube.com/watch?v=UclrVWafRAI
+  title: 'The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy'
+  where: The Diary Of A CEO and The Roman Forum with Roman Yampolskiy
+  date: null
+  role: discusses
+  engagement: 26477012
+- site: youtube
+  url: https://www.youtube.com/watch?v=fpHOCyFesxI
+  title: How will AI impact the jobs market? | BBC News
+  where: BBC News and BBC Politics
+  date: null
+  role: discusses
+  engagement: 376514
+- site: youtube
+  url: https://www.youtube.com/watch?v=fa-djD8RqJU
+  title: 'AI Jobs by 2030: The Hiring Gap Behind Gartner''s Forecast'
+  where: 'Rachel Wells Work 2.0 '
+  date: null
+  role: discusses
+  engagement: 120
+- site: youtube
+  url: https://www.youtube.com/watch?v=mAQ-wacl_tc
+  title: 'Future of Jobs Report 2027: 89 Million New Jobs, AI & The Skills That Will Matter by 2032'
+  where: 𝐑𝐎𝐃𝐃𝐀𝐑 ℝ&𝔻
+  date: null
+  role: answers
+  engagement: 256
+- site: youtube
+  url: https://www.youtube.com/watch?v=TX4O0bHcm2o
+  title: 1 in 7 Workers Left Behind by AI
+  where: The Art of Artificial Programming
+  date: null
+  role: discusses
+  engagement: 8
+- site: youtube
+  url: https://www.youtube.com/watch?v=X1A2KrXbf6w
+  title: AI Created 1.3M Jobs, Blamed for 170K Layoffs
+  where: AiTechForge
+  date: null
+  role: answers
+  engagement: 5
+- site: youtube
+  url: https://www.youtube.com/watch?v=XuH0k7nGqw4
+  title: Worried About A.I. Taking Your Job? This Is for You.
+  where: New York Times Opinion and The New York Times
+  date: null
+  role: discusses
+  engagement: 165147
+- site: youtube
+  url: https://www.youtube.com/watch?v=X7lG7zwhznI
+  title: AI Job Creator or Job Destroyer | An English Debate on the Future of Work
+  where: AI Debates Podcast
+  date: null
+  role: discusses
+  engagement: 4343
+- site: youtube
+  url: https://www.youtube.com/watch?v=i0Jy3ViMIY4
+  title: AI Is Making Workers Faster. So Why Are Jobs Disappearing?
+  where: Glory,Greed & Ruin
+  date: null
+  role: discusses
+  engagement: 41

@@ -21,9 +21,12 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 59** (score 34.5): 16 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog.
+- **Rank 11th of 59** (score 39.5): 16 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 17, arXiv 9, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-sophie-bridgers]], [[sp-will-brown]].
-- **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
+- **On the web** (checked 2026-12-09): 33 relevant links: Hacker News 7, arXiv 9, YouTube 17. First seen Jun 2023, last seen Dec 2026.
+- **Where it comes up most:** Hacker News (7), arXiv cs.CL (4), arXiv cs.LG (2), Stanford Online (2).
+- **What the links do:** 0 ask it, 8 discuss it, 25 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit; HTTP 429 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -72,4 +75,31 @@ Evals need something to mark each answer: a fixed code check, another model acti
 ## Depended on by
 
 - [[q-oversee-smarter-ai]]
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "llm as a judge", "llm judge vs human evaluation", "code based evals vs llm judge".
+
+### Discussed
+
+- [What is LLM-as-a-Judge ?](https://www.youtube.com/watch?v=dQWzKeifcFs) (YouTube, New Machina, 6,469 views)
+- [LLM as a Judge Explained | Hands-On GenAI Evaluation with Real Code](https://www.youtube.com/watch?v=3FcYdRQPMCo) (YouTube, Siddhardhan, 4,642 views)
+- [How to Evaluate AI at Scale: The "LLM-as-a-Judge" Framework](https://www.youtube.com/watch?v=dQPwlgHsVwA) (YouTube, Explained Hub, 2,827 views)
+- [LLM-as-a-Judge Explained | AI Evaluation, Ranking Models & Automated Benchmarking](https://www.youtube.com/watch?v=USq7ADU8VgM) (YouTube, Micro Learning, 145 views)
+- [Evaluation & QA - What Is LLM-as-a-Judge (and Why It Beat Human/Programmatic Eval)](https://www.youtube.com/watch?v=JQuoHcorauA) (YouTube, vijai sundaram, 87 views)
+- [LLM-as-a-Judge is asking the wrong question](https://news.ycombinator.com/item?id=46960241) (Hacker News, Feb 2026, 6 points)
+- [Introduction to (Multimodal) LLM-as-a-Judge](https://news.ycombinator.com/item?id=48524584) (Hacker News, Jun 2026, 6 points)
+- [Prefer synthetic traffic over LLM as a judge](https://news.ycombinator.com/item?id=50519516) (Hacker News, Nov 2026, 2 points)
+
+### Answered
+
+- [Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation](https://www.youtube.com/watch?v=8fNP4N46RRo) (YouTube, Stanford Online, 241,116 views)
+- [How to Systematically Setup LLM Evals (Metrics, Unit Tests, LLM-as-a-Judge)](https://www.youtube.com/watch?v=a3SMraZWNNs) (YouTube, Dave Ebbelaar, 145,671 views)
+- [LLM as a Judge: Scaling AI Evaluation Strategies](https://www.youtube.com/watch?v=trfUBIDeI1Y) (YouTube, IBM Technology, 69,090 views)
+- [LLM Eval Methods | LLM-as-a-Judge | Reference-Based Evals vs. Reference-Free Evals | CampusX](https://www.youtube.com/watch?v=uQFLY8rQVYA) (YouTube, CampusX, 48,587 views)
+- [LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang](https://www.youtube.com/watch?v=J61-q-mk9y0) (YouTube, Stanford Online, 36,436 views)
+- [LLM-as-a-judge: evaluating LLMs with LLMs](https://www.youtube.com/watch?v=Qj3u_kzfJVo) (YouTube, Evidently AI, 11,689 views)
+- [Judge the Judge: Building LLM Evaluators That Actually Work with GEPA — Mahmoud Mabrouk, Agenta AI](https://www.youtube.com/watch?v=X4dEHRzBLmc) (YouTube, AI Engineer, 9,455 views)
+- [Engineering Better Evals: Scalable LLM Evaluation Pipelines That Work — Dat Ngo, Aman Khan, Arize](https://www.youtube.com/watch?v=spvXj9tnWAQ) (YouTube, AI Engineer, 6,361 views)
+- and 17 more in `vault/research/q-who-grades-evals.yaml`
 <!-- catalog:generated:end -->

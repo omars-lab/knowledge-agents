@@ -21,9 +21,12 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 59** (score 34.5): 11 separate speakers answer it; 1 question depends on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 10th of 59** (score 39.5): 11 separate speakers answer it; 1 question depends on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 23 web links (YouTube 22, Hacker News 1); discussed on the web in the year before it was researched.
 - **Answered here by** 11 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-daron-acemoglu]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
-- **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
+- **On the web** (checked 2026-12-09): 23 relevant links: Hacker News 1, arXiv 0, YouTube 22. First seen Dec 2026, last seen Dec 2026.
+- **Where it comes up most:** Hacker News (1), AI Insider (1), Pinnacle Digest (1), CBS Mornings (1).
+- **What the links do:** 1 ask it, 19 discuss it, 3 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -96,4 +99,30 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 ## Depended on by
 
 - [[q-ai-income-inequality]]
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "does ai create more jobs than it destroys", "ai job displacement where workers go", "ai net job creation".
+
+### Asked
+
+- [Ask HN: Will AI open up a realm of new jobs like computing and internet did?](https://news.ycombinator.com/item?id=50812892) (Hacker News, Dec 2026, 3 points)
+
+### Discussed
+
+- [The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy](https://www.youtube.com/watch?v=UclrVWafRAI) (YouTube, The Diary Of A CEO and The Roman Forum with Roman Yampolskiy, 26,477,012 views)
+- [If AI Takes All Of Our Jobs... Who's Going To Buy Everything?](https://www.youtube.com/watch?v=MYB0SVTGRj4) (YouTube, How Money Works, 3,259,744 views)
+- [How AI is causing an unemployment crisis among middle aged job seekers | 60 Minutes Australia](https://www.youtube.com/watch?v=DA_IhG1ZFl4) (YouTube, 60 Minutes Australia, 1,468,237 views)
+- [Economist explains what happens after AI takes all jobs](https://www.youtube.com/watch?v=qflh4GKbmVQ) (YouTube, Future of Life Institute, 835,775 views)
+- [How will AI impact the jobs market? | BBC News](https://www.youtube.com/watch?v=fpHOCyFesxI) (YouTube, BBC News and BBC Politics, 376,514 views)
+- [AI won’t steal your job: Andrew Ng interview | The Economist](https://www.youtube.com/watch?v=J-sMqnzHwI0) (YouTube, The Economist, 324,533 views)
+- [The AI Jobs Apocalypse Is Here (Just Not Where You Think)](https://www.youtube.com/watch?v=2eXfqovkim4) (YouTube, Econ Nerds, 218,513 views)
+- [Worried About A.I. Taking Your Job? This Is for You.](https://www.youtube.com/watch?v=XuH0k7nGqw4) (YouTube, New York Times Opinion and The New York Times, 165,147 views)
+- and 11 more in `vault/research/q-ai-jobs-created-vs-lost.yaml`
+
+### Answered
+
+- [Future of Jobs Report 2027: 89 Million New Jobs, AI & The Skills That Will Matter by 2032](https://www.youtube.com/watch?v=mAQ-wacl_tc) (YouTube, 𝐑𝐎𝐃𝐃𝐀𝐑 ℝ&𝔻, 256 views)
+- [AI Created 1.3M Jobs, Blamed for 170K Layoffs](https://www.youtube.com/watch?v=X1A2KrXbf6w) (YouTube, AiTechForge, 5 views)
+- [AI Is Creating More Jobs Than It Destroys — Here's the Data](https://www.youtube.com/watch?v=PlhyamqJPiU) (YouTube, FutureDecoded, 3 views)
 <!-- catalog:generated:end -->

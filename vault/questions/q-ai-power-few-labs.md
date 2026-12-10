@@ -22,9 +22,12 @@ Some worry that one lab's model could take over much of the office work other fi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 53rd of 59** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 48th of 59** (score 15.8): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 13 web links (YouTube 10, Hacker News 3); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-anton-korinek]], [[sp-colin-raffel]], [[sp-daron-acemoglu]], [[sp-sinead-bovell]], [[sp-vivian-abdelmessih]].
-- **On the web:** not researched yet. Run `/research-questions q-ai-power-few-labs`.
+- **On the web** (checked 2026-12-09): 13 relevant links: Hacker News 3, arXiv 0, YouTube 10. First seen Aug 2026, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (3), Caleb Writes Code (1), CNBC Television (1), Wall Street Truthbombs (1).
+- **What the links do:** 1 ask it, 12 discuss it, 0 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -45,4 +48,24 @@ Some worry that one lab's model could take over much of the office work other fi
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "ai market concentration", "will ai models become commodities", "ai power concentration big tech".
+
+### Asked
+
+- [Ask HN: Will AI = extreme concentration of power?](https://news.ycombinator.com/item?id=50172133) (Hacker News, Oct 2026, 3 points)
+
+### Discussed
+
+- [Can AI Compute Become The Next Big Futures Market?](https://www.youtube.com/watch?v=e-gcm9bL1Vk) (YouTube, CNBC, 32,530 views)
+- [Big Tech's AI Oligopoly: Lords Reveal the Power Grab](https://www.youtube.com/watch?v=BxI_3L40sqY) (YouTube, CXOTalk, 20,598 views)
+- [AI is a commodity?](https://www.youtube.com/watch?v=I4jbVyOqZgA) (YouTube, Caleb Writes Code, 20,056 views)
+- [AI models race to commoditization: Here's what to expect](https://www.youtube.com/watch?v=QtItFCAsC24) (YouTube, CNBC Television, 13,046 views)
+- [THE AI COMMODITY TRAP: Why Smarter Models Aren't Making Money!](https://www.youtube.com/watch?v=OCXSzNNMZXs) (YouTube, Wall Street Truthbombs, 11,812 views)
+- [Elon Musk, AI, and the End of the Middle Class](https://www.youtube.com/watch?v=b7JmMXYNSg8) (YouTube, Pete Sacco, 772 views)
+- [Rising AI and the Concentration of Corporate Power](https://www.youtube.com/watch?v=NodlowslOIg) (YouTube, SPUI 25, 68 views)
+- [AI Models Are Becoming a Commodity](https://www.youtube.com/watch?v=WzsDzqShgbQ) (YouTube, Pro Sessions Clips, 44 views)
+- and 4 more in `vault/research/q-ai-power-few-labs.yaml`
 <!-- catalog:generated:end -->
