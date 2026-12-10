@@ -122,9 +122,10 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    time horizon" at 0: claims paraphrase, so a benchmark's exact name seldom reaches a note. One
    more round on talks about these benchmarks (or the concept's own aliases) may match some;
    otherwise ask Omar whether to drop the unmatched ones.
-5. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. Find a
-   way in that keeps to the site's terms (its JSON search with a proper user agent, or an API
-   key), or leave it saying "couldn't check".
+5. **Reddit search returns HTTP 403**, so every question says "couldn't check" for Reddit. The
+   research script now uses Reddit's API when `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET` are
+   set (2026-12-10); registering the app is Omar's (see "Waiting on Omar"). Once set, run
+   `make research-fetch ALL=1` and the judges again.
 6. **Trends over time.** Store several research runs side by side so a question page can say
    whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
 
@@ -172,6 +173,11 @@ A watch running beside the work (the page-comment monitor, the tunnel) is never 
 or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
+
+- **Register a Reddit API app, or say to leave Reddit out.** Reddit refuses anonymous search.
+  An app of type "script" at reddit.com/prefs/apps gives a client id and secret; put them in
+  `.env` as `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET`. Holds up only the Reddit counts; the
+  code is ready and off until they are set.
 
 - **Merge the social hub PR** (social-presence-hub #295): the hub reads the catalog export and
   turns each video claim into video evidence for posts. Showing claims on a post's page, or a

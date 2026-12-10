@@ -368,3 +368,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
 - **Web research for the 12 unresearched questions (2026-12-10).** Every accepted question now has
   a `vault/research/<id>.yaml`: 271 links kept of 585 found, judged asks, discusses or answers.
   Reddit still says "couldn't check" (open task 5).
+- **Reddit through its API, behind a switch (2026-12-10).** `research.py` searches Reddit with an
+  app's client credentials (read-only) instead of the anonymous `search.json`, which Reddit
+  refuses with 403. Off until `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET` are set; until then
+  Reddit stays "couldn't check" and names the fix. Registering the app waits on Omar.

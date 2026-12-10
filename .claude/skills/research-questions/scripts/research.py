@@ -20,6 +20,7 @@ has a timeout and is bracketed by `ev=` log lines on stderr and in build/logs/re
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import subprocess
@@ -68,14 +69,14 @@ def log(ev: str, **kv) -> None:
         fh.write(line + "\n")
 
 
-def get(url: str, site: str) -> bytes:
+def get(url: str, site: str, headers: dict[str, str] | None = None, data: bytes | None = None) -> bytes:
     wait = MIN_GAP.get(site, 0) - (time.monotonic() - _last_call.get(site, -1e9))
     if wait > 0:
         log("http_pace", site=site, seconds=round(wait, 1))
         time.sleep(wait)
     _last_call[site] = time.monotonic()
     log("http_start", site=site, url=url)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT, **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
             body = resp.read()
@@ -157,9 +158,51 @@ def youtube(term: str) -> tuple[list[dict], int]:
     return out, len(entries)  # YouTube search gives no total count
 
 
+# Reddit refuses its anonymous search.json (HTTP 403, checked 2026-12-10). Its API with an app
+# (client credentials, read-only, no user login) is the way its terms allow. The app is Omar's to
+# register; until REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET are set, Reddit says "couldn't check".
+REDDIT_KEYS = ("REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET")
+_reddit_token: dict[str, object] = {}  # the app's token and when to fetch a new one (monotonic time)
+
+
+def reddit_credentials() -> tuple[str, str] | None:
+    """The app's id and secret from the environment, else from the repo's git-ignored .env."""
+    found = {k: os.environ.get(k, "") for k in REDDIT_KEYS}
+    env_file = REPO / ".env"
+    if not all(found.values()) and env_file.exists():
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            key, _, value = line.strip().removeprefix("export ").partition("=")
+            key, value = key.strip(), value.split(" #", 1)[0].strip().strip("'\"")
+            if key in REDDIT_KEYS and not found[key]:
+                found[key] = value
+    return (found[REDDIT_KEYS[0]], found[REDDIT_KEYS[1]]) if all(found.values()) else None
+
+
+def reddit_token() -> str:
+    if "token" in _reddit_token and time.monotonic() < _reddit_token["renew_at"]:
+        return str(_reddit_token["token"])
+    creds = reddit_credentials()
+    if creds is None:
+        raise ResearchError("Reddit refuses searches without an API app; register one (type 'script') and "
+                            "set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET in .env")
+    basic = base64.b64encode(f"{creds[0]}:{creds[1]}".encode()).decode()
+    body = get("https://www.reddit.com/api/v1/access_token", "reddit",
+               headers={"Authorization": f"Basic {basic}"},
+               data=urllib.parse.urlencode({"grant_type": "client_credentials"}).encode())
+    answer = json.loads(body)
+    token = answer.get("access_token")
+    if not token:
+        raise ResearchError("Reddit gave no access token; check REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET")
+    # app tokens last about an hour; renew a minute early so a long --all run never sends a stale one
+    _reddit_token.update(token=token, renew_at=time.monotonic() + max(int(answer.get("expires_in", 3600)) - 60, 0))
+    log("reddit_token_ok")
+    return token
+
+
 def reddit(term: str) -> tuple[list[dict], int]:
     q = urllib.parse.urlencode({"q": term, "limit": PER_TERM["reddit"], "sort": "relevance", "type": "link"})
-    data = json.loads(get(f"https://www.reddit.com/search.json?{q}", "reddit"))
+    data = json.loads(get(f"https://oauth.reddit.com/search?{q}", "reddit",
+                          headers={"Authorization": f"Bearer {reddit_token()}"}))
     out = []
     for child in data.get("data", {}).get("children", []):
         p = child.get("data", {})

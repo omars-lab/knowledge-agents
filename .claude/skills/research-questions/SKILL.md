@@ -29,8 +29,11 @@ asks, discusses, answers or unrelated. Numbers never come from a model.
    people would actually type ("llm evals", "benchmark contamination"), not the question's full
    sentence. If missing, write them on the question note; Omar can correct them there.
 2. **Fetch.** `make research-fetch Q=<id>`. Read the `ev=site_done` lines. A site that failed
-   is stored as `couldnt_check` with its reason, never as 0. Reddit answers 403 without a login,
-   so it shows as "couldn't check" today. X has no open search and is listed as not searchable.
+   is stored as `couldnt_check` with its reason, never as 0. Reddit refuses anonymous search
+   (403), so the script uses Reddit's API with an app's `REDDIT_CLIENT_ID` and
+   `REDDIT_CLIENT_SECRET` (environment or the git-ignored `.env`; read-only, no user login). Until
+   both are set, Reddit shows as "couldn't check" with that fix named. X has no open search and is
+   listed as not searchable.
 3. **Judge.** Start one `discussion-judge` agent per question with the batch path
    (`~/Library/Caches/knowledge-agents/research/<id>/batch.json`). Several questions can run in
    parallel.
