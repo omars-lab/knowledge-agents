@@ -20,7 +20,8 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[sp-mengqi-yuan]] (speaker, as "OSWorld 2.0")
+- [[v-1J7B2-SGV_U]] (video, as "OSWorld 2.0")
 
 ## Narrower
 

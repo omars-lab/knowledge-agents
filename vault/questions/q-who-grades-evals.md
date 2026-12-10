@@ -21,8 +21,8 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 11th of 59** (score 39.5): 16 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 17, arXiv 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-sophie-bridgers]], [[sp-will-brown]].
+- **Rank 8th of 59** (score 43.5): 18 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 17, arXiv 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 18 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mengqi-yuan]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-ryan-marten]], [[sp-simon-willison]], [[sp-sophie-bridgers]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-09): 33 relevant links: Hacker News 7, arXiv 9, YouTube 17. First seen Jun 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (7), arXiv cs.CL (4), arXiv cs.LG (2), Stanford Online (2).
 - **What the links do:** 0 ask it, 8 discuss it, 25 answer it.
@@ -32,20 +32,42 @@ Evals need something to mark each answer: a fixed code check, another model acti
 
 ### Agrees
 
+- [[v-R1O-lUKlAys-05]] For open-ended professional deliverables, GDPval used expert human graders doing blind pairwise comparisons of model and human outputs, spending over an hour per task with written justifications. (unattributed)
 - [[v-kIvjiH8yJoU-06]] When system variants are ordered from worst to best, LLM judges and experts agree on the ordering across many domains, so asking the judge to compare two answers works better than grading one. (sp-fernando-rejon-barrera)
 
 ### Adds nuance
 
 - [[v--Ef0ocEoBCs-34]] Building an unhackable grader by having a weaker model with lots of compute oversee its successor is very hard and risky to repeat step after step, and there is no good public demonstration it works. (sp-paul-christiano)
 - [[v--IHgoWzVN2U-04]] Models now appear able to write their own rubrics and evaluation frameworks and use them to keep improving, which points to very powerful models soon. (sp-mustafa-suleyman)
+- [[v-0HaUD_olwQU-03]] Many failures on the original SWE-bench came from broken task setups, not weak models, so OpenAI paid nearly a hundred engineers to check specs and test fairness, keeping a curated set of 500 tasks. (unattributed)
+- [[v-0HaUD_olwQU-04]] Judging whether a coding task and its reference patch are fair requires understanding the whole codebase, so each problem needed three independent expert reviews, and perhaps more would have been better. (unattributed)
+- [[v-0HaUD_olwQU-13]] An auditor agent that questions a model about each task found contamination on SWE-bench Verified across OpenAI, Claude and Gemini models, including reciting reference solutions and task IDs. (unattributed)
+- [[v-0HaUD_olwQU-16]] To grade fuzzy coding qualities like taste, one can pay human annotators or align an LLM to act as a proxy grader, and ideally both are used. (unattributed)
+- [[v-0HaUD_olwQU-18]] Test-pass benchmarks became popular because checking a solution is trivial and automatic; human judgement says more about whether code is good but is slower and more complex. (unattributed)
 - [[v-0dRouBLcvMs-18]] Human side-by-side preference ratings also reward hallucination, because raters cannot tell a fabricated, nicely bulleted answer is false and prefer it over a plain admission of not knowing. (sp-adam-kalai)
+- [[v-1J7B2-SGV_U-06]] On the new benchmark the latest Claude model reaches over 60 percent partial credit but only about 45 percent full task completion; tasks were verified by other agents, rollouts and human cross-checks. (sp-mengqi-yuan)
+- [[v-1J7B2-SGV_U-14]] All checkpoints are scored only on the final machine state, not on intermediate steps, so an agent gets most credit even if an early value was entered wrongly. (sp-mengqi-yuan)
+- [[v-7GW-9ug2nvw-12]] Every requirement in a task's instruction should map to a check in its verifier; where tests leave gaps, an agent can earn full reward with a wrong solution. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-13]] Programmatic checks are reliable and easy to reason about but cannot judge fuzzy, subjective outcomes, which push builders toward a language-model judge at the cost of added randomness. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-27]] Offline automated evals are one option beside online checks of production traces and manual review, which does not scale; offline automated ones give the tightest loop for hill-climbing. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-32]] One observed attempt is a single data point, while a good verifier must draw a decision boundary over many cases; human effort is best spent defining that boundary, since synthetic data still has big problems. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-33]] For now, real-world state should be turned synthetically into offline evals with a person checking each verifier, because a little human review is multiplied across thousands of trials. (sp-ryan-marten)
 - [[v-9r_m7KbYMFI-10]] The speaker guesses OpenAI moderates by embedding banned questions and flagging similar incoming ones, or by having the model check prompts against ethics standards, which amounts to moral hard-coding. (unattributed)
 - [[v-AQv3qRCG6Gw-03]] Maths answers, code tests and tool-use database state can be checked by code, but most real agent work, like writing reports, booking or handling a refund, has no clean best answer to check. (sp-will-brown)
+- [[v-AsBl48Wj6rs-04]] Grading only the end state is objective but blind to the path: an agent that skips getting the customer's explicit confirmation still scores full marks, so a passing score is necessary but not sufficient. (unattributed)
+- [[v-AsBl48Wj6rs-11]] A July 2025 audit found that an agent doing nothing passed 38% of Tau-bench airline tasks, because when policy forbids the request the answer key is simply the unchanged database. (unattributed)
+- [[v-AsBl48Wj6rs-12]] Fixed answer keys can also be too strict: Claude Opus 4.5 found a resolution the policy permits and was still marked wrong, like an exam key rejecting a correct but unusual proof. (unattributed)
 - [[v-Dnj2Gx-GSqo-01]] As models outgrow human expertise, oversight should come from teams pairing human raters with an AI assistant that critiques outputs, aiming to beat both lone humans and automatic AI raters. (sp-sophie-bridgers)
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
 - [[v-HA81b7XgmRw-14]] Scoring the same snippet 50 times gave widely varying results, and 15% of runs missed an obvious five-level nested loop because comments claimed it was optimised; deterministic syntax-tree checks should gate quality, not an LLM alone. (unattributed)
 - [[v-HPf3LeUWnxw-02]] Automated auditing with AI judges is promising but should be trusted cautiously: keep humans in the loop, measure how effective and aligned the tools are and where they fail, and scale up only with those guardrails. (unattributed)
 - [[v-KaMqK-YZUOg-12]] A reasoning monitor is an LLM judge whose input is written by the very model optimized against it, and research shows such judges can be swung by short universal phrases or even single tokens. (sp-pranay-mahendrakar)
+- [[v-NUd8fZvGC7A-09]] Agentic coding benchmarks such as SWE-bench and Terminal-Bench pair a task with a runnable environment and tests or a verifier, so success is judged by executing checks rather than reading the output. (unattributed)
+- [[v-NUd8fZvGC7A-10]] Coding benchmarks began with whatever was simplest to build and check, because a benchmark must above all have correct answers. (unattributed)
+- [[v-NUd8fZvGC7A-25]] Since real developers' judgment is the final test, eval environments should include the messiness of real codebases, sparse tests and abandoned code, even though clean data seems preferable. (unattributed)
+- [[v-NUd8fZvGC7A-28]] SWE-bench Pro grades each attempt with human-written tests kept hidden from the agent, run inside a Docker environment, selecting the tests needed to show the task is solved. (unattributed)
+- [[v-NUd8fZvGC7A-30]] Unit tests for new features often assume a specific class name, so a valid solution can fail; extra spec details narrow the solution space so any viable answer passes, keeping grading fair. (unattributed)
+- [[v-NUd8fZvGC7A-35]] Unit tests have been the coding verifier for too long; much coding work is answering questions or judging process and style, so new verifiers and rewards are needed beyond patches passing tests. (unattributed)
 - [[v-PB_y2A_K-18-27]] Red teaming and bug bounties are promising because expert stress-testing over long conversations surfaces harmful behavior that one-shot benchmarks miss, though they are less comprehensive than standardised tests. (unattributed)
 - [[v-PB_y2A_K-18-28]] Red-teaming efforts are hard to compare because they are not reported in a standard way; prescribing the testers' steps is undesirable, but standardising how results are reported is achievable. (unattributed)
 - [[v-S5kQRgJ-iug-03]] Passing automated checks is not enough to judge AI code: a senior engineer approved a PR full of suppressed errors because every automated gate was green. (unattributed)

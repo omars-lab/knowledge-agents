@@ -20,7 +20,11 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-7GW-9ug2nvw-30]] (claim, as "Terminal Bench")
+- [[v-NUd8fZvGC7A-09]] (claim, as "Terminal-Bench")
+- [[sp-alex-shaw]] (speaker, as "Terminal-Bench")
+- [[sp-ryan-marten]] (speaker, as "Terminal-Bench")
+- [[v-7GW-9ug2nvw]] (video, as "Terminal-Bench")
 
 ## Narrower
 

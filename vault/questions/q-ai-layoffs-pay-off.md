@@ -21,7 +21,7 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 59** (score 26): 8 separate speakers answer it; contested: 2 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Rank 24th of 59** (score 26): 8 separate speakers answer it; contested: 2 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-avi-goldfarb]], [[sp-daron-acemoglu]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
@@ -58,6 +58,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 - [[v-GY5YyPLfqp0-35]] Earning back $7 trillion needs about $1.2-1.5 trillion of yearly operating profit, roughly $2 trillion of revenue, which businesses can only find by cutting staff. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-36]] Since firms don't fire people for small savings, $2 trillion of AI revenue implies about $4 trillion of labor cut, roughly a tenth of the OECD's $40 trillion wage bill. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-40]] Middle managers won't train AI to replace themselves, so incumbent firms will lag, newcomers without that staff will displace them, and returns needing a tenth of Western jobs cut look out of reach. (sp-john-hempton)
+- [[v-R1O-lUKlAys-09]] Comparing raw AI time and cost to a human's suggests about 100 times faster and 500 times cheaper, but that ignores AI errors that a human must review and redo. (unattributed)
+- [[v-R1O-lUKlAys-10]] With a realistic try-then-human-review workflow, gains shrink to roughly 12% on speed and 18% on cost, rising to about 40 to 60% when the AI is allowed several attempts. (unattributed)
 - [[v-SHiZJf6hfjk-27]] A financial services executive described building AI systems that deliberately keep people in the workflow so skills don't decay and juniors can still grow into managers and partners. (unattributed)
 - [[v-SHiZJf6hfjk-29]] Dropping AI into one step of an unchanged workflow usually gives only small gains that may not justify the disruption; real payoff comes from redesigning the whole system. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-36]] Profits from automation reach many people through stocks, pensions and other investments, so the wealth gets spent rather than vanishing from the economy. (sp-avi-goldfarb)

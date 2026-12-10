@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 59** (score 28.3): 11 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1).
-- **Answered here by** 11 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-loubna-ben-allal]], [[sp-luke-alvoeiro]], [[sp-marah-abdin]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 20th of 59** (score 30.3): 12 separate speakers answer it; contested: 13 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1).
+- **Answered here by** 12 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-loubna-ben-allal]], [[sp-luke-alvoeiro]], [[sp-marah-abdin]], [[sp-ofir-press]], [[sp-pedram-razavi]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Jun 2024, last seen Jun 2024.
 - **Where it comes up most:** IBM Technology (4), YouTube (2), Hacker News (1), Tiny Technical Tutorials (1).
 - **What the links do:** 1 ask it, 1 discuss it, 7 answer it.
@@ -35,6 +35,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-AjmdDy7Rzx0-24]] Instead of fine-tuning a small model for extraction, structured generation can force its output to follow a JSON schema, for example turning a free-text complaint into a formatted GitHub issue in the browser. (sp-loubna-ben-allal)
 - [[v-KhYifX22yhE-06]] Orchestrated multi-step generation pipelines, reserved for valuable data like educational content, let synthetic data go beyond what a single teacher model could produce on its own. (sp-marah-abdin)
 - [[v-KhYifX22yhE-07]] When a generation task is too hard for the model it loses correctness and diversity, so breaking it into staged steps, like planning characters and plot before chapters, gives clearly better output. (sp-marah-abdin)
+- [[v-NUd8fZvGC7A-04]] Models trained with end-to-end RL are general rather than built for one product; a scaffold, interface and prompt are what adapt the same base model into a vibe-coding or autonomous agent. (unattributed)
+- [[v-NUd8fZvGC7A-05]] Much of the value in coding tools comes from the application layer's context engineering: packaging a representation of the whole codebase into the context window so the model does not start from zero each task. (unattributed)
 - [[v-h2E5jDR5OsY-14]] A single pretrained robot generalist, given detailed prompts and no fine-tuning, matched and sometimes beat earlier task-specific models fine-tuned with RL or imitation learning on throughput and success. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-18]] Customising models mostly happens through the context window because it is cheap and just works, while fine-tuning without losing capabilities is still an immature science. (unattributed)
 - [[v-kwSVtQ7dziU-19]] Changing a model's weights is riskier than changing its context because it alters the whole model and possibly its intelligence; continual learning and targeted fine-tuning remain under-developed. (sp-andrej-karpathy)
@@ -55,12 +57,15 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-AQZF_jJeMJs-15]] Models struggle with systems work because verifying numerical correctness is hard and hardware keeps changing; retraining for each new chip is wasteful, yet models cannot explore a new environment and fold lessons back into themselves. (unattributed)
 - [[v-AjmdDy7Rzx0-25]] Companies often default to large models, but on many tasks a fine-tuned small model is already decent, so paying much more for a few points of accuracy is unnecessary. (sp-loubna-ben-allal)
 - [[v-KhYifX22yhE-05]] In their ablations, swapping some repeated seed tokens for multi-style rephrasings consistently beat training on the repeated seeds, though cheap rephrasing pipelines depend heavily on seed quality. (sp-marah-abdin)
+- [[v-NUd8fZvGC7A-06]] Labs that own both the model and its coding scaffold can gather trajectories from real user patterns and retrain end to end, which the speaker credits for much of the recent jump in coding models. (unattributed)
 - [[v-RvkbPPZbPgc-04]] Following the bitter lesson, builders should give agents good tools and guidance and let them work it out, since context engineering itself will be absorbed into the models. (sp-jeff-huber)
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
+- [[v-XcuGS5vcPdU-04]] Instead of a lossy LLM query-rewriting step, Sierra post-trained its embedding model to read the conversation directly; recall rose and dropping the rewrite saved about 800 milliseconds. (sp-pedram-razavi)
 - [[v-a8-QsBHoH94-08]] A robot foundation model fine-tuned on data from another company's unfamiliar robot learned to make coffee with it, without the team knowing how that robot's actions were represented. (sp-chelsea-finn)
 - [[v-a8-QsBHoH94-15]] Pairing a small model with an external knowledge store is hard in practice: deciding what to offload is unclear, models sometimes ignore retrieved content, and the model still needs real intelligence to use it. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-16]] Top robot performance on a given task still requires per-task fine-tuning, which means the model is not truly general purpose for what you want it to do. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-18]] A single pretrained generalist robot model, used out of the box, matched or beat earlier specialists fine-tuned with RL or imitation for coffee making and box building. (sp-chelsea-finn)
+- [[v-cb-5al2__wA-12]] Training on GAIA's roughly 165 human step traces would be too small and narrow to teach general tool use; what models need is resilience to errors, timeouts and bad search results. (unattributed)
 - [[v-h2E5jDR5OsY-13]] Top robot performance today still needs per-task fine-tuning, which means the model is not truly general and may lose earlier capabilities once adapted. (sp-chelsea-finn)
 - [[v-k1t2xyWMUdY-20]] Agents do better when tasks are reshaped to suit them, for example through a command line rather than a browser, so building harnesses and interfaces closer to their training is a promising direction. (unattributed)
 - [[v-kIvjiH8yJoU-14]] Beyond helping people look past the numbers, pairwise Elo judging can serve as an automatic signal for evolving and improving deep research agents. (sp-fernando-rejon-barrera)

@@ -33,6 +33,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 
 ### Disagrees
 
+- [[v-cb-5al2__wA-08]] Models said to beat doctors on exams could not even run a web search and find requested information, so exam-style scores overstate practical, step-by-step competence. (unattributed)
 - [[v-jQcsVk0KWiQ-03]] Current models can backtrack a little but struggle to restart a failing plan or split a hard task into tractable subtasks; training on math problem solving does not teach this, so it must be added deliberately. (sp-nathan-lambert)
 - [[v-k2ZLQC8P7dc-03]] In unverifiable domains like essay writing, reasoning models will improve very slowly or stall, because the LLM stack depends on costly expert-annotated training data there. (sp-francois-chollet)
 - [[v-k2ZLQC8P7dc-06]] The economic-automation version of AGI will probably arrive before human-level learning efficiency, since current technology can already automate verifiable domains, while efficient learning on arbitrary tasks needs a different approach. (sp-francois-chollet)
@@ -44,6 +45,7 @@ Much recent progress comes from rewarding models on tasks where an answer can be
 - [[v-AQv3qRCG6Gw-04]] Hand-built benchmarks of a few hundred expert tasks do not scale to open-ended work, generalizing outside the training distribution is ill-defined, and RL on a loose reward proxy invites reward hacking. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-10]] Supervision can come free by working backwards: start from a known solution, such as a document answer or a merged PR, then hide it so the model must find it, verifying the easy problem to train the hard one. (sp-will-brown)
 - [[v-AQv3qRCG6Gw-11]] Simulators of tools and web apps, grounded in production traces, give full control of the back end, so the answer can be planted and checked even when the real deployment cannot be verified. (sp-will-brown)
+- [[v-R1O-lUKlAys-13]] Despite its limits, a benchmark of everyday professional tasks is valuable because it moves away from academic science, maths and coding tests. (unattributed)
 - [[v-h2E5jDR5OsY-10]] A robot trained with the same recipe folded laundry in a home it had never seen, handling new clothing items while staying reliable. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-15]] Coached step by step in language, the generalist robot model put a sweet potato in an air fryer, an appliance almost absent from its data, with no demonstrations of that task. (sp-chelsea-finn)
 - [[v-h2E5jDR5OsY-16]] A robot arm with no laundry data at all folded a shirt using skills learned on a very different robot, which the team took as strong evidence of compositional generalization. (sp-chelsea-finn)

@@ -47,6 +47,7 @@ Labs train on data written by paid experts and, more and more, on data produced 
 - [[v-KhYifX22yhE-02]] Organic text hides much of what could teach a model; synthetic data pulls out implicit reasoning, planning and structure and presents it more usefully. (sp-marah-abdin)
 - [[v-KhYifX22yhE-03]] Synthetic data made up 13% of the pre-training mix for their smaller open model, and their synthetic corpus has grown to about six trillion tokens. (sp-marah-abdin)
 - [[v-KhYifX22yhE-04]] Favoring a small set of high-quality data worked at small scale, but larger training budgets forced repetition of that data, saturating the model early; rephrased synthetic versions eased the token-uniqueness problem. (sp-marah-abdin)
+- [[v-cb-5al2__wA-15]] A model could generate many GAIA-like tasks by visiting random websites and files and inventing questions, and training on them is a promising way to make agents more consistent at browsing and tool use. (unattributed)
 
 ### Adds nuance
 

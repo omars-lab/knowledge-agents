@@ -20,8 +20,8 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 47th of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-diyi-yang]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-martin-keen]].
+- **Rank 44th of 59** (score 18): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 36 web links (Hacker News 19, YouTube 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Answered here by** 6 speakers: [[sp-diyi-yang]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-margaret-anne-storey]], [[sp-martin-keen]], [[sp-mengqi-yuan]].
 - **On the web** (checked 2026-11-28): 36 relevant links: Hacker News 19, arXiv 1, YouTube 16. First seen Aug 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (19), YouTube (9), arXiv cs.AI (1), Simon Scrapes (1).
 - **What the links do:** 0 ask it, 13 discuss it, 23 answer it.
@@ -40,6 +40,7 @@ Approving every step makes an agent slow; approving none makes it risky. Where i
 
 ### Adds nuance
 
+- [[v-1J7B2-SGV_U-02]] Unlike its predecessor, the new benchmark lets the agent ask a simulated user for clarification or missing facts, treating knowing when to ask as part of the skill being tested. (sp-mengqi-yuan)
 - [[v-4LINhsEZEDI-02]] Two key control points in an agent loop are who sets the goal and who decides the goal is met; often, though not always, both fall to a human. (sp-martin-keen)
 - [[v-4LINhsEZEDI-03]] When a task is fuzzy or lacks a measurable finish line, a person should start the loop and judge each round, but this interactive style scales poorly for repetitive work. (sp-martin-keen)
 - [[v-4LINhsEZEDI-04]] A delegated loop gives the agent a goal plus an explicit stopping condition, such as a green build, which an AI check enforces; a human only reviews the finished result. (sp-martin-keen)

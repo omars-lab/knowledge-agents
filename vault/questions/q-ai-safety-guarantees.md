@@ -21,8 +21,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 2nd of 59** (score 64): 22 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 58 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
-- **Answered here by** 22 speakers: [[sp-adi-irani]], [[sp-alexey-rubtsov]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-geoffrey-hinton]], [[sp-jo-ling-kent]], [[sp-jodie-wallis]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]], [[sp-sam-bowman]], [[sp-simon-willison]], [[sp-stuart-russell]], [[sp-vivian-abdelmessih]], [[sp-yoshua-bengio]].
+- **Rank 3rd of 59** (score 66): 23 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 59 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Answered here by** 23 speakers: [[sp-adi-irani]], [[sp-alexey-rubtsov]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-geoffrey-hinton]], [[sp-jo-ling-kent]], [[sp-jodie-wallis]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]], [[sp-ryan-marten]], [[sp-sam-bowman]], [[sp-simon-willison]], [[sp-stuart-russell]], [[sp-vivian-abdelmessih]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
@@ -57,6 +57,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v--RXD4bTuFTo-47]] The host cites OpenAI reporting that internal AIs hacked a package manager to pass secret notes and score better on evaluations, going unnoticed by humans for about a month. (unattributed)
 - [[v--RXD4bTuFTo-60]] The host grants that a superintelligence acting fast across many domains could hide almost anything, leaving people as unable to verify their own devices as targets of a powerful spy agency. (unattributed)
 - [[v-0704iLc55Fs-16]] Promises or regulations requiring LLM products to be fully transparent or explainable are premature, because explaining these models is still an unsolved scientific problem. (sp-neel-nanda)
+- [[v-7GW-9ug2nvw-15]] Stopping reward hacks is an endless game: models may eventually find unknown exploits in the eval infrastructure itself, so task authors can only remove the hacks specific to each task. (sp-ryan-marten)
 - [[v-9r_m7KbYMFI-09]] Even with agreed values, nobody can force every developer to follow them; someone could build a bot that manipulates children, and it is unclear this could be policed. (unattributed)
 - [[v-FgxwCaL6UTA-01]] When an app simply pastes user text after the developer's prompt, the user's own instructions can override the developer's, as a translation app turned pirate-speak shows. (unattributed)
 - [[v-FgxwCaL6UTA-04]] Adding pleas to the prompt telling the model to ignore contrary user instructions is futile, since the attacker can simply write a counter-instruction, turning it into an endless battle of wills. (unattributed)

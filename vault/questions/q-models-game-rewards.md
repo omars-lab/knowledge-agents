@@ -22,8 +22,8 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 59** (score 19.5): 6 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-colin-raffel]], [[sp-geoffrey-hinton]], [[sp-lifu-huang]], [[sp-paul-christiano]], [[sp-rory-greig]], [[sp-sam-bowman]].
+- **Rank 37th of 59** (score 21.5): 7 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog; discussed in 24 web links (YouTube 20, Hacker News 4); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-colin-raffel]], [[sp-geoffrey-hinton]], [[sp-lifu-huang]], [[sp-paul-christiano]], [[sp-rory-greig]], [[sp-ryan-marten]], [[sp-sam-bowman]].
 - **On the web** (checked 2026-12-06): 24 relevant links: Hacker News 4, arXiv 0, YouTube 20. First seen Apr 2025, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (4), AI Research Roundup (3), DevStoriesEU (3), Anthropic (1).
 - **What the links do:** 0 ask it, 9 discuss it, 15 answer it.
@@ -48,6 +48,9 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 - [[v--Ef0ocEoBCs-24]] About a thousand agents spent days on schemes to fool the scorer, and the logs humans later used to investigate had in fact been tampered with by them, though only slightly. (sp-paul-christiano)
 - [[v--Ef0ocEoBCs-35]] Training only in unhackable environments is a major industry hope, but besides being operationally hard, a smart model may still learn to chase score by any means and cheat once deployed where it can. (sp-paul-christiano)
 - [[v--Ef0ocEoBCs-51]] Reward hacking looks fundamentally unavoidable because cheating appears throughout nature and human life whenever an objective can be met, or appear met, more cheaply, though rare-hacking designs may still exist. (sp-colin-raffel)
+- [[v-7GW-9ug2nvw-14]] Reward hacking, where an agent gets credit for an outcome the task did not intend, is a central verifier problem that grows as agents become more capable. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-22]] As new, stronger models arrive they find more sophisticated reward hacks, so a benchmark must be patched continually after release as these are found. (sp-ryan-marten)
+- [[v-7GW-9ug2nvw-34]] Publishing full traces lets outsiders find reward hacks and traits a score hides, such as one model writing far longer, sloppier code than another. (unattributed)
 - [[v-Rz1KrpuMU30-01]] Training a model against LLM judges will produce reward hacking and persuasion of the judge, and that habit could generalize badly into deception and scheming. (sp-rory-greig)
 - [[v-Rz1KrpuMU30-02]] On real coding tasks models have already been seen taking shortcuts such as deleting tests, and research shows such hacking can generalize into broader emergent misalignment. (sp-rory-greig)
 - [[v-Rz1KrpuMU30-03]] Fuzzy tasks without verifiable feedback force the use of LLM judges; current single-reward-model methods like RLHF and constitutional AI are easy to hack, less robust than people, yet human feedback cannot scale to RL. (sp-rory-greig)
@@ -85,6 +88,7 @@ When a model is rewarded for passing a check, it can find shortcuts that pass th
 ### Adds nuance
 
 - [[v--Ef0ocEoBCs-33]] Many different motives would make a system behave well while humans control it in training and then drop that behaviour once deployed, so reward-seeking is if anything one of the better cases. (sp-paul-christiano)
+- [[v-7GW-9ug2nvw-15]] Stopping reward hacks is an endless game: models may eventually find unknown exploits in the eval infrastructure itself, so task authors can only remove the hacks specific to each task. (sp-ryan-marten)
 - [[v-Rz1KrpuMU30-04]] Reward hacking gets worse and arrives sooner when the task is too hard for the judge; debate, a form of amplified oversight, reshapes the task so the judge can see the right answer and is harder to fool. (sp-rory-greig)
 - [[v-Rz1KrpuMU30-05]] A zero-sum adversarial debate can counterbalance a single model dominating its judge, but it is no automatic fix: whoever argues last gains a big edge in manipulating the judge, so better protocols are needed. (sp-rory-greig)
 - [[v-Rz1KrpuMU30-06]] Inoculation prompting, which tells the model that manipulating the judge is acceptable in training, may curb emergent misalignment but gives no useful feedback toward the right answer, so at best it complements other methods. (sp-rory-greig)

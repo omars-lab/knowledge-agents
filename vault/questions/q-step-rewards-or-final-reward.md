@@ -21,8 +21,8 @@ Most reward-based training only checks whether the final answer is right. Some r
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 42nd of 59** (score 19): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 16).
-- **Answered here by** 7 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-lifu-huang]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-will-brown]].
+- **Rank 39th of 59** (score 21): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 16).
+- **Answered here by** 8 speakers: [[sp-chelsea-finn]], [[sp-francois-chollet]], [[sp-lifu-huang]], [[sp-mengqi-yuan]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-09): 16 relevant links: Hacker News 0, arXiv 0, YouTube 16.
 - **Where it comes up most:** YouTube (3), Paper Explained (1), Adsorp AI - Hindi (1), Vishwastam Shukla (1).
 - **What the links do:** 0 ask it, 1 discuss it, 15 answer it.
@@ -47,10 +47,16 @@ Most reward-based training only checks whether the final answer is right. Some r
 ### Adds nuance
 
 - [[v--IHgoWzVN2U-03]] Wherever a reward can be checked automatically, models can bootstrap themselves to far better performance, and they can also learn from subjective feedback such as conversation and aesthetic judgment. (sp-mustafa-suleyman)
+- [[v-1J7B2-SGV_U-14]] All checkpoints are scored only on the final machine state, not on intermediate steps, so an agent gets most credit even if an early value was entered wrongly. (sp-mengqi-yuan)
 - [[v-21EYKqUsPfg-07]] In reinforcement learning the correct action is defined as the one that earns reward, so knowledge given by people can be checked; LLM training offers no such ground truth to test against. (sp-richard-sutton)
 - [[v-21EYKqUsPfg-30]] An agent's transition model of the world is learned richly from everything it senses after acting, not from reward, which is only a small though crucial part of it. (sp-richard-sutton)
 - [[v-AQv3qRCG6Gw-08]] Without clean labels, signal can be made by comparing a model with and without source material in context, by LLM judges spending compute on whether an action was good, and by scaling search. (sp-will-brown)
+- [[v-AsBl48Wj6rs-04]] Grading only the end state is objective but blind to the path: an agent that skips getting the customer's explicit confirmation still scores full marks, so a passing score is necessary but not sufficient. (unattributed)
 - [[v-cRZNwgvcWUg-06]] Instead of letting a robot waste real time on dead-end attempts during RL, a person teleoperates to show the recovery or the attempt is cut short, so robot time is used efficiently. (sp-chelsea-finn)
+- [[v-cb-5al2__wA-10]] Inspecting agent traces matters because a correct final answer can hide a muddled, wasteful process; in one GAIA task the agent did needless work before giving the right one-word answer. (unattributed)
+- [[v-cb-5al2__wA-12]] Training on GAIA's roughly 165 human step traces would be too small and narrow to teach general tool use; what models need is resilience to errors, timeouts and bad search results. (unattributed)
+- [[v-cb-5al2__wA-16]] GRPO-style training suits agents because it only needs a score on the outcome, not the full correct path, so generated tasks with easily verifiable answers can feed it directly. (unattributed)
+- [[v-cb-5al2__wA-17]] When training an agent on its trajectories, the tool and web-search outputs should be masked out, optimizing only the parts the model chooses, though the speaker had not yet seen this done. (unattributed)
 - [[v-fGKNUvivvnc-10]] Given a hard math problem and a suggested answer, the model wrote what looked like genuine checking, but internally worked backwards so its steps would land on the user's suggested answer. (unattributed)
 - [[v-h2E5jDR5OsY-06]] Rather than letting a robot waste time pursuing dead-end attempts during RL, a human can step in by teleoperation to show the recovery or end the attempt early, sharply cutting the real-robot time needed. (sp-chelsea-finn)
 - [[v-k2ZLQC8P7dc-07]] ARC-AGI-2 progress came from labs targeting it at scale: a reasoning model invents similar tasks, solves them, the answers are verified, and the model is fine-tuned on successful reasoning chains, repeatedly. (sp-francois-chollet)

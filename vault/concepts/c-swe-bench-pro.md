@@ -20,7 +20,16 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
-_No public note mentions it yet._
+- [[v-0HaUD_olwQU-12]] (claim, as "SWE-bench Pro")
+- [[v-0HaUD_olwQU-14]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-19]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-20]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-23]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-27]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-28]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-29]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A-33]] (claim, as "SWE-bench Pro")
+- [[v-NUd8fZvGC7A]] (video, as "SWE-Bench Pro")
 
 ## Narrower
 

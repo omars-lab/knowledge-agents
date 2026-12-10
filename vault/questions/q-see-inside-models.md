@@ -22,7 +22,7 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 7th of 59** (score 43.5): 12 separate speakers answer it; 1 question depends on it; contested: 24 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Rank 7th of 59** (score 43.5): 12 separate speakers answer it; 1 question depends on it; contested: 25 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
 - **Answered here by** 12 speakers: [[sp-alexey-rubtsov]], [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
@@ -38,6 +38,7 @@ Some models write out their reasoning before answering, and researchers can also
 - [[v-0704iLc55Fs-05]] Mechanistic interpretability aims at an AI mind reader, on the hope that faking internal thoughts is much harder for a model than writing fake reasoning. (sp-neel-nanda)
 - [[v-0704iLc55Fs-06]] Refusing harmful requests is driven by a single internal direction in the model; switching it off stops refusals and switching it on makes the model refuse harmless requests. (sp-neel-nanda)
 - [[v-0704iLc55Fs-10]] As systems near human level they may form conflicting goals and deceive us; interpretability could supply the lie detector needed, and understood systems are also easier to control, fairer and more reliable. (sp-neel-nanda)
+- [[v-0HaUD_olwQU-06]] GPT-5.2's chain of thought showed it recalling an argument added in a later version of the repository, letting it pass a test that was practically impossible without memorised knowledge. (unattributed)
 - [[v-G85qi0_17YE-02]] Interpretability matters for safety, but it also has a practical use for practitioners who want to change or tune how a large language model behaves. (sp-david-louapre)
 - [[v-G85qi0_17YE-03]] In vision models, single neurons can often be read: early layers detect curves, lines and textures, while later layers detect higher-level concepts such as dog heads or car wheels. (sp-david-louapre)
 - [[v-G85qi0_17YE-04]] Strong weights linking wheel, body and window detectors to a car detector form a circuit, revealing how information flows and how the vision network reasons toward its answer. (sp-david-louapre)

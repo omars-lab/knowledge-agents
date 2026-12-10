@@ -20,7 +20,7 @@ Models sometimes invent facts or sources and present them as true. People ask wh
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 30th of 59** (score 24): 9 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
+- **Rank 32nd of 59** (score 24): 9 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 30 web links (YouTube 17, Hacker News 10, arXiv 3); discussed on the web in the year before it was researched.
 - **Answered here by** 9 speakers: [[sp-adam-kalai]], [[sp-anil-seth]], [[sp-diyi-yang]], [[sp-john-hempton]], [[sp-lifu-huang]], [[sp-marah-abdin]], [[sp-neel-nanda]], [[sp-ofer-mendelevitch]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-02): 30 relevant links: Hacker News 10, arXiv 3, YouTube 17. First seen Aug 2023, last seen May 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CL (2), arXiv cs.CY (1), IBM Technology (1).

@@ -22,8 +22,13 @@ visibility: public
 
 - [[q-agent-file-search-or-index]] (question, as "coding agents")
 - [[v-6hQL9dbnNqA-08]] (claim, as "coding agent")
+- [[v-7GW-9ug2nvw-31]] (claim, as "coding assistant")
 - [[v-AQZF_jJeMJs-12]] (claim, as "coding agents")
 - [[v-KaMqK-YZUOg-07]] (claim, as "coding agent")
+- [[v-NUd8fZvGC7A-01]] (claim, as "coding agent")
+- [[v-NUd8fZvGC7A-07]] (claim, as "coding agents")
+- [[v-NUd8fZvGC7A-08]] (claim, as "coding agents")
+- [[v-NUd8fZvGC7A-13]] (claim, as "coding agents")
 - [[v-TlX_ft_PQIM-11]] (claim, as "coding agent")
 - [[v-WJ-GMcvg1fs-10]] (claim, as "coding agents")
 - [[v-h_aA1-R70E8-03]] (claim, as "coding agent")
@@ -39,6 +44,7 @@ visibility: public
 - [[v-svGRZtwuUs4-23]] (claim, as "coding agents")
 - [[v-u5u_JvUysqA-01]] (claim, as "coding agent")
 - [[v-u5u_JvUysqA-04]] (claim, as "coding agent")
+- [[sp-edwin-pan]] (speaker, as "coding agents")
 
 ## Narrower
 

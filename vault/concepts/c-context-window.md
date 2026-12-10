@@ -22,6 +22,9 @@ visibility: public
 
 - [[q-long-context-vs-retrieval]] (question, as "context window")
 - [[v-21EYKqUsPfg-28]] (claim, as "context window")
+- [[v-NUd8fZvGC7A-05]] (claim, as "context window")
+- [[v-NUd8fZvGC7A-11]] (claim, as "long context")
+- [[v-NUd8fZvGC7A-32]] (claim, as "long context")
 - [[v-RvkbPPZbPgc-02]] (claim, as "context window")
 - [[v-UM6sFg_jdlE-08]] (claim, as "context window")
 - [[v-UM6sFg_jdlE-10]] (claim, as "context window")
@@ -29,6 +32,7 @@ visibility: public
 - [[v-UabBYexBD4k-02]] (claim, as "long context")
 - [[v-UabBYexBD4k-05]] (claim, as "long context")
 - [[v-UabBYexBD4k-10]] (claim, as "long context")
+- [[v-XcuGS5vcPdU-03]] (claim, as "context window")
 - [[v-Z0x99Uu4rJc-01]] (claim, as "context window")
 - [[v-Z0x99Uu4rJc-06]] (claim, as "long context")
 - [[v-Z0x99Uu4rJc-07]] (claim, as "long context")

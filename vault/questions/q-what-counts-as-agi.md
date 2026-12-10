@@ -22,7 +22,7 @@ Labs and critics use the term AGI loosely. What test or line would show a system
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 59** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
+- **Rank 36th of 59** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (Hacker News 10, YouTube 10, arXiv 5); discussed on the web in the year before it was researched.
 - **Answered here by** 8 speakers: [[sp-alex-lebrun]], [[sp-david-chalmers]], [[sp-francois-chollet]], [[sp-gary-marcus]], [[sp-ian-bremmer]], [[sp-mark-chen]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web** (checked 2026-11-29): 25 relevant links: Hacker News 10, arXiv 5, YouTube 10. First seen Jan 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.AI (4), arXiv cs.CY (1), GZERO Media (1).

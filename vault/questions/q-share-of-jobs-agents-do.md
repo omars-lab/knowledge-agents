@@ -21,8 +21,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 59** (score 46.5): 17 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 17 speakers: [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-daron-acemoglu]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-ofir-press]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
+- **Rank 6th of 59** (score 48.5): 18 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 14 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 18 speakers: [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-daron-acemoglu]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-mengqi-yuan]], [[sp-ofir-press]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -42,6 +42,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-10]] The speaker doubts AI will take millions of jobs; the bigger worry is misuse, such as AI seizing weapons or running cyberattacks, which needs guardrails and security safeguards. (sp-gagan-biyani)
 - [[v-FLzgjCAXoks-05]] Expect heavy AI investment and rushed rollouts that disappoint, because firms caught in the hype will undervalue what their human staff did and overrate what AI can handle. (sp-daron-acemoglu)
+- [[v-MgCh6Mosb8c-03]] Frontier models beat experts on exam-style problems cheaply, yet the best agents still cannot run substantial projects alone, replace human labour, or reliably do low-skill computer work like remote executive assistance. (unattributed)
 - [[v-PB_y2A_K-18-02]] Unlike a human who passes the bar, an AI that aces the exam cannot simply be dropped into a law firm to replace a lawyer, because AI ability is not one ladder where hard skills imply easy ones. (unattributed)
 - [[v-SHiZJf6hfjk-28]] Fully automating a job is hard: the automatic telephone switch dated from the 1890s, yet the last traditional US operator lost the job only in 1978. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
@@ -54,6 +55,8 @@ Studies built on US government job data give very different numbers. Some measur
 
 ### Adds nuance
 
+- [[v-0HaUD_olwQU-17]] GDPval tests agents on white-collar work across about 15 professions; because grading needs deep domain knowledge, practitioners were hired to write tasks, gold answers and rubrics. (unattributed)
+- [[v-1J7B2-SGV_U-16]] The benchmark targets everyday work and daily-life apps; specialist software used in medicine, law or finance is not covered, so scores say little about agents in expert jobs. (sp-mengqi-yuan)
 - [[v-4e3Gd7CruCU-09]] The speaker rejects the view that AI will replace all humans within five years and expects physical robotics to take longer than most forecasts, because hardware in the real world is much harder. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-11]] Automation that touches human safety moves very slowly: cockpit automation research from 2009 has changed little, and planes still fly much as they did 18 years ago. (sp-lyn-alden)
 - [[v-4e3Gd7CruCU-12]] Working 98% of the time is not enough; reliably handling the last 2% of edge cases is what makes automation economic, which is why self-driving stays 'two years out' and robot vacuums remain uncommon. (sp-lyn-alden)
@@ -76,7 +79,12 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-GY5YyPLfqp0-11]] He would not yet entrust money to a fund with no humans in the loop and distrusts heavily AI-driven firms, because an agent is only as good as whoever trained it. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-39]] His agent could replace him on deposit analysis only after days spent loading it with his own expertise and examples; without an expert's knowledge built in, it does not work. (sp-john-hempton)
 - [[v-IhizZJBfJCY-10]] Only about 10,000 of nearly 300,000 firms studied had hired staff to integrate generative AI, so most companies are still far from real AI adoption. (sp-jon-krohn)
+- [[v-MgCh6Mosb8c-02]] If that trend holds, within ten years agents could independently handle a large share of software tasks that now take people days or weeks. (unattributed)
 - [[v-PB_y2A_K-18-06]] The task-horizon results mostly cover software engineering, a narrow slice of work, and a human task taking a month includes waiting, data gathering and other activities an AI does not do. (unattributed)
+- [[v-R1O-lUKlAys-02]] GDPval draws tasks from occupations in the nine US sectors contributing most to GDP, based on real work products professionals make, then vets them heavily for quality and realism. (unattributed)
+- [[v-R1O-lUKlAys-06]] Counting wins and ties against industry experts, Claude Opus 4.1 scored about 47% and GPT-5 with high thinking about 38%, where 50% would mean parity with an expert. (unattributed)
+- [[v-R1O-lUKlAys-11]] GDPval's main limit is that its tasks are isolated, one-shot jobs, not end-to-end workflows chaining many tasks toward a larger goal. (unattributed)
+- [[v-R1O-lUKlAys-12]] The tasks also skip tacit unwritten knowledge, proprietary software, teamwork and back-and-forth interaction, so scores overstate how much of a real job models can handle. (unattributed)
 - [[v-RlTgexaFKF8-01]] A task-level split treats documentation, data analysis and digital content as work AI can take on, while physical work, leadership and direct care stay human, so most jobs mix both. (unattributed)
 - [[v-RlTgexaFKF8-02]] How much AI will change a job is a separate question from whether the job survives; many occupations are expected to evolve under AI rather than vanish. (unattributed)
 - [[v-RlTgexaFKF8-03]] Even if occupations with higher AI exposure show falling employment, that link is only a correlation and does not prove AI caused the decline. (unattributed)
