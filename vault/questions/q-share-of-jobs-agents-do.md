@@ -21,8 +21,8 @@ Studies built on US government job data give very different numbers. Some measur
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 6th of 59** (score 42.5): 15 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 15 speakers: [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-ofir-press]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
+- **Rank 6th of 59** (score 46.5): 17 separate speakers answer it; 3 questions depend on it; contested: 1 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 15, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 17 speakers: [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-daron-acemoglu]], [[sp-ed-zitron]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-john-robert]], [[sp-jon-krohn]], [[sp-ken-goldberg]], [[sp-lyn-alden]], [[sp-mark-chen]], [[sp-ofir-press]], [[sp-sabrina-ramonov]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-01): 16 relevant links: Hacker News 1, arXiv 0, YouTube 15. First seen Apr 2026, last seen Apr 2026.
 - **Where it comes up most:** BclarkCodes (2), Hacker News (1), IQByte (1), The AI Daily Brief: Artificial Intelligence News (1).
 - **What the links do:** 0 ask it, 14 discuss it, 2 answer it.
@@ -41,6 +41,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-CkA1zF6QB-s-07]] AI is not replacing engineers; it will create new kinds of jobs, and within 5 to 10 years there may be a talent shortage because part of society declines to learn AI. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-09]] Directing hundreds of autonomous agents will not just work: agents produce poor results whenever their context goes stale, so people must supply goals, context and surrounding infrastructure, making orchestration a major job. (sp-gagan-biyani)
 - [[v-CkA1zF6QB-s-10]] The speaker doubts AI will take millions of jobs; the bigger worry is misuse, such as AI seizing weapons or running cyberattacks, which needs guardrails and security safeguards. (sp-gagan-biyani)
+- [[v-FLzgjCAXoks-05]] Expect heavy AI investment and rushed rollouts that disappoint, because firms caught in the hype will undervalue what their human staff did and overrate what AI can handle. (sp-daron-acemoglu)
 - [[v-PB_y2A_K-18-02]] Unlike a human who passes the bar, an AI that aces the exam cannot simply be dropped into a law firm to replace a lawyer, because AI ability is not one ladder where hard skills imply easy ones. (unattributed)
 - [[v-SHiZJf6hfjk-28]] Fully automating a job is hard: the automatic telephone switch dated from the 1890s, yet the last traditional US operator lost the job only in 1978. (sp-avi-goldfarb)
 - [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
@@ -49,6 +50,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-04]] Per McKinsey's 2025 survey, most firms use AI somewhere but most remain in pilots: about 30 percent scaled it, 39 percent see any bottom-line effect, and under 10 percent run agents at scale. (unattributed)
 - [[v-YwVAutLjmxo-07]] On the Remote Labor Index of 240 real paid freelance projects, the best AI finished only about 2.5 percent to a professional standard. (unattributed)
 - [[v-YwVAutLjmxo-14]] No job is AI-proof; the near term is augmented work, so the valuable skills are judgment ones such as checking AI output, spotting its errors with domain knowledge and supplying missing context. (unattributed)
+- [[v-Z8K-Np6HCWE-08]] For now AI displaces tasks rather than whole jobs: very few jobs can be done entirely by AI, so research focuses on which tasks get replaced. (sp-anton-korinek)
 
 ### Adds nuance
 
@@ -84,6 +86,7 @@ Studies built on US government job data give very different numbers. Some measur
 - [[v-YwVAutLjmxo-08]] AI already handles simple jobs like generating images, basic audio edits and simple reports, but fails at complex multi-step work, tool use and detailed specs, still inventing 5 to 20 percent of complex outputs. (unattributed)
 - [[v-YwVAutLjmxo-09]] Stability AI's founder predicts screen-based jobs will be replaceable by AI within two to three years at about $1,000 a year, with that cost falling tenfold each year toward $100. (unattributed)
 - [[v-YwVAutLjmxo-12]] Successful AI rollouts look like a hybrid model: AI takes the routine bulk of cases while a smaller group of people handles the complex ones needing empathy and judgment. (unattributed)
+- [[v-Z8K-Np6HCWE-04]] Only about 10 to 20 percent of the economy is purely cognitive, so superhuman thinking alone would not cause a dramatic growth takeoff; the big prize, and investment, will be in automating physical work. (sp-anton-korinek)
 - [[v-aI7XknJJC5Q-05]] AI-written work often looks polished yet contains errors people miss; about half of CNET's first 75 AI-written articles had mistakes editors did not catch, the so-called workslop problem. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-19]] A recently reported study found AI systems could actually do only about 2.5 percent of the jobs people tried them on, far below the hopes driving chip demand. (sp-gary-marcus)
 - [[v-ayF1OJEU8mA-15]] AI should be used as an assistant that automates tasks, not a replacement for the person, which means its work always needs to be watched. (sp-john-robert)

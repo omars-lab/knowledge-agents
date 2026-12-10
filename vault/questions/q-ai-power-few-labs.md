@@ -22,13 +22,25 @@ Some worry that one lab's model could take over much of the office work other fi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 57th of 59** (score 0): no answers, dependents or weight yet.
-- **Answered here by** nobody yet: no claim in our sources answers it.
+- **Rank 53rd of 59** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 5 speakers: [[sp-anton-korinek]], [[sp-colin-raffel]], [[sp-daron-acemoglu]], [[sp-sinead-bovell]], [[sp-vivian-abdelmessih]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-power-few-labs`.
 
 ## Answers
 
-_No claims answer this yet._
+### Agrees
+
+- [[v--Ef0ocEoBCs-02]] As banks and insurers adopt AI, they grow dependent on a handful of technology providers whose systems are becoming essential to the economy, raising accountability and shared-failure concerns. (sp-vivian-abdelmessih)
+- [[v--Ef0ocEoBCs-58]] The moderator notes that frontier capability sits with a handful of companies in two countries, so it is clear who would need to coordinate on alignment. (sp-sinead-bovell)
+- [[v-FLzgjCAXoks-06]] Markets are essential for innovation but fail on distribution and on the direction of technology; leaving AI to the market really means leaving it to Google, Facebook, Amazon, Microsoft and OpenAI. (sp-daron-acemoglu)
+- [[v-FLzgjCAXoks-07]] The giant tech firms shaping the future of work act on their own ideology, priorities and profit models, so no self-correcting market will fix the problems AI raises. (sp-daron-acemoglu)
+- [[v-FLzgjCAXoks-09]] Because AI sits in the hands of a few people and companies, it gives them lopsided control over how information is shaped and presented, which threatens democracy. (sp-daron-acemoglu)
+- [[v-Z8K-Np6HCWE-15]] A few executives at a few powerful firms are making AI risk decisions for all of humanity, keeping most of the gains if they win while everyone bears the loss: a textbook externality. (sp-anton-korinek)
+
+### Adds nuance
+
+- [[v--Ef0ocEoBCs-61]] Concentration of frontier AI cannot be relied on for coordination, because the harmful behaviours seen may also arise in much smaller models as capability per size keeps rising. (sp-colin-raffel)
+- [[v-FLzgjCAXoks-01]] Who gains from AI is not settled in advance: history shows past technological breakthroughs sometimes brought broad prosperity and sometimes became tools a small elite used against everyone else. (sp-daron-acemoglu)
 
 ## Depended on by
 

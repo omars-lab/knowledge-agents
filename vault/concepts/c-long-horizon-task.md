@@ -21,6 +21,7 @@ visibility: public
 ## Mentioned in
 
 - [[q-agent-reliability]] (question, as "many-step tasks")
+- [[v--Ef0ocEoBCs-48]] (claim, as "long-horizon tasks")
 
 ## Narrower
 

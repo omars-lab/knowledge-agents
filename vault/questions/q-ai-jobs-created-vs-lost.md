@@ -21,8 +21,8 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 59** (score 30.5): 9 separate speakers answer it; 1 question depends on it; contested: 5 agree, 5 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 9 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
+- **Rank 13th of 59** (score 34.5): 11 separate speakers answer it; 1 question depends on it; contested: 5 agree, 14 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 11 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-anton-korinek]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-daron-acemoglu]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 
 ## Answers
@@ -37,10 +37,19 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 
 ### Disagrees
 
+- [[v-FLzgjCAXoks-03]] On its current path AI will mostly be used to monitor workers, cut their autonomy and automate them away, deepening inequality unless society changes course. (sp-daron-acemoglu)
+- [[v-FLzgjCAXoks-04]] Over the past forty years digital technologies widened inequality because they automated and displaced workers without creating new kinds of work for those same people. (sp-daron-acemoglu)
 - [[v-GY5YyPLfqp0-03]] Once AI is hooked up to robots, the speaker expects not only accountants and financial analysts but tradespeople such as carpenters to lose their job security. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-35]] Earning back $7 trillion needs about $1.2-1.5 trillion of yearly operating profit, roughly $2 trillion of revenue, which businesses can only find by cutting staff. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-41]] Eventually AI will displace more than a tenth of jobs, and if it can do nearly everything he cannot see how a capitalist economy would be organized. (sp-john-hempton)
 - [[v-SHiZJf6hfjk-01]] A clip argues AI will push millions of white-collar workers out of work within about 18 months, hollowing out local spending and entry-level hiring and leaving most of the population behind. (unattributed)
+- [[v-Z8K-Np6HCWE-01]] Once AI and robots can copy labor as easily as building another server farm or robot, competition will push the wage for any job a machine can do down to that machine's cost. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-02]] OpenAI's stated mission is systems that beat humans at most economically valuable work; if that succeeds, the speaker says, human labor loses its economic role. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-05]] Dario Amodei warned that AI could eliminate half of entry-level white-collar jobs and push unemployment to 10 to 20 percent within one to five years. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-07]] Workers may gain in the short run, but once AI reaches full general capability the speaker thinks the negative automation effect will very likely dominate. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-09]] In a simulation, automation first makes scarce labor more valuable, but past roughly 80 percent of tasks automated, wages collapse and nearly all returns shift to capital owners. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-12]] Some human work will remain, but labor's share of economic value will likely fall far below today's, and no economic law guarantees that new technology creates jobs; that was only a 200-year pattern. (sp-anton-korinek)
+- [[v-Z8K-Np6HCWE-13]] Even if AI makes everything cheaper, workers care about wages relative to prices, and wages will likely fall faster than the cost of energy-heavy essentials like food. (sp-anton-korinek)
 - [[v-kwSVtQ7dziU-25]] Researchers at frontier labs are actively automating their own work; if they succeed, the speaker argues, they will all be out of a job, which some of them already feel. (unattributed)
 
 ### Adds nuance
@@ -50,6 +59,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-4e3Gd7CruCU-15]] Consumers' anxiety about AI is rational: people weighing careers like law see entry-level roles hired less because bots can do much of the early work. (sp-lyn-alden)
 - [[v-4gBGRsR7d48-17]] Despite the threats, AI is not actually replacing many people's jobs, and the guest sees improved models as a different thing from meeting the industry's economic promises. (unattributed)
 - [[v-9CX6Sx_Z3ow-05]] Firms that want to replace their staff with AI undercut themselves, since people without jobs that support their lives cannot buy the products those firms sell. (sp-adam-savage)
+- [[v-FLzgjCAXoks-05]] Expect heavy AI investment and rushed rollouts that disappoint, because firms caught in the hype will undervalue what their human staff did and overrate what AI can handle. (sp-daron-acemoglu)
 - [[v-GY5YyPLfqp0-40]] Middle managers won't train AI to replace themselves, so incumbent firms will lag, newcomers without that staff will displace them, and returns needing a tenth of Western jobs cut look out of reach. (sp-john-hempton)
 - [[v-IhizZJBfJCY-01]] Aggregate US data shows no AI job shock: the share of white-collar jobs most exposed to automation held steady, and Yale's Budget Lab found no big change in the mix of occupations since ChatGPT launched. (sp-jon-krohn)
 - [[v-IhizZJBfJCY-08]] Entry-level workers with AI skills saw pay rise 12% in a year, splitting young workers into those who leverage AI and gain and those competing with it who get displaced. (sp-jon-krohn)
@@ -75,6 +85,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 - [[v-SHiZJf6hfjk-38]] The transition will likely be slower than expected because industries must redesign their business models, as electricity took about 40 years and computers 30 to 40 to pay off. (sp-avi-goldfarb)
 - [[v-WJ-GMcvg1fs-33]] New human roles will open in talking to users, making trade-offs and judging solutions, though she cannot say whether total jobs will fall. (unattributed)
 - [[v-WJ-GMcvg1fs-34]] Some current developer layoffs are a correction for over-hiring after COVID rather than AI replacement, and promised automation, like the paperless office, tends to take far longer than predicted. (unattributed)
+- [[v-Z8K-Np6HCWE-06]] AI affects wages through three channels: general productivity gains and more capital raise the value of work, while automation pulls wages toward machine cost, so the outcome is a race between them. (sp-anton-korinek)
 - [[v-g1bqJPEGWHE-13]] Public fear of AI is driven less by doomsday scenarios than by job loss and feeling excluded from the wealth, with AI estimated at up to 70% of recent GDP growth that isn't trickling down. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-24]] Creative workers will be more shielded from AI than they expect, while people doing tedious non-creative research will be replaced fastest. (unattributed)
 - [[v-g1bqJPEGWHE-26]] AI is wiping out entry-level white-collar work for college graduates while helping blue-collar workers, whose hands-on jobs still need people even beside factory robots. (sp-batya-ungar-sargon)

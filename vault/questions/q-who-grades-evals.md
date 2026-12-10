@@ -21,8 +21,8 @@ Evals need something to mark each answer: a fixed code check, another model acti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 15th of 59** (score 30.5): 14 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 14 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-will-brown]].
+- **Rank 14th of 59** (score 34.5): 16 separate speakers answer it; 1 question depends on it; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-alexander-darby]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-diyi-yang]], [[sp-fernando-rejon-barrera]], [[sp-francois-chollet]], [[sp-john-robert]], [[sp-luke-alvoeiro]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-simon-willison]], [[sp-sophie-bridgers]], [[sp-will-brown]].
 - **On the web:** not researched yet. Run `/research-questions q-who-grades-evals`.
 
 ## Answers
@@ -33,10 +33,12 @@ Evals need something to mark each answer: a fixed code check, another model acti
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-34]] Building an unhackable grader by having a weaker model with lots of compute oversee its successor is very hard and risky to repeat step after step, and there is no good public demonstration it works. (sp-paul-christiano)
 - [[v--IHgoWzVN2U-04]] Models now appear able to write their own rubrics and evaluation frameworks and use them to keep improving, which points to very powerful models soon. (sp-mustafa-suleyman)
 - [[v-0dRouBLcvMs-18]] Human side-by-side preference ratings also reward hallucination, because raters cannot tell a fabricated, nicely bulleted answer is false and prefer it over a plain admission of not knowing. (sp-adam-kalai)
 - [[v-9r_m7KbYMFI-10]] The speaker guesses OpenAI moderates by embedding banned questions and flagging similar incoming ones, or by having the model check prompts against ethics standards, which amounts to moral hard-coding. (unattributed)
 - [[v-AQv3qRCG6Gw-03]] Maths answers, code tests and tool-use database state can be checked by code, but most real agent work, like writing reports, booking or handling a refund, has no clean best answer to check. (sp-will-brown)
+- [[v-Dnj2Gx-GSqo-01]] As models outgrow human expertise, oversight should come from teams pairing human raters with an AI assistant that critiques outputs, aiming to beat both lone humans and automatic AI raters. (sp-sophie-bridgers)
 - [[v-HA81b7XgmRw-13]] Renaming a deeply nested function to a professional-sounding name, with its logic untouched, raised GPT-4 and Claude 3.5 Sonnet cleanliness scores by nearly 30%, so LLM judges reward naming over structure. (unattributed)
 - [[v-HA81b7XgmRw-14]] Scoring the same snippet 50 times gave widely varying results, and 15% of runs missed an obvious five-level nested loop because comments claimed it was optimised; deterministic syntax-tree checks should gate quality, not an LLM alone. (unattributed)
 - [[v-HPf3LeUWnxw-02]] Automated auditing with AI judges is promising but should be trusted cautiously: keep humans in the loop, measure how effective and aligned the tools are and where they fail, and scale up only with those guardrails. (unattributed)
@@ -48,6 +50,7 @@ Evals need something to mark each answer: a fixed code check, another model acti
 - [[v-SHiZJf6hfjk-32]] Even with general AI, people will still need to verify outputs match what they want; one economic model holds that this verification and judgment becomes nearly all human work. (sp-avi-goldfarb)
 - [[v-_bW58o8l0os-08]] Committing code only together with tests proving it works makes LLM use low risk: refactors are checked by the tests, and LLMs also write tests quickly. (sp-simon-willison)
 - [[v-ayF1OJEU8mA-18]] A small model doing simple good-or-bad classification, like old sentiment analysis, can serve as the gate that decides whether a prompt is passed to the main LLM. (sp-john-robert)
+- [[v-bkZsjmyF00k-18]] A human judge gives the most reliable answers, but a simulated judge or the debaters alone could be used and should, at convergence, work about as well. (unattributed)
 - [[v-fKfwYXFJbKI-06]] Validating free-text input is close to unsolvable for an ordinary team, so a more practical defence is to have agents emit structured outputs and check them by schema everywhere they pass between agents. (sp-alexander-darby)
 - [[v-k2ZLQC8P7dc-02]] Coding agents work so well because code gives a trustworthy, checkable reward; any domain with such formal verification can be fully automated with today's LLM stack, and mathematics is likely next. (sp-francois-chollet)
 - [[v-kIvjiH8yJoU-04]] Engineers lack the domain depth to judge enterprise answers, yet experts handed 50 to 100 queries usually label only one or two, so expert-only evaluation stalls deployment. (sp-fernando-rejon-barrera)

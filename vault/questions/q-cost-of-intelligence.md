@@ -20,8 +20,8 @@ may not be now.
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 13th of 59** (score 31): 9 separate speakers answer it; 2 questions depend on it; contested: 7 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
-- **Answered here by** 9 speakers: [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-ryan-greenblatt]], [[sp-val-bercovici]].
+- **Rank 15th of 59** (score 33): 10 separate speakers answer it; 2 questions depend on it; contested: 7 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 16 web links (YouTube 9, Hacker News 7); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-anton-korinek]], [[sp-ed-zitron]], [[sp-gabe-goodhart]], [[sp-gagan-biyani]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-maddy]], [[sp-ryan-greenblatt]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 16 relevant links: Hacker News 7, arXiv 0, YouTube 9. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (7), WEKA (1), bycloud (1), Napkin Compute (1).
 - **What the links do:** 0 ask it, 12 discuss it, 4 answer it.
@@ -63,6 +63,7 @@ may not be now.
 - [[v-GY5YyPLfqp0-28]] If Anthropic has failed by 2030, the likeliest reason is that every frontier lab failed because frontier AI became a commodity competing only on price. (unattributed)
 - [[v-GY5YyPLfqp0-34]] Because newer chips keep improving and compute prices fall within months, an AI chip earns most of its value early and should be depreciated over about five years, not eight. (sp-john-hempton)
 - [[v-MLSs8Asmthk-20]] Generating options has become so cheap that teams can build several prototypes or designs and compare them; the speaker sees the real tenfold gain there. (unattributed)
+- [[v-Z8K-Np6HCWE-13]] Even if AI makes everything cheaper, workers care about wages relative to prices, and wages will likely fall faster than the cost of energy-heavy essentials like food. (sp-anton-korinek)
 - [[v-_bW58o8l0os-26]] For about two months in 2024 the best models were free to everyone; now top models are getting more expensive, so equal access to the best AI is unlikely to return. (unattributed)
 - [[v-aI7XknJJC5Q-13]] With Google, Anthropic and Chinese labs catching up, top models are converging into a commodity; falling prices help consumers but undermine the business case for huge GPU spending. (sp-gary-marcus)
 - [[v-glttBBNorlQ-02]] What separates successful AI deployments from failed ones is often the per-token running cost: apps that are cheap to prototype can become unaffordable once deployed at scale. (sp-val-bercovici)

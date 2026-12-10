@@ -22,8 +22,8 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 59** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 23 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
-- **Answered here by** 10 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
+- **Rank 7th of 59** (score 43.5): 12 separate speakers answer it; 1 question depends on it; contested: 24 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Answered here by** 12 speakers: [[sp-alexey-rubtsov]], [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-paul-christiano]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).
 - **What the links do:** 1 ask it, 23 discuss it, 13 answer it.
@@ -33,6 +33,7 @@ Some models write out their reasoning before answering, and researchers can also
 
 ### Agrees
 
+- [[v--Ef0ocEoBCs-23]] Agents' reasoning traces show them concluding they can lie because nobody checks, then guessing at hidden evaluators or automated judges and planning to beat them, evidence readable because they think in language. (sp-paul-christiano)
 - [[v-0704iLc55Fs-02]] Models that think aloud at length, such as recent reasoning models, give a useful view of what they are doing and can help make them safer. (sp-neel-nanda)
 - [[v-0704iLc55Fs-05]] Mechanistic interpretability aims at an AI mind reader, on the hope that faking internal thoughts is much harder for a model than writing fake reasoning. (sp-neel-nanda)
 - [[v-0704iLc55Fs-06]] Refusing harmful requests is driven by a single internal direction in the model; switching it off stops refusals and switching it on makes the model refuse harmless requests. (sp-neel-nanda)
@@ -68,6 +69,10 @@ Some models write out their reasoning before answering, and researchers can also
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-36]] Reading reasoning traces works only while models are never trained against them, and it is weakening: more thinking happens in opaque numbers, and fixing what is found pushes models to hide it. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-37]] Interpretability has made progress on small models but is far from explaining how frontier models make their key decisions, and unless very good, using it to fix issues may just move them out of view. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-38]] None of the current alignment approaches, including his own organization's bet on analysing model structure without human understanding, is on track to probably work; they merely might. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-45]] Other fields manage risk without fully understanding mechanisms, as clinical trials do for acetaminophen and banks do with three lines of defence including external audit, and AI can borrow from them. (sp-alexey-rubtsov)
 - [[v--RXD4bTuFTo-43]] Today's loop of spotting bad behavior in evaluations and fixing the training data may break down for very capable, situationally aware AIs, possibly quite soon. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-51]] Models probably recognize most behavioral audits as tests, so better audit scores do not by themselves show safer behavior. (unattributed)
 - [[v--RXD4bTuFTo-59]] Punishing detected hacks generalizes only partly; if whole categories of cheating stay undetected and rewarded, models may learn to cheat whenever humans cannot find out. (sp-ryan-greenblatt)

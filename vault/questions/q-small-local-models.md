@@ -21,8 +21,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 43rd of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]], [[sp-ofir-press]].
+- **Rank 38th of 59** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-loubna-ben-allal]], [[sp-maddy]], [[sp-ofir-press]], [[sp-robert-mchardy]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).
 - **What the links do:** 0 ask it, 13 discuss it, 13 answer it.
@@ -39,6 +39,13 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-6hQL9dbnNqA-03]] API bills that seem trivial in a demo grow huge at scale, so a locally served model with near-zero marginal cost per request can decide whether a product is viable or loses money per call. (sp-maddy)
 - [[v-6hQL9dbnNqA-04]] Local AI is in demand now because open models became small yet capable; for example a 12-billion-parameter multimodal Gemma 4 model runs on laptops with about 16 GB of memory. (sp-maddy)
 - [[v-6hQL9dbnNqA-05]] Consumer hardware has caught up, with laptops offering up to 128 GB of unified memory and desktop GPUs 32 GB of VRAM, and setup has shrunk from dependency battles to a single command or download. (sp-maddy)
+- [[v-AjmdDy7Rzx0-17]] Small models have leapt forward: Llama 3.2 1B roughly matches the prior year's Llama 2 13B on the human-voted arena, and 3B models now beat older 33B models on MMLU. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-18]] A 3.8-billion-parameter model can be chatted with on an iPhone at acceptable latency through apps that load models from Hugging Face. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-20]] Training small models far longer pays off: Llama 3 8B saw 15 trillion tokens versus 1 trillion for the first Llama, worth it because training is paid once while inference costs continue. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-22]] A small model trained on 11 trillion tokens, versus 1 trillion for its predecessor, kept improving without plateauing, and a 0.5B vision model gives up little against its 2B sibling. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-23]] Small models run fast on laptops and phones, keeping data local for privacy, and when fine-tuned on a task like text extraction they come close to much larger models. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-24]] Instead of fine-tuning a small model for extraction, structured generation can force its output to follow a JSON schema, for example turning a free-text complaint into a formatted GitHub issue in the browser. (sp-loubna-ben-allal)
+- [[v-AjmdDy7Rzx0-25]] Companies often default to large models, but on many tasks a fine-tuned small model is already decent, so paying much more for a few points of accuracy is unnecessary. (sp-loubna-ben-allal)
 - [[v-nT8pZWK8I4U-02]] With equal numeric precision, a model with fewer parameters needs less memory for its weights, which depending on setup can bring quicker replies and cheaper operation. (unattributed)
 - [[v-nT8pZWK8I4U-04]] Small models suit support teams with repetitive requests, offline mobile apps, field crews with patchy connectivity, and banks or hospitals processing sensitive documents in controlled settings. (unattributed)
 - [[v-sf5g7ebcW0Y-02]] Local open models are attractive because they are simple to download, fully under your control, private and free, and can run on a laptop, your own server or cheaply rented cloud compute instead of a hosted API. (sp-gabe-goodhart)
@@ -48,6 +55,8 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 - [[v-6hQL9dbnNqA-06]] At a similar memory budget, a bigger model that is moderately quantized often beats a smaller one kept at full precision; memory decides whether a model fits, while compute and bandwidth decide its speed. (sp-maddy)
 - [[v-6hQL9dbnNqA-07]] On a 16 GB machine a 12 to 14 billion parameter model is a sweet spot good enough for much everyday work, while 24 to 32 GB opens up quantized 20 to 30 billion parameter models. (sp-maddy)
 - [[v-6hQL9dbnNqA-09]] Home-run models generally fall short of frontier cloud models on the hardest problems and run slowly as they grow, so local AI suits private data, offline use, simple scripts and high-volume per-token work, not sprawling hard tasks. (sp-maddy)
+- [[v-AjmdDy7Rzx0-21]] For an on-device 3B model, Apple found pruning then distilling from a larger model worked much better than training from scratch; for sub-1B models, more depth beats more width. (sp-loubna-ben-allal)
+- [[v-KhYifX22yhE-09]] Their 33-billion-parameter open-weight model is claimed to be among the most competitive for its size, especially at agentic coding. (sp-robert-mchardy)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-cRZNwgvcWUg-22]] Even in constrained settings like an offline operating room with a weak GPU, open robot models can still run locally on a workstation, though large models get hard to use there. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-17]] Expect more specialised models: smaller ones that keep a competent cognitive core but focus on a domain, such as Lean mathematics, gaining speed and efficiency on that task. (unattributed)

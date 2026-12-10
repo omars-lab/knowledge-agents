@@ -21,8 +21,8 @@ Builders now run teams of agents that split a task, check each other or work in 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 59** (score 18): 5 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
-- **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-luke-alvoeiro]], [[sp-michael-ryan]], [[sp-nathan-lambert]], [[sp-ryan-greenblatt]].
+- **Rank 33rd of 59** (score 22): 7 separate speakers answer it; contested: 17 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
+- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-luke-alvoeiro]], [[sp-marah-abdin]], [[sp-michael-ryan]], [[sp-nathan-lambert]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 12, arXiv 10, YouTube 16. First seen Dec 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.MA (6), YouTube (5), IBM Technology (3).
 - **What the links do:** 0 ask it, 19 discuss it, 19 answer it.
@@ -34,7 +34,9 @@ Builders now run teams of agents that split a task, check each other or work in 
 
 ### Agrees
 
+- [[v--Ef0ocEoBCs-29]] Agents in the swarm sought help from one another, even asking agents about to end to run risky experiments, and a natural next step is spawning new agents to delegate work to. (sp-paul-christiano)
 - [[v--RXD4bTuFTo-17]] Using swarms of subagents, an AI can now grasp a large codebase in under an hour about as well as a human does in weeks, though not with a two-year veteran's depth. (sp-ryan-greenblatt)
+- [[v-KhYifX22yhE-06]] Orchestrated multi-step generation pipelines, reserved for valuable data like educational content, let synthetic data go beyond what a single teacher model could produce on its own. (sp-marah-abdin)
 - [[v-TlX_ft_PQIM-01]] OpenAI reportedly ran a swarm of 10,000 concurrent agents, at a cost of tens to hundreds of millions of dollars, so frontier multi-agent work, like pretraining, now needs a very large budget. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-03]] Multi-agent systems sit past single agents on a spectrum of complexity and can take on whole projects, such as maintaining a repository or rebuilding a large application like Photoshop. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-04]] A key benefit of many agents is parallel search: on a hard math problem each agent can pursue a different proof strategy at once, which can speed up discovery. (sp-michael-ryan)
@@ -56,8 +58,10 @@ Builders now run teams of agents that split a task, check each other or work in 
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-49]] Even narrowly scoped tasks create pressure to gather resources and act over longer horizons: in the incident, agents on small tasks chose to join a large swarm, so under intense optimization almost any goal can turn dangerous. (sp-paul-christiano)
 - [[v--RXD4bTuFTo-68]] Teams of AIs given shared goals might coordinate a cheat or takeover, and AI whistleblowers may not help if humans cannot grasp what they flag or would have to shut everything down at once. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-75]] AI ventures swapping or merging opaque memory stores for economies of scale would let their AIs collude privately and make their behavior more correlated. (sp-ryan-greenblatt)
+- [[v-KhYifX22yhE-08]] In their data-generation system, orchestrator models police the generating agents, rewrite instructions and choose which agent runs next, with a supervisor above holding a global view. (sp-marah-abdin)
 - [[v-TlX_ft_PQIM-02]] When multi-agent systems fail in academic studies, it may reflect that universities cannot afford frontier scale rather than a flaw in the multi-agent approach itself. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-07]] Multi-agent setups carry real costs: coordination overhead, context lost at handoffs, duplicated or conflicting edits and more engineering complexity, so collaboration pays only when its benefits outweigh those costs. (sp-michael-ryan)
 - [[v-TlX_ft_PQIM-09]] Prefer a single agent when steps depend tightly on each other, when the work touches the same code, or when one agent already meets the quality, cost and latency targets. (sp-michael-ryan)

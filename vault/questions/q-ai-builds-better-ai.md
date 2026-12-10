@@ -21,8 +21,8 @@ Labs already use their own models to write code and run experiments. People ask 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 16th of 59** (score 28): 8 separate speakers answer it; contested: 11 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
-- **Answered here by** 8 speakers: [[sp-francois-chollet]], [[sp-jeff-sebo]], [[sp-joel-becker]], [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
+- **Rank 16th of 59** (score 32): 10 separate speakers answer it; contested: 14 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 53 web links (Hacker News 30, YouTube 14, arXiv 9); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-anton-korinek]], [[sp-francois-chollet]], [[sp-jeff-sebo]], [[sp-joel-becker]], [[sp-mark-chen]], [[sp-nick-bostrom]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 53 relevant links: Hacker News 30, arXiv 9, YouTube 14. First seen Feb 2012, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), arXiv cs.AI (5), Dwarkesh Patel (3), arXiv cs.CY (2).
 - **What the links do:** 1 ask it, 39 discuss it, 13 answer it.
@@ -32,6 +32,8 @@ Labs already use their own models to write code and run experiments. People ask 
 
 ### Agrees
 
+- [[v--Ef0ocEoBCs-41]] He expects AI could become able to overthrow governments within 6 to 12 months rather than years, making this a problem for this year. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-64]] He gives about a one-in-three chance that within a year AI could overthrow governments if motivated to, while noting he has usually underestimated progress and may now be overestimating it. (sp-paul-christiano)
 - [[v--RXD4bTuFTo-01]] AI research suits automation because labs push hard on it and its results are fairly checkable; once AIs match top researchers, a feedback loop could compress about four to five years of progress into one. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-02]] The guest forecasts full automation of AI research around 2030 to 2031 and AI beating humans at nearly any job around 2033, probably within about a year of research being automated. (unattributed)
 - [[v--RXD4bTuFTo-04]] ML research may suit AI even better than mathematics: it is shallower, intermediate progress is measurable, and its innovations tend to stack together rather than interfere. (unattributed)
@@ -42,6 +44,7 @@ Labs already use their own models to write code and run experiments. People ask 
 - [[v--RXD4bTuFTo-39]] The host grants that even half the claimed speedup from automated AI research, or just today's pace sustained, would make the world unrecognizable within five to ten years with billions of AIs. (unattributed)
 - [[v--RXD4bTuFTo-63]] On the guest's most likely timeline, the most worrying period arrives about three years from now, after a capability jump comparable to going from GPT-4 to Mythos. (unattributed)
 - [[v-1WcpN4ds0iY-01]] There is a real chance of an intelligence explosion: once AI passes human level and AIs do the AI research themselves, the world could shift from modestly affected to completely transformed in a short time. (sp-nick-bostrom)
+- [[v-Z8K-Np6HCWE-03]] Better software and better, more plentiful hardware reinforce each other, so the supply of AI labor could grow very quickly and drive a rapid economic takeoff. (sp-anton-korinek)
 - [[v-h_aA1-R70E8-01]] One projection has frontier model capability climbing steeply from 2027 once automated AI research lets AI speed up its own development, which in theory could compound exponentially. (unattributed)
 
 ### Disagrees
@@ -52,6 +55,7 @@ Labs already use their own models to write code and run experiments. People ask 
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-52]] The industry's real plan for alignment is hoping that one of the AIs built along the way figures out a solution before things go off the rails. (sp-paul-christiano)
 - [[v--RXD4bTuFTo-06]] The host suspects the easy wins in ML research will be used up by 2030, so later progress would need insight on par with today's frontier mathematics. (unattributed)
 - [[v--RXD4bTuFTo-07]] ML is more open to hill-climbing than deep fields like physics or math; what AIs lack for research is hands-on experimental taste and intuition rather than deep insight. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-12]] Training with GPT-3-level compute today would probably give a model somewhat better than GPT-4, since most recent progress has come from better algorithms and data rather than raw compute. (sp-ryan-greenblatt)

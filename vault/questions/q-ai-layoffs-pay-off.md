@@ -21,8 +21,8 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 23rd of 59** (score 24): 7 separate speakers answer it; contested: 2 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-adam-savage]], [[sp-avi-goldfarb]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
+- **Rank 22nd of 59** (score 26): 8 separate speakers answer it; contested: 2 agree, 8 disagree; answered by a source from the last 90 days of the catalog; discussed in 21 web links (YouTube 16, Hacker News 5); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-avi-goldfarb]], [[sp-daron-acemoglu]], [[sp-gagan-biyani]], [[sp-geoffrey-hinton]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-paul-brzozowski]].
 - **On the web** (checked 2026-11-29): 21 relevant links: Hacker News 5, arXiv 0, YouTube 16. First seen Mar 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (5), AI With Soleyman (1), BBC Global (1), ThePrimeagenHighlights (1).
 - **What the links do:** 0 ask it, 16 discuss it, 5 answer it.
@@ -54,6 +54,7 @@ Some firms cut jobs expecting AI to do the work. Did the savings show up, or did
 - [[v-7c1xhcV9QqU-05]] A worker answering health-service complaint letters went from 25 minutes to about 5 per letter using a chatbot she only checks, so one person now covers the work of five. (sp-geoffrey-hinton)
 - [[v-7c1xhcV9QqU-06]] Where demand is elastic, as in healthcare, AI-boosted efficiency yields more output rather than fewer workers, but most jobs lack that kind of open-ended demand. (sp-geoffrey-hinton)
 - [[v-CkA1zF6QB-s-02]] Recent tech layoffs mostly reflect a correction after a decade of near-zero interest rates fed a status-driven hiring race, a boom-and-bust cycle in headcount rather than AI replacing workers. (sp-gagan-biyani)
+- [[v-FLzgjCAXoks-08]] Firms that treat workers as a resource, giving them better tools and training, can prosper alongside them, while firms that see workers only as a cost to cut breed conflict. (sp-daron-acemoglu)
 - [[v-GY5YyPLfqp0-35]] Earning back $7 trillion needs about $1.2-1.5 trillion of yearly operating profit, roughly $2 trillion of revenue, which businesses can only find by cutting staff. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-36]] Since firms don't fire people for small savings, $2 trillion of AI revenue implies about $4 trillion of labor cut, roughly a tenth of the OECD's $40 trillion wage bill. (sp-john-hempton)
 - [[v-GY5YyPLfqp0-40]] Middle managers won't train AI to replace themselves, so incumbent firms will lag, newcomers without that staff will displace them, and returns needing a tenth of Western jobs cut look out of reach. (sp-john-hempton)
