@@ -145,6 +145,8 @@ def candidates(qindex: Index, vec: list[float], offer: tuple[str, ...]) -> list[
     A talk picked for a question can still miss its top 3 when other questions are worded closer;
     offering it lets the reader judge from what is said (round 21: Sam Bowman on debate)."""
     top = qindex.closest(vec, TOP_K)
+    if not offer:
+        return [c.__dict__ for c in top]
     have = {c.id for c in top}
     extra = [c for c in qindex.closest(vec, len(qindex)) if c.id in offer and c.id not in have]
     return [c.__dict__ for c in top + extra]
