@@ -22,7 +22,7 @@ Some researchers and labs now ask whether models could have experiences that mat
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 48th of 59** (score 12): 2 separate speakers answer it; contested: 22 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 50th of 59** (score 12): 2 separate speakers answer it; contested: 22 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 2 speakers: [[sp-jeff-sebo]], [[sp-roger-dearnaley]].
 - **On the web** (checked 2026-12-06): 33 relevant links: Hacker News 10, arXiv 2, YouTube 21. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CY (2), PRISM (2), John Johnston (1).

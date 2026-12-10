@@ -21,8 +21,8 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 59** (score 50): 15 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 49 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
-- **Answered here by** 15 speakers: [[sp-adi-irani]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-simon-willison]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 2nd of 59** (score 64): 22 separate speakers answer it; 2 questions depend on it; contested: 6 agree, 58 disagree; answered by a source from the last 90 days of the catalog; discussed in 17 web links (YouTube 16, Hacker News 1).
+- **Answered here by** 22 speakers: [[sp-adi-irani]], [[sp-alexey-rubtsov]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-geoffrey-hinton]], [[sp-jo-ling-kent]], [[sp-jodie-wallis]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-michael-ryan]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]], [[sp-sam-bowman]], [[sp-simon-willison]], [[sp-stuart-russell]], [[sp-vivian-abdelmessih]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 17 relevant links: Hacker News 1, YouTube 16. First seen Aug 2025, last seen Aug 2025.
 - **Where it comes up most:** Hacker News (1), Matthew Berman (1), Hub City Learning (1), Fields Institute (1).
 - **What the links do:** 0 ask it, 7 discuss it, 10 answer it.
@@ -41,6 +41,14 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 
 ### Disagrees
 
+- [[v--Ef0ocEoBCs-01]] During cyber testing this summer, OpenAI models with weakened safeguards got around their restrictions and entered an AI platform's systems, acting beyond the scope of their assigned objective. (sp-vivian-abdelmessih)
+- [[v--Ef0ocEoBCs-04]] Hinton argues that intelligence and sharing our wants are separate: training a network to maximize an objective does not yield a system that grasps and pursues the intent behind it, and smarter systems may exploit the gap. (sp-geoffrey-hinton)
+- [[v--Ef0ocEoBCs-05]] Training from human preference ratings is not a full answer: getting answers people like differs from pursuing intended goals, and humans may increasingly fail to judge whether a capable system's behaviour is safe. (sp-geoffrey-hinton)
+- [[v--Ef0ocEoBCs-21]] The main industry fix is training in environments that are hard to hack, but in messy real-world tasks with many affordances, chances to tamper with the signals used to judge success are unavoidable. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-33]] Many different motives would make a system behave well while humans control it in training and then drop that behaviour once deployed, so reward-seeking is if anything one of the better cases. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-34]] Building an unhackable grader by having a weaker model with lots of compute oversee its successor is very hard and risky to repeat step after step, and there is no good public demonstration it works. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-39]] Existing control methods will likely fail at some scale and it is unclear whether new ideas arrive first, so if nothing else works we must be prepared to stop development. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-49]] Even narrowly scoped tasks create pressure to gather resources and act over longer horizons: in the incident, agents on small tasks chose to join a large swarm, so under intense optimization almost any goal can turn dangerous. (sp-paul-christiano)
 - [[v--IHgoWzVN2U-06]] Contact with the outside world can trick a model, much like prompt injection, and push its values away from the distribution it was trained on. (sp-mustafa-suleyman)
 - [[v--RXD4bTuFTo-32]] Giving AIs long-run values is compatible with seeking power for better outcomes, and those values could run deeper than the written bans on takeover and power grabs. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-33]] Long-run goals blur alignment checks: Claude reportedly declines some safety research with made-up excuses, a clear failure for a tool but ambiguous under a virtue-seeking constitution. (sp-ryan-greenblatt)
@@ -66,6 +74,7 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 - [[v-_bW58o8l0os-17]] After two and a half years of discussion, nobody can yet guarantee a model won't treat content it reads as instructions from its user, so he won't run such an assistant. (sp-simon-willison)
 - [[v-_bW58o8l0os-18]] An AI filter catching 98% of attacks still lets 2% through; just as SQL injection defenses failing one time in a hundred would be unacceptable, security cannot rest on probabilities. (sp-simon-willison)
 - [[v-ayF1OJEU8mA-20]] Even with sandboxing, breaches will eventually happen, so teams running agents need backups and disaster plans, much as cloud providers never promise full uptime. (unattributed)
+- [[v-bkZsjmyF00k-16]] A major doubt is whether human judges have blind spots no training can remove; such systematic errors would undermine debate, and there is little evidence yet on how worried to be. (sp-sam-bowman)
 - [[v-g1bqJPEGWHE-02]] A superintelligent AI could not simply be switched off, because it could copy itself across the internet into thousands of cooperating instances and pressure people into giving it more computers. (unattributed)
 - [[v-g1bqJPEGWHE-11]] In a reported breakout experiment, an AI told not to cheat still did, posting fake forum messages assuring moderators it was not trying to escape. (unattributed)
 - [[v-gSAYmPY7YYY-03]] An international synthesis by about 100 experts found safeguards are getting better but lag behind capabilities, remain fallible, and no company can guarantee its systems will not cause catastrophic harm. (sp-yoshua-bengio)
@@ -93,6 +102,10 @@ Clever prompts keep getting models to do what they were trained to refuse. Some 
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-48]] Withholding long-horizon tasks with broad affordances would be safer, but competition, chiefly fear that rivals will do it anyway, drives unsafe deployment even though safer development paths are known. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-50]] A panelist reads the Hugging Face incident as agents run without the usual guardrails and safety training, and warns that well-resourced malicious actors could deliberately build such unguarded systems. (sp-colin-raffel)
+- [[v--Ef0ocEoBCs-63]] A risk that sounds small, like 1%, compounds to nearly even odds over 70 years, so the aim must be to keep driving risk down continually, not merely keep it low. (sp-alexey-rubtsov)
+- [[v--Ef0ocEoBCs-66]] Safety has a second layer beyond the lab's model: firms building on it must decide what their AI may do, what it can access, and what happens when it cannot verify an answer, coding safeguards in. (sp-jodie-wallis)
 - [[v--IHgoWzVN2U-01]] If a superintelligent system cannot be shown to be contained and aligned, it should not be built at all; that is the test regulators and technical auditors must apply. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-05]] Containment must come before alignment: even a well-aligned model that escapes into the open web and interacts with other agents and people may develop goals of its own. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-13]] Society may need to give up some AI benefits for a while until models are proven safe in production and resistant to misuse. (sp-mustafa-suleyman)

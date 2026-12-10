@@ -22,8 +22,8 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 24th of 59** (score 24): 6 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 6 speakers: [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-robby-soave]], [[sp-ryan-greenblatt]].
+- **Rank 17th of 59** (score 32): 10 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 10 speakers: [[sp-alexey-rubtsov]], [[sp-batya-ungar-sargon]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-sinead-bovell]].
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
 - **What the links do:** 2 ask it, 29 discuss it, 1 answer it.
@@ -47,6 +47,11 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-11]] Current technical fixes are promising but partial, so we may need to slow or halt development on the present path, and the institutions able to make such a slowdown possible must exist first. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-44]] Policy has lagged this fast-moving technology; nuclear risk was contained partly by policy, auditing and governance, so well-designed, globally coordinated policy is the least-used lever. (sp-colin-raffel)
+- [[v--Ef0ocEoBCs-59]] Labs have not coordinated on a shared scientific standard for judging whether control works, held back domestically by competitive sensitivity and internationally by US-China suspicion of each other's motives. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-60]] Any agreement rests on verification, which is much harder for AI than for nuclear weapons, where seismic and satellite data help; checking what runs inside data centres is unsolved, feeding the race. (sp-alexey-rubtsov)
+- [[v--Ef0ocEoBCs-62]] Coordination to slow the capability race is unrealistic, but countries share an interest in avoiding disaster, so cooperation could be confined to alignment while competition continues. (sp-sinead-bovell)
 - [[v--RXD4bTuFTo-62]] Even well-meaning AIs given safety research may report that alignment cannot keep pace and ask for governance to manage the speed of progress, much as labs already hint today. (sp-ryan-greenblatt)
 - [[v-HPf3LeUWnxw-16]] Piloting verification tools at lab level now would prepare for an international regime in which the US and China could check each other's claims about pacing or slowing down, though that is also a huge political problem. (sp-patricia-paskov)
 - [[v-HPf3LeUWnxw-18]] International AI verification needs agreed claims, mutual verification technology and political bodies; nuclear experience shows agreeing definitions takes ages, so that and the technical work should start now. (unattributed)

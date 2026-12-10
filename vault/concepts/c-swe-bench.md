@@ -20,6 +20,7 @@ visibility: public
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## Mentioned in
 
+- [[v-KhYifX22yhE-12]] (claim, as "SWE-bench")
 - [[v-svGRZtwuUs4-12]] (claim, as "SWE-bench")
 - [[v-ubwAgxjEV1A-01]] (claim, as "SWE-bench")
 - [[sp-ofir-press]] (speaker, as "SWE-bench")

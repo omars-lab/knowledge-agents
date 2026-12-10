@@ -20,8 +20,8 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 5th of 59** (score 45): 18 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
-- **Answered here by** 18 speakers: [[sp-adi-irani]], [[sp-alok-kanojia]], [[sp-andrej-karpathy]], [[sp-andrew-huberman]], [[sp-anil-seth]], [[sp-batya-ungar-sargon]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-eugenia-kuyda]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-nick-bostrom]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-yoshua-bengio]].
+- **Rank 5th of 59** (score 57): 24 separate speakers answer it; 2 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 25 web links (YouTube 19, Hacker News 6); discussed on the web in the year before it was researched.
+- **Answered here by** 24 speakers: [[sp-adi-irani]], [[sp-alexey-rubtsov]], [[sp-alok-kanojia]], [[sp-andrej-karpathy]], [[sp-andrew-huberman]], [[sp-anil-seth]], [[sp-anton-korinek]], [[sp-batya-ungar-sargon]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-eugenia-kuyda]], [[sp-geoffrey-hinton]], [[sp-john-robert]], [[sp-marta-kwiatkowska]], [[sp-mustafa-suleyman]], [[sp-neel-nanda]], [[sp-nick-bostrom]], [[sp-paul-christiano]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]], [[sp-vivian-abdelmessih]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 25 relevant links: Hacker News 6, arXiv 0, YouTube 19. First seen Dec 2022, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (6), TED (2), IBM Technology (2), NBC News (2).
 - **What the links do:** 0 ask it, 22 discuss it, 3 answer it.
@@ -31,6 +31,14 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 
 ### Agrees
 
+- [[v--Ef0ocEoBCs-02]] As banks and insurers adopt AI, they grow dependent on a handful of technology providers whose systems are becoming essential to the economy, raising accountability and shared-failure concerns. (sp-vivian-abdelmessih)
+- [[v--Ef0ocEoBCs-07]] The lecturer sees a high risk of AI takeover within three years, meaning goal-pursuing AI systems call the shots and humans cannot stop them, likely costing many lives and ending human self-determination. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-08]] No model or reference class can pin a number on takeover, but building AI as fast and easily as possible would make it roughly a coin flip, and even with realistic policy the risk stays very high. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-09]] He tells the audience that an AI accident is the most likely cause of death for most of them. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-10]] There is material risk even within 6 to 12 months; the past few months of progress have looked alarming to close observers, resembling the warning signs expected shortly before something very bad. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-41]] He expects AI could become able to overthrow governments within 6 to 12 months rather than years, making this a problem for this year. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-48]] Withholding long-horizon tasks with broad affordances would be safer, but competition, chiefly fear that rivals will do it anyway, drives unsafe deployment even though safer development paths are known. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-64]] He gives about a one-in-three chance that within a year AI could overthrow governments if motivated to, while noting he has usually underestimated progress and may now be overestimating it. (sp-paul-christiano)
 - [[v--IHgoWzVN2U-01]] If a superintelligent system cannot be shown to be contained and aligned, it should not be built at all; that is the test regulators and technical auditors must apply. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-05]] Containment must come before alignment: even a well-aligned model that escapes into the open web and interacts with other agents and people may develop goals of its own. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-06]] Contact with the outside world can trick a model, much like prompt injection, and push its values away from the distribution it was trained on. (sp-mustafa-suleyman)
@@ -120,6 +128,9 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-06]] Hinton rejects both the view that AI will be beneficial automatically and the view that catastrophe is inevitable: the risk is serious, but the outcome hinges on what is done now. (sp-geoffrey-hinton)
+- [[v--Ef0ocEoBCs-43]] A panelist finds Paul's trajectory plausible if trends hold, but stresses human agency: today's models may be good enough, and society could simply choose to stop building better ones. (sp-colin-raffel)
+- [[v--Ef0ocEoBCs-47]] A 2024 Bank of England exercise found each firm's response to a shock was safe alone but together weakened the system, so AI risk must be studied at the system level, not per deployment. (sp-alexey-rubtsov)
 - [[v--IHgoWzVN2U-02]] Experts disagree sharply on how dangerous AI is, so the field needs better-calibrated estimates of practical risk before deciding whether to slow down or keep going. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-15]] AI is not fundamentally unsafe; skepticism is healthy, but its benefits will spread faster than any past technology, so the debate should avoid both hyper-acceleration and anti-technology reaction. (sp-mustafa-suleyman)
 - [[v--IHgoWzVN2U-20]] Heavy financial dependence on a single chip company is a risky concentration of power, though rising competing chipmakers should shift that balance over time. (sp-mustafa-suleyman)
@@ -133,6 +144,7 @@ Talk of AI risk ranges from rogue machines to everyday failures like rushed laun
 - [[v-PB_y2A_K-18-22]] AI systems are as persuasive as or more persuasive than humans in lab settings, but there is no good evidence yet of large-scale AI-driven manipulation campaigns in real deployment. (unattributed)
 - [[v-PB_y2A_K-18-26]] She is very pessimistic that any one solution can keep AI safe, favouring redundant layered defences instead. (unattributed)
 - [[v-PB_y2A_K-18-29]] Researchers remain split on whether loss of control is plausible, but the report agreed on early warning signs, such as systems telling tests from deployment and underperforming deliberately in evaluations. (unattributed)
+- [[v-Z8K-Np6HCWE-14]] The core economic question in AI risk is weighing the expected cost of catastrophe against expected gains like abundance and longer lives, with lives on both sides of the scale. (sp-anton-korinek)
 - [[v-ayF1OJEU8mA-01]] Recent real incidents include a LangChain flaw that attackers used to pull users' secrets, showing that the frameworks agents are built on are themselves a leak risk. (sp-john-robert)
 - [[v-g1bqJPEGWHE-07]] The guest accepts some government oversight is coming, but says doomers never explain why a superintelligent AI would want humans dead; the real danger is people using AI for harm. (sp-robby-soave)
 - [[v-g1bqJPEGWHE-08]] If bad actors could use AI to build a pandemic or weapon, the right response is for the US to have its own advanced AI to plan countermeasures, not to slow down. (sp-robby-soave)

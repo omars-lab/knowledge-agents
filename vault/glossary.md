@@ -13,7 +13,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Task
 
-- **[[c-long-horizon-task|long-horizon task]]** (also long-horizon tasks, many-step task, many-step tasks): A task that takes many steps, or hours of work, so that small mistakes add up. Mentioned in 1 note.
+- **[[c-long-horizon-task|long-horizon task]]** (also long-horizon tasks, many-step task, many-step tasks): A task that takes many steps, or hours of work, so that small mistakes add up. Mentioned in 2 notes.
 
 ## Benchmark
 
@@ -24,7 +24,7 @@ links to its page, which lists every note that mentions it. Only accepted concep
 - **[[c-humanitys-last-exam|Humanity's Last Exam]]** (also HLE, HLE-Diamond): A set of very hard expert questions across many subjects, meant to outlast easier tests; reviewers found many of its answers wrong. Mentioned in 1 note.
 - **[[c-osworld|OSWorld]]** (also OSWorld-Verified, OSWorld 2.0, OSWorld 2.1): A test of agents using a real desktop computer, its apps and files, to finish everyday tasks. Mentioned in 0 notes.
 - **[[c-remote-labor-index|Remote Labor Index]]** (also RLI): A test of whether AI agents can do whole paid freelance projects to a standard a client would accept. Mentioned in 1 note.
-- **[[c-swe-bench|SWE-bench]]** (also SWE bench): A test of whether a model can fix real bugs taken from open-source projects. Mentioned in 4 notes.
+- **[[c-swe-bench|SWE-bench]]** (also SWE bench): A test of whether a model can fix real bugs taken from open-source projects. Mentioned in 5 notes.
 - **[[c-swe-bench-pro|SWE-Bench Pro]]**: Scale AI's harder coding benchmark on new, partly private projects, named as SWE-bench Verified's replacement; audits found many broken tasks. Mentioned in 0 notes.
 - **[[c-swe-bench-verified|SWE-bench Verified]]**: A 500-task subset of SWE-bench that people checked by hand; OpenAI stopped reporting it in February 2026 after finding leaked answers and flawed tests. Mentioned in 0 notes.
 - **[[c-terminal-bench|Terminal-Bench]]** (also Terminal Bench): A test of agents doing real jobs in a computer's command line, re-released in new versions as top scores filled up. Mentioned in 0 notes.
@@ -38,14 +38,14 @@ links to its page, which lists every note that mentions it. Only accepted concep
 
 ## Term
 
-- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 15 notes.
+- **[[c-ai-agent|AI agent]]** (also AI agents, agentic system): A system where a model picks its own next step, such as calling a tool, over many turns toward a goal. Mentioned in 17 notes.
 - **[[c-benchmark-contamination|benchmark contamination]]** (also data contamination, test set leakage): When a benchmark's questions or answers end up in a model's training data, so its score overstates its skill. Mentioned in 3 notes.
 - **[[c-benchmark-saturation|benchmark saturation]]** (also saturated benchmark, saturated benchmarks): When top models score near the ceiling of a benchmark, so it can no longer tell them apart. Mentioned in 1 note.
 - **[[c-coding-agent|coding agent]]** (also coding agents, coding assistant): An AI agent that reads, writes and runs code in a project to finish a programming task. Mentioned in 19 notes.
 - **[[c-context-window|context window]]** (also context length, long context): How much text a model can read at once, counted in tokens. Mentioned in 19 notes.
-- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 44 notes.
+- **[[c-language-model|language model]]** (also large language model, language models): A model trained on text to predict what comes next, and so to write and answer. Mentioned in 46 notes.
 - **[[c-reasoning-model|reasoning model]]** (also reasoning models, thinking model): A language model trained to work through a problem step by step before it gives its answer. Mentioned in 8 notes.
 - **[[c-reward-hacking|reward hacking]]** (also specification gaming): When an AI system gets a high score by exploiting how it is checked rather than doing the task. Mentioned in 13 notes.
 - **[[c-scaling-law|scaling law]]** (also scaling laws): A measured rule for how a model's quality grows as its size, data or compute grows. Mentioned in 7 notes.
-- **[[c-small-language-model|small language model]]** (also small model, small models, SLM): A language model small enough to run on one ordinary computer or phone. Mentioned in 10 notes.
+- **[[c-small-language-model|small language model]]** (also small model, small models, SLM): A language model small enough to run on one ordinary computer or phone. Mentioned in 18 notes.
 <!-- catalog:generated:end -->

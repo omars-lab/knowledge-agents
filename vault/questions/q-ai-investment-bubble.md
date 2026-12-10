@@ -21,7 +21,7 @@ Companies are spending huge sums on chips and data centers while the biggest lab
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 59** (score 28): 7 separate speakers answer it; contested: 77 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
+- **Rank 21st of 59** (score 28): 7 separate speakers answer it; contested: 77 agree, 4 disagree; answered by a source from the last 90 days of the catalog; discussed in 47 web links (Hacker News 30, YouTube 14, arXiv 3); discussed on the web in the year before it was researched.
 - **Answered here by** 7 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-lyn-alden]], [[sp-mustafa-suleyman]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-02): 47 relevant links: Hacker News 30, arXiv 3, YouTube 14. First seen Jun 2019, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (30), MonkeyExplains (2), arXiv stat.ME (1), arXiv cs.LG (1).

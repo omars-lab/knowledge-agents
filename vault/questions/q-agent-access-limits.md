@@ -22,8 +22,8 @@ Agents that act for a business need logins, keys and permissions to its tools an
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 33rd of 59** (score 20): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
-- **Answered here by** 7 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-john-robert]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-yoshua-bengio]].
+- **Rank 31st of 59** (score 22): 8 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 19, Hacker News 18); discussed on the web in the year before it was researched.
+- **Answered here by** 8 speakers: [[sp-alexander-darby]], [[sp-diyi-yang]], [[sp-george-he]], [[sp-john-robert]], [[sp-leonie-monigatti]], [[sp-mustafa-suleyman]], [[sp-vivian-abdelmessih]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-04): 37 relevant links: Hacker News 18, arXiv 0, YouTube 19. First seen Jul 2025, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (18), IBM Technology (6), Infisical (2), AI Papers Podcast Daily (1).
 - **What the links do:** 1 ask it, 4 discuss it, 32 answer it.
@@ -46,6 +46,7 @@ Agents that act for a business need logins, keys and permissions to its tools an
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-03]] Several large Canadian banks recently moved to stop third-party AI agents from reaching customer accounts or carrying out transactions, weighing convenience against unexpected outcomes. (sp-vivian-abdelmessih)
 - [[v--IHgoWzVN2U-05]] Containment must come before alignment: even a well-aligned model that escapes into the open web and interacts with other agents and people may develop goals of its own. (sp-mustafa-suleyman)
 - [[v-FgxwCaL6UTA-08]] A proposed dual-model design gives tools only to a privileged model that never sees untrusted text, while a quarantined model reads emails and pages and passes results back as opaque variables. (unattributed)
 - [[v-FgxwCaL6UTA-11]] Hooking chatbots up through plugins to private company documents is a major worry, because injected instructions could then reach sensitive data. (unattributed)

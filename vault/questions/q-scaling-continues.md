@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 3rd of 59** (score 55): 12 separate speakers answer it; 2 questions depend on it; contested: 12 agree, 11 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 12 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
+- **Rank 4th of 59** (score 61): 14 separate speakers answer it; 2 questions depend on it; contested: 12 agree, 12 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 14 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-loubna-ben-allal]], [[sp-marah-abdin]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -47,6 +47,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 
 - [[v--RXD4bTuFTo-21]] Labs keep models smaller than expected, trading some final performance for faster iteration, because several big runs like GPT-4.5 disappointed and algorithmic progress is so fast. (sp-ryan-greenblatt)
 - [[v-AQZF_jJeMJs-07]] Reasoning-model work like OpenAI's Strawberry kept AI progress going; with pretraining alone we would have only RLHF-tuned chatbots and no agentic capability. (unattributed)
+- [[v-AjmdDy7Rzx0-20]] Training small models far longer pays off: Llama 3 8B saw 15 trillion tokens versus 1 trillion for the first Llama, worth it because training is paid once while inference costs continue. (sp-loubna-ben-allal)
 - [[v-Q15rhEWZPQ4-15]] Production models are deliberately trained on far more tokens than compute-optimal because most lab compute goes to research and serving, so small capable models that are cheap to run beat bigger ones. (unattributed)
 - [[v-aI7XknJJC5Q-03]] Projecting scaling laws forward to reach intelligence is naive, like assuming a baby that doubled its weight in a month will keep doubling until it weighs a trillion pounds. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-08]] Each GPT generation up to GPT-4 was obviously better after brief use, but GPT-5's gain over GPT-4 is subtle enough to need measurement, which is what diminishing returns looks like. (unattributed)
@@ -70,6 +71,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-AQZF_jJeMJs-06]] Gemini Flash packed second-order optimizers, distillation and on-policy distillation into a small package that surprised leadership; such efficient flash-size models are now standard at every lab. (sp-rohan-anil)
 - [[v-AQZF_jJeMJs-21]] Recent studies suggest RL has a limit and cannot simply be done more, so new methods are needed for scaling to continue beyond adding one more task. (unattributed)
 - [[v-AQZF_jJeMJs-24]] Past a certain batch size training leaves the noise-dominated regime for the curvature-dominated one, so using millions of GPUs in one run is blocked first by optimization methods, then by money and power. (sp-rohan-anil)
+- [[v-AjmdDy7Rzx0-19]] Scaling laws do make bigger models better, but inference cost and time grow with size, so the focus should shift from building the largest models to building efficient ones. (sp-loubna-ben-allal)
+- [[v-KhYifX22yhE-04]] Favoring a small set of high-quality data worked at small scale, but larger training budgets forced repetition of that data, saturating the model early; rephrased synthetic versions eased the token-uniqueness problem. (sp-marah-abdin)
 - [[v-MKNbDYlFCFA-13]] Old ideas can suddenly work once given enough data and compute, as deep learning did in 2012, and world models are argued to be at that same turning point. (sp-alex-lebrun)
 - [[v-MKNbDYlFCFA-15]] Scaling world models mainly means collecting more real-world data, which is harder than for LLMs because internet text cannot simply be reused. (sp-alex-lebrun)
 - [[v-Q15rhEWZPQ4-04]] Neural language models improve with data at exponents around -0.1 to -0.3, far slower than the 1/n rate of classical estimators, so gains from scale are steady but costly. (unattributed)

@@ -97,7 +97,8 @@ def claim_vectors() -> tuple[Vectors, dict[str, str]]:
             {n.id: str(n.meta.get("source")) for n in claims})
 
 
-def prepare(target: str, qindex: Index, cvecs: tuple[Vectors, dict[str, str]], refresh: bool) -> bool:
+def prepare(target: str, qindex: Index, cvecs: tuple[Vectors, dict[str, str]], refresh: bool,
+            offer: tuple[str, ...] = ()) -> bool:
     try:
         vid = fc.video_id(target)
         # a video's own earlier claims are not repeats of it; a rerun replaces them
@@ -119,7 +120,7 @@ def prepare(target: str, qindex: Index, cvecs: tuple[Vectors, dict[str, str]], r
             "marks": p.marks,
             "link": f"https://www.youtube.com/watch?v={vid}&t={int(p.start_seconds)}s",
             "text": p.text,
-            "candidates": [c.__dict__ for c in qindex.closest(vec, TOP_K)],
+            "candidates": candidates(qindex, vec, offer),
             "similar_claims": [{"id": c.id, "statement": c.question, "score": c.score}
                                for c in cindex.closest(vec, TOP_K)] if cindex else [],
         })
@@ -139,15 +140,50 @@ def prepare(target: str, qindex: Index, cvecs: tuple[Vectors, dict[str, str]], r
     return True
 
 
+def candidates(qindex: Index, vec: list[float], offer: tuple[str, ...]) -> list[dict]:
+    """The closest questions, plus each offered question not already among them (its real score).
+    A talk picked for a question can still miss its top 3 when other questions are worded closer;
+    offering it lets the reader judge from what is said (round 21: Sam Bowman on debate)."""
+    top = qindex.closest(vec, TOP_K)
+    if not offer:
+        return [c.__dict__ for c in top]
+    have = {c.id for c in top}
+    extra = [c for c in qindex.closest(vec, len(qindex)) if c.id in offer and c.id not in have]
+    return [c.__dict__ for c in top + extra]
+
+
+def split_offers(argv: list[str]) -> tuple[list[str], tuple[str, ...]]:
+    """Take `--offer <question id>` pairs out before the shared parser sees them: a question id
+    can be 11 characters long, which the parser would read as a video id."""
+    rest, offer = [], []
+    it = iter(argv)
+    for a in it:
+        if a == "--offer":
+            qid = next(it, None)
+            if qid is None:
+                raise SystemExit("--offer needs a question id")
+            offer.append(qid)
+        else:
+            rest.append(a)
+    return rest, tuple(offer)
+
+
 def main() -> int:
-    args = fc.parse(sys.argv[1:])
+    argv, offer = split_offers(sys.argv[1:])
+    args = fc.parse(argv)
     try:
         qvecs, cvecs = question_vectors(), claim_vectors()
     except fc.FetchError as exc:
         fc.log("error", target="vectors", msg=str(exc))
         return 1
+    unknown = [q for q in offer if q not in qvecs]
+    if unknown:
+        fc.log("error", target="offer", msg=f"not a public question: {', '.join(unknown)}")
+        return 1
+    if offer:
+        fc.log("offer", questions=",".join(offer))
     qindex = Index(qvecs)
-    ok = [prepare(t, qindex, cvecs, args.refresh) for t in args.targets]
+    ok = [prepare(t, qindex, cvecs, args.refresh, offer) for t in args.targets]
     fc.log("done", videos=len(ok), failed=ok.count(False))
     return 0 if all(ok) else 1
 

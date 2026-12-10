@@ -357,3 +357,11 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   q-ai-power-few-labs (philosopher), q-model-made-training-data (architect) and
   q-oversee-smarter-ai (architect) are accepted, and q-what-counts-as-agi now reads after
   q-what-counts-as-eval. Each new question needs two named speakers next.
+- **Round 21 (2026-12-10): two named speakers for the three new questions.** 7 talks, 154
+  claims. q-oversee-smarter-ai: Sophie Bridgers and Sam Bowman; q-ai-power-few-labs: Daron
+  Acemoglu and Anton Korinek; q-model-made-training-data: Loubna Ben Allal, Marah Abdin and Robert
+  McHardy. Paul Christiano's Hinton Lecture added 66 claims and 7 more named speakers. Every
+  accepted question now has two named speakers. Bowman's talk first came back with no claim on
+  the oversight question: it was never in any passage's top 3. `prepare_batch.py --offer <id>`
+  now adds a chosen question to every passage's candidates; the re-read gave 21 claims on it. The
+  description spells "Sínead Bovell"; her own channel spells "Sinead Bovell", which the note uses.

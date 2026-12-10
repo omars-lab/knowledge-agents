@@ -21,8 +21,8 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 50th of 59** (score 11.3): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
-- **Answered here by** 3 speakers: [[sp-chelsea-finn]], [[sp-joel-becker]], [[sp-ken-goldberg]].
+- **Rank 49th of 59** (score 13.3): 4 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 8, Hacker News 1); discussed on the web in the year before it was researched.
+- **Answered here by** 4 speakers: [[sp-anton-korinek]], [[sp-chelsea-finn]], [[sp-joel-becker]], [[sp-ken-goldberg]].
 - **On the web** (checked 2026-12-05): 9 relevant links: Hacker News 1, arXiv 0, YouTube 8. First seen Mar 2026, last seen Mar 2026.
 - **Where it comes up most:** Hacker News (1), Microsoft Cloud (1), Albert Tan (1), Y Combinator (1).
 - **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
@@ -48,6 +48,7 @@ AI that writes and codes has moved fast, while robots outside tidy factories sti
 
 ### Adds nuance
 
+- [[v-Z8K-Np6HCWE-04]] Only about 10 to 20 percent of the economy is purely cognitive, so superhuman thinking alone would not cause a dramatic growth takeoff; the big prize, and investment, will be in automating physical work. (sp-anton-korinek)
 - [[v-a8-QsBHoH94-04]] Today's largest real robot datasets are tiny compared with the robot data expected in coming years, so current robot learning is still at an early scale. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-01]] Screen-based AI can afford mistakes because a person makes the final call, but robots act directly on the world and are only valuable when fully autonomous, so they must err far less often. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-02]] Waymo passing a quarter of a million weekly driverless rides shows a learned system can act autonomously and be trusted in the physical world, giving hope for other physical AI. (sp-chelsea-finn)

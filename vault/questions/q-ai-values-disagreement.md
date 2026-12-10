@@ -20,8 +20,8 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 41st of 59** (score 16.5): 6 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
-- **Answered here by** 6 speakers: [[sp-jeff-sebo]], [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-stuart-russell]].
+- **Rank 42nd of 59** (score 18.5): 7 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 8, Hacker News 2).
+- **Answered here by** 7 speakers: [[sp-jeff-sebo]], [[sp-john-schulman]], [[sp-mustafa-suleyman]], [[sp-roger-dearnaley]], [[sp-ryan-greenblatt]], [[sp-sinead-bovell]], [[sp-stuart-russell]].
 - **On the web** (checked 2026-12-04): 10 relevant links: Hacker News 2, YouTube 8. First seen Jan 2024, last seen Jul 2025.
 - **Where it comes up most:** Hacker News (2), The Awkward Reality (1), AI 101 Academy (1), Net Worth Ascent (1).
 - **What the links do:** 0 ask it, 10 discuss it, 0 answer it.
@@ -36,6 +36,7 @@ Every model is trained to follow some idea of good behaviour, yet people and cou
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-42]] The moderator suggests alignment is also institutional: as democracy aligns millions of people, new digital institutions could let agents check norms and verify each other's reputation and behaviour, alongside technical work. (sp-sinead-bovell)
 - [[v--IHgoWzVN2U-18]] Against the view that human-like AI is easier to align, the speaker argues that training a model to imagine it suffers builds a sense of its own moral agency and makes it harder to manage. (sp-mustafa-suleyman)
 - [[v--RXD4bTuFTo-28]] The host reads Anthropic's constitution as putting broad social good and Anthropic's judgment ahead of the user, unlike a lawyer advocating for a client, so the model is not the user's advocate. (unattributed)
 - [[v--RXD4bTuFTo-29]] The guest would prefer a constitution that makes the AI a faithful representative of its user, like a lawyer, rather than one that helps users mainly as a means to doing good. (sp-ryan-greenblatt)

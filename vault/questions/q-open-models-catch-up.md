@@ -20,8 +20,8 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 40th of 59** (score 18): 6 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 6 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-stephen-casper]].
+- **Rank 37th of 59** (score 20): 7 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-robert-mchardy]], [[sp-stephen-casper]].
 - **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
 
 ## Answers
@@ -39,6 +39,9 @@ The strongest models are mostly kept behind company services, while others publi
 ### Adds nuance
 
 - [[v-AQZF_jJeMJs-01]] Research cannot be locked inside one organization because talent and ideas are spread worldwide; what big institutions add is the ability to scale an idea quickly. (unattributed)
+- [[v-KhYifX22yhE-09]] Their 33-billion-parameter open-weight model is claimed to be among the most competitive for its size, especially at agentic coding. (sp-robert-mchardy)
+- [[v-KhYifX22yhE-11]] Their upcoming 118B-total, 8B-active open model beats larger open models such as a recent DeepSeek release on coding benchmarks at the base-model stage, while only nearing the top on general reasoning. (sp-robert-mchardy)
+- [[v-KhYifX22yhE-13]] Their model trails others on knowledge benchmarks like MMLU-Pro, which they attribute to a data gap they chose not to close because they focus on agentic coding. (sp-robert-mchardy)
 - [[v-cRZNwgvcWUg-25]] The cost of embodied data and hardware could keep robot open source from mirroring language models, since data is harder to obtain or distill, though large datasets and strong models have been released. (sp-chelsea-finn)
 - [[v-cRZNwgvcWUg-26]] Closed-model labs also release open models because it grows the ecosystem around their products, so a strong open-source community seems likely regardless. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-26]] Open models trail closed ones, but the gap has shrunk from about 18 months to roughly six to eight months. (sp-andrej-karpathy)

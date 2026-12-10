@@ -51,6 +51,7 @@ visibility: public
 - [[v-aI7XknJJC5Q-09]] (claim, as "language models")
 - [[v-aI7XknJJC5Q-11]] (claim, as "language model")
 - [[v-aI7XknJJC5Q-21]] (claim, as "language models")
+- [[v-bkZsjmyF00k-01]] (claim, as "language models")
 - [[v-cRZNwgvcWUg-23]] (claim, as "language models")
 - [[v-cRZNwgvcWUg-25]] (claim, as "language models")
 - [[v-g6pOGrwjSs8-09]] (claim, as "language models")
@@ -63,6 +64,7 @@ visibility: public
 - [[v-ot_xLPW13cM-52]] (claim, as "language model")
 - [[v-svGRZtwuUs4-05]] (claim, as "language models")
 - [[sp-gary-marcus]] (speaker, as "language models")
+- [[sp-loubna-ben-allal]] (speaker, as "language models")
 - [[v-lcl0eYM0w_w]] (video, as "language models")
 
 ## Narrower

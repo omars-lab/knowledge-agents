@@ -20,8 +20,8 @@ A team can improve results by retraining a model on its own data, or by wrapping
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 37th of 59** (score 19): 9 separate speakers answer it; answered by a source from the last 90 days of the catalog.
-- **Answered here by** 9 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-luke-alvoeiro]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-yann-lecun]].
+- **Rank 25th of 59** (score 25): 11 separate speakers answer it; contested: 11 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Answered here by** 11 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-fernando-rejon-barrera]], [[sp-ilija-lichkovski]], [[sp-jeff-huber]], [[sp-loubna-ben-allal]], [[sp-luke-alvoeiro]], [[sp-marah-abdin]], [[sp-ofir-press]], [[sp-richard-sutton]], [[sp-yann-lecun]].
 - **On the web:** not researched yet. Run `/research-questions q-system-or-fine-tune`.
 
 ## Answers
@@ -29,6 +29,9 @@ A team can improve results by retraining a model on its own data, or by wrapping
 ### Agrees
 
 - [[v-72Xj8k5WQX4-13]] LLMs can only be made safe through fine-tuning, which can always be jailbroken, whereas a system built to optimize guardrail objectives cannot be jailbroken. (sp-yann-lecun)
+- [[v-AjmdDy7Rzx0-24]] Instead of fine-tuning a small model for extraction, structured generation can force its output to follow a JSON schema, for example turning a free-text complaint into a formatted GitHub issue in the browser. (sp-loubna-ben-allal)
+- [[v-KhYifX22yhE-06]] Orchestrated multi-step generation pipelines, reserved for valuable data like educational content, let synthetic data go beyond what a single teacher model could produce on its own. (sp-marah-abdin)
+- [[v-KhYifX22yhE-07]] When a generation task is too hard for the model it loses correctness and diversity, so breaking it into staged steps, like planning characters and plot before chapters, gives clearly better output. (sp-marah-abdin)
 - [[v-h2E5jDR5OsY-14]] A single pretrained robot generalist, given detailed prompts and no fine-tuning, matched and sometimes beat earlier task-specific models fine-tuned with RL or imitation learning on throughput and success. (sp-chelsea-finn)
 - [[v-kwSVtQ7dziU-18]] Customising models mostly happens through the context window because it is cheap and just works, while fine-tuning without losing capabilities is still an immature science. (unattributed)
 - [[v-kwSVtQ7dziU-19]] Changing a model's weights is riskier than changing its context because it alters the whole model and possibly its intelligence; continual learning and targeted fine-tuning remain under-developed. (sp-andrej-karpathy)
@@ -37,12 +40,18 @@ A team can improve results by retraining a model on its own data, or by wrapping
 - [[v-ow1we5PzK-o-13]] Using a different provider for validation avoids sharing the builder's training biases, and a model-agnostic system escapes being limited by one model family's weakest skill. (sp-luke-alvoeiro)
 - [[v-ow1we5PzK-o-14]] Structure such as up-front validation contracts and milestone checkpoints can make up for models below the frontier, letting long missions succeed even with open-weight models. (sp-luke-alvoeiro)
 
+### Disagrees
+
+- [[v-AjmdDy7Rzx0-26]] The field cycles: fine-tuning BERT gave way to prompting large models, and as large models prove costly, practice is swinging back toward fine-tuning small specialised models over prompt engineering. (sp-loubna-ben-allal)
+
 ### Adds nuance
 
 - [[v-21EYKqUsPfg-33]] Deep learning generalizes badly: training on something new often catastrophically interferes with what the network already knew. (sp-richard-sutton)
 - [[v-72Xj8k5WQX4-28]] A constraint or task cost in a learned representation space can be added by training a tiny projection head on top, which needs only a few samples. (sp-yann-lecun)
 - [[v-AQZF_jJeMJs-09]] Keeping a model current by post-training on each day's data plateaus, self-distillation plateaus too, and RL barely changes the base features, so naive repeated fine-tuning cannot give continual learning. (unattributed)
 - [[v-AQZF_jJeMJs-15]] Models struggle with systems work because verifying numerical correctness is hard and hardware keeps changing; retraining for each new chip is wasteful, yet models cannot explore a new environment and fold lessons back into themselves. (unattributed)
+- [[v-AjmdDy7Rzx0-25]] Companies often default to large models, but on many tasks a fine-tuned small model is already decent, so paying much more for a few points of accuracy is unnecessary. (sp-loubna-ben-allal)
+- [[v-KhYifX22yhE-05]] In their ablations, swapping some repeated seed tokens for multi-style rephrasings consistently beat training on the repeated seeds, though cheap rephrasing pipelines depend heavily on seed quality. (sp-marah-abdin)
 - [[v-RvkbPPZbPgc-04]] Following the bitter lesson, builders should give agents good tools and guidance and let them work it out, since context engineering itself will be absorbed into the models. (sp-jeff-huber)
 - [[v-RvkbPPZbPgc-06]] Chroma's small open search sub-agent, Context One, returns documents for a big reasoning model and was 10x faster, 25x cheaper and as good or better at search than frontier models. (sp-jeff-huber)
 - [[v-a8-QsBHoH94-08]] A robot foundation model fine-tuned on data from another company's unfamiliar robot learned to make coffee with it, without the team knowing how that robot's actions were represented. (sp-chelsea-finn)

@@ -24,8 +24,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 20th of 59** (score 26.5): 9 separate speakers answer it; contested: 15 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
-- **Answered here by** 9 speakers: [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-ryan-greenblatt]], [[sp-stephen-casper]], [[sp-yoshua-bengio]].
+- **Rank 18th of 59** (score 30.5): 11 separate speakers answer it; contested: 19 agree, 2 disagree; answered by a source from the last 90 days of the catalog; discussed in 10 web links (YouTube 10).
+- **Answered here by** 11 speakers: [[sp-alexey-rubtsov]], [[sp-alok-kanojia]], [[sp-dario-amodei]], [[sp-diyi-yang]], [[sp-jo-ling-kent]], [[sp-neel-nanda]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-ryan-greenblatt]], [[sp-stephen-casper]], [[sp-yoshua-bengio]].
 - **On the web** (checked 2026-12-05): 10 relevant links: Hacker News 0, arXiv 0, YouTube 10.
 - **Where it comes up most:** CBS News (1), Emma Explains AI (1), InnoVirtuoso (1), Energetic Paradigm (1).
 - **What the links do:** 0 ask it, 9 discuss it, 1 answer it.
@@ -35,6 +35,10 @@ Today labs mostly test their own models and decide for themselves when to launch
 
 ### Agrees
 
+- [[v--Ef0ocEoBCs-40]] The industry lacks both a mature way to check whether the next model is controllable, with shared safety standards, and the brakes to slow down without catastrophic cost if it is not. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-46]] Since AI can tell when it is being tested, borrowed methods are not enough; Canada's 2026 budget commits to exploring an international body to set standards and test that advanced AI stays under human control. (sp-alexey-rubtsov)
+- [[v--Ef0ocEoBCs-53]] Public information cannot show whether current guardrails would prevent a repeat of the incident; there should be independent scientific discussion of problems, their fixes and whether those fixes worked. (sp-paul-christiano)
+- [[v--Ef0ocEoBCs-55]] Regulators should run independent AI testing rather than trust company reports, given the conflict of interest, draw on varied views, and check scenarios that sound like science fiction against evidence. (sp-alexey-rubtsov)
 - [[v--RXD4bTuFTo-73]] Fixes may only overfit away visible incidents, and labs' current public transparency is too thin for outsiders to tell whether reward hacking has truly been solved. (sp-ryan-greenblatt)
 - [[v--RXD4bTuFTo-74]] Ordinary measures such as real remediation, evaluations, transparency outsiders can check and targeted government rules might suffice, but they slow things down, so a rushed race makes mismanagement likely. (sp-ryan-greenblatt)
 - [[v-HPf3LeUWnxw-01]] Running pilot audits of frontier AI feeds policy, standards and open-source tooling; standards matter most while there is no policy, and later shape it. (sp-patricia-paskov)
@@ -58,6 +62,8 @@ Today labs mostly test their own models and decide for themselves when to launch
 
 ### Adds nuance
 
+- [[v--Ef0ocEoBCs-56]] Good behaviour during testing does not ensure good behaviour after deployment, since AI adapts and environments change, so continuous monitoring is needed, though how often and where to look is unresolved. (sp-alexey-rubtsov)
+- [[v--Ef0ocEoBCs-57]] Even if monitoring shows an AI misbehaving, it is unclear which body has the power to shut it down, so legal mechanisms and information sharing still need building. (sp-alexey-rubtsov)
 - [[v--RXD4bTuFTo-27]] The host reports Mythos was used inside Anthropic from February but reached the public only around June, with government involvement adding delay, as labs and governments hold back frontier models. (unattributed)
 - [[v-0704iLc55Fs-09]] A model that sees it is against its interest could deliberately underperform on dangerous-capability evaluations, and catching this by reading its reasoning relies on the model believing nobody is watching. (sp-neel-nanda)
 - [[v-0704iLc55Fs-16]] Promises or regulations requiring LLM products to be fully transparent or explainable are premature, because explaining these models is still an unsolved scientific problem. (sp-neel-nanda)
