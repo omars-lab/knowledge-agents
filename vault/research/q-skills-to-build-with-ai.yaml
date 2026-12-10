@@ -1,0 +1,193 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-skills-to-build-with-ai
+researched_at: '2026-12-09'
+search_terms:
+- skills to learn in the age of ai
+- future proof skills ai
+- what should students learn because of ai
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 21
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48320698
+  title: 'Ask HN: What/how are you teaching your kids in the age of AI?'
+  where: Hacker News
+  date: '2026-05-29'
+  role: asks
+  engagement: 5
+  comments: 9
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48034901
+  title: 'Ask HN: Is writing code by hand still a necessary skill for developers?'
+  where: Hacker News
+  date: '2026-05-06'
+  role: asks
+  engagement: 3
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39558758
+  title: 'Ask HN: Should I stick to my programmer job in the age of LLMs?'
+  where: Hacker News
+  date: '2024-03-01'
+  role: asks
+  engagement: 2
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48405544
+  title: Is Learning Programming Still Worthwhile in the Age of AI?
+  where: Hacker News
+  date: '2026-06-04'
+  role: discusses
+  engagement: 1
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47845050
+  title: 'Ask HN: What skills are future proof in an AI driven job market?'
+  where: Hacker News
+  date: '2026-04-21'
+  role: asks
+  engagement: 46
+  comments: 77
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43401627
+  title: 'Future-proof your tech career: 6 essential human skills for the AI era'
+  where: Hacker News
+  date: '2025-03-18'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48531538
+  title: 'Ask HN: I am a junior CS and math major. I have no hope for SWE or math. Advice?'
+  where: Hacker News
+  date: '2026-06-14'
+  role: asks
+  engagement: 2
+  comments: 9
+- site: youtube
+  url: https://www.youtube.com/watch?v=7IeFVWJXp7E
+  title: 3 Skills I'd Learn In the Age of AI
+  where: Ali Abdaal
+  date: null
+  role: answers
+  engagement: 118886
+- site: youtube
+  url: https://www.youtube.com/watch?v=jWRdMKAf7H4
+  title: What Skills Should Every Student Learn in the Age of AI? My Professor's Honest Answer
+  where: Jasmin Lopez
+  date: null
+  role: answers
+  engagement: 380
+- site: youtube
+  url: https://www.youtube.com/watch?v=Z8lf5oWKfj0
+  title: 'Matt Pocock: The Most Valuable Skill to Learn in the Age of AI'
+  where: Nate Herk | AI Automation and Matt Pocock
+  date: null
+  role: answers
+  engagement: 590259
+- site: youtube
+  url: https://www.youtube.com/watch?v=xWYb7tImErI
+  title: The Only Trait for Success in the AI Era—How to Build It | Carnegie Mellon University Po-Shen Loh
+  where: EO
+  date: null
+  role: answers
+  engagement: 1118315
+- site: youtube
+  url: https://www.youtube.com/watch?v=HTlf3KNNez0
+  title: 'Andrew Ng: One Skill to Stay Relevant in the Age of AI'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 396698
+- site: youtube
+  url: https://www.youtube.com/watch?v=CN-ZGUzl0yY
+  title: The most human skill in the age of AI | Bryan Hughes | TEDxBountiful
+  where: TEDx Talks
+  date: null
+  role: answers
+  engagement: 1006187
+- site: youtube
+  url: https://www.youtube.com/watch?v=q90cWKfItQU
+  title: 7 AI Skills You Actually Need
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 515892
+- site: youtube
+  url: https://www.youtube.com/watch?v=Eq8JgI3HmjI
+  title: 9 AI Skills You MUST Have to Become Rich in 2026
+  where: Dan Martell
+  date: null
+  role: answers
+  engagement: 2238850
+- site: youtube
+  url: https://www.youtube.com/watch?v=injqoXSF-8Y
+  title: 5 Future Proof AI Skills That Will Put You Ahead of the 99%
+  where: James Blue
+  date: null
+  role: answers
+  engagement: 10260
+- site: youtube
+  url: https://www.youtube.com/watch?v=3XIGcM7VICc
+  title: Learn These 6 AI Skills Now (Before Everyone Else Does)
+  where: Nate Herk | AI Automation
+  date: null
+  role: answers
+  engagement: 165667
+- site: youtube
+  url: https://www.youtube.com/watch?v=l_1PWkiNMls
+  title: Why Intelligence Outlasts Skills | The Future-Proof Way to Learn in the Age of AI
+  where: EverLearning Growth
+  date: null
+  role: answers
+  engagement: 219230
+- site: youtube
+  url: https://www.youtube.com/watch?v=BuwPnrMmhzQ
+  title: 9 AI Skills You MUST Have to Get Ahead of 99% of People
+  where: Dan Martell
+  date: null
+  role: answers
+  engagement: 610679
+- site: youtube
+  url: https://www.youtube.com/watch?v=wTT8QaE0nnw
+  title: AI Replaced 80% of Coding, Only These 5 Skills Are Left
+  where: DevForge
+  date: null
+  role: answers
+  engagement: 158964
+- site: youtube
+  url: https://www.youtube.com/watch?v=7QfKTne-5Ew
+  title: 6 AI Skills You Must Master to Future-Proof Your Career
+  where: DAC - Data Analytics Cloud
+  date: null
+  role: answers
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=GCjmK66x_Yk
+  title: 'AI Experts: These Are The Only 5 Jobs That Will Remain in 2030!'
+  where: Motivation2Study
+  date: null
+  role: discusses
+  engagement: 1640155
+- site: youtube
+  url: https://www.youtube.com/watch?v=21-vBMcBDZo
+  title: 'AI and Excel : What should students learn?'
+  where: 'Dr. Dawn : Stats, Data and AI - Dawn Wright Ph.D.'
+  date: null
+  role: answers
+  engagement: 65

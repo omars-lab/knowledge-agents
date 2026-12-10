@@ -20,9 +20,12 @@ The strongest models are mostly kept behind company services, while others publi
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 37th of 59** (score 20): 7 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 26th of 59** (score 24.3): 7 separate speakers answer it; 2 questions depend on it; contested: 3 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 9 web links (YouTube 6, Hacker News 3); discussed on the web in the year before it was researched.
 - **Answered here by** 7 speakers: [[sp-andrej-karpathy]], [[sp-chelsea-finn]], [[sp-ed-zitron]], [[sp-ilija-lichkovski]], [[sp-luke-alvoeiro]], [[sp-robert-mchardy]], [[sp-stephen-casper]].
-- **On the web:** not researched yet. Run `/research-questions q-open-models-catch-up`.
+- **On the web** (checked 2026-12-09): 9 relevant links: Hacker News 3, arXiv 0, YouTube 6. First seen Apr 2023, last seen Sep 2026.
+- **Where it comes up most:** Hacker News (3), Alex Smith (1), This Week in Startups Clips (1), Uplatz (1).
+- **What the links do:** 1 ask it, 8 discuss it, 0 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -55,4 +58,23 @@ The strongest models are mostly kept behind company services, while others publi
 
 - [[q-ai-power-few-labs]]
 - [[q-small-local-models]]
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "open source vs closed ai models", "open weights models catching up", "open models gap frontier".
+
+### Asked
+
+- [Ask HN: Do you feel OpenAI is in a league of their own?](https://news.ycombinator.com/item?id=35581520) (Hacker News, Apr 2023, 6 points)
+
+### Discussed
+
+- [Open Source Vs. Closed Source AI… Who wins?](https://www.youtube.com/watch?v=CiKuOTPuJSk) (YouTube, This Week in Startups Clips, 134,549 views)
+- [Open Source vs Closed Source: Which AI Wins in 2026?](https://www.youtube.com/watch?v=ud-u0WHchzE) (YouTube, Alex Smith, 1,228 views)
+- [Frontier vs Open-Weight AI: Is Paying More Worth It?](https://www.youtube.com/watch?v=aLy8N-k7b5w) (YouTube, Know It in 5, 167 views)
+- [Open Models Catch Up | Open-Weight AI vs Proprietary LLMs, Benchmarks & Performance | Uplatz](https://www.youtube.com/watch?v=o8BsWZ3qZao) (YouTube, Uplatz, 155 views)
+- [Did an Open Model Really Beat the Frontier?](https://www.youtube.com/watch?v=Gk2y3u9J0VU) (YouTube, The AI Loop, 6 views)
+- [Paying for frontier AI models buys 4-month head start at 5x the cost](https://news.ycombinator.com/item?id=49726241) (Hacker News, Sep 2026, 3 points)
+- [Open models are frontier minus six months — and prompt injection got harder](https://www.youtube.com/watch?v=_-Y2O6TRLRA) (YouTube, Constellation Gate AI, 3 views)
+- [CAISI states open models lag behind the American frontier, with the gap widening](https://news.ycombinator.com/item?id=48219583) (Hacker News, May 2026, 2 points)
 <!-- catalog:generated:end -->

@@ -365,3 +365,6 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   the oversight question: it was never in any passage's top 3. `prepare_batch.py --offer <id>`
   now adds a chosen question to every passage's candidates; the re-read gave 21 claims on it. The
   description spells "Sínead Bovell"; her own channel spells "Sinead Bovell", which the note uses.
+- **Web research for the 12 unresearched questions (2026-12-10).** Every accepted question now has
+  a `vault/research/<id>.yaml`: 271 links kept of 585 found, judged asks, discusses or answers.
+  Reddit still says "couldn't check" (open task 5).

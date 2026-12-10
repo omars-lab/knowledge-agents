@@ -1,0 +1,137 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-step-rewards-or-final-reward
+researched_at: '2026-12-09'
+search_terms:
+- process reward model vs outcome reward
+- step level reward reasoning
+- process supervision llm
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 8
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: youtube
+  url: https://www.youtube.com/watch?v=8e2D84wQxZg
+  title: Grade Every Step, Not Just the Answer | Process Reward Models (Let's Verify Step by Step)
+  where: Paper Explained
+  date: null
+  role: answers
+  engagement: 44
+- site: youtube
+  url: https://www.youtube.com/watch?v=vk5bFeXYZKc
+  title: 23.3 | Process Reward Models (PRMs) vs Outcome Reward Models (ORMs)
+  where: Adsorp AI - Hindi
+  date: null
+  role: answers
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=uTRX02M52b8
+  title: 'Reinforcement Learning - Process Rewards vs Outcome Rewards: Reward the Answer or the Steps?'
+  where: Vishwastam Shukla
+  date: null
+  role: answers
+  engagement: 18
+- site: youtube
+  url: https://www.youtube.com/watch?v=r47BgcrD18Y
+  title: 'Process Rewards and Test-Time Search, Derived: Who Deserves the Credit?'
+  where: vijay reddy
+  date: null
+  role: answers
+  engagement: 142
+- site: youtube
+  url: https://www.youtube.com/watch?v=14CynD6LqL8
+  title: 'Process Reward Models: Grading Every Step RL for LLMs'
+  where: AI WITH Rithesh
+  date: null
+  role: answers
+  engagement: 97
+- site: youtube
+  url: https://www.youtube.com/watch?v=W6ZDFAq3nQI
+  title: GRPO is Secretly a Process Reward Model
+  where: Mayuresh Shilotri
+  date: null
+  role: answers
+  engagement: 39
+- site: youtube
+  url: https://www.youtube.com/watch?v=jaQwtlixSFk
+  title: The Lessons of Developing Process Reward Models in Mathematical Reasoning
+  where: Xiaol.x
+  date: null
+  role: answers
+  engagement: 448
+- site: youtube
+  url: https://www.youtube.com/watch?v=f2lk7jY_WPk
+  title: 'Process Reward Models Explained: When the Step Score Beats the Answer'
+  where: AI deepdive
+  date: null
+  role: answers
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=9FiNfucRzIM
+  title: 'Decoding Q*: The Fusion of Language and Reasoning through Tree-of-Thoughts and Process Reward Models'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=zpBZkgHBqAE
+  title: 'Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=0rvMfw5PuTk
+  title: 'ReasonFlux‑PRM: Smarter Rewards for Better LLM Reasoning'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=piSwxwott7o
+  title: '[2024 Best AI Paper] AlphaMath Almost Zero: Process Supervision without Process'
+  where: Paper With Video
+  date: null
+  role: answers
+  engagement: 56
+- site: youtube
+  url: https://www.youtube.com/watch?v=QdIH-HhuMQ8
+  title: '[POD] AgentPro Enhancing LLM Agents with Automated Process Supervision'
+  where: HYU NLP Lab.
+  date: null
+  role: answers
+  engagement: 4
+- site: youtube
+  url: https://www.youtube.com/watch?v=a47PysJlYPQ
+  title: Process Supervision & Multi-Hop Reasoning Explained | AI Reasoning and Validation | Uday Sonawane
+  where: humanitarians ai
+  date: null
+  role: answers
+  engagement: 13
+- site: youtube
+  url: https://www.youtube.com/watch?v=D1_lGu4lxO8
+  title: RATIONALYST Pre-training Process Supervision for Improving Reasoning - Google Illuminate Podcast
+  where: Rohan-Paul-AI
+  date: null
+  role: answers
+  engagement: 88
+- site: youtube
+  url: https://www.youtube.com/watch?v=YH4x0gwIEBQ
+  title: 'AlphaMath Almost Zero: process Supervision without process | LLM + Planning = Better Maths Reasoning'
+  where: First Principles AI
+  date: null
+  role: answers
+  engagement: 606

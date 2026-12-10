@@ -20,9 +20,12 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 54th of 59** (score 11): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 46th of 59** (score 16): 4 separate speakers answer it; contested: 1 agree, 18 disagree; answered by a source from the last 90 days of the catalog; discussed in 59 web links (Hacker News 29, YouTube 23, arXiv 7); discussed on the web in the year before it was researched.
 - **Answered here by** 4 speakers: [[sp-batya-ungar-sargon]], [[sp-ed-zitron]], [[sp-john-hempton]], [[sp-robby-soave]].
-- **On the web:** not researched yet. Run `/research-questions q-data-center-power-water`.
+- **On the web** (checked 2026-12-09): 59 relevant links: Hacker News 29, arXiv 7, YouTube 23. First seen Jun 2023, last seen Oct 2026.
+- **Where it comes up most:** Hacker News (29), YouTube (14), arXiv cs.CY (4), arXiv cs.AI (3).
+- **What the links do:** 1 ask it, 52 discuss it, 6 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -67,4 +70,33 @@ New AI data centers draw large amounts of electricity and water, and some towns 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "ai data center energy use", "ai data center water use", "ai environmental impact".
+
+### Asked
+
+- [Ask HN: Are AI and data centers are worth the amount of power they use?](https://news.ycombinator.com/item?id=39672148) (Hacker News, Mar 2024, 3 points)
+
+### Discussed
+
+- [Why is Everyone So Wrong About AI Water Use??](https://www.youtube.com/watch?v=H_c6MWk7PQc) (YouTube, Hank Green, 6,287,871 views)
+- [The Truth About How Data Centers Use Water And Power To Keep Cool](https://www.youtube.com/watch?v=qxB2eeHud6Q) (YouTube, CNBC, 2,604,522 views)
+- [How AI uses our drinking water - BBC World Service](https://www.youtube.com/watch?v=b0C56yqIkbk) (YouTube, BBC World Service, 2,074,699 views)
+- [Everyone Is Wrong About AI Data Centers Water Use](https://www.youtube.com/watch?v=mvod11IL-Zc) (YouTube, Aevy TV, 690,246 views)
+- [Data Center Water is a Distraction](https://www.youtube.com/watch?v=wx7ToT0G0qo) (YouTube, Kyle Hill, 565,075 views)
+- [How much water do AI data centers use?](https://www.youtube.com/watch?v=Vue-svajNaw) (YouTube, WQAD News 8, 49,382 views)
+- [Water usage by AI data centers sparks concerns | NewsNation Now](https://www.youtube.com/watch?v=J3miEPD1l2o) (YouTube, NewsNation, 26,187 views)
+- [Data centers for AI use huge amounts of electricity, water, driving up costs and climate concerns](https://www.youtube.com/watch?v=de5oIgsEIi4) (YouTube, CBS Chicago, 16,043 views)
+- and 44 more in `vault/research/q-data-center-power-water.yaml`
+
+### Answered
+
+- [Towards Environmentally Equitable AI via Geographical Load Balancing](https://arxiv.org/abs/2307.05494v2) (arXiv, arXiv cs.AI, Jun 2023)
+- [Towards A Comprehensive Assessment of AI's Environmental Impact](https://arxiv.org/abs/2405.14004v1) (arXiv, arXiv cs.CY, May 2024)
+- [Exploring the sustainable scaling of AI dilemma: A projective study of corporations' AI environmental impacts](https://arxiv.org/abs/2501.14334v2) (arXiv, arXiv cs.AI, Jan 2025)
+- [Misinformation by Omission: The Need for More Environmental Transparency in AI](https://arxiv.org/abs/2506.15572v1) (arXiv, arXiv cs.CY, Jun 2025)
+- [Is the future of AI green? What can innovation diffusion models say about generative AI's environmental impact?](https://arxiv.org/abs/2603.21419v1) (arXiv, arXiv cs.AI, Mar 2026)
+- [The Hidden Cost of Thinking: Energy Use and Environmental Impact of LMs Beyond Pretraining](https://arxiv.org/abs/2605.01158v1) (arXiv, arXiv cs.CY, May 2026)
 <!-- catalog:generated:end -->

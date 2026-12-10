@@ -1,0 +1,263 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-who-grades-evals
+researched_at: '2026-12-09'
+search_terms:
+- llm as a judge
+- llm judge vs human evaluation
+- code based evals vs llm judge
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 262
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1407
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit; HTTP 429 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41995253
+  title: Creating a LLM-as-a-Judge That Drives Business Results
+  where: Hacker News
+  date: '2024-10-30'
+  role: answers
+  engagement: 82
+  comments: 10
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36363818
+  title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  where: Hacker News
+  date: '2023-06-16'
+  role: answers
+  engagement: 20
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46960241
+  title: LLM-as-a-Judge is asking the wrong question
+  where: Hacker News
+  date: '2026-02-10'
+  role: discusses
+  engagement: 6
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48524584
+  title: Introduction to (Multimodal) LLM-as-a-Judge
+  where: Hacker News
+  date: '2026-06-14'
+  role: discusses
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47755677
+  title: Evaluating Netflix Show Synopses with LLM-as-a-Judge
+  where: Hacker News
+  date: '2026-04-13'
+  role: answers
+  engagement: 6
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49185091
+  title: A Survey on LLM-as-a-Judge
+  where: Hacker News
+  date: '2026-08-05'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50519516
+  title: Prefer synthetic traffic over LLM as a judge
+  where: Hacker News
+  date: '2026-11-16'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: arxiv
+  url: https://arxiv.org/abs/2502.06193v3
+  title: Can LLMs Replace Human Evaluators? An Empirical Study of LLM-as-a-Judge in Software Engineering
+  where: arXiv cs.SE
+  date: '2025-02-10'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2607.02235v2
+  title: Challenges and Recommendations for LLM-as-a-Judge in Multilingual Settings and for Low-Resource Languages
+  where: arXiv cs.CL
+  date: '2026-07-02'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2612.12392v1
+  title: 'Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe'
+  where: arXiv cs.AI
+  date: '2026-12-08'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2411.15594v6
+  title: A Survey on LLM-as-a-Judge
+  where: arXiv cs.CL
+  date: '2024-11-23'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2410.20266v1
+  title: Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks
+  where: arXiv cs.HC
+  date: '2024-10-26'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2502.01534v3
+  title: 'Preference Leakage: A Contamination Problem in LLM-as-a-judge'
+  where: arXiv cs.LG
+  date: '2025-02-03'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2410.02736v2
+  title: Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+  where: arXiv cs.CL
+  date: '2024-10-03'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2410.11594v1
+  title: Black-box Uncertainty Quantification Method for LLM-as-a-Judge
+  where: arXiv cs.LG
+  date: '2024-10-15'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2507.10535v2
+  title: 'CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks'
+  where: arXiv cs.CL
+  date: '2025-07-14'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=trfUBIDeI1Y
+  title: 'LLM as a Judge: Scaling AI Evaluation Strategies'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 69090
+- site: youtube
+  url: https://www.youtube.com/watch?v=8fNP4N46RRo
+  title: Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 8 - LLM Evaluation
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 241116
+- site: youtube
+  url: https://www.youtube.com/watch?v=J61-q-mk9y0
+  title: 'LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang'
+  where: Stanford Online
+  date: null
+  role: answers
+  engagement: 36436
+- site: youtube
+  url: https://www.youtube.com/watch?v=dQWzKeifcFs
+  title: What is LLM-as-a-Judge ?
+  where: New Machina
+  date: null
+  role: discusses
+  engagement: 6469
+- site: youtube
+  url: https://www.youtube.com/watch?v=Qj3u_kzfJVo
+  title: 'LLM-as-a-judge: evaluating LLMs with LLMs'
+  where: Evidently AI
+  date: null
+  role: answers
+  engagement: 11689
+- site: youtube
+  url: https://www.youtube.com/watch?v=a3SMraZWNNs
+  title: How to Systematically Setup LLM Evals (Metrics, Unit Tests, LLM-as-a-Judge)
+  where: Dave Ebbelaar
+  date: null
+  role: answers
+  engagement: 145671
+- site: youtube
+  url: https://www.youtube.com/watch?v=X4dEHRzBLmc
+  title: 'Judge the Judge: Building LLM Evaluators That Actually Work with GEPA — Mahmoud Mabrouk, Agenta AI'
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 9455
+- site: youtube
+  url: https://www.youtube.com/watch?v=dQPwlgHsVwA
+  title: 'How to Evaluate AI at Scale: The "LLM-as-a-Judge" Framework'
+  where: Explained Hub
+  date: null
+  role: discusses
+  engagement: 2827
+- site: youtube
+  url: https://www.youtube.com/watch?v=USq7ADU8VgM
+  title: LLM-as-a-Judge Explained | AI Evaluation, Ranking Models & Automated Benchmarking
+  where: Micro Learning
+  date: null
+  role: discusses
+  engagement: 145
+- site: youtube
+  url: https://www.youtube.com/watch?v=T1x1hs0WNC8
+  title: LLM-as-a-Judge in Human Evaluation of Model Performance | Micaela Kaplan
+  where: GenAI in Localization
+  date: null
+  role: answers
+  engagement: 32
+- site: youtube
+  url: https://www.youtube.com/watch?v=G_uNX1aR6xQ
+  title: How to Calibrate LLM-as-Judge to Human Experts | CJE Framework
+  where: CIMO Labs
+  date: null
+  role: answers
+  engagement: 520
+- site: youtube
+  url: https://www.youtube.com/watch?v=spvXj9tnWAQ
+  title: 'Engineering Better Evals: Scalable LLM Evaluation Pipelines That Work — Dat Ngo, Aman Khan, Arize'
+  where: AI Engineer
+  date: null
+  role: answers
+  engagement: 6361
+- site: youtube
+  url: https://www.youtube.com/watch?v=uQFLY8rQVYA
+  title: LLM Eval Methods | LLM-as-a-Judge | Reference-Based Evals vs. Reference-Free Evals | CampusX
+  where: CampusX
+  date: null
+  role: answers
+  engagement: 48587
+- site: youtube
+  url: https://www.youtube.com/watch?v=3FcYdRQPMCo
+  title: LLM as a Judge Explained | Hands-On GenAI Evaluation with Real Code
+  where: Siddhardhan
+  date: null
+  role: discusses
+  engagement: 4642
+- site: youtube
+  url: https://www.youtube.com/watch?v=t-tR9lqG_ok
+  title: 'LLM-as-a-Judge for Agents: How to Build a Custom Eval Rubric That Works | Ep. 7'
+  where: Arize AI
+  date: null
+  role: answers
+  engagement: 1082
+- site: youtube
+  url: https://www.youtube.com/watch?v=JQuoHcorauA
+  title: Evaluation & QA - What Is LLM-as-a-Judge (and Why It Beat Human/Programmatic Eval)
+  where: vijai sundaram
+  date: null
+  role: discusses
+  engagement: 87
+- site: youtube
+  url: https://www.youtube.com/watch?v=ft1asCiFVGM
+  title: 'Agent Evals Tech Support: 10 Questions Answered in 6 Minutes'
+  where: LangChain
+  date: null
+  role: answers
+  engagement: 3128

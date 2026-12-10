@@ -1,0 +1,89 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-system-or-fine-tune
+researched_at: '2026-12-09'
+search_terms:
+- compound ai systems vs fine-tuning
+- fine-tuning vs rag and tools
+- when to fine-tune an llm
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 33
+  arxiv:
+    status: ok
+    searched: 3
+    found: 1
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40687491
+  title: 'Ask HN: Help me understand RAG vs. fine tuning for building a coding partner'
+  where: Hacker News
+  date: '2024-06-15'
+  role: asks
+  engagement: 11
+  comments: 7
+- site: youtube
+  url: https://www.youtube.com/watch?v=vRTcE19M-KE
+  title: Stanford Webinar - Large Language Models Get the Hype, but Compound Systems Are the Future of AI
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=YXyfQo1Ukgk
+  title: 'Databricks RAG: Compound AI vs Single Models Explained'
+  where: YouTube
+  date: null
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=zYGDpG-pTho
+  title: 'RAG vs Fine-Tuning vs Prompt Engineering: Optimizing AI Models'
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 754524
+- site: youtube
+  url: https://www.youtube.com/watch?v=00Q0G84kq3M
+  title: RAG vs. Fine Tuning
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 473754
+- site: youtube
+  url: https://www.youtube.com/watch?v=-W2JdSl1v48
+  title: Is Fine-Tuning Still Needed? LLMs, RAG, & LoRA
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 192938
+- site: youtube
+  url: https://www.youtube.com/watch?v=UabBYexBD4k
+  title: Is RAG Still Needed? Choosing the Best Approach for LLMs
+  where: IBM Technology
+  date: null
+  role: answers
+  engagement: 1160708
+- site: youtube
+  url: https://www.youtube.com/watch?v=L7PfLk4a2oY
+  title: Fine-Tuning vs. RAG Explained in 4 Minutes | AI for Beginners
+  where: Tiny Technical Tutorials
+  date: null
+  role: answers
+  engagement: 9246
+- site: youtube
+  url: https://www.youtube.com/watch?v=Q-_D_2NWECE
+  title: RAG vs Fine Tuning vs Prompt Engineering
+  where: codebasics
+  date: null
+  role: answers
+  engagement: 21555

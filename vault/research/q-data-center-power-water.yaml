@@ -1,0 +1,467 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-data-center-power-water
+researched_at: '2026-12-09'
+search_terms:
+- ai data center energy use
+- ai data center water use
+- ai environmental impact
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 57
+  arxiv:
+    status: ok
+    searched: 3
+    found: 13
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44096766
+  title: AI's energy impact is still small–but how we handle it is huge
+  where: Hacker News
+  date: '2025-05-26'
+  role: discusses
+  engagement: 1
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=43664205
+  title: Thanks to AI, Global datacenter electricity use will surpass Japan in 2030
+  where: Hacker News
+  date: '2025-04-12'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42985827
+  title: Datacenter energy use to more than double by 2030 thanks AI's insatiable thirst
+  where: Hacker News
+  date: '2025-02-08'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42973683
+  title: Datacenter energy use to more than double by 2030 thanks to insatiable AI thirst
+  where: Hacker News
+  date: '2025-02-07'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47917664
+  title: US power demand to reach record highs in 2026–2027 driven by AI and data centers
+  where: Hacker News
+  date: '2026-04-27'
+  role: discusses
+  engagement: 19
+  comments: 10
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41578017
+  title: 'A bottle of water per email: the hidden environmental costs of using AI chatbots'
+  where: Hacker News
+  date: '2024-09-18'
+  role: discusses
+  engagement: 59
+  comments: 64
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45782012
+  title: What We Know About Energy Use at U.S. Data Centers Amid the AI Boom
+  where: Hacker News
+  date: '2025-11-01'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44390648
+  title: How Much Energy Does Your AI Prompt UseI Went to a Data Center to Find Out
+  where: Hacker News
+  date: '2025-06-26'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39672148
+  title: 'Ask HN: Are AI and data centers are worth the amount of power they use?'
+  where: Hacker News
+  date: '2024-03-11'
+  role: asks
+  engagement: 3
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48818191
+  title: AI Data Centers' Hidden Water Use Alarms Korea
+  where: Hacker News
+  date: '2026-07-07'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48774246
+  title: AI Data Centers Use More Water Than Most Tech Giants Report
+  where: Hacker News
+  date: '2026-07-03'
+  role: discusses
+  engagement: 56
+  comments: 70
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49512228
+  title: How much of a problem is AI's water use?
+  where: Hacker News
+  date: '2026-08-31'
+  role: discusses
+  engagement: 13
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48809253
+  title: I mapped estimated water use across 30 major AI/cloud data centers
+  where: Hacker News
+  date: '2026-07-06'
+  role: discusses
+  engagement: 10
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46783132
+  title: Microsoft Pledged to Save Water. In the A.I. Era, It Expects Water Use to Soar
+  where: Hacker News
+  date: '2026-01-27'
+  role: discusses
+  engagement: 8
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46307778
+  title: How Much Water Do AI Data Centers Use?
+  where: Hacker News
+  date: '2025-12-18'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48949807
+  title: The Truth About AI's Water Use
+  where: Hacker News
+  date: '2026-07-17'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48093456
+  title: AI data center project sucked 29M gallons of water
+  where: Hacker News
+  date: '2026-05-11'
+  role: discusses
+  engagement: 25
+  comments: 11
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50310131
+  title: Generative AI's Environmental Impact
+  where: Hacker News
+  date: '2026-10-30'
+  role: discusses
+  engagement: 7
+  comments: 2
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41040058
+  title: The Uneven Distribution of AI's Environmental Impacts
+  where: Hacker News
+  date: '2024-07-22'
+  role: discusses
+  engagement: 5
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42768022
+  title: 'Explained: Generative AI''s Environmental Impact'
+  where: Hacker News
+  date: '2025-01-20'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36911247
+  title: Our AI habit is making us less environmentally friendly, Google admits
+  where: Hacker News
+  date: '2023-07-28'
+  role: discusses
+  engagement: 13
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=50310555
+  title: How much of an environmental menace is AI?
+  where: Hacker News
+  date: '2026-10-30'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=47412622
+  title: The environmental cost of datacentres is rising. Is it time to quit AI?
+  where: Hacker News
+  date: '2026-03-17'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=36837079
+  title: 'The dark side of the AI boom: social and environmental impacts'
+  where: Hacker News
+  date: '2023-07-23'
+  role: discusses
+  engagement: 2
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49561361
+  title: Open-weight AI agents can use 10k× more energy than simple queries
+  where: Hacker News
+  date: '2026-09-04'
+  role: discusses
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=38756030
+  title: Why AI is a disaster for the climate
+  where: Hacker News
+  date: '2023-12-24'
+  role: discusses
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48648466
+  title: 'Thirsty and power hungry: Australia''s datacenter boom'
+  where: Hacker News
+  date: '2026-06-23'
+  role: discusses
+  engagement: 4
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=45891650
+  title: '''Roadmap'' shows the environmental impact of AI data center boom'
+  where: Hacker News
+  date: '2025-11-11'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46673559
+  title: 'AI Energy Consumption: How Much Power Does AI Use?'
+  where: Hacker News
+  date: '2026-01-19'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: arxiv
+  url: https://arxiv.org/abs/2405.14004v1
+  title: Towards A Comprehensive Assessment of AI's Environmental Impact
+  where: arXiv cs.CY
+  date: '2024-05-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2506.15572v1
+  title: 'Misinformation by Omission: The Need for More Environmental Transparency in AI'
+  where: arXiv cs.CY
+  date: '2025-06-18'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2501.14334v2
+  title: 'Exploring the sustainable scaling of AI dilemma: A projective study of corporations'' AI environmental impacts'
+  where: arXiv cs.AI
+  date: '2025-01-24'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2603.21419v1
+  title: Is the future of AI green? What can innovation diffusion models say about generative AI's environmental impact?
+  where: arXiv cs.AI
+  date: '2026-03-22'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2409.07471v1
+  title: 'AI, Climate, and Transparency: Operationalizing and Improving the AI Act'
+  where: arXiv cs.CY
+  date: '2024-08-28'
+  role: discusses
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2307.05494v2
+  title: Towards Environmentally Equitable AI via Geographical Load Balancing
+  where: arXiv cs.AI
+  date: '2023-06-20'
+  role: answers
+  engagement: null
+- site: arxiv
+  url: https://arxiv.org/abs/2605.01158v1
+  title: 'The Hidden Cost of Thinking: Energy Use and Environmental Impact of LMs Beyond Pretraining'
+  where: arXiv cs.CY
+  date: '2026-05-01'
+  role: answers
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=z3Y-gsBKChc
+  title: Why are AI data centers using so much electricity? - Sajan Saini
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=vJbOyUPPuJo
+  title: AI Data Centers. KILLERS of the energy transition?
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=cz3AYYZBiGs
+  title: How much electricity does AI actually use?
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=8Xuaxj_VFfk
+  title: Google's head of energy and power on how AI data centers can help improve the grid
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=gU5C4el2-nU
+  title: The Truth About AI Data-center Energy & Water Use
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=Wh1zlJXKy1M
+  title: The Race To Power AI Is Reshaping America's Electric Grid
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=gk8ziQCWK1w
+  title: How The AI Boom Is Causing A Surge In Demand For Gas Turbines
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=3__HO-akNC8
+  title: How AI is Ruining the Electric Grid
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=qxB2eeHud6Q
+  title: The Truth About How Data Centers Use Water And Power To Keep Cool
+  where: CNBC
+  date: null
+  role: discusses
+  engagement: 2604522
+- site: youtube
+  url: https://www.youtube.com/watch?v=b0C56yqIkbk
+  title: How AI uses our drinking water - BBC World Service
+  where: BBC World Service
+  date: null
+  role: discusses
+  engagement: 2074699
+- site: youtube
+  url: https://www.youtube.com/watch?v=wx7ToT0G0qo
+  title: Data Center Water is a Distraction
+  where: Kyle Hill
+  date: null
+  role: discusses
+  engagement: 565075
+- site: youtube
+  url: https://www.youtube.com/watch?v=Vue-svajNaw
+  title: How much water do AI data centers use?
+  where: WQAD News 8
+  date: null
+  role: discusses
+  engagement: 49382
+- site: youtube
+  url: https://www.youtube.com/watch?v=H_c6MWk7PQc
+  title: Why is Everyone So Wrong About AI Water Use??
+  where: Hank Green
+  date: null
+  role: discusses
+  engagement: 6287871
+- site: youtube
+  url: https://www.youtube.com/watch?v=J3miEPD1l2o
+  title: Water usage by AI data centers sparks concerns | NewsNation Now
+  where: NewsNation
+  date: null
+  role: discusses
+  engagement: 26187
+- site: youtube
+  url: https://www.youtube.com/watch?v=mvod11IL-Zc
+  title: Everyone Is Wrong About AI Data Centers Water Use
+  where: Aevy TV
+  date: null
+  role: discusses
+  engagement: 690246
+- site: youtube
+  url: https://www.youtube.com/watch?v=de5oIgsEIi4
+  title: Data centers for AI use huge amounts of electricity, water, driving up costs and climate concerns
+  where: CBS Chicago
+  date: null
+  role: discusses
+  engagement: 16043
+- site: youtube
+  url: https://www.youtube.com/watch?v=-sNKfRq1oKg
+  title: The growing environmental impact of AI data centers’ energy demands
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=gr5CG-DZz3w
+  title: The environmental impact of AI | Isha Gollapudi | TEDxNormal
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=kDoCXZEaF5A
+  title: A.I.’s Environmental Impact Will Threaten Its Own Supply Chain
+  where: New York Times Opinion
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=jLkvjQFXDrE
+  title: How do AI data centers impact the environment?
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=yCiTXudIxeI
+  title: 'AI''s Environmental Impact: All arguments ranked & debunked'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=SW-UOcfm46Q
+  title: AI’s Hidden Environmental Cost (It’s Worse Than You Think)
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=HDmgFkg3QeI
+  title: Inside AI's Complicated Climate Impact
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null

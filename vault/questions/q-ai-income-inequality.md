@@ -21,9 +21,12 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 52nd of 59** (score 11): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog.
+- **Rank 45th of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 15 web links (YouTube 8, Hacker News 7); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-anton-korinek]], [[sp-batya-ungar-sargon]], [[sp-daron-acemoglu]], [[sp-john-hempton]], [[sp-mustafa-suleyman]].
-- **On the web:** not researched yet. Run `/research-questions q-ai-income-inequality`.
+- **On the web** (checked 2026-12-09): 15 relevant links: Hacker News 7, arXiv 0, YouTube 8. First seen Jan 2017, last seen Sep 2026.
+- **Where it comes up most:** Hacker News (7), VisualEconomik EN (1), World Economic Forum (1), Harvard Business School (1).
+- **What the links do:** 2 ask it, 13 discuss it, 0 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -50,4 +53,25 @@ Earlier computer waves helped well-paid workers most. Some economists see early 
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "ai income inequality", "ai effect on wages", "ai wage gap high earners".
+
+### Asked
+
+- [Will AI lead to mass unemployment and greater income inequality?](https://news.ycombinator.com/item?id=13522963) (Hacker News, Jan 2017, 2 points)
+- [How do you think AI will impact income inequality in first world countries](https://news.ycombinator.com/item?id=36564380) (Hacker News, Jul 2023, 2 points)
+
+### Discussed
+
+- [How AI Is Killing The Value Of A College Degree](https://www.youtube.com/watch?v=KW067woSxws) (YouTube, CNBC, 1,855,106 views)
+- [AI and Inequality: Nobel-Winning Economist Daron Acemoglu on How to Get AI Right](https://www.youtube.com/watch?v=DxCkbNvzm0g) (YouTube, World Economic Forum, 74,251 views)
+- [Could AI Destroy the Middle Class and Unleash Inequality? | @visualeconomiken](https://www.youtube.com/watch?v=Jsy0OQ2J9nw) (YouTube, VisualEconomik EN, 18,699 views)
+- [AI & Inequality | Daron Acemoglu: Big Tech poses risks as AI reshapes society](https://www.youtube.com/watch?v=FLzgjCAXoks) (YouTube, Harvard Business School, 14,423 views)
+- [South Korea's AI boom could widen income inequality, former BOK governor warns](https://www.youtube.com/watch?v=irLamwlLCBQ) (YouTube, CNBC International Live, 6,768 views)
+- [Can AI play a role in reducing inequality? • FRANCE 24 English](https://www.youtube.com/watch?v=zgXllNeb4kM) (YouTube, FRANCE 24 English, 2,831 views)
+- [AI is Creating a Wealth Gap We Can’t Fix](https://www.youtube.com/watch?v=fi5ZbsLGXZg) (YouTube, sa7man, 483 views)
+- [Most people aren't fretting about an AI bubble. What they fear is mass layoffs](https://news.ycombinator.com/item?id=46269023) (Hacker News, Dec 2025, 5 points)
+- and 5 more in `vault/research/q-ai-income-inequality.yaml`
 <!-- catalog:generated:end -->

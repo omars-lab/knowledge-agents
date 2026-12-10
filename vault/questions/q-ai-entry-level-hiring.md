@@ -21,9 +21,12 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 55th of 59** (score 9): 3 separate speakers answer it; contested: 10 agree, 1 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 52nd of 59** (score 14): 3 separate speakers answer it; contested: 10 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 18 web links (YouTube 14, Hacker News 4); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-jon-krohn]].
-- **On the web:** not researched yet. Run `/research-questions q-ai-entry-level-hiring`.
+- **On the web** (checked 2026-12-09): 18 relevant links: Hacker News 4, arXiv 0, YouTube 14. First seen Mar 2017, last seen Nov 2026.
+- **Where it comes up most:** Hacker News (4), Financial Times (2), CNBC Television (1), Urgently Firing (1).
+- **What the links do:** 1 ask it, 17 discuss it, 0 answer it.
+- **Couldn't check:** Reddit (HTTP 403 from reddit); X (X has no open search without a paid API key).
 
 ## Answers
 
@@ -55,4 +58,24 @@ Some figures show fewer graduate and junior roles as firms lean on AI. If junior
 ## Depended on by
 
 _Nothing depends on this yet._
+
+## Where it's discussed on the web
+
+Searched 2026-12-09 for: "ai entry level jobs decline", "ai graduate hiring", "ai junior developer hiring talent pipeline".
+
+### Asked
+
+- [Ask HR: Systems Engineering's Senior Pipeline Crisis](https://news.ycombinator.com/item?id=50446617) (Hacker News, Nov 2026, 7 points)
+
+### Discussed
+
+- [How AI Is Killing The Value Of A College Degree](https://www.youtube.com/watch?v=KW067woSxws) (YouTube, CNBC, 1,855,106 views)
+- [WTF Is Happening To Entry Level Jobs](https://www.youtube.com/watch?v=naqV7Ic9x5o) (YouTube, Damon Cassidy, 1,595,074 views)
+- [The graduate 'jobpocalypse': Where have all the entry-level jobs gone? | FT Working It](https://www.youtube.com/watch?v=IeTFpsuCor8) (YouTube, Financial Times, 1,485,471 views)
+- [Are graduates prepared for the AI era? | FT Working It](https://www.youtube.com/watch?v=EsdqCEuoI8M) (YouTube, Financial Times, 575,300 views)
+- [Student Lost His Graduate Job To AI Before He Started: ‘No Career Is Safe’](https://www.youtube.com/watch?v=WIzzNVxA30Q) (YouTube, Times Radio, 163,754 views)
+- [Entry-Level Jobs are Dead... Now What?](https://www.youtube.com/watch?v=ajqioio3qiM) (YouTube, Urgently Firing, 99,396 views)
+- [Junior Developer Jobs Are Down 60% — Here's What Comes Next](https://www.youtube.com/watch?v=ZxwsNJjaJb8) (YouTube, The Serious CTO, 71,922 views)
+- [The impact of AI on young workers and entry-level jobs](https://www.youtube.com/watch?v=EYtJ0_uQtI8) (YouTube, CNBC Television, 40,653 views)
+- and 9 more in `vault/research/q-ai-entry-level-hiring.yaml`
 <!-- catalog:generated:end -->

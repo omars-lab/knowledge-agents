@@ -1,0 +1,174 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-model-made-training-data
+researched_at: '2026-12-09'
+search_terms:
+- synthetic data model collapse
+- synthetic data llm training
+- expert human data ai training
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 30
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41488620
+  title: '"Model collapse" threatens to kill progress on generative AIs'
+  where: Hacker News
+  date: '2024-09-09'
+  role: discusses
+  engagement: 10
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=41061085
+  title: Avoiding Model Collapse via Accumulating Real and Synthetic Data
+  where: Hacker News
+  date: '2024-07-24'
+  role: answers
+  engagement: 5
+  comments: 1
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39972589
+  title: Is Model Collapse Inevitable? Breaking the Curse with Real and Synthetic Data
+  where: Hacker News
+  date: '2024-04-08'
+  role: answers
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46983417
+  title: 0.1% synthetic data is enough to degrade AI models (Nature, 2024)
+  where: Hacker News
+  date: '2026-02-12'
+  role: discusses
+  engagement: 2
+  comments: 3
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=46328046
+  title: 'Ask HN: Is "Perfect" Synthetic Data the only way startups break the data moat?'
+  where: Hacker News
+  date: '2025-12-19'
+  role: asks
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=39558702
+  title: Synthetic Data for LLM Training
+  where: Hacker News
+  date: '2024-03-01'
+  role: answers
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=40682000
+  title: Nemotron-4-340B
+  where: Hacker News
+  date: '2024-06-14'
+  role: discusses
+  engagement: 137
+  comments: 46
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=42387852
+  title: LLM Synthetic Conversations Unlock?
+  where: Hacker News
+  date: '2024-12-11'
+  role: asks
+  engagement: 1
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=44206198
+  title: 'Ask HN: Is synthetic data generation practical outside academia?'
+  where: Hacker News
+  date: '2025-06-06'
+  role: asks
+  engagement: 5
+  comments: 13
+- site: youtube
+  url: https://www.youtube.com/watch?v=Bs_VjCqyDfU
+  title: What Happens When All Training Data is AI Generated?
+  where: Mutual Information
+  date: null
+  role: discusses
+  engagement: 52003
+- site: youtube
+  url: https://www.youtube.com/watch?v=KwpJx1ZKeHo
+  title: Synthetic Data, Model Collapse & The Road to Singularity — Visual Explainer
+  where: Arc Genesis
+  date: null
+  role: discusses
+  engagement: 35
+- site: youtube
+  url: https://www.youtube.com/watch?v=03_BFv_7qd4
+  title: ‘This smells like model collapse’ | David Gerard
+  where: The Tech Report
+  date: null
+  role: discusses
+  engagement: 377109
+- site: youtube
+  url: https://www.youtube.com/watch?v=iHdMMVaMBj0
+  title: What is AI Model Collapse? (in about a minute)
+  where: Eye on Tech
+  date: null
+  role: discusses
+  engagement: 14094
+- site: youtube
+  url: https://www.youtube.com/watch?v=OcjPr5Gyhs0
+  title: AI Model Collapse Explained By Andrej Karpathy
+  where: AI as is
+  date: null
+  role: discusses
+  engagement: 4564
+- site: youtube
+  url: https://www.youtube.com/watch?v=uhWFLmr7xao
+  title: What Is AI Model Collapse? Why AI Could Forget Reality
+  where: IBM Technology
+  date: null
+  role: discusses
+  engagement: 19325
+- site: youtube
+  url: https://www.youtube.com/watch?v=MA4E-aO0j5o
+  title: 'Stopping LLM Model Collapse on Synthetic Data Without Model Access: No Model Required | NeurIPS 2026'
+  where: Lewis Mitchell
+  date: null
+  role: answers
+  engagement: 200
+- site: youtube
+  url: https://www.youtube.com/watch?v=bKdc0vpezw8
+  title: How to Generate Synthetic Pretraining Data? with Joël Niklaus from Hugginface
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=KhYifX22yhE
+  title: 'The Messy Reality of Scale: Synthetic Data and Pre-Training — Marah Abdin & Robert McHardy, poolside'
+  where: YouTube
+  date: null
+  role: discusses
+  engagement: null
+- site: youtube
+  url: https://www.youtube.com/watch?v=sCkZof4C4g0
+  title: 'Why AI Labs Now Need Experts, Not Crowds: Human Data = Talent Assessment (Mercor)'
+  where: TrainEarnAi
+  date: null
+  role: discusses
+  engagement: 16
+- site: youtube
+  url: https://www.youtube.com/watch?v=5GbibtnIqyo
+  title: Mercor Co-Founder Explains Human Data, Experts and AI Labs (Adarsh Hiremath)
+  where: TrainEarnAi
+  date: null
+  role: discusses
+  engagement: 36

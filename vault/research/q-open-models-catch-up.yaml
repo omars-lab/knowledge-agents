@@ -1,0 +1,91 @@
+# Written by research.py merge on 2026-12-09 from the batch in the cache.
+# Edit search_terms on the question and re-run; hand edits here are overwritten.
+question: q-open-models-catch-up
+researched_at: '2026-12-09'
+search_terms:
+- open source vs closed ai models
+- open weights models catching up
+- open models gap frontier
+sites:
+  hackernews:
+    status: ok
+    searched: 3
+    found: 25
+  arxiv:
+    status: ok
+    searched: 3
+    found: 0
+  youtube:
+    status: ok
+    searched: 3
+    found: null
+  reddit:
+    status: couldnt_check
+    reason: HTTP 403 from reddit
+links:
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=35581520
+  title: 'Ask HN: Do you feel OpenAI is in a league of their own?'
+  where: Hacker News
+  date: '2023-04-15'
+  role: asks
+  engagement: 6
+  comments: 5
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=49726241
+  title: Paying for frontier AI models buys 4-month head start at 5x the cost
+  where: Hacker News
+  date: '2026-09-16'
+  role: discusses
+  engagement: 3
+  comments: 0
+- site: hackernews
+  url: https://news.ycombinator.com/item?id=48219583
+  title: CAISI states open models lag behind the American frontier, with the gap widening
+  where: Hacker News
+  date: '2026-05-21'
+  role: discusses
+  engagement: 2
+  comments: 1
+- site: youtube
+  url: https://www.youtube.com/watch?v=ud-u0WHchzE
+  title: 'Open Source vs Closed Source: Which AI Wins in 2026?'
+  where: Alex Smith
+  date: null
+  role: discusses
+  engagement: 1228
+- site: youtube
+  url: https://www.youtube.com/watch?v=CiKuOTPuJSk
+  title: Open Source Vs. Closed Source AI… Who wins?
+  where: This Week in Startups Clips
+  date: null
+  role: discusses
+  engagement: 134549
+- site: youtube
+  url: https://www.youtube.com/watch?v=o8BsWZ3qZao
+  title: Open Models Catch Up | Open-Weight AI vs Proprietary LLMs, Benchmarks & Performance | Uplatz
+  where: Uplatz
+  date: null
+  role: discusses
+  engagement: 155
+- site: youtube
+  url: https://www.youtube.com/watch?v=aLy8N-k7b5w
+  title: 'Frontier vs Open-Weight AI: Is Paying More Worth It?'
+  where: Know It in 5
+  date: null
+  role: discusses
+  engagement: 167
+- site: youtube
+  url: https://www.youtube.com/watch?v=_-Y2O6TRLRA
+  title: Open models are frontier minus six months — and prompt injection got harder
+  where: Constellation Gate AI
+  date: null
+  role: discusses
+  engagement: 3
+- site: youtube
+  url: https://www.youtube.com/watch?v=Gk2y3u9J0VU
+  title: Did an Open Model Really Beat the Frontier?
+  where: The AI Loop
+  date: null
+  role: discusses
+  engagement: 6
