@@ -297,6 +297,9 @@ def earlier_runs(path: Path, today: date | None) -> list[dict]:
     old = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     runs = [r for r in old.get("runs") or [] if isinstance(r, dict)]
     old_day = as_date(old.get("researched_at"))
+    if old_day and today and old_day > today:
+        raise ResearchError(f"{path.name} holds a run from {old_day}, newer than this batch ({today}); "
+                            f"run make research-fetch Q={old.get('question')} again instead of merging an old batch")
     if old_day and today and old_day < today:
         runs.append(run_summary(old))
     log("runs_kept", q=old.get("question"), runs=len(runs), previous=old_day)
