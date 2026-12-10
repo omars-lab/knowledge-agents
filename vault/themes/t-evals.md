@@ -30,5 +30,6 @@ graph TD
   q_what_counts_as_eval --> q_benchmarks_trusted
   q_what_counts_as_eval --> q_measure_real_work
   q_benchmarks_trusted --> q_measure_real_work
+  q_what_counts_as_eval --> q_what_counts_as_agi
 ```
 <!-- catalog:generated:end -->

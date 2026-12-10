@@ -21,7 +21,7 @@ Benchmarks are tidy; jobs are not. Studies of people at work sometimes disagree 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 19th of 56** (score 28): 8 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 19th of 59** (score 28): 8 separate speakers answer it; 4 questions depend on it; answered by a source from the last 90 days of the catalog; discussed in 46 web links (Hacker News 25, YouTube 20, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 8 speakers: [[sp-adam-savage]], [[sp-bill-harding]], [[sp-geoffrey-hinton]], [[sp-joel-becker]], [[sp-margaret-anne-storey]], [[sp-paul-brzozowski]], [[sp-simon-willison]], [[sp-val-bercovici]].
 - **On the web** (checked 2026-11-28): 46 relevant links: Hacker News 25, arXiv 1, YouTube 20. First seen Jun 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (25), The Tech Report (2), ActivTrak (2), arXiv cs.SE (1).

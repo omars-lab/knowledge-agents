@@ -21,7 +21,7 @@ An agent that reads web pages, emails or documents can come across text written 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 35th of 56** (score 19.5): 3 separate speakers answer it; 1 question depends on it; contested: 3 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
+- **Rank 35th of 59** (score 19.5): 3 separate speakers answer it; 1 question depends on it; contested: 3 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (Hacker News 21, YouTube 15, arXiv 2); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-diyi-yang]], [[sp-john-robert]], [[sp-simon-willison]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 21, arXiv 2, YouTube 15. First seen May 2023, last seen Dec 2026.
 - **Where it comes up most:** Hacker News (21), IBM Technology (4), arXiv cs.AI (1), arXiv cs.CR (1).

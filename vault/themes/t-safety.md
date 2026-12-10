@@ -28,6 +28,7 @@ biggest real-world risks.
 14. [[q-models-game-rewards]] Do models learn to game the rewards they are trained on instead of doing the task, and can that be caught?
 15. [[q-training-teaches-hiding]] When models are trained against the misbehaviour people catch, do they become honest or just better at hiding it?
 16. [[q-release-open-weights]] Should the most capable AI models be openly released, given what anyone could then do with them?
+17. [[q-oversee-smarter-ai]] How can people check an AI's work on tasks too hard for them to judge directly?
 
 ## How they depend on each other
 
@@ -49,6 +50,7 @@ graph TD
   q_models_game_rewards["q-models-game-rewards"]
   q_training_teaches_hiding["q-training-teaches-hiding"]
   q_release_open_weights["q-release-open-weights"]
+  q_oversee_smarter_ai["q-oversee-smarter-ai"]
   q_biggest_ai_risks --> q_safety_check_before_release
   q_biggest_ai_risks --> q_slow_down_ai_race
   q_chatbots_flatter_users --> q_chatbots_mental_health

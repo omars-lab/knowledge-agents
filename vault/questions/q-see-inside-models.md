@@ -22,7 +22,7 @@ Some models write out their reasoning before answering, and researchers can also
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 9th of 56** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 23 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
+- **Rank 9th of 59** (score 39.5): 10 separate speakers answer it; 1 question depends on it; contested: 23 agree, 6 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 14, Hacker News 12, arXiv 11); discussed on the web in the year before it was researched.
 - **Answered here by** 10 speakers: [[sp-david-louapre]], [[sp-john-schulman]], [[sp-lifu-huang]], [[sp-mark-chen]], [[sp-neel-nanda]], [[sp-pranay-mahendrakar]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]], [[sp-stefan-heimersheim]], [[sp-will-brown]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 12, arXiv 11, YouTube 14. First seen Aug 2023, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.AI (6), arXiv cs.CL (2), arXiv cs.CY (1).

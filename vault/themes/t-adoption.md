@@ -24,6 +24,7 @@ What AI costs, how that is changing, and how it changes day-to-day work.
 11. [[q-ai-entry-level-hiring]] Is AI shrinking entry-level hiring, and what does that mean for where senior people come from?
 12. [[q-skills-to-build-with-ai]] What skills should people build to stay useful at work as AI spreads?
 13. [[q-ai-income-inequality]] Will AI widen or narrow the gap between high and low earners?
+14. [[q-ai-power-few-labs]] Will AI put economic power in the hands of the few labs that build the leading models?
 
 ## How they depend on each other
 
@@ -42,6 +43,7 @@ graph TD
   q_ai_entry_level_hiring["q-ai-entry-level-hiring"]
   q_skills_to_build_with_ai["q-skills-to-build-with-ai"]
   q_ai_income_inequality["q-ai-income-inequality"]
+  q_ai_power_few_labs["q-ai-power-few-labs"]
   q_cost_of_intelligence --> q_long_context_vs_retrieval
   q_share_of_jobs_agents_do --> q_ai_jobs_created_vs_lost
   q_cost_of_intelligence --> q_ai_investment_bubble

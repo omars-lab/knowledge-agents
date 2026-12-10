@@ -20,7 +20,7 @@ Chatbots can talk as if they have feelings, and some users and researchers wonde
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 56** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 8 agree, 16 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
+- **Rank 12th of 59** (score 35.5): 6 separate speakers answer it; 1 question depends on it; contested: 8 agree, 16 disagree; answered by a source from the last 90 days of the catalog; discussed in 37 web links (YouTube 20, Hacker News 16, arXiv 1); discussed on the web in the year before it was researched.
 - **Answered here by** 6 speakers: [[sp-anil-seth]], [[sp-david-chalmers]], [[sp-jeff-sebo]], [[sp-nick-bostrom]], [[sp-roger-dearnaley]], [[sp-tristan-harris]].
 - **On the web** (checked 2026-12-05): 37 relevant links: Hacker News 16, arXiv 1, YouTube 20. First seen Apr 2018, last seen Aug 2026.
 - **Where it comes up most:** Hacker News (16), StarTalk Plus (2), arXiv cs.CL (1), hands (1).

@@ -1091,7 +1091,7 @@ suggestions:
   decided_at: '2026-12-06'
 - id: s-054
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-09'
   text: Will AI put economic power in the hands of the few labs that build the leading models?
   id_new: q-ai-power-few-labs
@@ -1115,9 +1115,10 @@ suggestions:
   - id: q-open-models-catch-up
     reason: whether a few labs can hold on to their lead rests on whether freely released models catch
       up with theirs
+  decided_at: '2026-12-09'
 - id: s-055
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-09'
   text: Can models keep improving on data made by other models, or do they still need people to write
     it?
@@ -1141,9 +1142,10 @@ suggestions:
   - id: q-scaling-continues
     reason: the kind of data used matters because more data has been one of the main drivers of better
       models
+  decided_at: '2026-12-09'
 - id: s-056
   kind: new-question
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-09'
   text: How can people check an AI's work on tasks too hard for them to judge directly?
   id_new: q-oversee-smarter-ai
@@ -1164,11 +1166,13 @@ suggestions:
   depends_on:
   - id: q-who-grades-evals
     reason: supervising hard tasks is a harder case of choosing who or what marks an AI's answers
+  decided_at: '2026-12-09'
 - id: s-057
   kind: depends-on
-  decision: open
+  decision: accepted
   suggested_at: '2026-12-09'
   question: q-what-counts-as-agi
   'on': q-what-counts-as-eval
   reason: the question asks what test would show AGI was reached, so it rests on what makes a test of
     a model trustworthy
+  decided_at: '2026-12-09'

@@ -21,7 +21,7 @@ Local models are private and cheap to run, but smaller. For which jobs is that t
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 43rd of 56** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
+- **Rank 43rd of 59** (score 16): 5 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 26 web links (arXiv 13, YouTube 7, Hacker News 6); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-chelsea-finn]], [[sp-gabe-goodhart]], [[sp-leonie-monigatti]], [[sp-maddy]], [[sp-ofir-press]].
 - **On the web** (checked 2026-11-28): 26 relevant links: Hacker News 6, arXiv 13, YouTube 7. First seen Jul 2023, last seen Aug 2026.
 - **Where it comes up most:** arXiv cs.CL (7), Hacker News (6), arXiv cs.LG (2), arXiv cs.SE (1).

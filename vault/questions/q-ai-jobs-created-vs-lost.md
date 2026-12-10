@@ -21,7 +21,7 @@ Past waves of automation removed some jobs and created others. With AI, it is un
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 14th of 56** (score 30.5): 9 separate speakers answer it; 1 question depends on it; contested: 5 agree, 5 disagree; answered by a source from the last 90 days of the catalog.
+- **Rank 14th of 59** (score 30.5): 9 separate speakers answer it; 1 question depends on it; contested: 5 agree, 5 disagree; answered by a source from the last 90 days of the catalog.
 - **Answered here by** 9 speakers: [[sp-adam-savage]], [[sp-alex-lebrun]], [[sp-andrej-karpathy]], [[sp-avi-goldfarb]], [[sp-batya-ungar-sargon]], [[sp-francois-chollet]], [[sp-john-hempton]], [[sp-jon-krohn]], [[sp-lyn-alden]].
 - **On the web:** not researched yet. Run `/research-questions q-ai-jobs-created-vs-lost`.
 

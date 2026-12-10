@@ -21,7 +21,7 @@ Builders now run teams of agents that split a task, check each other or work in 
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 39th of 56** (score 18): 5 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
+- **Rank 39th of 59** (score 18): 5 separate speakers answer it; contested: 15 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 38 web links (YouTube 16, Hacker News 12, arXiv 10); discussed on the web in the year before it was researched.
 - **Answered here by** 5 speakers: [[sp-andrej-karpathy]], [[sp-luke-alvoeiro]], [[sp-michael-ryan]], [[sp-nathan-lambert]], [[sp-ryan-greenblatt]].
 - **On the web** (checked 2026-12-05): 38 relevant links: Hacker News 12, arXiv 10, YouTube 16. First seen Dec 2024, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (12), arXiv cs.MA (6), YouTube (5), IBM Technology (3).
