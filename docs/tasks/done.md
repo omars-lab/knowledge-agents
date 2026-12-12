@@ -413,3 +413,7 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   videos only. Loop task 3 is parked until he adds one; don't ask again before then.
 - [x] **Decided, 2026-12-12: the hub keeps using claims as video evidence only.** No hub PR to
   show claims or cards on a post's page.
+- [x] **Decided, 2026-12-12: the Studio agent stays on the copied subscription login.** Omar
+  chose not to set a `claude setup-token` login; it stays documented as the option. `make deploy`
+  now copies the login fresh after every deploy (`SEED=0` skips it), and the loop copies it again
+  before the evals (`docs/issues/studio-login-expires.md`, PR #86).

@@ -90,9 +90,9 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
    `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
    URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
-   the name). Run `make claude-agent-auth-seed-studio` just before the evals: the Studio's copied
-   login dies while it sits idle between stretches (`docs/issues/studio-login-expires.md`), until
-   Omar sets `CLAUDE_CODE_OAUTH_TOKEN` there (PR #86). If every case still fails with HTTP 500,
+   the name). `make deploy` copies this Mac's login (our subscription, the default) into the
+   agent; run `make claude-agent-auth-seed-studio` again just before the evals, since the copy goes
+   stale while idle (`docs/issues/studio-login-expires.md`). If every case still fails with HTTP 500,
    read the agent's log for the reason.
 3. One `make loop-score` line for the stretch, then one message to Omar: what moved, and the
    asks ordered by how much work each frees (an empty list is fine).
@@ -172,10 +172,6 @@ A watch running beside the work (the page-comment monitor, the tunnel) is never 
 or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
-
-- **Merge PR #86 and give the Studio a lasting login**: after the merge, run `claude setup-token`,
-  put the value in the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN`, then `make deploy`. Holds up
-  only a manual step: until then the loop re-seeds the login before each eval run.
 
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.

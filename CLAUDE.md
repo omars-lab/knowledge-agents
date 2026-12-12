@@ -104,7 +104,7 @@ make claude-agent-graph             # Render full knowledge graph as SVG
 make claude-agent-graph ENTITY="X"  # Render connections for entity X
 make claude-agent-auth-seed         # Refresh auth from host keychain
 make claude-agent-auth-status       # Check auth + token expiry
-make claude-agent-auth-seed-studio  # Copy this Mac's Claude login into the Studio's agent (it runs out ~every 6 h)
+make claude-agent-auth-seed-studio  # Copy this Mac's Claude login into the Studio's agent (the default login; make deploy runs it)
 
 # LM Studio (embedding infrastructure on Mac Studio)
 make lm-studio-status       # Check server, loaded models, API
@@ -124,7 +124,7 @@ make chat-connect           # Connect chat UI to private-site network
 make claude-agent-connect   # Connect claude-agent to private-site network
 
 # Deploy (Mac Studio or local)
-make deploy                 # Deploy to Mac Studio (or locally if on it)
+make deploy [SEED=0]        # Deploy to Mac Studio (or locally if on it); copies this Mac's Claude login to the agent unless SEED=0
 make stack-up [ONLY=] [SKIP=]  # Start services one at a time under time limits (make start uses it); log in build/logs/start-stack.log
 make local-deploy           # Deploy locally (LM_STUDIO_HOST=localhost)
 make verify                 # Post-deploy health checks (all services)
@@ -214,7 +214,7 @@ When discovering non-obvious gotchas, limitations, or workarounds during impleme
 
 5. **Neo4j schema setup is slow on first call.** Move `setup_graph_schema()` to `init_tool_clients()` at startup, not inside tool handlers. The `IF NOT EXISTS` DDL statements are idempotent but add latency.
 
-6. **OAuth tokens expire ~every 6 hours.** Container auth is stored in a named volume (`claude_agent_config`). Use `make claude-agent-auth-status` to check, `make claude-agent-auth-seed` to refresh from host keychain, `make claude-agent-login` for interactive re-auth. With no login, `claude -p` exits 1 and prints nothing on stderr; the reason is only in its result line (`api_error: no_credential`, "Not logged in · Please run /login"). The CLI runner (the default) quotes it and names the auth-seed fix; the `sdk` and `inprocess` runners still say only `Command failed with exit code 1` (checked with Claude Code 2.1.332, 2026-12-02). A copied login also dies between uses, most likely because this Mac's own Claude renews the shared refresh token: the copy fails with "OAuth session expired and could not be refreshed" on its next call (2026-12-10; it showed after deploys only because the evals come next). Set `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` in the Studio's `.env` instead; see `docs/issues/studio-login-expires.md`.
+6. **OAuth tokens expire ~every 6 hours.** Container auth is stored in a named volume (`claude_agent_config`). Use `make claude-agent-auth-status` to check, `make claude-agent-auth-seed` to refresh from host keychain, `make claude-agent-login` for interactive re-auth. With no login, `claude -p` exits 1 and prints nothing on stderr; the reason is only in its result line (`api_error: no_credential`, "Not logged in · Please run /login"). The CLI runner (the default) quotes it and names the auth-seed fix; the `sdk` and `inprocess` runners still say only `Command failed with exit code 1` (checked with Claude Code 2.1.332, 2026-12-02). A copied login also dies between uses, most likely because this Mac's own Claude renews the shared refresh token: the copy fails with "OAuth session expired and could not be refreshed" on its next call (2026-12-10; it showed after deploys only because the evals come next). The default is still that copied subscription login: `make deploy` copies it fresh, and the loop copies it again before the evals. A long-lived `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` is the option if the agent must answer on its own between uses (then `make deploy SEED=0`); see `docs/issues/studio-login-expires.md`.
 
 7. **Retired with the LiteLLM proxy (Phase 8).** It was about the proxy's slow healthcheck. The number is kept so later gotchas keep theirs.
 

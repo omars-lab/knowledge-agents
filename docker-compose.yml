@@ -181,9 +181,9 @@ services:
       - CLAUDE_AGENT_NOTEPLAN_DIR=/noteplan
       - CLAUDE_AGENT_VAULT_DIR=/app/vault
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
-      # Long-lived subscription login from `claude setup-token` (about a year). When set, it is
-      # used instead of the copied login in the volume, whose refresh token this Mac's own Claude
-      # rotates away (docs/issues/studio-login-expires.md).
+      # Optional long-lived subscription login from `claude setup-token` (about a year). Empty by
+      # default: the agent uses the login `make deploy` copies into the volume. When set, it is
+      # used instead (docs/issues/studio-login-expires.md).
       - CLAUDE_CODE_OAUTH_TOKEN=${CLAUDE_CODE_OAUTH_TOKEN:-}
       # Langfuse tracing (graceful degradation — no-op if Langfuse is down)
       - LANGFUSE_PUBLIC_KEY=${LANGFUSE_PROJECT_PUBLIC_KEY:-pk-lf-changeme}
