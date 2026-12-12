@@ -69,5 +69,17 @@ else
 fi
 
 echo ""
+echo "── 6. One real chat ──"
+# /health answers even when the agent's Claude login has run out (2026-12-02: 10 of 10 passed
+# while every chat failed). One short chat proves the agent can answer; it costs a few cents.
+CHAT=$(curl -s -o /dev/null -w "%{http_code}" --max-time 180 -H 'Content-Type: application/json' \
+  -d '{"message":"Reply with the single word ok. Do not use any tools."}' \
+  "http://localhost:8004/api/v1/chat" 2>/dev/null || true)
+check "claude-agent chat" "$CHAT" "200"
+if [ "$CHAT" != "200" ]; then
+  echo "    ev=verify_chat_failed code=${CHAT:-none} msg=\"the agent could not answer; if its Claude login ran out, run make claude-agent-auth-seed-studio from the laptop\""
+fi
+
+echo ""
 echo "── Summary: $PASS passed, $FAIL failed, $WARN skipped ──"
 [ "$FAIL" = "0" ] && echo "✓ All checks passed" || { echo "✗ $FAIL check(s) failed"; exit 1; }
