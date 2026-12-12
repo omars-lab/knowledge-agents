@@ -25,7 +25,8 @@ catalog, on a slim stack on the Mac Studio.
    local review page, where he decides it with a Yes or No button.
 3. The **site online matches main** (published at the end of the stretch, every card drawn).
 4. The **Studio agent runs the current vault and passes every catalog eval.**
-5. The **social hub reads `build/catalog/export.json`** (its PR opened; Omar merges it).
+5. The **social hub reads a current `build/catalog/export.json`**: its reader (hub #302, merged
+   2026-12-03) opens the export in the main checkout, so `make ai-catalog` there shows today's counts.
 
 ## How we know it is working
 
@@ -81,12 +82,18 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
 
 1. `make cards`, then `make site-publish` (cards first, or the site shows the old set). Say what
    changed since the last publish.
+   Then refresh the export the social hub reads, which is the main checkout's, not this worktree's:
+   fast-forward the main checkout (`git merge --ff-only origin/main`, only when it is on `main`
+   with no changed tracked files), copy `build/cards/` over to it, and run `make catalog-export`
+   there. Check with the hub's `make ai-catalog`: its `ev=ai_catalog_read` line must show today's
+   question and claim counts. (Until 2026-12-10 the hub read a week-old copy: 31 questions, 756 claims.)
 2. `make deploy`, then `make verify`, then the catalog evals against the Studio:
    `make claude-agent-eval-catalog URL=http://<the Studio's Tailscale name>:8004` (the default
    URL is this laptop, and the `studio` ssh shortcut is not a web address; `ssh -G studio` prints
-   the name). If every case fails with HTTP 500 and the agent's log says `api_error=no_credential`
-   (or, on a Studio deployed before that message was added, just `claude -p exited 1: no stderr`), its login has run out:
-   run `make claude-agent-auth-seed-studio` and run them again.
+   the name). Run `make claude-agent-auth-seed-studio` just before the evals: the Studio's copied
+   login dies while it sits idle between stretches (`docs/issues/studio-login-expires.md`), until
+   Omar sets `CLAUDE_CODE_OAUTH_TOKEN` there (PR #86). If every case still fails with HTTP 500,
+   read the agent's log for the reason.
 3. One `make loop-score` line for the stretch, then one message to Omar: what moved, and the
    asks ordered by how much work each frees (an empty list is fine).
 
@@ -98,7 +105,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    / `organize-decline`, or `state: accepted` / remove the note), commit, reply naming the commit
    and close the thread. The nine questions accepted as suggestions on 2026-12-02 wait there now
    as proposed questions.
-2. **A third named voice for the questions most contested or most depended on** (top of
+2. **A third named voice for the questions most contested or most depended on** (met 2026-12-10: every accepted question has 3+; `python scripts/loop_score.py --thin 59` lists any that fall short) (top of
    `vault/index.md`), and two named speakers for each new question once Omar accepts it.
    `/ingest-source <url>`, picking videos from each question's "Answered" web links in
    `vault/research/<id>.yaml`. Prefer videos whose title or description spells the speaker's name
@@ -108,15 +115,18 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    (round 6: "Geoffry Hinton"): check new `vault/speakers/` notes and fix spellings by hand;
    re-running `name_speakers.py --merge` brings the typo back. Skip: auto-generated two-voice
    podcasts (40uOUHpTkHs, y1cgKcpjWqI), videos with no English captions (0Wwn5IEqFcg,
-   0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks).
-3. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
+   0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks), IMcWYlW1-ks (two unnamed hosts summarising a paper).
+3. **Parked (Omar, 2026-12-12: no folders for now; start only once he adds one to the list).** **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
    noteplan, we can read"). Add folders that hold notes about AI to
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
    `make note-merge`). Going public still needs Omar's yes per note: put each candidate on the
    review page (task 1), and run `make vault-promote NOTE=<id> GO=1` only after his Yes.
-4. **Trends over time.** Store several research runs side by side so a question page can say
-   whether talk about it is rising or falling (`.claude/goals/question-pages.md`, "later").
+4. **Re-run each question's research once it is 30 days old** so its page's "Over time" line
+   has a second point: `make research-fetch Q=<id>`, the judge, `make research-merge Q=<id>` for
+   each `vault/research/<id>.yaml` whose `researched_at` is 30 or more days back (the first fall
+   due in early January 2027). Keep its search terms unchanged, or the runs can't be compared.
+   Each merge keeps the run it replaces. Re-running sooner buys a flat line.
 
 ## What the loop may do alone (Omar, 2026-12-01 and 2026-12-02)
 
@@ -163,9 +173,10 @@ or pause; restart it quietly when it expires.
 
 ## Waiting on Omar
 
-- **Merge the social hub PR** (social-presence-hub #295): the hub reads the catalog export and
-  turns each video claim into video evidence for posts. Showing claims on a post's page, or a
-  card as a post's picture, waits on where Omar wants them.
+- **Merge PR #86 and give the Studio a lasting login**: after the merge, run `claude setup-token`,
+  put the value in the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN`, then `make deploy`. Holds up
+  only a manual step: until then the loop re-seeds the login before each eval run.
+
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.
 - **Check the Studio address picker at home**: `.claude/skills/deploy/scripts/studio_host.sh`

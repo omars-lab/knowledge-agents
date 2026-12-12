@@ -39,4 +39,3 @@ Written 2026-11-28 from what Omar asked for. Check each new piece of work agains
 ## Not yet covered (later)
 
 - X (Twitter) has no open search, so it is left out and the page says so.
-- Trends over time (rising or falling) need several research runs stored side by side.

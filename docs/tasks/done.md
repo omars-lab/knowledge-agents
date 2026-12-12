@@ -385,3 +385,31 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   Mia Glaese, Olivia Watkins, the SWE-bench Pro team (Brad Kenstler, Chetan Rane, Edwin Pan, Jeff
   Da), Mengqi Yuan, Pedram Razavi, Alex Shaw and Ryan Marten. Three narrated or unnamed videos
   (METR's paper read aloud, pass@k, GDPval) stay unattributed.
+
+- **Round 23: a third named voice for every question** (2026-12-10). `scripts/loop_score.py` now
+  logs `named_three`, and `--thin N` lists the N top-ranked questions with fewer than 3 named
+  speakers. Three were short of three named voices: q-ai-moral-status, q-model-made-training-data and q-release-open-weights. Three talks read with `--offer`:
+  Soenke Ziesche on PRISM (32 claims), Joël Niklaus on synthetic pretraining data (40) and
+  Michelle Giuda on Bloomberg Tech (7). named_three is now 59 of 59. Joshua Shepherd's
+  "Philosophical Vulcans" was read and taken out again: two unnamed hosts summarise his paper, so
+  it went on the skip list.
+- **Why the Studio login ran out after deploys** (2026-12-10). The login survives a deploy (named
+  volume). The copied login most likely dies because this Mac renews the shared refresh token.
+  PR #86 (waits for Omar) passes a long-lived `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token`;
+  until it is set, the loop re-seeds before each eval run. `docs/issues/studio-login-expires.md`.
+- **Trends over time** (2026-12-10). `research.py merge` keeps the run it replaces under `runs`
+  (date, search terms, each site's match count, link count). A question page then says rising,
+  falling or steady since the earlier run, when both used the same search terms; only the sites'
+  own match counts are compared, since kept links are capped per term. No page shows it yet: all
+  59 questions were researched in the past week, so the loop re-runs research monthly (task 4).
+- **The social hub reads the current catalog** (2026-12-10). Hub PR #295 had been folded into hub
+  #302 and merged on 2026-12-03, at Omar's ask; the loop kept listing it as waiting. The hub's
+  reader opens the main checkout's export, which every stretch had left at 31 questions and 756
+  claims. Fast-forwarded the main checkout, copied the cards and exported again: the hub reads 59
+  questions and 2,459 claims, each with a card. The end-of-stretch steps now refresh it. All five
+  "done" conditions hold.
+- [x] **Decided, 2026-12-12: no NotePlan folders for now.** Omar chose not to add any folder to
+  `config/noteplan_sources.yaml` yet, so no folder names are published and the catalog stays
+  videos only. Loop task 3 is parked until he adds one; don't ask again before then.
+- [x] **Decided, 2026-12-12: the hub keeps using claims as video evidence only.** No hub PR to
+  show claims or cards on a post's page.

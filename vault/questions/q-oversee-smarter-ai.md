@@ -21,7 +21,7 @@ As models take on work beyond what their overseers can verify, a wrong or mislea
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 56th of 59** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (arXiv 18, YouTube 10, Hacker News 5); discussed on the web in the year before it was researched.
+- **Rank 57th of 59** (score 12): 3 separate speakers answer it; answered by a source from the last 90 days of the catalog; discussed in 33 web links (arXiv 18, YouTube 10, Hacker News 5); discussed on the web in the year before it was researched.
 - **Answered here by** 3 speakers: [[sp-paul-christiano]], [[sp-sam-bowman]], [[sp-sophie-bridgers]].
 - **On the web** (checked 2026-12-09): 33 relevant links: Hacker News 5, arXiv 18, YouTube 10. First seen May 2018, last seen Oct 2026.
 - **Where it comes up most:** arXiv cs.AI (10), Hacker News (5), arXiv cs.LG (4), FAR․AI (3).

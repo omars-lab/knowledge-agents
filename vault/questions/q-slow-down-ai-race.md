@@ -22,8 +22,8 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 18th of 59** (score 32): 10 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
-- **Answered here by** 10 speakers: [[sp-alexey-rubtsov]], [[sp-batya-ungar-sargon]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-sinead-bovell]].
+- **Rank 16th of 59** (score 34): 11 separate speakers answer it; contested: 5 agree, 3 disagree; answered by a source from the last 90 days of the catalog; discussed in 32 web links (Hacker News 17, YouTube 15); discussed on the web in the year before it was researched.
+- **Answered here by** 11 speakers: [[sp-alexey-rubtsov]], [[sp-batya-ungar-sargon]], [[sp-colin-raffel]], [[sp-dario-amodei]], [[sp-jo-ling-kent]], [[sp-patricia-paskov]], [[sp-paul-christiano]], [[sp-robby-soave]], [[sp-ryan-greenblatt]], [[sp-sinead-bovell]], [[sp-soenke-ziesche]].
 - **On the web** (checked 2026-12-05): 32 relevant links: Hacker News 17, arXiv 0, YouTube 15. First seen Mar 2023, last seen Sep 2026.
 - **Where it comes up most:** Hacker News (17), Senator Bernie Sanders (2), Julien de Waal (1), CBS 8 San Diego (1).
 - **What the links do:** 2 ask it, 29 discuss it, 1 answer it.
@@ -59,6 +59,7 @@ Calls to pause the building of the most powerful AI have so far gone unheeded, s
 - [[v-g1bqJPEGWHE-05]] A skeptic argues labs that think AI is dangerous could slow themselves, but instead ask government to force it because none wants to fall behind and they hope to form a protective cartel. (sp-batya-ungar-sargon)
 - [[v-g1bqJPEGWHE-16]] Pacing the frontier is reasonable in principle, but if leading labs slow down, a competitor further behind may refuse and catch up. (sp-robby-soave)
 - [[v-g1bqJPEGWHE-17]] If OpenAI and Anthropic coordinated to slow down, they could breach antitrust law, since rivals are supposed to compete rather than agree on pace. (sp-robby-soave)
+- [[v-ikzJDlDZCzk-25]] UNESCO's 2021 AI ethics recommendations won every member state's approval but are not binding; a dedicated UN AI agency, like those for atomic energy or civil aviation, would give needed coordination. (sp-soenke-ziesche)
 - [[v-vBoKkUQuNJ8-03]] The geopolitical race with China, more than commercial rivalry, is what most limits slowing down; still, withholding chips from authoritarian states and tightening security against theft could buy some extra time. (sp-dario-amodei)
 - [[v-vBoKkUQuNJ8-05]] A joint speed limit on AI progress would matter more long term but will be very hard, because the military advantage of pulling ahead gives both sides huge incentives to defect. (sp-dario-amodei)
 - [[v-vBoKkUQuNJ8-06]] Any pact to slow AI needs airtight ways to verify the other side is not cheating, which could take years and may prove impossible, though it is worth attempting. (sp-dario-amodei)

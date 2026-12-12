@@ -19,8 +19,8 @@ More data and compute drove the last few years. Is that still true, or has the g
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 4th of 59** (score 61): 14 separate speakers answer it; 2 questions depend on it; contested: 12 agree, 12 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 14 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-john-hempton]], [[sp-loubna-ben-allal]], [[sp-marah-abdin]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
+- **Rank 4th of 59** (score 65): 15 separate speakers answer it; 2 questions depend on it; contested: 13 agree, 13 disagree; answered by a source from the last 90 days of the catalog; discussed in 28 web links (YouTube 16, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 15 speakers: [[sp-alex-lebrun]], [[sp-chelsea-finn]], [[sp-gary-marcus]], [[sp-joel-niklaus]], [[sp-john-hempton]], [[sp-loubna-ben-allal]], [[sp-marah-abdin]], [[sp-mustafa-suleyman]], [[sp-nikita-namjoshi]], [[sp-ofir-press]], [[sp-percy-liang]], [[sp-richard-sutton]], [[sp-rohan-anil]], [[sp-ryan-greenblatt]], [[sp-sarah-wang]].
 - **On the web** (checked 2026-11-28): 28 relevant links: Hacker News 10, arXiv 2, YouTube 16. First seen Jan 2023, last seen Jun 2026.
 - **Where it comes up most:** Hacker News (10), Lex Clips (6), arXiv cs.CL (1), arXiv astro-ph.IM (1).
 - **What the links do:** 1 ask it, 23 discuss it, 4 answer it.
@@ -39,6 +39,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-Q15rhEWZPQ4-07]] Even large changes such as switching from SGD to Adam usually shift a scaling curve up or down without changing its slope, so scale stays the main lever on loss. (unattributed)
 - [[v-Q15rhEWZPQ4-09]] In mixture-of-experts models, adding more total parameters while keeping active parameters fixed still lowers loss, and this sparsity trade-off scales predictably. (unattributed)
 - [[v-Q15rhEWZPQ4-12]] Pouring huge amounts of data into a tiny model wastes compute because its loss flattens early; the same compute spent on a larger model gets much further. (unattributed)
+- [[v-bKdc0vpezw8-35]] Student size made a large difference to benchmark scores even after 20 billion tokens, much more than generator size or data choices did. (sp-joel-niklaus)
 - [[v-m5pn6XH9rdM-08]] A loss publicly registered in advance on GitHub was hit closely by a run using 300 times more compute than the small models used to fit the scaling law, showing a good recipe extrapolates. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-09]] Predicted loss also carries over to downstream tasks: fitting a nonlinear mapping from loss to task scores let the team predict results like HumanEval pass rates reasonably well. (sp-percy-liang)
 - [[v-xCRvOUykOX0-02]] For transformers, scaling laws have held so far: adding training compute, data and parameters has kept producing more fluent, more capable models. (sp-nikita-namjoshi)
@@ -56,6 +57,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-aI7XknJJC5Q-20]] Language models try to skip explicit world models and let everything emerge from data, which is why they hallucinate facts like a birthplace that ordinary software would simply look up. (unattributed)
 - [[v-aI7XknJJC5Q-21]] Despite training on countless chess games and the written rules, language models still make illegal moves, showing they never abstract a model of how the game works. (sp-gary-marcus)
 - [[v-aI7XknJJC5Q-22]] Simply making models bigger will not fix their core problems; foundational research is needed, a view Ilya Sutskever has now come to share. (sp-gary-marcus)
+- [[v-bKdc0vpezw8-19]] A 1B generator produced rephrased data at least as good as a model nearly 30 times larger, though this was measured with a small 1.7B student model. (sp-joel-niklaus)
 - [[v-k2ZLQC8P7dc-09]] Recent models have become more useful in particular domains without becoming smarter, much as a person can learn new skills without gaining intelligence. (unattributed)
 
 ### Adds nuance
@@ -85,6 +87,7 @@ More data and compute drove the last few years. Is that still true, or has the g
 - [[v-Q15rhEWZPQ4-13]] Kaplan's laws drove the GPT-3 era toward giant models, but DeepMind's Chinchilla work showed those models were far too big for their compute and that roughly 20 training tokens per parameter is optimal. (unattributed)
 - [[v-Q15rhEWZPQ4-14]] The gap between Kaplan's and Chinchilla's prescriptions came from small choices: excluding output-layer parameters, poor learning-rate warm-up for small models and one fixed batch size; fixing them reproduces Chinchilla. (unattributed)
 - [[v-a8-QsBHoH94-02]] Scale alone is not the recipe for robots: industrial automation data is huge but lacks diverse behaviours, and watching human videos is not how skills are learned. (sp-chelsea-finn)
+- [[v-bKdc0vpezw8-33]] Larger student models can tell good generated data from bad: with 2.9B and 6.2B students, bigger generators like 12B helped, whereas small students squash the differences between generators. (sp-joel-niklaus)
 - [[v-h_aA1-R70E8-13]] Whether each new model can need less compute rather than more is unresolved; training compute keeps rising and some argue each increment of intelligence is getting less efficient. (sp-sarah-wang)
 - [[v-m5pn6XH9rdM-02]] Model quality comes from algorithmic efficiency multiplied by resources, so better results can come from smarter learning algorithms rather than only from more compute. (sp-percy-liang)
 - [[v-m5pn6XH9rdM-03]] Algorithmic progress is real and underrated: image classifiers became about 44 times more efficient without extra compute, and language models need half the compute for the same result roughly every eight months. (sp-percy-liang)

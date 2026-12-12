@@ -21,8 +21,8 @@ the headline numbers still tell us?
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 12th of 59** (score 39.5): 15 separate speakers answer it; 1 question depends on it; contested: 1 agree, 31 disagree; answered by a source from the last 90 days of the catalog; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
-- **Answered here by** 15 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-diyi-yang]], [[sp-edwin-pan]], [[sp-jeff-da]], [[sp-marta-kwiatkowska]], [[sp-mengqi-yuan]], [[sp-mia-glaese]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-pedram-razavi]], [[sp-ryan-marten]], [[sp-sebastian-bordt]], [[sp-simon-willison]].
+- **Rank 10th of 59** (score 41.5): 16 separate speakers answer it; 1 question depends on it; contested: 1 agree, 31 disagree; answered by a source from the last 90 days of the catalog; discussed in 45 web links (YouTube 19, Hacker News 13, arXiv 13); discussed on the web in the year before it was researched.
+- **Answered here by** 16 speakers: [[sp-adam-kalai]], [[sp-bogdan-kostic]], [[sp-diyi-yang]], [[sp-edwin-pan]], [[sp-jeff-da]], [[sp-joel-niklaus]], [[sp-marta-kwiatkowska]], [[sp-mengqi-yuan]], [[sp-mia-glaese]], [[sp-mustafa-suleyman]], [[sp-ofir-press]], [[sp-patricia-paskov]], [[sp-pedram-razavi]], [[sp-ryan-marten]], [[sp-sebastian-bordt]], [[sp-simon-willison]].
 - **On the web** (checked 2026-11-28): 45 relevant links: Hacker News 13, arXiv 13, YouTube 19. First seen Mar 2022, last seen Nov 2026.
 - **Where it comes up most:** Hacker News (13), arXiv cs.AI (8), arXiv cs.CL (3), arXiv cs.CR (2).
 - **What the links do:** 2 ask it, 20 discuss it, 23 answer it.
@@ -124,6 +124,10 @@ the headline numbers still tell us?
 - [[v-XcuGS5vcPdU-07]] In TauBench a simulated user with a goal talks to the agent, each tool call changes a database, and success is judged deterministically from the database's final state. (sp-pedram-razavi)
 - [[v-_bW58o8l0os-23]] Many model leaderboards have trust problems, yet they still give a rough sense of which models deserve attention. (sp-simon-willison)
 - [[v-_bW58o8l0os-24]] Real usage data, such as Hugging Face download counts and OpenRouter token volumes per model, is a strong signal of which models are genuinely good, since good new models rise quickly there. (sp-simon-willison)
+- [[v-bKdc0vpezw8-03]] An internal benchmark should mirror the real task closely and be diverse; companies may avoid the hardest tasks to make their system look good, while academics push benchmarks to be as hard as possible. (sp-joel-niklaus)
+- [[v-bKdc0vpezw8-04]] Benchmarks now saturate quickly: a hard legal long-form reasoning benchmark published only about a year earlier is already close to saturated. (unattributed)
+- [[v-bKdc0vpezw8-28]] An n-gram overlap audit found low benchmark contamination in the rephrased corpora, on average lower than in the high-quality web data, so the gains are not from leaked test items. (unattributed)
+- [[v-bKdc0vpezw8-29]] Rerunning the recipe across nine data and initialization seed pairs and four student sizes showed small seed noise, so a 0.05 gain is well above it, though noise varies by benchmark. (unattributed)
 - [[v-bOj-au2u5D0-07]] Ranking stability depends on the task: MMLU rankings barely moved under rewording, but on reading comprehension and clinical benchmarks models often swapped places, some by several ranks. (sp-bogdan-kostic)
 - [[v-bOj-au2u5D0-10]] Benchmark leaderboards can be brittle and should be one input among several when picking a model, not the only one. (sp-bogdan-kostic)
 - [[v-cb-5al2__wA-04]] Questions built from real human step-by-step solutions that require navigating the live web are much harder to game, because answers cannot simply be memorized when search results and sites keep changing. (unattributed)

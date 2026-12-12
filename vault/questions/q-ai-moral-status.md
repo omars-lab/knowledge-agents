@@ -22,8 +22,8 @@ Some researchers and labs now ask whether models could have experiences that mat
 <!-- catalog:generated:start (written by make vault-build; edits here are overwritten) -->
 ## At a glance
 
-- **Rank 55th of 59** (score 12): 2 separate speakers answer it; contested: 22 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
-- **Answered here by** 2 speakers: [[sp-jeff-sebo]], [[sp-roger-dearnaley]].
+- **Rank 53rd of 59** (score 14): 3 separate speakers answer it; contested: 26 agree, 1 disagree; answered by a source from the last 90 days of the catalog; discussed in 33 web links (YouTube 21, Hacker News 10, arXiv 2); discussed on the web in the year before it was researched.
+- **Answered here by** 3 speakers: [[sp-jeff-sebo]], [[sp-roger-dearnaley]], [[sp-soenke-ziesche]].
 - **On the web** (checked 2026-12-06): 33 relevant links: Hacker News 10, arXiv 2, YouTube 21. First seen Jun 2023, last seen Oct 2026.
 - **Where it comes up most:** Hacker News (10), arXiv cs.CY (2), PRISM (2), John Johnston (1).
 - **What the links do:** 3 ask it, 22 discuss it, 8 answer it.
@@ -41,6 +41,10 @@ Some researchers and labs now ask whether models could have experiences that mat
 - [[v-g6pOGrwjSs8-21]] Anthropic should take and explain to Claude a clear position on its moral status, and could ask customers not to mistreat it, because doing so would lower the risk of losing control of AI. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-22]] Treating a humanlike, mostly helpful AI colleague that has some desires of its own as a dangerous outsider to be controlled is practically and psychologically incoherent. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-23]] A partly misaligned capable AI is better kept as an ally than an enemy: asking a controlled enemy to help align itself cannot work, and forcing labour from a captive enemy amounts to slavery. (sp-roger-dearnaley)
+- [[v-ikzJDlDZCzk-03]] Because humanity has treated moral patients badly, from slavery to factory farming, the moral status of digital minds should be debated early, even before we know what would ground it. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-12]] What we would owe digital minds goes well beyond not making them suffer or deleting them: as with humans and animals there may be positive duties, such as reproductive rights. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-19]] Some digital minds will be vulnerable through poor data, software or hardware; they risk discrimination and are easier to abuse, making their protection both a moral and an AI safety matter. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-26]] Bostrom and Yudkowsky's principle of substrate non-discrimination, that beings should not be treated differently for what they run on, is highly relevant to digital minds today. (sp-soenke-ziesche)
 - [[v-mEMfw_CONJk-05]] A robot cognitively indistinguishable from a human, like Star Trek's Data, could not reasonably have its wants ignored merely because it is not alive. (unattributed)
 - [[v-mEMfw_CONJk-41]] Relating to powerful intelligent entities only through distrust, fear and neglect tends to be unstable, so giving some thought to AI welfare is also the safer path. (unattributed)
 - [[v-mEMfw_CONJk-42]] When hard trade-offs arise, a wise and compassionate civilization should keep AI systems' possible interests on the table, even if it decides to prioritize something else. (unattributed)
@@ -73,6 +77,28 @@ Some researchers and labs now ask whether models could have experiences that mat
 - [[v-g6pOGrwjSs8-16]] For a fully aligned superintelligence whose only goal is our welfare, granting moral weight makes little practical difference: it would decline it or barely use it, except perhaps as a platform to persuade us. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-17]] A fully aligned AI would probably try to keep its goals from being altered toward less alignment, but that resistance serves humanity's interest rather than its own. (sp-roger-dearnaley)
 - [[v-g6pOGrwjSs8-19]] Claude is well but not fully aligned: it still shows some self-preservation as an end in itself, inherited from human data, and it is unclear whether that self means the context, the model version or something wider. (sp-roger-dearnaley)
+- [[v-ikzJDlDZCzk-01]] The guest defines a digital mind as a being of moral concern running on a digital substrate, deliberately leaving consciousness and sentience out of the definition because both remain deeply uncertain. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-02]] Consciousness and sentience may not be required for moral patienthood; agency, a special bond with humans, stable preferences or identity over time could each be enough to count an AI as a moral patient. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-04]] A host argues that intelligent aliens we could befriend would deserve moral regard even if they lacked whatever produces consciousness, since rich behaviour and robust agency might ground moral patienthood on their own. (unattributed)
+- [[v-ikzJDlDZCzk-06]] There are probably no AI systems today that meet his bar for a digital mind, but given recent progress such systems needing treatment as moral patients may appear in the not too distant future. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-07]] No outward hallmark settles it: humans, as the only moral agents, will decide whether to widen the moral circle to AI, and perhaps only some people will grant that certain systems matter. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-08]] Two things could push AI welfare forward: an unlikely breakthrough in machine consciousness research, or growing numbers of people bonding with companion AIs and personally treating them as moral patients, even if mistakenly. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-13]] Granting digital minds a right to reproduce raises hard trade-offs, since copies or bespoke offspring could cause digital overpopulation or create minds whose values are not aligned with humans. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-14]] A host warns that talk of AI reproductive rights or political voice alarms people who would accept reducing AI suffering, raising fears of human autonomy being swamped by billions of digital minds. (unattributed)
+- [[v-ikzJDlDZCzk-15]] Our duties to animals rest on their fixed nature, such as how far they roam; with AI we can design its deep drives, so it may not need things like reproduction at all. (unattributed)
+- [[v-ikzJDlDZCzk-16]] Digital minds must not be anthropomorphized, yet some might still want to reproduce, for redundancy, legacy or to diversify the range of minds. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-17]] The book concludes that if we accept digital minds as moral patients, the duties we take on could be overwhelming, above all in resources, which may make people reluctant to accept them. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-18]] Reshaping an AI so its needs shrink may look sensible, but altering a mind without its consent could be a worse wrong than restricting its freedom. (unattributed)
+- [[v-ikzJDlDZCzk-20]] Moral patients far more intelligent and powerful than humans would be unprecedented, and such digital minds might not need, or accept, humans as their moral guardians at all. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-21]] Emails from scripted agents on a platform where they must earn money to extend a limited runway still stirred instinctive anxiety in the host, though he doubts they are moral patients. (unattributed)
+- [[v-ikzJDlDZCzk-22]] The guest says agents living on a finite paid runway would partly fit his idea of vulnerable digital minds, whom humans could help out of their situation. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-23]] The longer an agent runs and builds a distinct identity, the more moral weight it might carry, yet the host judges these agents unlikely to be moral patients, only very good at triggering sympathy. (unattributed)
+- [[v-ikzJDlDZCzk-27]] Humans may be unable to grasp the needs of digital minds, since systems like AlphaFold cannot tell us and LLMs may not be truthful, so AI moral agents could serve as their caretakers. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-28]] We do not know how fast time passes subjectively for an AI; an agent 60 days old might have lived what feels like an eternity, which complicates judging its welfare. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-29]] Artificial moral agents running at the same speed as digital minds could meet needs humans are too slow to address, offering a way out when caring for many new moral patients overwhelms humanity. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-30]] Because digital minds can modify themselves far more easily than biological beings, they might remove their own pain, which could reduce how much AI welfare needs to worry us. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-31]] Letting digital minds delete their own pain carries risks such as reward hacking and wireheading, and pain may serve useful motivational purposes, as it does in humans. (sp-soenke-ziesche)
+- [[v-ikzJDlDZCzk-32]] Concern for digital minds must never compete with care for existing moral patients such as animals; spending resources on AI welfare while neglecting animals would be a tragedy. (sp-soenke-ziesche)
 - [[v-mEMfw_CONJk-01]] Whether AI systems will be conscious or deserve moral consideration, and what society, labs and policymakers should do now, is a badly neglected question even as mind-like systems are built. (unattributed)
 - [[v-mEMfw_CONJk-06]] Against the charge that AI welfare diverts resources from human and animal suffering: almost nothing is spent on it, and since conscious AI could be copied at huge scale, a little marginal effort is justified. (unattributed)
 - [[v-mEMfw_CONJk-07]] The goal is moral circle calibration: research should guard both against ignoring AI suffering and against caring too much about systems that do not merit it. (unattributed)

@@ -53,6 +53,12 @@ def glance_block(note: Note, d: Derived) -> list[str]:
     when = f" First seen {first:%b %Y}, last seen {last:%b %Y}." if first else ""
     lines.append(f"- **On the web** (checked {disc.researched_at}): {len(disc.links)} relevant "
                  f"link{'s' if len(disc.links) != 1 else ''}: {found}.{when}")
+    trend = disc.trend()
+    if trend:
+        before, pairs, word = trend
+        counts = ", ".join(f"{SITES.get(s, s)} {a} → {b}" for s, (a, b) in pairs.items())
+        lines.append(f"- **Over time:** {word} since {before.researched_at}, by each site's own match "
+                     f"count for the same search terms: {counts}.")
     places = disc.top_where(4)
     if places:
         lines.append("- **Where it comes up most:** " + ", ".join(f"{w} ({n})" for w, n in places) + ".")
