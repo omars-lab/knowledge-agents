@@ -116,7 +116,7 @@ A stretch ends when a stopping rule fires. Before stopping, in this order:
    re-running `name_speakers.py --merge` brings the typo back. Skip: auto-generated two-voice
    podcasts (40uOUHpTkHs, y1cgKcpjWqI), videos with no English captions (0Wwn5IEqFcg,
    0D-tUgE-pS0), PeWRX6QMsYo (private), zHayaOYfnQw (gone), kwkdKirqi6s (no speaker-change marks), IMcWYlW1-ks (two unnamed hosts summarising a paper).
-3. **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
+3. **Parked (Omar, 2026-12-12: no folders for now; start only once he adds one to the list).** **NotePlan as a second source, read only** (Omar, 2026-12-02: "as long as we don't edit
    noteplan, we can read"). Add folders that hold notes about AI to
    `config/noteplan_sources.yaml`; never a work folder, never a write to NotePlan. Every claim
    from a note goes to the git-ignored `vault/private/` (`make note-prepare`, the claim-reader,
@@ -177,9 +177,6 @@ or pause; restart it quietly when it expires.
   put the value in the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN`, then `make deploy`. Holds up
   only a manual step: until then the loop re-seeds the login before each eval run.
 
-- **Where the hub shows catalog claims**: the hub reads the export (hub #302) and turns each
-  video claim into video evidence for posts. Showing claims on a post's page, or a card as a
-  post's picture, waits on where Omar wants them.
 - **GitHub Support to purge the old PRs #1–#3**, which still hold the scrubbed history. Asked of
   GitHub, not of Omar; nothing else waits on it.
 - **Check the Studio address picker at home**: `.claude/skills/deploy/scripts/studio_host.sh`
