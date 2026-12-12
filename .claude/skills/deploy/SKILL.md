@@ -108,22 +108,16 @@ Checks 5 categories:
 
 It does not check chat (:7128) or Loki (:3100). A failed check prints `got 000` when nothing answered.
 
-### 7. Seed Claude Agent auth
+### 7. Claude Agent login (done by `make deploy`)
 
-The claude-agent container needs OAuth credentials. On remote deploys the Mac Studio keychain is typically locked, so seed from the MacBook's keychain:
+The agent runs on our Claude subscription: by default a copy of this MacBook's login. A copy goes
+stale between uses (`docs/issues/studio-login-expires.md`), so `make deploy` copies it fresh with
+`make claude-agent-auth-seed-studio` right after the stack starts, and stops if the agent can't
+answer `claude -p "say ok"` with it. Run that command again before evals, or whenever the agent
+answers HTTP 500 with "OAuth session expired" in its log.
 
-```bash
-# Cross-machine seed (MacBook → Mac Studio container)
-CREDS=$(security find-generic-password -s 'Claude Code-credentials' -w)
-echo "$CREDS" | ssh mac-studio "zsh -l -c 'cat > /tmp/claude_creds.json && \
-  docker cp /tmp/claude_creds.json knowledge-agents-claude-agent-1:/home/agent/.claude/.credentials.json && \
-  docker exec -u root knowledge-agents-claude-agent-1 chown agent:agent /home/agent/.claude/.credentials.json && \
-  rm /tmp/claude_creds.json'"
-```
-
-Or if the keychain is unlocked on the Mac Studio: `make claude-agent-auth-seed`
-
-Verify with: `make claude-agent-auth-status`
+Option, not the default: a long-lived token from `claude setup-token` in the Studio's `.env` as
+`CLAUDE_CODE_OAUTH_TOKEN`; then deploy with `make deploy SEED=0`.
 
 See `/refresh-auth` for full auth management details.
 
@@ -176,7 +170,7 @@ Add these to the post-deploy checklist whenever the stack is redeployed.
 | `LM Studio` check fails | `make lm-studio-status` and `make lm-studio-load-embeddings` |
 | Container unhealthy after deploy | `make deploy-logs` to check errors |
 | Env var changes not picked up | `docker compose up -d --force-recreate <service>` (see CLAUDE.md gotcha #9) |
-| Claude agent 500 errors | Auth not seeded — use cross-machine seed from MacBook (see step 7) |
+| Claude agent 500 errors | Login stale — `make claude-agent-auth-seed-studio` from the MacBook (see step 7) |
 | `docker build` fails with keychain error | macOS keychain locked — unlock via Screen Sharing or use cross-machine seed |
 | `No valid credentials in Keychain` | Run `claude auth login` on the host, or use cross-machine seed |
 | Postgres port conflict | Set `POSTGRES_HOST_PORT=5433` in `.env` on Mac Studio |
