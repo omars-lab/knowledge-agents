@@ -408,3 +408,8 @@ looks the way it does is in `docs/plans/question-catalog.md`.
   claims. Fast-forwarded the main checkout, copied the cards and exported again: the hub reads 59
   questions and 2,459 claims, each with a card. The end-of-stretch steps now refresh it. All five
   "done" conditions hold.
+- [x] **Decided, 2026-12-12: no NotePlan folders for now.** Omar chose not to add any folder to
+  `config/noteplan_sources.yaml` yet, so no folder names are published and the catalog stays
+  videos only. Loop task 3 is parked until he adds one; don't ask again before then.
+- [x] **Decided, 2026-12-12: the hub keeps using claims as video evidence only.** No hub PR to
+  show claims or cards on a post's page.
