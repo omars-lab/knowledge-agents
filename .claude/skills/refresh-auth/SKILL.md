@@ -38,20 +38,23 @@ make claude-agent-login
 ```
 Opens the Claude OAuth flow inside the container — produces a browser URL to visit. The token is stored directly in the container's named volume.
 
-### Method 3: Cross-machine seed (MacBook → Mac Studio)
-
-When deploying to the Mac Studio, the keychain may be locked (no GUI session). Seed from the MacBook's keychain instead:
+### Method 3: Cross-machine seed (MacBook → Mac Studio), the default for the Studio
 
 ```bash
-# Extract creds from MacBook keychain, pipe to Mac Studio container
-CREDS=$(security find-generic-password -s 'Claude Code-credentials' -w)
-echo "$CREDS" | ssh mac-studio "zsh -l -c 'cat > /tmp/claude_creds.json && \
-  docker cp /tmp/claude_creds.json knowledge-agents-claude-agent-1:/home/agent/.claude/.credentials.json && \
-  docker exec -u root knowledge-agents-claude-agent-1 chown agent:agent /home/agent/.claude/.credentials.json && \
-  rm /tmp/claude_creds.json'"
+make claude-agent-auth-seed-studio
 ```
 
-This works because OAuth tokens are not machine-specific — the same token works from any host.
+Copies the MacBook's Keychain login into the Studio agent's volume over ssh, then checks it with
+`claude -p "say ok"`. `make deploy` runs it after every deploy (`SEED=0` skips it). The copy shares
+its refresh token with the MacBook's own Claude, so it goes stale while unused; run it again before
+evals (`docs/issues/studio-login-expires.md`).
+
+### Method 3b: Long-lived subscription token (option)
+
+`claude setup-token` prints a login that lasts about a year, still on the subscription. Put it in
+the Studio's `.env` as `CLAUDE_CODE_OAUTH_TOKEN` (never in git); compose passes it to the agent and
+`claude -p` prefers it. Use it only if the agent must answer on its own between uses; then deploy
+with `make deploy SEED=0`. Not tried with a real token yet.
 
 ### Method 4: API Key (no OAuth, pay-as-you-go billing)
 Set `ANTHROPIC_API_KEY` in `.env` and it's passed to the container via docker-compose. This bypasses OAuth entirely but uses API billing instead of subscription.

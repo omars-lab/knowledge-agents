@@ -323,7 +323,7 @@ claude-agent-auth-seed: ## Seed container auth from host macOS Keychain (no inte
 		'mkdir -p /home/agent/.claude && cat > /home/agent/.claude/.credentials.json && chmod 600 /home/agent/.claude/.credentials.json && echo "✅ Credentials seeded to container volume (.credentials.json)"'
 	@$(MAKE) claude-agent-auth-status
 
-claude-agent-auth-seed-studio: ## Copy this Mac's Claude login into the Studio's agent container (its login runs out ~every 6 h)
+claude-agent-auth-seed-studio: ## Copy this Mac's Claude login into the Studio's agent (the default login; make deploy runs it, run it again before evals)
 	@CREDS=$$(security find-generic-password -s "Claude Code-credentials" -w 2>/dev/null); \
 	if [ -z "$$CREDS" ] || [ "$${#CREDS}" -lt 50 ]; then \
 		echo "ev=auth_seed_failed reason=no_keychain_login msg=\"run 'claude auth login' on this Mac first\""; \
@@ -614,6 +614,14 @@ deploy: ## Deploy to Mac Studio (or locally if already on Mac Studio)
 	@echo "── Post-deploy: cross-network connections ──"
 	@$(call run,make cross-network-connect)
 	@echo ""
+	@# The agent runs on our subscription by default: a copy of this Mac's Claude login, which goes
+	@# stale between uses (docs/issues/studio-login-expires.md), so each deploy copies it fresh.
+	@# SEED=0 skips it, for a Studio whose .env sets CLAUDE_CODE_OAUTH_TOKEN (the option).
+	@if [ "$(IS_STUDIO)" != "true" ] && [ "$(SEED)" != "0" ]; then \
+		echo "── Post-deploy: copy this Mac's Claude login to the agent (SEED=0 skips) ──"; \
+		$(MAKE) --no-print-directory claude-agent-auth-seed-studio || exit 1; \
+		echo ""; \
+	fi
 	@echo "✓ Deploy complete ($(if $(filter true,$(IS_STUDIO)),local,via SSH to $(STUDIO_HOST))) — API at http://$(STUDIO_HOST):8004"
 
 deploy-status: ## Check container status on Mac Studio
