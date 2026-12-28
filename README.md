@@ -1,7 +1,17 @@
 # knowledge-agents
 
+![Knowledge Agents: the key questions in AI, and an agent for your own notes](docs/media/banner.svg)
+
+[![Browse the catalog](https://img.shields.io/badge/catalog-live-24557f)](https://blog.bytesofpurpose.com/knowledge-agents/)
+[![public-check](https://github.com/omars-lab/knowledge-agents/actions/workflows/public-check.yml/badge.svg)](https://github.com/omars-lab/knowledge-agents/actions/workflows/public-check.yml)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-24557f?logo=python&logoColor=white)](Dockerfile)
+[![Claude Agent SDK](https://img.shields.io/badge/Claude-Agent_SDK-24557f?logo=claude&logoColor=white)](docs/CLAUDE_AGENT_ARCHITECTURE.md)
+[![License: GPL v3](https://img.shields.io/badge/license-GPL_v3-24557f)](LICENSE)
+
 A question-first catalog of AI knowledge, plus a Claude agent that answers questions about your
 NotePlan notes and the catalog using semantic search and a knowledge graph.
+
+[![The catalog: key questions in AI, ranked, with a graph of how they connect](docs/media/catalog.webp)](https://blog.bytesofpurpose.com/knowledge-agents/)
 
 ## Table of Contents
 
@@ -113,6 +123,17 @@ make claude-agent-chat MSG="What notes do I have about genai?"
 points it at a local LM Studio.
 
 ## Architecture
+
+```mermaid
+flowchart LR
+  you([You]) --> chat[Chat page] --> agent[Claude agent]
+  code([Claude Code]) --> agent
+  agent --> tools[Tool server]
+  tools --> qdrant[(Qdrant<br/>semantic search)]
+  tools --> neo4j[(Neo4j<br/>knowledge graph)]
+  tools --> notes[/Notes and catalog/]
+  agent -. traces .-> langfuse[Langfuse]
+```
 
 | Part | What it does |
 |---|---|
